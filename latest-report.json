@@ -1,0 +1,31 @@
+{
+  "approved": [
+    {
+      "slug": "platformization-and-algorithmic-governance-a-sociological-review",
+      "title": "Platformization, Algorithmic Governance and the Reconfiguration of Social Life: A Sociological Review",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-20T23:09:00Z",
+      "published_long": "20 December 2026, 23:09 UTC (GMT)",
+      "abstract": "Digital platforms have moved from the periphery of social life to its infrastructural core, mediating communication, labor, commerce, mobility and intimate relationships. This review synthesizes sociological research on platformization and algorithmic governance, tracing how platform logics reshape cultural production, labor markets, social relations and patterns of inequality. Drawing on critical political economy, science and technology studies and the sociology of work, the article examines three interlocking processes: the infrastructural expansion of platform companies into societal gatekeeping roles; the substitution of algorithmic management for bureaucratic and professional forms of coordination; and the datafication of social interaction, which converts everyday behavior into a productive asset. It reviews evidence on gig labor and informational asymmetries, content moderation as a privatized governance regime, and the stratified distribution of platform harms across class, gender and race. The article argues that platformization constitutes a distinctive mode of social organization neither fully reducible to markets nor to bureaucracies, one in which governance is exercised through design choices, opaque classification and reputational metrics. It further discusses emerging regulatory responses, including ex ante competition rules, labor reclassification and data protection regimes, and identifies their sociological significance as struggles over the institutional boundary between private infrastructures and public accountability. The review concludes by proposing an agenda that connects platform studies to classical sociological concerns with power, solidarity and stratification. The objective is to specify mechanisms, evidence, and reforms for platform governance.",
+      "keywords": [
+        "platformization",
+        "algorithmic governance",
+        "digital labor",
+        "inequality",
+        "content moderation",
+        "platform regulation"
+      ],
+      "urn": "urn:m10:article:soc000001"
+    }
+  ],
+  "rejected": [],
+  "deferred": [],
+  "test": false,
+  "max_per_batch": 500,
+  "batch_inbox_bytes": 43994,
+  "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository"
+}
