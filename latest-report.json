@@ -19,13 +19,15 @@
         "content moderation",
         "platform regulation"
       ],
-      "code": "H61UbFWhDEFd"
+      "code": "H61UbFWhDEFd",
+      "republished": true
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43994,
-  "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository"
+  "batch_inbox_bytes": 42329,
+  "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
+  "showcase_error": ""
 }
