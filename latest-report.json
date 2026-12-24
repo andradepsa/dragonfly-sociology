@@ -1,35 +1,20 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "freelance-translators-and-reputation-scores-on-digital-marketplaces",
-      "title": "Freelance Translators and Reputation Scores on Digital Marketplaces",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS201",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:30:00Z",
-      "published_long": "24 December 2026, 21:30 UTC (GMT)",
-      "abstract": "The objective of this article is to examine freelance translators and reputation scores on digital marketplaces and to explain how it shapes security, dignity, and opportunity for translators, clients, and platform moderators in online marketplaces for language services. The method is a structured narrative review of research on precarious work, comparing mechanisms, institutional contexts, and distributional consequences across roughly three decades of evidence. Particular attention falls on the process by which star ratings compress quality, speed, and compliance into one score, because that mechanism links everyday encounters to wider patterns of inequality. The results show that outcomes depend less on individual effort than on predictability, material buffers, respectful treatment, and the availability of appeal when decisions go wrong. Evidence from rosters and pay records and worker diaries of hours and fatigue indicates that small frictions compound where money, time, and supportive networks are thin, while fair procedures interrupt that cascade. The central tension pits flexibility for employers against predictability for households, and reforms succeed when they confront that tension directly rather than displacing costs onto households. The conclusion is that reform centred on advance-notice scheduling rules with compensation for late changes offers a practical route toward fairer arrangements, provided implementation includes the people who bear the costs. This article contributes an original mechanism-based framework connecting rules, resources, meanings, and time, and therefore extends debates on precarious work beyond single-case description.",
-      "keywords": [
-        "freelance",
-        "translators",
-        "reputation",
-        "scores",
-        "precarious work"
+      "file": "blended-families-and-the-negotiation-of-holiday-rituals.json",
+      "reasons": [
+        "abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "xMHGQdi43smM"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: blended-families-and-the-negotiation-of-holiday-rituals | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47412,
+  "batch_inbox_bytes": 46638,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-xMHGQdi43smM"
-  ]
+  "code_check": []
 }
