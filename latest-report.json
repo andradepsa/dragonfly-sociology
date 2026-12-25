@@ -1,56 +1,56 @@
 {
   "approved": [
     {
-      "slug": "drone-spraying-sugarcane-farm-workers-refilling-tanks",
-      "title": "Drone spraying over sugarcane and the farm workers who refill its tanks",
+      "slug": "home-care-workers-swapping-shifts-messaging-group-midnight",
+      "title": "Home care workers swapping shifts through a messaging group at midnight",
       "discipline": "Sociology",
-      "bncc": "EM13CHS403",
+      "bncc": "EM13CHS401",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:19:00Z",
-      "published_long": "25 December 2026, 20:19 UTC (GMT)",
-      "abstract": "The objective of this review is to examine drone spraying over sugarcane and the farm workers who refill its tanks at the field edge. The method reviews technology and work, agrarian sociology and chemical exposure research, then applies a declared protocol to a composite sugarcane estate. The result is that drones remove some workers from spray drift while concentrating mixing, refilling and cleaning risks in fewer, less visible hands. Evidence shows that productivity gains arrive with new skills and status for operators, yet tank crews absorb concentrated chemical contact and casual contracts. The conclusion is that agricultural drones should be judged by the whole labour process, not the flight alone. Therefore estates should protect refill crews, formalise their contracts and publish exposure monitoring. This contribution offers a new framework for automation at the field edge. A drone rising over cane and a worker lifting a chemical container below it are two readings of the same technology, and both must be governed together.",
+      "published_at": "2026-12-25T20:26:00Z",
+      "published_long": "25 December 2026, 20:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine home care workers swapping shifts through a messaging group at midnight and what that informal system reveals about care labour. The method reviews the sociology of care, emotional labour and platform work, then applies a declared protocol to a composite home care agency. The result is that messaging groups keep care continuous when rosters fail, while transferring scheduling risk, unpaid coordination and emotional strain onto workers themselves. Evidence shows that swaps protect clients and colleagues in emergencies, yet midnight messages erode rest, blur boundaries and hide understaffing from managers. The conclusion is that agencies should formalise swap systems with paid coordination, rest protection and staffing buffers. Therefore rotas should be published early, swaps compensated and night messages limited to true emergencies. This contribution offers a new framework for informal infrastructure in care work. A phone lighting up at midnight and a client waiting for morning care are two readings of the same roster, and both must be governed together.",
       "keywords": [
-        "agricultural drone",
-        "sugarcane",
-        "farm workers",
-        "chemical exposure",
-        "automation"
+        "home care",
+        "shift swapping",
+        "messaging group",
+        "emotional labour",
+        "care work"
       ],
-      "code": "SrX0Uu6hJ4xy"
+      "code": "wkWU3CcY2I6z"
     },
     {
-      "slug": "festival-cashless-wristbands-teenagers-spending-without-seeing-money",
-      "title": "Festival cashless wristbands and teenagers spending without seeing money",
+      "slug": "monthly-bus-pass-price-rising-faster-than-wages",
+      "title": "Monthly bus pass prices rising faster than wages in the city",
       "discipline": "Sociology",
-      "bncc": "EM13CHS303",
+      "bncc": "EM13CHS402",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:05:00Z",
-      "published_long": "25 December 2026, 20:05 UTC (GMT)",
-      "abstract": "The objective of this review is to examine festival cashless wristbands and teenagers spending without seeing money at sponsored music events. The method reviews consumer culture, the sociology of money and platform studies, then applies a declared protocol to a composite three day festival. The result is that wristband payment removes the small frictions that once slowed spending, while balances, refunds and purchase histories become harder for teenagers to see. Evidence shows that queues shorten and theft falls, yet impulse buying, peer display and stranded credit rise together. The conclusion is that cashless festivals should be designed for visible balances, spending pauses and automatic refunds. Therefore organisers should show prices in currency, warn before limits and return leftover credit without forms. This contribution offers a new framework for friction by design in youth consumption. A tap at a food stall and a balance hidden in an application are two readings of the same payment, and both shape what teenagers learn about money.",
+      "published_at": "2026-12-25T20:12:00Z",
+      "published_long": "25 December 2026, 20:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine monthly bus pass prices rising faster than wages and what that gap does to city workers. The method reviews transport justice, urban sociology and labour indicators, then applies a declared protocol to a composite metropolitan bus network. The result is that fare rises quietly tax distance, so peripheral workers pay more of their income to reach the same jobs. Evidence shows that pass prices, wage floors and journey times move on different clocks, and households absorb the difference by walking, skipping trips or borrowing. The conclusion is that bus passes should be priced as access to work, not as a commodity alone. Therefore cities should cap pass prices against wages, publish affordability ratios and protect frequent peripheral routes. This contribution offers a new framework for fare justice in everyday mobility. A pass renewed at a kiosk and a wage packet that shrinks beside it are two readings of the same city, and both must be measured together.",
       "keywords": [
-        "cashless wristband",
-        "teenage consumption",
-        "festival",
-        "money visibility",
-        "consumer culture"
+        "bus pass",
+        "fare justice",
+        "wages",
+        "transport poverty",
+        "urban inequality"
       ],
-      "code": "ZwzTBsIUfQX2"
+      "code": "ITAggebE3ndc"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 99809,
+  "batch_inbox_bytes": 99565,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-SrX0Uu6hJ4xy",
-    "Dragonfly-ZwzTBsIUfQX2"
+    "Dragonfly-wkWU3CcY2I6z",
+    "Dragonfly-ITAggebE3ndc"
   ]
 }
