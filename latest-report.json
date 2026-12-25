@@ -1,35 +1,21 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "water-truck-queues-drought-town-mayor-list",
-      "title": "Water truck queues in a drought town and the list kept by the mayor",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS606",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:26:00Z",
-      "published_long": "25 December 2026, 21:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine water truck queues in a drought town and the list kept by the mayor and what it reveals about everyday life. The method reviews the sociology of water, drought and local political power, then applies a declared protocol to a composite drought town supplied by scheduled water trucks. The result is that the mayor list turns drought relief into political currency, so listed families drink by favour while unlisted families pay vendors or go thirsty. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that emergency water should arrive as a published right with audited lists, never as a personal gift from office holders. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
-      "keywords": [
-        "water truck",
-        "drought",
-        "clientelism",
-        "queues",
-        "public services"
+      "file": "sociology-mobility-deviance-public-lectures-methods-and-evidence-72.json",
+      "reasons": [
+        "title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "XW40PTGHeEBS"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-mobility-deviance-public-lectures-methods-and-evidence-72 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47201,
+  "batch_inbox_bytes": 47075,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-XW40PTGHeEBS"
-  ]
+  "code_check": []
 }
