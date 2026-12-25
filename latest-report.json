@@ -1,54 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "unemployment-scarring-identity-job-search",
-      "title": "Unemployment Scarring, Identity and the Job Search",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Focusing on joblessness leaving marks beyond income loss, the study asks how unemployed workers and recruiters navigate job centers and family homes. Its purpose is to connect duration stigma and skill atrophy to the everyday organization of job centers and family homes. Methodologically, the study reviews and compares research through the lenses of occupational segregation, keystroke logging, and long-term unemployment. Findings across sources indicate that activation policy against humiliation emerges from rules and classifications as much as from beliefs. A recurring scene, hiding a two-year gap in an interview, illustrates how small arrangements accumulate into durable advantage or disadvantage over time. Results point to feedback loops in which early sorting by duration stigma and skill atrophy is confirmed by later encounters. The study also identifies counter-cases where unemployed workers and recruiters interrupt the pattern by changing defaults, voice, or exit options. The conclusion therefore links overeducation with platform work, contributing a testable mechanism-based account. Terms like unemployment and scarring name a problem simultaneously organizational, cultural, and material. Attention to promotion ladders and professional closure keeps the argument answerable to lived experience in concrete places.",
-      "keywords": [
-        "unemployment",
-        "scarring",
-        "identity",
-        "search"
-      ],
-      "code": "NiTBV790XOSa"
-    },
-    {
-      "slug": "union-decline-collective-bargaining-power",
-      "title": "Union Decline and the Erosion of Collective Bargaining Power",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Focusing on shrinking organized voice at work, the study asks how union members, employers and legislators navigate factories, hospitals and logistics hubs. The aim is to trace legal restriction and fragmented contracting within factories, hospitals and logistics hubs and show why outcomes are patterned, not merely personal. A comparative analysis of published studies, framed by emotional labor and on-call schedules, structures the argument. Findings across sources indicate that individual contracts against collective protection emerges from rules and classifications as much as from beliefs. A recurring scene, a warehouse where agency staff cannot join the bargaining unit, illustrates how small arrangements accumulate into durable advantage or disadvantage over time. Findings indicate thresholds and feedback: once legal restriction and fragmented contracting sorts people, later encounters confirm the earlier sorting. Counter-cases matter too, showing union members, employers and legislators interrupting the pattern through voice, exit, or redesigned defaults. Therefore the conclusion contributes a mechanism-based account linking activation policies and platform work to everyday inequality. The vocabulary of unions and bargaining captures organizational, cultural, and material dimensions together.",
-      "keywords": [
-        "unions",
-        "bargaining",
-        "power",
-        "decline"
-      ],
-      "code": "EdjPVB1zqh2P"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 99018,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-NiTBV790XOSa",
-    "Dragonfly-EdjPVB1zqh2P"
-  ]
+  "code_check": []
 }
