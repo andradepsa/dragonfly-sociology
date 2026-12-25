@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "waste-pickers-photographing-scales-direct-sale-trust-disputes",
-      "title": "Waste pickers photographing scales to settle trust disputes in direct application sales",
+      "slug": "cancelled-night-rides-city-edge-geography-refusal",
+      "title": "Cancelled night rides at the city edge and the geography of refusal",
       "discipline": "Sociology",
-      "bncc": "EM13CHS403",
+      "bncc": "EM13CHS202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:30:00Z",
-      "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine waste pickers photographing scales to settle trust disputes in direct application sales of recyclable material. The method combines research on platform work, informal livelihoods and measurement trust with a coding protocol for photographs, weights, prices, deductions and appeals. Results show that a scale photograph helps only when the load, material grade, tare weight and payment record remain linked in one inspectable chain. Evidence indicates that disputes shift from the needle reading toward classification, moisture, contamination and delayed payment once images become routine. The conclusion is that direct sale removes some intermediaries while creating new dependence on platform rules and buyer-controlled evidence. A novel contribution is a dispute chain framework separating weighing, grading, pricing and payment, so each contested step can be audited. Therefore cooperatives and municipalities should require shared receipts, calibrated scales and appeal routes that waste pickers can actually use. The review also compares cooperative, municipal and purely commercial buying arrangements, showing how ownership of the application changes who can contest a deduction and how quickly payment reaches the picker after sorting.",
+      "published_at": "2026-12-25T20:36:00Z",
+      "published_long": "25 December 2026, 20:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine cancelled night rides at the city edge, where ride hailing applications promise universal service, and the geography of refusal that peripheral neighbourhoods consequently experience after midnight. The method combines research on platform labour, transport inequality and algorithmic management with a protocol coding cancellation timing, stated reasons, wait times and alternative transport available. Results show that refusals concentrate where return trips are unlikely, lighting is poor and surge pricing fails to compensate perceived risk, producing a map of service that contradicts the universal promise. Evidence indicates that guaranteed return fares, safe pickup points and cancellation transparency reduce refusal without compelling individual drivers into danger. The conclusion is that refusal is a system output, not merely a sum of driver prejudices or passenger misfortune. A novel contribution is a refusal audit mapping cancellations against return-trip probability and street conditions. Therefore platforms and cities should publish cancellation geography and fund the return leg that the market will not. The review also compares ride hailing, informal taxis and night buses, showing how pricing, safety and accountability jointly decide who can actually get home.",
       "keywords": [
-        "waste pickers",
-        "direct sale",
-        "scale photographs",
-        "trust disputes",
-        "platform work"
+        "ride hailing",
+        "night transport",
+        "peripheral neighbourhoods",
+        "algorithmic refusal",
+        "urban inequality"
       ],
-      "code": "MUwl5OQ3Sdas"
+      "code": "DXfb37CQ7Cmz"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49605,
+  "batch_inbox_bytes": 48225,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-MUwl5OQ3Sdas"
+    "Dragonfly-DXfb37CQ7Cmz"
   ]
 }
