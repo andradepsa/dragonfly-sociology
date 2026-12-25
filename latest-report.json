@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "falling-gini-figures-rising-rents-neighbourhood-budget-hearings",
-      "title": "Falling Gini figures beside rising rents in neighbourhood budget hearings",
+      "slug": "seating-lighting-sightlines-sign-language-interpreters-council-hearings",
+      "title": "Seating and lighting sightlines for sign language interpreters at council hearings",
       "discipline": "Sociology",
-      "bncc": "EM13CHS402",
+      "bncc": "EM13CHS401",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:30:00Z",
       "published_long": "25 December 2026, 20:30 UTC (GMT)",
-      "abstract": "The objective of this review is to examine falling Gini figures presented beside rising rents in neighbourhood budget hearings where residents contest official claims about inequality. The method combines research on income distribution, housing costs and participatory budgeting with a protocol coding indicators, denominators, rent burdens and speaking rights. Results show that a falling Gini can coexist with severe rent pressure because the index summarises relative income gaps while households experience absolute housing costs. Evidence indicates that hearings become more productive when officials present rent-to-income ratios, eviction records and top income shares beside the headline index. The conclusion is that statistical improvement and lived deterioration can both be real, and democratic argument improves when measures are disaggregated. A novel contribution is a hearing dashboard linking distribution, housing burden and service access at neighbourhood scale. Therefore budget decisions should never rest on one national inequality figure alone. The review also compares national, municipal and neighbourhood presentations, showing how scale changes the story told by the same underlying incomes and why residents demand figures matched to the streets where budgets land.",
+      "abstract": "The objective of this review is to examine seating and lighting sightlines for sign language interpreters at council hearings where deaf citizens follow and contest public decisions. The method combines research on accessibility, visual communication and deliberative participation with a protocol coding interpreter placement, lighting, camera framing, turn taking and complaint routes. Results show that booking an interpreter is insufficient when glare, distance, pillars or camera cuts interrupt the visual channel. Evidence indicates that deaf participants judge legitimacy by whether they can see hands, face and speaker shifts without strain throughout long sessions. The conclusion is that accessibility is a spatial and procedural design problem, not a favour added after the agenda is fixed. A novel contribution is a sightline audit separating visibility, continuity, recognition and remedy. Therefore councils should test rooms with deaf users before hearings begin. The review also compares council chambers, committee rooms and broadcast hearings, showing how architecture and camera direction jointly decide whether interpretation remains visible when debate becomes most consequential for deaf citizens present.",
       "keywords": [
-        "Gini index",
-        "rising rents",
-        "budget hearings",
-        "income distribution",
-        "housing costs"
+        "sign language interpreters",
+        "council hearings",
+        "sightlines",
+        "accessibility",
+        "public participation"
       ],
-      "code": "AYcGT5MiFpjD"
+      "code": "McAZiiYXLuuF"
+    },
+    {
+      "slug": "standpipe-queues-infant-health-records-settlements-awaiting-sewerage",
+      "title": "Standpipe queues and infant health records in settlements awaiting sewerage connections",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS606",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine standpipe queues and infant health records in settlements awaiting sewerage connections while official statistics celebrate falling child mortality. The method combines research on sanitation, social determinants of health and informal settlement governance with a protocol coding water collection time, storage practices, clinic records and infrastructure promises. Results show that infant health improves unevenly where standpipes reduce distance but queues, storage contamination and absent sewerage keep exposure high. Evidence indicates that clinic records understate risk when families miss appointments because water collection consumes the morning. The conclusion is that mortality decline should be read beside waiting time, water quality and the unfinished sewer network. A novel contribution is a queue-to-clinic framework linking collection labour with recorded and unrecorded illness. Therefore sanitation investment should be sequenced with interim water safety and outreach care. The review also compares settlements at different infrastructure stages, showing how standpipes, drainage, storage and clinic outreach interact before sewer connections finally remove the daily exposure that queues make visible every morning.",
+      "keywords": [
+        "standpipe queues",
+        "infant health",
+        "sewerage",
+        "sanitation inequality",
+        "health records"
+      ],
+      "code": "NJdLpoMNVjWu"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50176,
+  "batch_inbox_bytes": 100190,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AYcGT5MiFpjD"
+    "Dragonfly-McAZiiYXLuuF",
+    "Dragonfly-NJdLpoMNVjWu"
   ]
 }
