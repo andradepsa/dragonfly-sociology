@@ -1,56 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "university-tutors-office-hour-queues-hidden-rules-asking-help",
-      "title": "University Tutors: Office-Hour Queues, Hidden Rules, Asking Help",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand university tutors, office-hour queues, overlooked rules and asking help? This article answers through gatekeeping and justice. The objective is to explain how gatekeeping shapes access to emotional energy, exposure to invisibility, and claims to justice among university tutors. A structured review of studies concerning university tutors supplies the evidence base, supplemented by photographs and policy tangible. Analysis follows university tutors across thresholds, asking when network brokerage hardens and when swapping rotas interrupts it. Findings indicate that justice is honoured in speech while gatekeeping unobtrusively allocates advantage to already recognised groups. A central finding concerns thresholds, after which labels applied to university tutors shape later encounters with clinics. Therefore the article contributes to education and schooling by joining disciplinary regimes, evidence and a mechanism-based explanation. Implications follow for scholars, practitioners and policymakers concerned with justice in commonplace institutional life. The discussion also considers justice, embarrassment and the politics of emotional energy allocation. Such attention matters because university tutors experience policy through routines, not abstract rules alone. Comparison with doctoral seminars underlines that context changes what network brokerage does to people.",
-      "keywords": [
-        "university tutors",
-        "office-hour queues",
-        "hidden rules",
-        "asking help",
-        "school belonging"
-      ],
-      "code": "t7BHAq0HrWBJ"
-    },
-    {
-      "slug": "unpaid-interns-coffee-runs-hope-as-a-form-wages",
-      "title": "Unpaid Interns: Coffee Runs, Hope as a Form, Wages",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is unpaid interns, coffee runs, hope as a form and wages, approached through wealth concentration and the organisation of gala dinners. The purpose is to connect wealth concentration with giving gifts, clarifying how money becomes trust under bureaucratic delay. The approach is comparative synthesis: academic sources, court records and practitioner descriptions were coded for mechanism, timing and voice. Analysis follows interns across thresholds, asking when defensive routines hardens and when giving gifts interrupts it. The evidence indicates that small routines in gala dinners convert money into lasting trust over time. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. Therefore the article contributes to inequality, class and mobility by joining class cultures, evidence and a mechanism-based explanation. Future research should follow interns longitudinally, tracing how early meetings shape later claims and confidence. The discussion also considers equality, hope and the politics of local knowledge allocation. Such attention matters because interns experience policy through routines, not abstract rules alone. Comparison with advice centres underlines that context changes what defensive routines does to people.",
-      "keywords": [
-        "unpaid interns",
-        "coffee runs",
-        "hope as a form",
-        "wages",
-        "social stratification"
-      ],
-      "code": "nqL1XlyiaOoZ"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96763,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-t7BHAq0HrWBJ",
-    "Dragonfly-nqL1XlyiaOoZ"
-  ]
+  "code_check": []
 }
