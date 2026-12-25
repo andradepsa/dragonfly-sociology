@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "home-care-workers-swapping-shifts-messaging-group-midnight",
-      "title": "Home care workers swapping shifts through a messaging group at midnight",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:26:00Z",
-      "published_long": "25 December 2026, 20:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine home care workers swapping shifts through a messaging group at midnight and what that informal system reveals about care labour. The method reviews the sociology of care, emotional labour and platform work, then applies a declared protocol to a composite home care agency. The result is that messaging groups keep care continuous when rosters fail, while transferring scheduling risk, unpaid coordination and emotional strain onto workers themselves. Evidence shows that swaps protect clients and colleagues in emergencies, yet midnight messages erode rest, blur boundaries and hide understaffing from managers. The conclusion is that agencies should formalise swap systems with paid coordination, rest protection and staffing buffers. Therefore rotas should be published early, swaps compensated and night messages limited to true emergencies. This contribution offers a new framework for informal infrastructure in care work. A phone lighting up at midnight and a client waiting for morning care are two readings of the same roster, and both must be governed together.",
-      "keywords": [
-        "home care",
-        "shift swapping",
-        "messaging group",
-        "emotional labour",
-        "care work"
-      ],
-      "code": "wkWU3CcY2I6z"
-    },
-    {
-      "slug": "monthly-bus-pass-price-rising-faster-than-wages",
-      "title": "Monthly bus pass prices rising faster than wages in the city",
+      "slug": "funeral-insurance-sellers-doorstep-poor-neighbourhoods-monthly-payments",
+      "title": "Funeral insurance sellers at the doorstep of poor neighbourhoods and monthly payments",
       "discipline": "Sociology",
       "bncc": "EM13CHS402",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:12:00Z",
-      "published_long": "25 December 2026, 20:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine monthly bus pass prices rising faster than wages and what that gap does to city workers. The method reviews transport justice, urban sociology and labour indicators, then applies a declared protocol to a composite metropolitan bus network. The result is that fare rises quietly tax distance, so peripheral workers pay more of their income to reach the same jobs. Evidence shows that pass prices, wage floors and journey times move on different clocks, and households absorb the difference by walking, skipping trips or borrowing. The conclusion is that bus passes should be priced as access to work, not as a commodity alone. Therefore cities should cap pass prices against wages, publish affordability ratios and protect frequent peripheral routes. This contribution offers a new framework for fare justice in everyday mobility. A pass renewed at a kiosk and a wage packet that shrinks beside it are two readings of the same city, and both must be measured together.",
+      "published_at": "2026-12-25T21:05:00Z",
+      "published_long": "25 December 2026, 21:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine funeral insurance sellers at the doorstep of poor neighbourhoods and monthly payments and what it reveals about everyday life. The method reviews the sociology of death, household finance and social protection, then applies a declared protocol to a composite low-income neighbourhood visited by funeral plan sellers. The result is that doorstep funeral plans sell dignity by the month, so poor families can pay more than a funeral costs while risking total forfeiture after one bad season. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that funeral cover should be judged by the benefit released at death, not by the smallness of the monthly payment. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
       "keywords": [
-        "bus pass",
-        "fare justice",
-        "wages",
-        "transport poverty",
-        "urban inequality"
+        "funeral insurance",
+        "doorstep selling",
+        "household finance",
+        "dignity",
+        "social protection"
       ],
-      "code": "ITAggebE3ndc"
+      "code": "JQA1jutoRU1n"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 99565,
+  "batch_inbox_bytes": 46842,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-wkWU3CcY2I6z",
-    "Dragonfly-ITAggebE3ndc"
+    "Dragonfly-JQA1jutoRU1n"
   ]
 }
