@@ -1,77 +1,35 @@
 {
   "approved": [
     {
-      "slug": "birth-certificates-registered-late-riverine-municipalities-school-enrolment",
-      "title": "Birth certificates registered late in riverine municipalities and the door to school enrolment",
+      "slug": "retired-bus-drivers-messaging-group-organising-hospital-ride-shares",
+      "title": "Retired bus drivers keeping a messaging group that organises hospital ride shares",
       "discipline": "Sociology",
-      "bncc": "EM13CHS606",
+      "bncc": "EM13CHS202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T19:40:00Z",
       "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine birth certificates registered late in riverine municipalities and the door they open to school enrolment. The method combines a structured review of research on civil registration, state legibility and citizenship with a replicable coding protocol for registry journeys, documents and enrolment encounters. Attention falls on the distance between a birth at home or on a boat and the office that records it. Results show that late registration usually reflects travel cost, office hours, missing parental documents and fear of fees or penalties. Evidence also indicates that schools can either soften the delay through provisional enrolment or harden it into exclusion. Findings further suggest that mobile registry visits work when they arrive with schools, health posts and clear fee exemptions. The conclusion is that registration should travel to riverine families before enrolment deadlines punish children for geography. Therefore this article contributes a practical test for officials who must judge whether a certificate system serves the children it counts.",
+      "abstract": "The objective of this review is to examine retired bus drivers keeping a messaging group that organises hospital ride shares. The method combines a structured review of research on social networks, mobile communication and ageing with a replicable coding protocol for requests, offers, rotas and missed rides. Attention falls on how occupational knowledge becomes mutual aid when former drivers coordinate cars, buses and companions for hospital visits. Results show that trust, route memory and humour keep the group active more than formal rules. Evidence also indicates that digital exclusion, fatigue and unclear responsibility can leave urgent requests unanswered. Findings further suggest that light coordination, backup drivers and links to clinic schedules prevent goodwill from burning out. The conclusion is that messaging groups should be supported as care infrastructure without being absorbed into bureaucracy. Therefore this article contributes a practical test for communities that rely on retired workers to move neighbours to care.",
       "keywords": [
-        "birth registration",
-        "riverine municipalities",
-        "school enrolment",
-        "citizenship",
-        "civil registry"
+        "retired drivers",
+        "messaging group",
+        "hospital transport",
+        "mutual aid",
+        "ageing"
       ],
-      "code": "Y2sFaoYT8qEm"
-    },
-    {
-      "slug": "cleaner-ten-years-barred-social-elevator-building-works",
-      "title": "A cleaner of ten years barred from the social elevator in the building where she works",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine a cleaner of ten years barred from the social elevator in the building where she works. The method combines a structured review of research on domestic work, status and spatial segregation with a replicable coding protocol for building rules, entrances and everyday encounters. Attention falls on the small journey between pavement and apartment, including service doors, waiting rules, uniforms and the greetings that mark who belongs. Results show that the barred elevator is rarely a written rule alone, because porters, residents and habit enforce a boundary that formal documents often leave vague. Evidence also indicates that long service deepens rather than dissolves the boundary, since familiarity is welcomed inside the home and refused in shared space. Findings further suggest that separate circulation protects an idea of residence as a status good, not merely a flow of bodies and goods. The conclusion is that building rules should name equal access, audit porter instructions and treat the social elevator as shared infrastructure. Therefore this article contributes a practical test for residents, unions and officials who must judge whether ten years of work earns ordinary belonging.",
-      "keywords": [
-        "domestic work",
-        "social elevator",
-        "building rules",
-        "status",
-        "segregation"
-      ],
-      "code": "dVSaLrj46yh2"
-    },
-    {
-      "slug": "domestic-workers-commuting-two-hours-before-dawn-unpaid-travel",
-      "title": "Domestic workers commuting two hours before dawn and the unpaid geography of travel time",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS402",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine domestic workers commuting two hours before dawn and the unpaid geography of travel time. The method combines a structured review of research on gender, mobility and household labour with a replicable coding protocol for journeys, schedules and employer expectations. Attention falls on the hours before paid work begins, including walking, waiting, transfers and the safety calculations of dark streets. Results show that long commutes are produced by housing costs, job location, transport timetables and care duties at both ends. Evidence also indicates that employers often treat punctual arrival as a personal virtue rather than a transport outcome. Findings further suggest that fare support, later starts and reliable early buses change the burden more than advice to leave earlier. The conclusion is that travel time should be counted when domestic work is organised, paid and judged. Therefore this article contributes a practical test for households and cities that depend on labour arriving before dawn.",
-      "keywords": [
-        "domestic workers",
-        "commuting",
-        "travel time",
-        "unpaid work",
-        "urban inequality"
-      ],
-      "code": "txk5xompnyzy"
+      "code": "eFSDenddoYJu"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 137982,
+  "batch_inbox_bytes": 46566,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-Y2sFaoYT8qEm",
-    "Dragonfly-dVSaLrj46yh2",
-    "Dragonfly-txk5xompnyzy"
+    "Dragonfly-eFSDenddoYJu"
   ]
 }
