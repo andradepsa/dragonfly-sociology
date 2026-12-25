@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "cancelled-night-rides-city-edge-geography-refusal",
-      "title": "Cancelled night rides at the city edge and the geography of refusal",
+      "slug": "eating-well-groceries-claim-third-monthly-income",
+      "title": "Eating well when groceries claim a third of monthly income",
       "discipline": "Sociology",
-      "bncc": "EM13CHS202",
+      "bncc": "EM13CHS606",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-25T20:36:00Z",
       "published_long": "25 December 2026, 20:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine cancelled night rides at the city edge, where ride hailing applications promise universal service, and the geography of refusal that peripheral neighbourhoods consequently experience after midnight. The method combines research on platform labour, transport inequality and algorithmic management with a protocol coding cancellation timing, stated reasons, wait times and alternative transport available. Results show that refusals concentrate where return trips are unlikely, lighting is poor and surge pricing fails to compensate perceived risk, producing a map of service that contradicts the universal promise. Evidence indicates that guaranteed return fares, safe pickup points and cancellation transparency reduce refusal without compelling individual drivers into danger. The conclusion is that refusal is a system output, not merely a sum of driver prejudices or passenger misfortune. A novel contribution is a refusal audit mapping cancellations against return-trip probability and street conditions. Therefore platforms and cities should publish cancellation geography and fund the return leg that the market will not. The review also compares ride hailing, informal taxis and night buses, showing how pricing, safety and accountability jointly decide who can actually get home.",
+      "abstract": "The objective of this review is to examine eating well when groceries claim a third of monthly income, and what a high food budget share reveals about dignity, health and constrained choice in low income households. The method combines research on household budgets, food prices and diet quality with a protocol comparing budget shares, energy costs, cooking time and neighbourhood retail access. Results show that expensive calories are rarely the problem; cheap energy is abundant, while nutrient density, time, equipment and retail access are rationed by income. Evidence indicates that income support, affordable fresh food retail and cooking infrastructure improve diets more reliably than nutrition advice alone. The conclusion is that a third of income spent on groceries signals structural constraint, not household improvidence. A novel contribution is a dignity-preserving budget audit separating unavoidable costs from genuinely discretionary ones. Therefore policy should lower the price of eating well instead of lecturing households already budgeting carefully. The review also compares cash transfers, food subsidies and retail planning, showing how price, time and respect jointly decide whether advice about eating well is usable or insulting.",
       "keywords": [
-        "ride hailing",
-        "night transport",
-        "peripheral neighbourhoods",
-        "algorithmic refusal",
-        "urban inequality"
+        "food budget share",
+        "household income",
+        "diet quality",
+        "food prices",
+        "dignity"
       ],
-      "code": "DXfb37CQ7Cmz"
+      "code": "dhENEyz9yG5e"
+    },
+    {
+      "slug": "password-sharing-grandchildren-banking-applications-older-relatives",
+      "title": "Password sharing when grandchildren set up banking applications for older relatives",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS401",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:36:00Z",
+      "published_long": "25 December 2026, 20:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine password sharing when grandchildren set up banking applications for older relatives, and how family help can quietly become family control. The method combines research on digital inequality, ageing and household finance with a protocol coding who holds credentials, who authorises payments and who can revoke access. Results show that shared passwords solve an immediate access problem while creating fraud exposure, blurred accountability and dependence that older relatives rarely chose explicitly. Evidence indicates that safer arrangements, such as view-only access, payment limits and scheduled joint reviews, preserve autonomy without withdrawing help. The conclusion is that the ethical unit is not the password but the revocable mandate surrounding it. A novel contribution is a family banking audit tracing each credential from setup to revocation. Therefore banks and families should design help that an older relative can inspect, pause and end. The review also compares informal password sharing, formal powers of attorney and bank-native delegate access, showing how visibility, limits and revocation jointly decide whether assistance reads as care or quiet takeover.",
+      "keywords": [
+        "password sharing",
+        "older adults",
+        "mobile banking",
+        "family trust",
+        "digital inequality"
+      ],
+      "code": "9GbLPJ2nTRCE"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48225,
+  "batch_inbox_bytes": 95289,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-DXfb37CQ7Cmz"
+    "Dragonfly-dhENEyz9yG5e",
+    "Dragonfly-9GbLPJ2nTRCE"
   ]
 }
