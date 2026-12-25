@@ -1,29 +1,123 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "sociology-movements-deviance-youth-programmes-methods-and-evidence-74.json",
-      "reasons": [
-        "title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      "slug": "urban-explorers-abandoned-hospitals-thrill-decaying-institutions",
+      "title": "Urban Explorers: Abandoned Hospitals, Thrill, Decaying Institutions",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines urban explorers, abandoned hospitals, thrill and decaying institutions as connected features of death, memory and heritage. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. Using a comparative review method, the analysis synthesises published studies, case files and documented cases chosen by explicit criteria. Cases were compared by access to privacy, exposure to deportation, and opportunities to challenge decisions by transport authorities. Results indicate that visibility depends on timing, documentation, brokerage and confident self-presentation as much as official eligibility. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to privacy. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Keywords including urban explorers and commemorative calendars mark a problem that is organisational, meaning-laden and material at once. The discussion also considers respect, intimacy and the politics of equipment allocation. Such attention matters because ruin explorers experience policy through routines, not abstract rules alone. Comparison with widows meetings underlines that context changes what everyday repair does to people.",
+      "keywords": [
+        "urban explorers",
+        "abandoned hospitals",
+        "thrill",
+        "decaying institutions",
+        "ruin aesthetics"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-movements-deviance-youth-programmes-methods-and-evidence-74 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "nUNBornFXmEG"
     },
     {
-      "file": "sociology-networks-deviance-public-libraries-methods-and-evidence-73.json",
+      "slug": "urban-nightlife-noise-conflict-regulation",
+      "title": "Urban Nightlife, Noise Conflict and the Regulation of Pleasure",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "This article, Urban Nightlife, Noise Conflict and the Regulation of Pleasure, investigates competing claims to the city after dark as experienced by bar owners, residents and police. Its purpose is to connect licensing hours and complaint systems to the everyday organization of entertainment districts and quiet streets. The approach is a comparative review and analysis of sociological studies, organized around homelessness, parks, and collective efficacy. Findings across sources indicate that vibrancy against sleep and health emerges from rules and classifications as much as from beliefs. Consider residents filming crowds at three in the morning: such scenes reveal how minor arrangements harden into lasting advantage or disadvantage. A central finding concerns thresholds, after which licensing hours and complaint systems becomes self-confirming for those involved. Counter-cases matter too, showing bar owners, residents and police interrupting the pattern through voice, exit, or redesigned defaults. The conclusion therefore links data governance with mixed use, contributing a testable mechanism-based account. Terms like nightlife and noise name a problem simultaneously organizational, cultural, and material. Attention to sprawl and gentrification keeps the argument answerable to lived experience in concrete places.",
+      "keywords": [
+        "nightlife",
+        "noise",
+        "regulation",
+        "cities"
+      ],
+      "code": "23vIZZVxcQ6k"
+    },
+    {
+      "slug": "vaccination-sceptics-parental-responsibility-distrust-pharmaceutical-companies",
+      "title": "Vaccination Sceptics: Parental Responsibility, Distrust, Pharmaceutical Companies",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "Focusing on vaccination sceptics, parental responsibility, distrust and pharmaceutical companies, this study asks how ordinary arrangements distribute trust and exhaustion. Its aim is to trace network brokerage in vaccination centres, showing why trust accumulates for some vaccination sceptics and not others. Using a comparative review method, the analysis synthesises published studies, oral histories and documented cases chosen by explicit criteria. Analysis follows vaccination sceptics across thresholds, asking when defensive routines hardens and when sharing skills interrupts it. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to credentials. In conclusion, studying vaccination sceptics exposes how societies allocate recognition through ordinary arrangements that appear merely practical. Implications follow for scholars, practitioners and policymakers concerned with solidarity in ordinary institutional life. The discussion also considers solidarity, joy and the politics of information allocation. Such attention matters because vaccination sceptics experience policy through routines, not abstract rules alone. Comparison with maternity wards underlines that context changes what defensive routines does to people.",
+      "keywords": [
+        "vaccination sceptics",
+        "parental responsibility",
+        "distrust",
+        "pharmaceutical companies",
+        "clinical uncertainty"
+      ],
+      "code": "dMO8mJOylgU7"
+    },
+    {
+      "slug": "veterans-associations-remembrance-rituals-contested-meanings-sacrifice",
+      "title": "Veterans Associations: Remembrance Rituals, Contested Meanings, Sacrifice",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines veterans associations, remembrance rituals, contested meanings and sacrifice as connected features of politics, state and movements. The goal is to explain these settlements without reducing outcomes to individual character, effort or cultural disposition alone. The approach is comparative synthesis: academic sources, field observations and practitioner accounts were coded for mechanism, timing and voice. Negative cases receive particular attention, especially arrangements where clearer eligibility rules changed defaults for veterans associations. Results show that dignity depends on timing, documentation, brokerage and confident self-presentation as much as official eligibility. A central finding concerns thresholds, after which labels applied to veterans associations shape later encounters with regulatory agencies. The conclusion links representation claims with institutional design, contributing a novel and testable account of how informal triage operates. Attention to voice, timing and criteria gives the argument practical reach beyond remembrance parades. The discussion also considers reliability, proximity and the politics of legal protection allocation. Such attention matters because veterans associations experience policy through routines, not abstract rules alone. Comparison with newsroom leaks underlines that context changes what blame avoidance does to people.",
+      "keywords": [
+        "veterans associations",
+        "remembrance rituals",
+        "contested meanings",
+        "sacrifice",
+        "bureaucratic discretion"
+      ],
+      "code": "MBC5k3o9hKq1"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "sociology-consumption-deviance-blended-courses-methods-and-evidence-76.json",
       "reasons": [
         "title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper",
         "abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-networks-deviance-public-libraries-methods-and-evidence-73 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-consumption-deviance-blended-courses-methods-and-evidence-76 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sociology-health-deviance-online-courses-methods-and-evidence-77.json",
+      "reasons": [
+        "title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-health-deviance-online-courses-methods-and-evidence-77 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sociology-media-deviance-project-weeks-methods-and-evidence-75.json",
+      "reasons": [
+        "title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'project', 'weeks']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-media-deviance-project-weeks-methods-and-evidence-75 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 50%/33%, must be under 50%; shared words: ['and', 'in', 'project', 'weeks']); choose a genuinely different topic/title, do not rename a repeated paper\n2. title too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'deviance', 'evidence', 'in', 'methods']); choose a genuinely different topic/title, do not rename a repeated paper\n3. abstract too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 94413,
+  "batch_inbox_bytes": 336772,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-nUNBornFXmEG",
+    "Dragonfly-23vIZZVxcQ6k",
+    "Dragonfly-dMO8mJOylgU7",
+    "Dragonfly-MBC5k3o9hKq1"
+  ]
 }
