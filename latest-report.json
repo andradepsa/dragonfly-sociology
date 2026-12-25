@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "waste-pickers-photographing-scales-direct-sale-trust-disputes",
+      "title": "Waste pickers photographing scales to settle trust disputes in direct application sales",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine waste pickers photographing scales to settle trust disputes in direct application sales of recyclable material. The method combines research on platform work, informal livelihoods and measurement trust with a coding protocol for photographs, weights, prices, deductions and appeals. Results show that a scale photograph helps only when the load, material grade, tare weight and payment record remain linked in one inspectable chain. Evidence indicates that disputes shift from the needle reading toward classification, moisture, contamination and delayed payment once images become routine. The conclusion is that direct sale removes some intermediaries while creating new dependence on platform rules and buyer-controlled evidence. A novel contribution is a dispute chain framework separating weighing, grading, pricing and payment, so each contested step can be audited. Therefore cooperatives and municipalities should require shared receipts, calibrated scales and appeal routes that waste pickers can actually use. The review also compares cooperative, municipal and purely commercial buying arrangements, showing how ownership of the application changes who can contest a deduction and how quickly payment reaches the picker after sorting.",
+      "keywords": [
+        "waste pickers",
+        "direct sale",
+        "scale photographs",
+        "trust disputes",
+        "platform work"
+      ],
+      "code": "MUwl5OQ3Sdas"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 49605,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-MUwl5OQ3Sdas"
+  ]
 }
