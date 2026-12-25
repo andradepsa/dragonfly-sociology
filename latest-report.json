@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "retired-bus-drivers-messaging-group-organising-hospital-ride-shares",
-      "title": "Retired bus drivers keeping a messaging group that organises hospital ride shares",
+      "slug": "falling-gini-figures-rising-rents-neighbourhood-budget-hearings",
+      "title": "Falling Gini figures beside rising rents in neighbourhood budget hearings",
       "discipline": "Sociology",
-      "bncc": "EM13CHS202",
+      "bncc": "EM13CHS402",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T19:40:00Z",
-      "published_long": "25 December 2026, 19:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine retired bus drivers keeping a messaging group that organises hospital ride shares. The method combines a structured review of research on social networks, mobile communication and ageing with a replicable coding protocol for requests, offers, rotas and missed rides. Attention falls on how occupational knowledge becomes mutual aid when former drivers coordinate cars, buses and companions for hospital visits. Results show that trust, route memory and humour keep the group active more than formal rules. Evidence also indicates that digital exclusion, fatigue and unclear responsibility can leave urgent requests unanswered. Findings further suggest that light coordination, backup drivers and links to clinic schedules prevent goodwill from burning out. The conclusion is that messaging groups should be supported as care infrastructure without being absorbed into bureaucracy. Therefore this article contributes a practical test for communities that rely on retired workers to move neighbours to care.",
+      "published_at": "2026-12-25T20:30:00Z",
+      "published_long": "25 December 2026, 20:30 UTC (GMT)",
+      "abstract": "The objective of this review is to examine falling Gini figures presented beside rising rents in neighbourhood budget hearings where residents contest official claims about inequality. The method combines research on income distribution, housing costs and participatory budgeting with a protocol coding indicators, denominators, rent burdens and speaking rights. Results show that a falling Gini can coexist with severe rent pressure because the index summarises relative income gaps while households experience absolute housing costs. Evidence indicates that hearings become more productive when officials present rent-to-income ratios, eviction records and top income shares beside the headline index. The conclusion is that statistical improvement and lived deterioration can both be real, and democratic argument improves when measures are disaggregated. A novel contribution is a hearing dashboard linking distribution, housing burden and service access at neighbourhood scale. Therefore budget decisions should never rest on one national inequality figure alone. The review also compares national, municipal and neighbourhood presentations, showing how scale changes the story told by the same underlying incomes and why residents demand figures matched to the streets where budgets land.",
       "keywords": [
-        "retired drivers",
-        "messaging group",
-        "hospital transport",
-        "mutual aid",
-        "ageing"
+        "Gini index",
+        "rising rents",
+        "budget hearings",
+        "income distribution",
+        "housing costs"
       ],
-      "code": "eFSDenddoYJu"
+      "code": "AYcGT5MiFpjD"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 46566,
+  "batch_inbox_bytes": 50176,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-eFSDenddoYJu"
+    "Dragonfly-AYcGT5MiFpjD"
   ]
 }
