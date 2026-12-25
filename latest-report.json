@@ -1,35 +1,37 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "women-waiting-unlit-bus-stops-night-shifts-lighting-audits",
-      "title": "Women waiting at unlit bus stops after night shifts and lighting audits",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS606",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:02:00Z",
-      "published_long": "25 December 2026, 17:02 UTC (GMT)",
-      "abstract": "The objective of this review is to examine women waiting at unlit bus stops after night shifts and the municipal lighting audits that claim to count such places. The method combines a structured review of research on gendered fear and transit environments with a replicable coding protocol for stops, audit documents and repair trails. Attention falls on the wait itself, including headways, sightlines, borrowed light from nearby premises and the closing hours that withdraw it. Results show that broken light clusters along corridors, that timing faults hide from daytime inspection, and that avoidance of dark stops can masquerade as safety in incident statistics. Evidence also indicates that harassment at empty stops works through deniable intrusion, and that useful light widens the options available to a waiting woman. Findings further suggest that repair closure, verified at night, separates audits that change conditions from audits that merely describe them. The conclusion is that lighting audits should measure exposed waiting minutes, walk routes with night workers and publish verified repairs. Therefore this article contributes a practical test for residents, unions and officials who need to judge whether an audit serves the women waiting under the lamp.",
-      "keywords": [
-        "night work",
-        "bus stops",
-        "lighting audits",
-        "women's safety",
-        "urban inequality"
+      "file": "sociology-mobility-religion-adult-education-concepts-and-misconceptions-18.json",
+      "reasons": [
+        "title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
       ],
-      "code": "185ucHnAs7lT"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-mobility-religion-adult-education-concepts-and-misconceptions-18 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sociology-networks-religion-tutoring-programmes-concepts-and-misconceptions-19.json",
+      "reasons": [
+        "title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-networks-religion-tutoring-programmes-concepts-and-misconceptions-19 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sociology-stratification-religion-online-courses-concepts-and-misconceptions-17.json",
+      "reasons": [
+        "title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-stratification-religion-online-courses-concepts-and-misconceptions-17 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45860,
+  "batch_inbox_bytes": 144778,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-185ucHnAs7lT"
-  ]
+  "code_check": []
 }
