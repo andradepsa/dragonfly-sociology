@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "hair-braiding-salon-credit-notebook-neighbourhood-trust",
-      "title": "The hair braiding salon credit notebook and neighbourhood trust",
+      "slug": "water-truck-queues-drought-town-mayor-list",
+      "title": "Water truck queues in a drought town and the list kept by the mayor",
       "discipline": "Sociology",
-      "bncc": "EM13CHS401",
+      "bncc": "EM13CHS606",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:12:00Z",
-      "published_long": "25 December 2026, 21:12 UTC (GMT)",
-      "abstract": "The objective of this review is to examine the hair braiding salon credit notebook and neighbourhood trust and what it reveals about everyday life. The method reviews the sociology of beauty work, informal credit and neighbourhood trust, then applies a declared protocol to a composite braiding salon keeping a paper credit notebook. The result is that the notebook works as a moral ledger, so trust, reputation and recommendation enforce repayment where banks and courts never enter. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that informal salon credit should be read as financial infrastructure built from memory, loyalty and care. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
+      "published_at": "2026-12-25T21:26:00Z",
+      "published_long": "25 December 2026, 21:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine water truck queues in a drought town and the list kept by the mayor and what it reveals about everyday life. The method reviews the sociology of water, drought and local political power, then applies a declared protocol to a composite drought town supplied by scheduled water trucks. The result is that the mayor list turns drought relief into political currency, so listed families drink by favour while unlisted families pay vendors or go thirsty. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that emergency water should arrive as a published right with audited lists, never as a personal gift from office holders. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
       "keywords": [
-        "hair braiding",
-        "informal credit",
-        "trust",
-        "beauty work",
-        "neighbourhood economy"
+        "water truck",
+        "drought",
+        "clientelism",
+        "queues",
+        "public services"
       ],
-      "code": "qL7zOAkoWrps"
-    },
-    {
-      "slug": "lottery-scratchcards-sold-beside-school-gate-dreams",
-      "title": "Lottery scratchcards sold beside the school gate and the dreams they carry",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS303",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:19:00Z",
-      "published_long": "25 December 2026, 21:19 UTC (GMT)",
-      "abstract": "The objective of this review is to examine lottery scratchcards sold beside the school gate and the dreams they carry and what it reveals about everyday life. The method reviews the sociology of gambling, hope and cultural consumption, then applies a declared protocol to a composite corner shop selling scratchcards beside a school gate. The result is that scratchcards beside the gate convert blocked mobility into daily hope, so the smallest purchases carry the largest dreams and the steadiest losses. Evidence shows mechanisms, stakes and measures that headline accounts usually hide from readers. The conclusion is that lottery hope should be priced honestly, with odds, totals and outlet density made visible where children walk. Therefore institutions, practitioners and households should measure the practice where it actually happens, publish the numbers that matter, and protect the people carrying the heaviest costs. This contribution offers a new framework linking scene, mechanism, evidence and duty in one account. It is an original advance because it follows a small object, a queue, a chart or a notebook until large structures become visible and testable in ordinary settings for everyone involved daily.",
-      "keywords": [
-        "scratchcards",
-        "gambling",
-        "hope",
-        "school gate",
-        "inequality"
-      ],
-      "code": "hsajiiUIXRms"
+      "code": "XW40PTGHeEBS"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 92888,
+  "batch_inbox_bytes": 47201,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-qL7zOAkoWrps",
-    "Dragonfly-hsajiiUIXRms"
+    "Dragonfly-XW40PTGHeEBS"
   ]
 }
