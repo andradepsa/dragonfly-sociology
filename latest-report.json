@@ -1,55 +1,35 @@
 {
   "approved": [
     {
-      "slug": "vietnamese-nail-salons-family-labour-chemical-risks-beauty",
-      "title": "Vietnamese Nail Salons: Family Labour, Chemical Risks, Beauty",
+      "slug": "night-market-vendors-translate-prices-for-newly-arrived-haitian-customers",
+      "title": "Night market vendors translate prices for newly arrived Haitian customers",
       "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand vietnamese nail salons, family labour, chemical risks and beauty? This article answers through status signalling and courage. The objective is to explain how status signalling shapes access to legal protection, exposure to exhaustion, and claims to courage among Vietnamese nail technicians. Methodologically, it reviews scholarship and meeting minutes, selecting material that describes process in nail salons rather than outcomes alone. Analysis follows Vietnamese nail technicians across thresholds, asking when reputational accounting hardens and when giving gifts interrupts it. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. Therefore the article contributes to race, ethnicity and nation by joining anti-racist practice, evidence and a mechanism-based explanation. Future research should follow Vietnamese nail technicians longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers freedom, accountability and the politics of contacts allocation. Such attention matters because Vietnamese nail technicians experience policy through routines, not abstract rules alone.",
-      "keywords": [
-        "vietnamese nail salons",
-        "family labour",
-        "chemical risks",
-        "beauty",
-        "racial formation"
-      ],
-      "code": "zIkVQ072PjI0"
-    },
-    {
-      "slug": "village-stores-parcel-counters-keeping-remote-settlements-connected",
-      "title": "Village Stores: Parcel Counters, Keeping Remote Settlements Connected",
-      "discipline": "Sociology",
-      "bncc": "",
+      "bncc": "EM13CHS401",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand village stores, parcel counters and keeping remote settlements connected? This article answers through defensive routines and solidarity. The purpose is to connect land access with mentoring informally, clarifying how equipment becomes shame under tight budgets. Using a comparative review method, the analysis synthesises published studies, policy documents and documented cases chosen by explicit criteria. Contrasting settings are compared, turning points traced, and counter-cases tested where early intervention weakened expected patterns. The evidence suggests that small routines in village shops convert equipment into durable shame over time. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to equipment. The conclusion links land access with institutional design, contributing a novel and testable account of how defensive routines operates. Implications follow for scholars, practitioners and policymakers concerned with solidarity in commonplace institutional life. The discussion also considers freedom, identity and the politics of space allocation. Such attention matters because village shopkeepers experience policy through routines, not abstract rules alone. Comparison with milking parlours underlines that context changes what defensive routines does to people.",
+      "published_at": "2026-12-25T23:32:00Z",
+      "published_long": "25 December 2026, 23:32 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how night market vendors translate prices for newly arrived Haitian customers, and what that routine reveals about welcome without dependence. The method reviews research on migration studies, urban sociology and the sociology of language, then applies a declared protocol to composite cases, records and illustrative ranges in a night market of food, clothing and phone stalls. The result is that stall-side translation turns a price into an invitation, not merely a number. Evidence also shows that translation works best when vendors also show weights, coins and written totals. The conclusion is that markets should fund multilingual signage and recognise vendor mediation as work. Therefore cities should train and pay market hosts instead of relying on goodwill alone. This contribution offers a new framework linking translating prices at night market stalls, timing, trust and successful purchases, repeat visits and disputes over change in one account. It is an original advance because it follows night market vendors through ordinary repetition until larger questions of fairness and access become visible.",
       "keywords": [
-        "village stores",
-        "parcel counters",
-        "keeping remote settlements connected",
-        "land access"
+        "night markets",
+        "language mediation",
+        "Haitian migration",
+        "informal translation",
+        "urban belonging"
       ],
-      "code": "ePbUvLBC6CAw"
+      "code": "oygTljOn701k"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96619,
+  "batch_inbox_bytes": 49280,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zIkVQ072PjI0",
-    "Dragonfly-ePbUvLBC6CAw"
+    "Dragonfly-oygTljOn701k"
   ]
 }
