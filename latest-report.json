@@ -1,36 +1,35 @@
 {
   "approved": [
     {
-      "slug": "kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses",
-      "title": "Kitchen porters invisible work restaurant hierarchy low wages and night buses home",
+      "slug": "closed-season-fishing-bans-months-households-lose-food-income",
+      "title": "Closed season fishing bans and months households lose food and income",
       "discipline": "Sociology",
-      "bncc": "EM13CHS402",
+      "bncc": "EM13CHS606",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T20:46:00Z",
-      "published_long": "25 December 2026, 20:46 UTC (GMT)",
-      "abstract": "The objective of this review is to examine kitchen porters, invisible work, restaurant hierarchy, low wages and night buses home, where the clean plate begins long before food reaches the table. The method reviews sociology of work, service labour and precarity research, then builds a declared composite restaurant with chefs, waiters, porters, dish pit rhythms, tip rules and closing routines. Results show that porters sustain the whole service while receiving the least pay, least credit and latest journey home, because hierarchy treats washing, carrying and cleaning as natural background rather than skilled coordination. The analysis also shows that small changes in break food, tip sharing, rotas and bus timing alter dignity more than slogans about teamwork. In conclusion, kitchen porters contribute a novel lens on urban work, revealing how a city eats by hiding the hands that wash its plates. Break food, tip pooling, rota notice, protective equipment, collective voice and last bus timing are treated as concrete dignity measures rather than decorative teamwork language.",
+      "published_at": "2026-12-25T21:11:00Z",
+      "published_long": "25 December 2026, 21:11 UTC (GMT)",
+      "abstract": "The objective of this review is to examine closed season fishing bans and the months households lose food and income while fish stocks recover. The method reviews commons governance, livelihoods research and fisheries policy, then applies a declared protocol to a composite coastal fishing community. The result is that bans protect breeding fish only when income support, food access and enforcement fairness arrive together and on time. Evidence shows that late payments, excluded women processors and selective enforcement turn conservation into hardship and quiet noncompliance. The conclusion is that closed seasons should be designed as social protection with an ecological purpose, not as prohibition alone. Therefore governments should publish payment calendars, include shore workers and monitor household food during every ban. This contribution offers a new framework for just closed seasons in small scale fisheries. Boats resting on the shore and kitchens thinning at home are two readings of the same policy, and both must be monitored together.",
       "keywords": [
-        "kitchen porters",
-        "invisible work",
-        "restaurant hierarchy",
-        "low wages",
-        "night buses",
-        "service labour"
+        "closed season",
+        "fishing households",
+        "food security",
+        "livelihoods",
+        "fisheries governance"
       ],
-      "code": "8u7inSdolhQD"
+      "code": "XIsCYYvWmUA0"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44843,
+  "batch_inbox_bytes": 48201,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-8u7inSdolhQD"
+    "Dragonfly-XIsCYYvWmUA0"
   ]
 }
