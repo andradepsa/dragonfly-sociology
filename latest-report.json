@@ -1,35 +1,42 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "undocumented-migrants-rights-work",
+      "title": "Undocumented Migrants, Informal Work and Rights without Status",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Focusing on labor performed without secure legal status, the study asks how migrant cleaners, builders and carers navigate construction sites and private homes. Its objective is to explain the role of fear of reporting that suppresses complaints inside construction sites and private homes, rather than treating outcomes as individual fate. Methodologically, the study reviews and compares research through the lenses of informality, mortality gradient, and gender. The evidence suggests economic demand against political exclusion is manufactured in routine encounters, then misread as natural difference. Consider a cleaner unpaid because protest risks deportation: such scenes reveal how minor arrangements harden into lasting advantage or disadvantage. Results point to feedback loops in which early sorting by fear of reporting that suppresses complaints is confirmed by later encounters. The study also identifies counter-cases where migrant cleaners, builders and carers interrupt the pattern by changing defaults, voice, or exit options. Therefore the conclusion contributes a mechanism-based account linking age and wealth gap to everyday inequality. Keywords such as migration and undocumented work mark a problem that is organizational, cultural, and material at once.",
+      "keywords": [
+        "migration",
+        "undocumented work",
+        "rights",
+        "informality"
+      ],
+      "code": "nkMUTXaen9r9"
+    }
+  ],
   "rejected": [
     {
-      "file": "gentrification-and-the-loss-of-everyday-retail.json",
+      "file": "undocumented-cleaners-fear-raids-silence-employers-homes.json",
       "reasons": [
-        "title too similar to published 'shrinking-cities-population-loss-services' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'loss', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
+        "PDF missing title: expected text \"Undocumented Cleaners: Fear, Raids, Silence, Employers' Homes\" not found in extracted PDF text"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gentrification-and-the-loss-of-everyday-retail | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'shrinking-cities-population-loss-services' (title word overlap 57%/33%, must be under 50%; shared words: ['and', 'loss', 'of', 'the']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "long-covid-support-groups-and-contested-illness-recognition.json",
-      "reasons": [
-        "abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: long-covid-support-groups-and-contested-illness-recognition | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.51, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "return-migrants-and-status-loss-in-hometown-labour-markets.json",
-      "reasons": [
-        "abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: return-migrants-and-status-loss-in-hometown-labour-markets | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.50, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: undocumented-cleaners-fear-raids-silence-employers-homes | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Undocumented Cleaners: Fear, Raids, Silence, Employers' Homes\" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 140323,
+  "batch_inbox_bytes": 102141,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-nkMUTXaen9r9"
+  ]
 }
