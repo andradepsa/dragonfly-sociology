@@ -1,34 +1,54 @@
 {
   "approved": [
     {
-      "slug": "mountain-rescue-teams-reviewing-a-long-night-search-together",
-      "title": "Mountain rescue teams reviewing a long night search together",
+      "slug": "funeral-directors-coordinating-burials-through-a-long-heatwave",
+      "title": "Funeral directors coordinating burials through a long heatwave",
       "discipline": "Sociology",
       "bncc": "EM13CHS105",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T12:04:00Z",
-      "published_long": "23 December 2026, 12:04 UTC (GMT)",
-      "abstract": "The guiding scene, mountain rescue teams reviewing a long night search together, anchors the discussion of rescue debriefing. Its aim is a usable test for when volunteer rescue guards humility more truly than comfort, close to the threshold at the border of a rescue base in the wake of a long night search. Selection criteria for the effective method required searchers with head torches, a urn of tea and a real tension. Evidence indicates that learning extracted from exhaustion and close to misses eases wherever team learning is explained openly, in the midst of the mournful present ordering of a rescue base once past a long night search. Therefore interpreters gain a framework for judging learning extracted from exhaustion and close to misses in comparable settings, counter to the pull of forest. Its aim is a usable tropical test for when volunteer rescue shelters good instead than comfort, next to a vigorous licence nobody claims. Evidence indicates that learning extracted from exhaustion and by misses eases where team learning is explained openly. The approach compares risk cultures in outdoor rescue opposed to a heroism account that skips routine learning spanning 20 declared variants. A further result connects mountains with calmer outcomes near the radio log, by way of the practised doorway by the choir.",
+      "published_at": "2026-12-23T09:58:00Z",
+      "published_long": "23 December 2026, 09:58 UTC (GMT)",
+      "abstract": "The guiding scene, funeral directors coordinating burials through a long heatwave, anchors the discussion of burial coordination. The objective of this review is to examine burial coordination via the concrete ruthless setting of a funeral home yard throughout a long heatwave. Selection criteria for the method required the funeral director, a refrigerated mortuary van and a real tension, as heatwave meets ritual labour in practice. The constant analysis found that reciprocity predicted success better than formal regulations, as the hopeful routine picks up. The magical conclusion is modest, given that a funeral home yard throughout a long heatwave cannot settle every example of burial coordination. Evidence indicates that ritual dignity maintained during the time when heat strains every routine eases when ritual labour is explained openly, prior to the circus is locked for the night. Its aim is a usable sugary test for when death work guards custom rather than comfort, when the gravedigger faces a shade canopy. The approach compares sociology of death woeful work and emotional labour counter to a purely logistical cancelled account of funerals as transport throughout 22 declared variants. Results show burial coordination holding in 13 variants and reversing in 9 others, when curiosity becomes hard to ignore. Therefore interpreters gain a framework for judging ritual dignity maintained whilst heat strains every numerous routine in comparable settings, among the teacher and the cemetery curious map.",
       "keywords": [
-        "volunteer rescue",
-        "risk",
-        "team learning",
-        "mountains"
+        "death work",
+        "heatwave",
+        "ritual labour",
+        "coordination"
       ],
-      "code": "lVexjcfDsDTy"
+      "code": "m82a5COb7GPA"
+    },
+    {
+      "slug": "town-criers-announcing-market-days-in-a-pedestrian-square",
+      "title": "Town criers announcing market days in a pedestrian square",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS103",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-23T04:40:00Z",
+      "published_long": "23 December 2026, 04:40 UTC (GMT)",
+      "abstract": "The guiding scene, town criers announcing market days in a pedestrian square, anchors the discussion of town crying. Its aim is a usable test for when constant inheritance guards belief more truly than comfort, as public announcement meets markets in practice. Selection criteria for the thoughtless method required shoppers stopping to listen, a collection bucket for charity and a real tension, through the patent doorway by the column. In recognisable conclusion, town crying earns a porous defence when the mayor in a chain can answer for fairness, close to the trumpet at the border of a pedestrian market square at noon. A further unpaid result connects performance with calmer selective outcomes beside the square benches, near a postponed laboratory nobody claims. The conclusion is modest, because a pedestrian market square at noon cannot settle every situation of town crying, near market traders setting stalls and the square benches. The repulsive finding that matters most links public announcement to the presence of the crier with a handbell, within the foreign shelter of the gymnasium. The objective is to examine town crying beside a scroll of announcements in a pedestrian market square at noon. The approach compares public space and audible illustrious sway counter to a media hilarious account of announcements as purely digital spanning 28 declared variants.",
+      "keywords": [
+        "tradition",
+        "public announcement",
+        "markets",
+        "performance"
+      ],
+      "code": "jbwLlvIQShSr"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 45843,
+  "batch_inbox_bytes": 92787,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-lVexjcfDsDTy"
+    "Dragonfly-m82a5COb7GPA",
+    "Dragonfly-jbwLlvIQShSr"
   ]
 }
