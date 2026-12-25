@@ -1,35 +1,36 @@
 {
   "approved": [
     {
-      "slug": "who-washes-shared-staffroom-mugs-stops-drinking",
-      "title": "Who washes the shared staffroom mugs and who quietly stops drinking",
+      "slug": "kitchen-porters-invisible-work-restaurant-hierarchy-low-wages-night-buses",
+      "title": "Kitchen porters invisible work restaurant hierarchy low wages and night buses home",
       "discipline": "Sociology",
-      "bncc": "EM13CHS401",
+      "bncc": "EM13CHS402",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:16:00Z",
-      "published_long": "25 December 2026, 21:16 UTC (GMT)",
-      "abstract": "The objective of this review is to examine who washes the shared staffroom mugs and who quietly stops drinking, a trivial sink that records the moral economy of a workplace. The method compares informal goodwill, written rotas, personal flask rules and paid arrangements through declared staffroom scenarios. Results show that goodwill systems concentrate washing on the same conscientious hands, while withdrawal into flasks signals fairness failure before anyone complains. Evidence indicates that rotas work only when senior staff appear on them visibly. The conclusion is that mug washing is unpaid labour in miniature, and its distribution predicts staffroom trust. A novel contribution is a sink audit counting withdrawal as data rather than rudeness. Therefore workplaces should rota the sink, thank the washers and watch the flasks. The review links sociology of work, gift exchange and organisational culture, showing how clean mugs measure whether sharing is real. Mugs washed per person, cups left overnight, flasks appearing and thanks spoken are counted across the simulated term.",
+      "published_at": "2026-12-25T20:46:00Z",
+      "published_long": "25 December 2026, 20:46 UTC (GMT)",
+      "abstract": "The objective of this review is to examine kitchen porters, invisible work, restaurant hierarchy, low wages and night buses home, where the clean plate begins long before food reaches the table. The method reviews sociology of work, service labour and precarity research, then builds a declared composite restaurant with chefs, waiters, porters, dish pit rhythms, tip rules and closing routines. Results show that porters sustain the whole service while receiving the least pay, least credit and latest journey home, because hierarchy treats washing, carrying and cleaning as natural background rather than skilled coordination. The analysis also shows that small changes in break food, tip sharing, rotas and bus timing alter dignity more than slogans about teamwork. In conclusion, kitchen porters contribute a novel lens on urban work, revealing how a city eats by hiding the hands that wash its plates. Break food, tip pooling, rota notice, protective equipment, collective voice and last bus timing are treated as concrete dignity measures rather than decorative teamwork language.",
       "keywords": [
-        "staffroom",
-        "shared mugs",
-        "unpaid labour",
-        "workplace norms",
-        "withdrawal"
+        "kitchen porters",
+        "invisible work",
+        "restaurant hierarchy",
+        "low wages",
+        "night buses",
+        "service labour"
       ],
-      "code": "oRIKt9ahREZ2"
+      "code": "8u7inSdolhQD"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44165,
+  "batch_inbox_bytes": 44843,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-oRIKt9ahREZ2"
+    "Dragonfly-8u7inSdolhQD"
   ]
 }
