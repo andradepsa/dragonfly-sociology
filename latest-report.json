@@ -1,12 +1,35 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "reference-price-theatre-november-sales-education-distrust",
+      "title": "Reference price theatre in November sales and the education of distrust",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T20:36:00Z",
+      "published_long": "25 December 2026, 20:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine reference price theatre in November sales, where inflated crossed-out prices stage a bargain, and the education of distrust that shoppers consequently learn. The method combines research on price perception, anchoring and consumer protection with a protocol tracking reference prices before, during and after promotional windows. Results show that exaggerated reference prices raise perceived savings even among sceptical shoppers, while repeated exposure teaches a corrosive lesson that no posted price can be believed. Evidence indicates that honest reference prices, tied to verifiable prior selling prices, protect both conversion and long-term trust. The conclusion is that distrust is not a shopper defect but a rational curriculum retailers themselves teach. A novel contribution is a reference price audit following one product across ninety days. Therefore regulators and retailers should require dated, verifiable price histories beside every crossed-out figure. The review also compares November sales theatre, everyday low pricing and loyalty-member prices, showing how anchor credibility, time pressure and price history visibility jointly decide whether a discount reads as generosity or manipulation.",
+      "keywords": [
+        "reference prices",
+        "Black Friday",
+        "consumer distrust",
+        "price anchoring",
+        "retail theatre"
+      ],
+      "code": "VgPBmkm1LxDg"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 47773,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-VgPBmkm1LxDg"
+  ]
 }
