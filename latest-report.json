@@ -1,109 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "migrant-night-market-vendors-shared-prayer-room-rota",
-      "title": "Migrant night market vendors and the shared prayer room rota",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:24:00Z",
-      "published_long": "25 December 2026, 17:24 UTC (GMT)",
-      "abstract": "The objective of this review is to examine migrant night market vendors who share a prayer room rota behind the stalls. The method combines a structured review of research on superdiversity and conviviality with a coding protocol for rotas, keys, cleaning duties and the languages used in notices on the door. Attention falls on a small room that must serve traders of different faiths, shifts and levels of seniority during the busiest trading hours. Results show that the rota works less as a statement of tolerance than as a practical timetable for scarce space, hot water, quiet and trust. The evidence also shows that conflict usually concerns minutes, noise and cleaning rather than doctrine, and that fairness is judged by whether the same rules bind established traders and newcomers. The conclusion is that shared sacred space in a market should be read as everyday infrastructure, comparable to water points and storage cages, whose maintenance reveals how difference is governed when nobody is making a speech about it. A novel contribution is a coding scheme for rota fairness that can be applied to markets, hospitals, campuses and depots.",
-      "keywords": [
-        "night markets",
-        "prayer room rota",
-        "superdiversity",
-        "conviviality",
-        "migrant vendors"
-      ],
-      "code": "AFNqAuSrdP6X"
-    },
-    {
-      "slug": "sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27",
-      "title": "Inequality and Urbanisation in Family Learning: Assessment And Feedback",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T03:00:00Z",
-      "published_long": "25 December 2026, 03:00 UTC (GMT)",
-      "abstract": "The objective of this article is to examine inequality and urbanisation in family learning through the lens of assessment and feedback. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in family learning. The result shows that inequality and urbanisation are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in family learning should plan inequality and urbanisation together, sequence activities deliberately, assess understanding formatively, and revisit assessment and feedback when designing future work. The article contributes a structured synthesis involving tasks, autonomy, modest and loyalty, practical implications and questions for further study of dispute, programmes, scarce and known in social relations. Attention to inequality also supports equity and sustained participation in family learning.",
-      "keywords": [
-        "inequality",
-        "urbanisation",
-        "assessment",
-        "sociology"
-      ],
-      "code": "Rf6ZQqwKBu9B"
-    },
-    {
-      "slug": "supermarket-loyalty-app-birthday-coupons-weekly-shopping",
-      "title": "Supermarket loyalty applications and birthday coupons in weekly shopping habits",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS303",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T17:20:00Z",
-      "published_long": "25 December 2026, 17:20 UTC (GMT)",
-      "abstract": "The objective of this review is to examine supermarket loyalty applications and birthday coupons as a small, dated ritual inside weekly shopping. The method combines a structured review of research on consumer surveillance and the culture industry with a coding protocol for coupon offers, expiry windows, basket thresholds and the personal details requested at enrolment. Attention falls on the birthday coupon because it appears generous while asking the shopper to confirm a birth date and return within a short window. Results show that the coupon joins three operations that are usually studied apart: a calendar celebration, a price promotion and a data collection event. The evidence also shows that weekly habits change less through large discounts than through reminders, thresholds and the fear of wasting a personal offer. The conclusion is that loyalty applications should be read as timetables as much as price lists, since they organise when people shop, what they remember to buy and which facts about themselves they hand over. A novel contribution is a coding scheme that treats the birthday coupon as a dated contract between celebration and surveillance, open to replication in any supermarket chain.",
-      "keywords": [
-        "loyalty applications",
-        "birthday coupons",
-        "consumer surveillance",
-        "weekly shopping",
-        "culture industry"
-      ],
-      "code": "sMVR2hXZ9qhu"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "sociology-ageing-religion-maker-spaces-concepts-and-misconceptions-24.json",
-      "reasons": [
-        "title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-ageing-religion-maker-spaces-concepts-and-misconceptions-24 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-health-religion-open-courses-concepts-and-misconceptions-23.json",
-      "reasons": [
-        "title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-health-religion-open-courses-concepts-and-misconceptions-23 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-violence-religion-museums-assessment-and-feedback-26.json",
-      "reasons": [
-        "title too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-violence-religion-museums-assessment-and-feedback-26 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (title word overlap 57%/36%, must be under 50%; shared words: ['and', 'assessment', 'feedback', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.53, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-youth-religion-extension-programmes-concepts-and-misconceptions-25.json",
-      "reasons": [
-        "title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-youth-religion-extension-programmes-concepts-and-misconceptions-25 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (title word overlap 62%/45%, must be under 50%; shared words: ['and', 'concepts', 'in', 'misconceptions', 'religion']); choose a genuinely different topic/title, do not rename a repeated paper\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose a genuinely different topic, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 325841,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-AFNqAuSrdP6X",
-    "Dragonfly-Rf6ZQqwKBu9B",
-    "Dragonfly-sMVR2hXZ9qhu"
-  ]
+  "code_check": []
 }
