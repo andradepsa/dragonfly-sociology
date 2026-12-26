@@ -1,34 +1,35 @@
 {
   "approved": [
     {
-      "slug": "berlin-kleingarten-allotment-colony-rules",
-      "title": "Kleingarten Allotment Colonies and Rules in Berlin",
+      "slug": "buskers-agree-pitch-rotation-with-a-chalk-list-under-a-railway-arch",
+      "title": "Buskers agree pitch rotation with a chalk list under a railway arch",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:47:03Z",
-      "published_long": "24 December 2026, 21:47 UTC (GMT)",
-      "abstract": "This article examines kleingarten Allotment Colonies and Rules in Berlin through allotment rules, urban gardening and association life in Berlin in Germany. The objective is to explain how allotment gardeners and colony boards sustain allotment rules using garden plots and colony clubhouses during the contemporary allotment colonies. Methodologically, the analysis compares episodes of berlin kleingarten across settings, witnesses and obligations in Berlin in Germany. The study design codes evidence by giver, receiver, audience and the sparse obligation each exchange creates. Results show that urban gardening depends on witnessed reciprocity, remembered through garden plots and colony clubhouses and judged by neighbours. Findings indicate uneven association life, strong among established members and fragile for newcomers to Berlin in Germany. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of allotment gardeners and colony boards. The article contributes a novel framework joining allotment rules, urban gardening and association life as social infrastructure. It concludes that allotment gardeners and colony boards are practical theorists of association life, converting daily encounters into durable standing. Therefore the study advances discussion of berlin kleingarten and offers criteria for policy, teaching and further research.",
+      "published_at": "2026-12-26T07:00:00Z",
+      "published_long": "26 December 2026, 07:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine buskers agree pitch rotation with a chalk list under a railway arch and to explain what that ordinary scene reveals about street performance, informal pitch rights and sharing scarce public space without a booking office. The method reviews research on sociology of public space, informal work and street performance, then applies a declared protocol to composite cases drawn from railway arches, market corners and pedestrian streets where buskers gather before the morning crowds. The result is that the chalk list turns a daily scramble into a visible rota that protects weaker performers, while its erasability shows how fragile informal rights remain. The conclusion is that pitch rotation lists should be recognised and photographed rather than banned, treating chalk order as evidence of self management in public space. The analysis follows prime pitch hours shared across performers each week, disputes over pitch order settled without wardens being called and newcomers given a first slot without paying for access across generous, typical and strained conditions. This contribution is original because it treats the chalk list written on the arch wall with names and time slots as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether recognised pitch rotation with mediation before fines improves life for buskers who depend on passing crowds for daily income.",
       "keywords": [
-        "berlin kleingarten",
-        "allotments",
-        "colony rules",
-        "gardeners"
+        "buskers",
+        "pitch rotation",
+        "chalk list",
+        "public space",
+        "street performance"
       ],
-      "code": "xmBYrbeR90mW"
+      "code": "9torKCRisMyd"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 44069,
+  "batch_inbox_bytes": 48811,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-xmBYrbeR90mW"
+    "Dragonfly-9torKCRisMyd"
   ]
 }
