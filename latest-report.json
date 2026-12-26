@@ -1,80 +1,35 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "hospital-discharge-lounge-waiting-home-readiness-sociology",
-      "title": "Neither ward nor home: waiting, readiness and release in the hospital discharge lounge",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:30:00Z",
-      "published_long": "26 December 2026, 16:30 UTC (GMT)",
-      "abstract": "Objective: This article examines waiting, readiness and release in the hospital discharge lounge, where people sit dressed for home while medicines, letters, transport and domestic arrangements remain incomplete. The method is a theoretical analysis comparing authorisation, assembly and incorporation through sociological work on hospital time, medical work, liminality, classification and treatment burden. Results show that discharge is not a single endpoint but a suspended release: formal permission to leave can arrive before logistical completion and domestic readiness are secured. Evidence from delayed-discharge research and classic hospital sociology indicates that ownership of the wait becomes ambiguous when each professional group completes its own task. The article therefore contributes a three-part account of readiness as clinical fitness, logistical completion and household capacity. Conclusion: a discharge lounge should be judged not only by beds freed, but by information, bodily comfort, understood medicines, secured transport and a prepared first evening at home. Recognising suspended release makes visible the labour and risk transferred to patients and relatives when institutional readiness is mistaken for readiness to live at home again safely.",
-      "keywords": [
-        "discharge lounge",
-        "suspended release",
-        "hospital sociology",
-        "readiness",
-        "liminality",
-        "treatment burden"
+      "file": "sociology-ageing-globalisation-community-workshops-comparison-and-synthesis-240.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)",
+        "repeated series theme: title starts with 'ageing and' like 2 already published in this discipline ['sociology-ageing-deviance-adult-education-history-and-development-78', 'sociology-ageing-institutions-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
       ],
-      "code": "tn1vBhdJYsKx"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-ageing-globalisation-community-workshops-comparison-and-synthesis-240 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)\n2. repeated series theme: title starts with 'ageing and' like 2 already published in this discipline ['sociology-ageing-deviance-adult-education-history-and-development-78', 'sociology-ageing-institutions-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "outdoor-gym-park-equipment-age-territory-sociability-sociology",
-      "title": "Eight machines on a rubber mat: territory, age, and sociability at the park outdoor gym",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T19:10:00Z",
-      "published_long": "26 December 2026, 19:10 UTC (GMT)",
-      "abstract": "Objective: This article examines the free, unstaffed outdoor gym in municipal parks as a site where strangers negotiate territory, age groups share equipment, and sociability is scripted by design. Method: It synthesises public-realm, encounter, and critical public-space research, following the equipment, the succession of publics across the day, and the breakdowns that reveal unwritten rules. Results: Territory is claimed through belongings, posture, and reasonable duration rather than booking or supervision; inclusion depends less on the machines than on maintenance, seating, sightlines, and occasional human hosting. Busy facilities can still narrow their public to confident users, because exclusion usually proceeds through hesitation and quiet departure. Conclusion: Designing for watching and resting, repairing visibly, and funding light hosting would widen the range of people able to be present in the park with ease. The analysis also considers gendered visibility, children treating equipment as climbing frames, seasonal rhythms, and evaluation measures that count presence and repair rather than repetitions alone.",
-      "keywords": [
-        "outdoor gym",
-        "public space",
-        "territory",
-        "ageing",
-        "stranger encounter",
-        "urban parks"
+      "file": "sociology-consumption-globalisation-science-fairs-comparison-and-synthesis-238.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "code": "0o7dGZcMhIcc"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-consumption-globalisation-science-fairs-comparison-and-synthesis-238 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "register-office-marriage-notice-suspicion-intimacy-sociology",
-      "title": "Giving notice, proving love: suspicion and intimacy at the register office",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:32:00Z",
-      "published_long": "26 December 2026, 16:32 UTC (GMT)",
-      "abstract": "Objective: This article examines suspicion and intimacy at the register office, where couples giving notice of marriage must present identity, documents and a consistent relationship story. The method is a theoretical analysis following preparation, presentation, judgement and aftermath through family sociology, migration research, and theories of performance, discipline and cultural capital. Results show audited intimacy: a relationship must be rendered documented, consistent and plausible to an official audience, especially where immigration status makes marriage consequential. Evidence from marriage migration research indicates that shared housing, finances and fluent narrative become proxies for genuine love, although they measure legibility and documentary inequality as much as commitment. The article therefore contributes a novel framework linking audited intimacy, suspicion and the changing institution of marriage. Conclusion: preliminaries should verify legal capacity and consent without auditing romantic authenticity. Registrars should protect against coercion without becoming immigration officers, and couples should leave notice feeling recognised rather than suspected before their chosen life together begins.",
-      "keywords": [
-        "register office",
-        "marriage notice",
-        "audited intimacy",
-        "suspicion",
-        "marriage migration",
-        "documentary inequality"
+      "file": "sociology-health-globalisation-peer-mentoring-comparison-and-synthesis-239.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)"
       ],
-      "code": "KrwHuza0SW92"
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-health-globalisation-peer-mentoring-comparison-and-synthesis-239 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 130300,
+  "batch_inbox_bytes": 144794,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-tn1vBhdJYsKx",
-    "Dragonfly-0o7dGZcMhIcc",
-    "Dragonfly-KrwHuza0SW92"
-  ]
+  "code_check": []
 }
