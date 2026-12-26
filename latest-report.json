@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "market-stallholders-lend-folding-stools-to-elderly-shoppers-resting-between-rows",
-      "title": "Market stallholders lend folding stools to elderly shoppers resting between rows",
+      "slug": "teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds",
+      "title": "Teenagers at a skate park keep a tin for single lost earbuds",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:34:00Z",
-      "published_long": "26 December 2026, 02:34 UTC (GMT)",
-      "abstract": "The objective of this review is to examine market stallholders lend folding stools to elderly shoppers resting between rows and to explain what that ordinary scene reveals about ageing, public space and informal resting places in markets. The method reviews research on sociology of ageing, public space and informal care, then applies a declared protocol to composite cases drawn from open air markets where elderly shoppers walk long rows between stalls. The result is that the lent stool stretches an elderly shopper range across the whole market, turning a favour into quiet infrastructure for independence. The conclusion is that market managers should provide free benches and rest points as standard, so resting never depends on purchase, pity or personal acquaintance. The analysis follows elderly shoppers completing market trips without exhaustion, stools available without purchase or embarrassment and resting shoppers returning to stalls they trust across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the folding stool beside the market stall as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether free market benches and marked rest points between rows improves life for elderly shoppers and others who need to rest while shopping, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "published_at": "2026-12-26T02:36:00Z",
+      "published_long": "26 December 2026, 02:36 UTC (GMT)",
+      "abstract": "The objective of this review is to examine teenagers at a skate park keep a tin for single lost earbuds and to explain what that ordinary scene reveals about youth culture, lost property and informal stewardship of shared space. The method reviews research on sociology of youth, public space and material culture, then applies a declared protocol to composite cases drawn from public skate parks where teenagers gather after school and at weekends. The result is that the earbud tin turns a common small loss into youth stewardship, showing teenagers governing shared space when adults give them a role. The conclusion is that councils should fund weatherproof lost property boxes and youth stewardship roles at skate parks, recognising care that already exists. The analysis follows lost earbuds reunited with owners before replacement, younger skaters trusting older teenagers with found property and park stewardship recognised by managers and residents across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the tin of single lost earbuds at the skate park as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether weatherproof lost property boxes with youth stewardship at skate parks improves life for teenagers and younger skaters using the park daily, not by whether the practice merely looks charming, efficient or traditional from outside.",
       "keywords": [
-        "folding stools",
-        "elderly shoppers",
-        "market rows",
-        "resting places",
-        "ageing independence"
+        "lost earbuds",
+        "skate park tin",
+        "teenage stewardship",
+        "lost property",
+        "youth public space"
       ],
-      "code": "A7UENDO31et0"
-    },
-    {
-      "slug": "whistleblowers-newsroom-leaks-careers-destroyed-telling-truth",
-      "title": "Whistleblowers: Newsroom Leaks, Careers destroyed, Telling Truth",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is whistleblowers, newsroom leaks, careers destroyed and telling truth, approached through collective action and the organisation of newsroom leaks. Its aim is to trace status signalling in newsroom leaks, showing why confidence accumulates for some whistleblowers and not others. A structured review of studies concerning whistleblowers supplies the evidence base, supplemented by oral histories and policy economic. Negative cases receive particular attention, especially arrangements where digital access points changed defaults for whistleblowers. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. A central finding concerns thresholds, after which labels applied to whistleblowers shape later encounters with police services. Therefore the article contributes to politics, state and movements by joining state capacity, evidence and a mechanism-based explanation. Keywords including whistleblowers and state capacity mark a problem that is organisational, cultural and material at once. The discussion also considers responsibility, confidence and the politics of money allocation. Such attention matters because whistleblowers experience policy through routines, not abstract rules alone. Comparison with union offices underlines that context changes what spatial sorting does to people.",
-      "keywords": [
-        "whistleblowers",
-        "newsroom leaks",
-        "careers destroyed",
-        "telling truth",
-        "protest repertoires"
-      ],
-      "code": "9YzGZ6MALIvw"
+      "code": "40pw47wHSL3d"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98553,
+  "batch_inbox_bytes": 49606,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-A7UENDO31et0",
-    "Dragonfly-9YzGZ6MALIvw"
+    "Dragonfly-40pw47wHSL3d"
   ]
 }
