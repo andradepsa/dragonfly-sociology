@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "night-bus-drivers-log-unpaid-waiting-time-between-split-shifts-on-a-shared-spreadsheet",
-      "title": "Night bus drivers log unpaid waiting time between split shifts on a shared spreadsheet",
+      "slug": "clinic-waiting-lists-by-district-expose-unequal-access-to-physiotherapy-appointments",
+      "title": "Clinic waiting lists by district expose unequal access to physiotherapy appointments",
       "discipline": "Sociology",
-      "bncc": "EM13CHS402",
+      "bncc": "EM13CHS606",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:10:00Z",
-      "published_long": "25 December 2026, 21:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how night bus drivers log unpaid waiting time between split shifts on a shared spreadsheet, and whether that record can convert stranded hours into paid recognition. The method reviews research on sociology of work, time studies and labour indicators, then applies a declared protocol to composite depot cases, roster records and illustrative ranges. The result is that collective logging exposes waiting as roster design rather than personal misfortune, especially when entries name the depot, the interval and the missed connection home. The conclusion is that transport authorities should count imposed waiting in working time, cap split intervals and compensate stranded hours, because a roster that consumes the evening cannot honestly pay only for the driving. The analysis follows unpaid waiting hours logged per roster, split shifts shortened after logging began, drivers compensated for stranded intervals across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether paid recognition of waiting time imposed by split rosters improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-25T22:10:00Z",
+      "published_long": "25 December 2026, 22:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how clinic waiting lists by district expose unequal access to physiotherapy appointments, and what that exposure can change inside a universal health system. The method reviews research on sociology of health, health equity and Brazilian social data, then applies a declared protocol to composite clinics, queue records and illustrative ranges. The result is that district level lists convert private pain into public evidence, showing poorer districts waiting many times longer for the same referral. The conclusion is that health authorities should publish waiting times by district, fund physiotherapy where queues are longest and protect patients who complain, because universal care that hides its queues is universal in name only. The analysis follows waiting days by district of residence, appointments completed after referral, patients who abandon the queue untreated across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether physiotherapy access allocated by need rather than by district wealth improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "split shift",
-        "unpaid waiting",
-        "bus drivers",
-        "working time",
-        "labour indicators"
+        "waiting lists",
+        "physiotherapy",
+        "health equity",
+        "district inequality",
+        "Brazilian health data"
       ],
-      "code": "aj9nRr269nRb"
+      "code": "FjjH1zSR9fen"
+    },
+    {
+      "slug": "newcomer-families-learn-school-lunch-customs-from-a-translated-noticeboard-by-the-gate",
+      "title": "Newcomer families learn school lunch customs from a translated noticeboard by the gate",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS401",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T21:40:00Z",
+      "published_long": "25 December 2026, 21:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how newcomer families learn school lunch customs from a translated noticeboard by the gate, and what that modest board reveals about integration as a two way process. The method reviews research on sociology of migration, education studies and integration research, then applies a declared protocol to composite schools, notices and illustrative ranges. The result is that translated, pictured and regularly updated lunch guidance prevents humiliating mistakes, provided established families also see their own customs named as customs rather than nature. The conclusion is that schools should fund translation, picture based guidance and gate side question time, because a child lunchbox is where abstract integration policy becomes visible every single day. The analysis follows families who can state lunch customs unaided, children bringing suitable lunch items, questions answered at the gate each week across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether children eating confidently within routines their families understand improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "newcomer families",
+        "school lunch",
+        "integration",
+        "translation",
+        "noticeboard"
+      ],
+      "code": "7ZTGoJBRULvG"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50411,
+  "batch_inbox_bytes": 98784,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-aj9nRr269nRb"
+    "Dragonfly-FjjH1zSR9fen",
+    "Dragonfly-7ZTGoJBRULvG"
   ]
 }
