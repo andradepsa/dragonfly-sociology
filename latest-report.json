@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "wheelchair-users-map-broken-lifts-at-metro-stations-for-fellow-commuters",
-      "title": "Wheelchair users map broken lifts at metro stations for fellow commuters",
+      "slug": "domestic-workers-negotiate-paid-rest-days-through-neighbourhood-savings-circles",
+      "title": "Domestic workers negotiate paid rest days through neighbourhood savings circles",
       "discipline": "Sociology",
-      "bncc": "EM13CHS401",
+      "bncc": "EM13CHS402",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:10:00Z",
-      "published_long": "25 December 2026, 23:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how wheelchair users map broken lifts at metro stations for fellow commuters, and what that mapping reveals about reliable step-free travel. The method reviews research on disability studies, urban sociology and transport geography, then applies a declared protocol to composite cases, records and illustrative ranges in a metropolitan rail network where lifts fail without public notice. The result is that peer outage maps convert private detours into public evidence, shortening journeys when reports are timestamped, confirmed and answered by the operator. The conclusion is that transit agencies should publish live lift status, fund rapid repair and treat mapper reports as operational data rather than complaints, because step-free access depends on information as much as concrete. The analysis follows completed step-free journeys, detour minutes after lift failures, outage reports confirmed by the operator across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether reliable step-free travel improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-25T23:18:00Z",
+      "published_long": "25 December 2026, 23:18 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how domestic workers negotiate paid rest days through neighbourhood savings circles, and what that negotiation reveals about paid rest without losing the job. The method reviews research on the sociology of work, care studies and feminist economics, then applies a declared protocol to composite cases, records and illustrative ranges in a neighbourhood where domestic workers meet after Sunday shifts. The result is that pooled savings convert a solitary, punishable request into a backed claim, because a worker who can survive dismissal negotiates differently from one who cannot. The conclusion is that labour inspection, written contracts and circle recognition should reinforce one another, since rest that depends on an employer's mood is not yet a right. The analysis follows paid rest days actually taken, dismissals after rest requests, savings circle loans covering unpaid weeks across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether paid rest without losing the job improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "wheelchair access",
-        "metro lifts",
-        "disability",
-        "urban mobility",
-        "mutual aid"
+        "domestic work",
+        "rest days",
+        "savings circles",
+        "care labour",
+        "informal negotiation"
       ],
-      "code": "i7rRa4tm7N7A"
+      "code": "nDP9wcn5wLXd"
+    },
+    {
+      "slug": "warehouse-pickers-share-wrist-strain-stretches-during-scanner-enforced-breaks",
+      "title": "Warehouse pickers share wrist strain stretches during scanner enforced breaks",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS403",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:26:00Z",
+      "published_long": "25 December 2026, 23:26 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how warehouse pickers share wrist strain stretches during scanner enforced breaks, and what that sharing reveals about hands that survive the shift. The method reviews research on the sociology of work, ergonomics and science and technology studies, then applies a declared protocol to composite cases, records and illustrative ranges in a fulfilment warehouse where handheld scanners pace every task. The result is that ninety seconds of enforced pause becomes a peer health system, transmitting stretches, symptom warnings and claim knowledge faster than official training. The conclusion is that employers should lengthen and protect micro-breaks, redesign scanner grips and treat picker knowledge as ergonomic evidence, because the body keeps the true productivity ledger. The analysis follows wrist pain reported at shift end, stretch routines passed between pickers, injury claims filed without retaliation across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether hands that survive the shift improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "warehouse work",
+        "ergonomics",
+        "wrist strain",
+        "algorithmic management",
+        "worker health"
+      ],
+      "code": "Lk9bfipCupbV"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50221,
+  "batch_inbox_bytes": 96670,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-i7rRa4tm7N7A"
+    "Dragonfly-nDP9wcn5wLXd",
+    "Dragonfly-Lk9bfipCupbV"
   ]
 }
