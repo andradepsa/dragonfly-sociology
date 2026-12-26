@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "domestic-workers-negotiate-day-off-swaps-through-a-church-hall-noticeboard",
-      "title": "Domestic workers negotiate day off swaps through a church hall noticeboard",
+      "slug": "school-enrolment-forms-reveal-grandparents-as-emergency-contacts-in-peripheral-districts",
+      "title": "School enrolment forms reveal grandparents as emergency contacts in peripheral districts",
       "discipline": "Sociology",
-      "bncc": "EM13CHS403",
+      "bncc": "EM13CHS606",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:50:00Z",
-      "published_long": "26 December 2026, 00:50 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how domestic workers negotiate day off swaps through a church hall noticeboard, and whether that low technology institution protects rest. The method reviews research on sociology of work, care studies and informal institutions, then applies a declared protocol to composite noticeboard cases. The result is that swaps succeed when the board makes commitments public, reciprocal and witnessed by peers. The conclusion is that labour protection should recognise worker run scheduling institutions, because rest negotiated collectively survives employer pressure better than rest begged individually. The analysis follows rest days actually taken each month, swaps honoured by employers, workers refusing Sunday work without penalty across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether predictable rest days that employers respect and workers control improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-26T01:10:00Z",
+      "published_long": "26 December 2026, 01:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how school enrolment forms reveal grandparents as emergency contacts in peripheral districts, and what schools should learn from that revelation. The method reviews research on family sociology, education and social indicators, then applies a declared protocol to composite enrolment cases. The result is that forms quietly document a grandparent care infrastructure that policy rarely names or supports. The conclusion is that schools should design communication, meetings and emergencies around caregiving grandparents, because the form already knows who raises the children. The analysis follows forms naming grandparents as first contact, grandparents reached successfully in emergencies, school meetings attended by caregiving grandparents across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether school policies that recognise the grandparents actually raising and fetching children improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "domestic workers",
-        "day off swaps",
-        "church hall",
-        "rest days",
-        "informal institutions"
+        "enrolment forms",
+        "grandparents",
+        "emergency contacts",
+        "peripheral districts",
+        "care networks"
       ],
-      "code": "aOLvvIoZ3Sb0"
-    },
-    {
-      "slug": "street-vendors-share-a-water-tap-rota-with-shopkeepers-during-a-heat-wave",
-      "title": "Street vendors share a water tap rota with shopkeepers during a heat wave",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS401",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:00:00Z",
-      "published_long": "26 December 2026, 01:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how street vendors share a water tap rota with shopkeepers during a heat wave, and whether that rota governs a scarce commons fairly. The method reviews research on urban sociology, informal economies and climate adaptation, then applies a declared protocol to composite street cases. The result is that rotas work when turns are public, timed and defended by both vendors and shopkeepers against capture. The conclusion is that cities should install and protect public taps where informal work concentrates, because drinking water in extreme heat is occupational safety, not charity. The analysis follows rota turns honoured during heat peaks, vendors drinking without paying informal fees, disputes settled without police involvement across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether fair access to drinking water for everyone working the street in extreme heat improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "street vendors",
-        "water tap rota",
-        "heat wave",
-        "informal economy",
-        "urban commons"
-      ],
-      "code": "08JSlKsFlscB"
+      "code": "HUdbXtm5AsED"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95898,
+  "batch_inbox_bytes": 48843,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-aOLvvIoZ3Sb0",
-    "Dragonfly-08JSlKsFlscB"
+    "Dragonfly-HUdbXtm5AsED"
   ]
 }
