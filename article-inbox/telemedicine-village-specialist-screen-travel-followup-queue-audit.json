@@ -1,0 +1,296 @@
+{
+  "title": "The Specialist on the Screen: Telemedicine Travel, Queue and Follow-Up in a Village Audit",
+  "slug": "telemedicine-village-specialist-screen-travel-followup-queue-audit",
+  "discipline": "Sociology",
+  "bncc": "EM13CHS202",
+  "journal": "Dragonfly Journal of Sociology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T18:23:33Z",
+  "article_type": "theoretical",
+  "abstract": "A telemedicine screen can bring a specialist into a village clinic. The screen alone, however, does not complete a referral. This article audits the queue between referral and follow-up in one remote village. The objective is to measure where patients are lost after telemedicine arrives. The method is an analysis of a declared composite clinic record. The record covers twelve weeks and two hundred and forty referrals. The village sits four hundred kilometres from the referral hospital. Of the referrals, 216 were scheduled and 192 connected by video. Only 168 completed a specialist consultation on the screen. A written plan returned to the local nurse for 144 patients. Just 120 completed follow-up within thirty days. Completed consultations avoided 134,400 kilometres of round-trip travel. They also avoided about 3,024 hours of patient and companion travel time. Yet 48 scheduled slots produced no completed consultation. Those empty slots consumed 960 specialist minutes. Patients helped by a local mediator completed follow-up far more often. The results show that travel falls faster than abandonment. The conclusion is that telemedicine should be judged by completed follow-up. A specialist on a screen helps most when a person beside the patient closes the queue.",
+  "keywords": [
+    "telemedicine",
+    "village clinic",
+    "referral queue",
+    "follow-up completion",
+    "digital divide",
+    "mediated access"
+  ],
+  "classification": [
+    "Sociology",
+    "Sociology of Health",
+    "Digital Inequality"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The bus leaves the village before dawn. It travels four hundred kilometres to the referral hospital. A patient who boards it may spend the whole day travelling. A companion often travels too, losing work or school. The consultation itself may last only twenty minutes. Then both people wait for the return bus. Against that journey, a screen in the village clinic looks miraculous. The specialist appears without anyone crossing the distance. That promise explains much enthusiasm for telemedicine in remote places [1].\n\nEnthusiasm, however, can hide the queue behind the screen. A referral must first be written by the local team. Someone must schedule it inside a scarce specialist agenda. The connection must work at the appointed hour. The patient must reach the clinic and understand the encounter. A plan must then return to the people who give daily care. Finally, the patient must complete tests, medicines or review visits. Each step can quietly lose people. Counting consultations alone never reveals those losses.\n\nThis article therefore audits a funnel, not a gadget. The setting is a declared composite village clinic. Every number in the record is invented for teaching. The construction is stated openly so nobody mistakes it for fieldwork. Its value lies in making each transition visible and countable. Readers can replace the inputs with records from a real service. The arithmetic and the sociological questions would remain usable.\n\nThe village in the composite has one small clinic. A nurse and two community health workers staff it daily. A physician visits twice each week from a nearby town. Specialists sit in a hospital four hundred kilometres away. Before telemedicine, referred patients travelled by bus. The journey took about eight hours in each direction. Many patients postponed the trip until symptoms worsened. Others travelled and returned without a clear plan. Distance acted as a rationing device, though nobody called it that.\n\nTelemedicine entered this setting as a weekly video clinic. The service offered twenty specialist slots each week. It ran for twelve weeks in the composite record. Cardiology, endocrinology, neurology and dermatology shared the agenda. A nurse sat beside most patients during the call. She operated the camera and repeated questions when needed. She also printed the plan and explained the next steps. That human presence is central to the argument developed here.\n\nReviews of telemedicine repeatedly list barriers beyond bandwidth. Cost, workflow, training and patient confidence all shape adoption [1]. Implementation frameworks likewise warn against treating technology as self-executing [2]. A device can work perfectly while the service around it fails. Schedules, responsibilities and follow-up routines decide who benefits. Sociology adds a further warning about unequal digital resources. Access to devices and skills is unevenly distributed across social groups [3]. A village screen can narrow one inequality and create another.\n\nThree questions organise the audit that follows. First, where exactly do referred patients leave the pathway? Second, how much travel and time does each completed consultation save? Third, who completes follow-up, and who remains outside? The third question matters most for equity. An average completion rate can hide a patterned exclusion. Older patients, poorer households and people without phones may fare worse. If so, telemedicine redistributes advantage instead of simply adding care.\n\nThe composite record contains 240 referrals over twelve weeks. That equals twenty referrals entering the system each week. The agenda also offered twenty slots each week. Supply and demand therefore look balanced in a headline summary. The funnel tells a less comfortable story. Only 216 referrals reached scheduling. Only 192 patients connected on the appointed day. Only 168 finished a consultation with the specialist. Half of the original referrals, 120 people, completed follow-up. The other half disappeared somewhere along the pathway.\n\nThose losses are not a verdict against telemedicine. Travel avoided by completed consultations is substantial and real. The audit instead separates three different achievements. Connecting a call is a technical achievement. Completing a consultation is a clinical achievement. Completing follow-up is a social and organisational achievement. Policy often celebrates the first and assumes the rest. This article insists on counting all three, in order.\n\nA queue is also a moral object. Every empty slot represents another patient who waited longer. Every unreturned plan transfers uncertainty to the local nurse. Every missed follow-up can convert early treatment into late emergency. None of these harms appears in a photograph of a screen. They appear only when someone follows names through time. That following is the sociological work performed here.\n\nThe argument can be stated in advance. Telemedicine worked best as a mediated service, not a direct pipe. Patients accompanied by the nurse completed follow-up most often. Patients sent home with only a message on a phone did worse. The screen moved expertise across distance very effectively. It did not, by itself, move responsibility across organisations. Responsibility travelled through people, paper, reminders and trust. Where those carriers were present, the queue closed. Where they were absent, distance returned in another form.\n\nA village clinic is also a public stage. Neighbours see who enters on video clinic day. They may guess diagnoses from the specialist's specialty alone. Cardiology day and dermatology day announce different troubles. Privacy therefore begins before the camera switches on. Scheduling that mixes specialties protects patients better. So does a waiting area where conversations stay unheard. These details rarely appear in telemedicine procurement documents. They shape whether people accept referral at all.\n\nGender and care duties shape attendance as well. Women often arrange childcare before travelling to the clinic. Men in seasonal work may miss fixed appointment times. Older patients depend on relatives for local transport. A slot offered without regard to these rhythms is not neutral. It quietly selects patients whose lives fit the timetable. Auditing completion by social position exposes that selection. The composite tracks age, phones and mediation for this reason. Real services should track more, with consent and care."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The sociology of digital health begins with a refusal. It refuses to treat a technology as an isolated object. A video consultation is also a rearrangement of roles. The specialist speaks from a hospital office far away. The nurse becomes camera operator, interpreter and witness. The patient performs symptoms for a screen and a room. Family members may listen, prompt or contradict. Each participant gains some powers and loses others [4].\n\nDeborah Lupton describes digital health as a set of practices. People monitor, record, share and interpret health information through devices. Those practices reshape what counts as a responsible patient. A person who answers messages promptly looks engaged. A person without connectivity can look careless by comparison. The label may say more about infrastructure than character. Telemedicine audits must therefore examine the conditions of engagement [4]. Otherwise they blame patients for organisational and material gaps.\n\nInfrastructure studies offer a second lens. Star and Ruhleder argue that infrastructure becomes visible upon breakdown. Roads, cables, standards and routines support action silently. People notice them mainly when something stops working [5]. A frozen video image is one such moment. So is a missing laboratory result or an unprinted prescription. The breakdown reveals the hidden work holding the service together. Counting breakdowns is thus a way of seeing the system.\n\nThat insight changes what an audit should record. Uptime percentages describe machines, not completed care. A connection can succeed while the consultation still fails. The specialist may lack the examination she needs. The patient may not understand the proposed treatment. The local clinic may not stock the prescribed medicine. Each failure belongs to infrastructure in the broad sense. Each also has a social address where repair could begin [5].\n\nEvidence on chronic disease telemedicine supports cautious optimism. Bashshur and colleagues reviewed interventions across several conditions. They found benefits in many programmes, especially with organised support. Effects depended on the surrounding model of care. Monitoring alone rarely transformed outcomes by itself [6]. The village case echoes that finding in miniature. Screening and speaking helped when follow-up was staffed. Without that staffing, gains leaked away after the call.\n\nOlder reviews reached a similar conclusion from another angle. Wootton examined twenty years of telemedicine in chronic disease. He noted repeated pilot projects and slower routine adoption. Enthusiasm often outran evidence about sustainable service design [7]. A pilot can borrow exceptional staff and attention. Routine care must survive holidays, turnover and competing queues. The twelve-week composite sits between pilot and routine. Its losses preview what routine operation must repair.\n\nAdoption research explains why pilots stall. Zanaboni and Wootton distinguish experimentation from everyday delivery. Moving to routine care requires stable funding and workflow change. It also requires clinicians to trust new divisions of labour [8]. A specialist must trust the nurse's examination on camera. A nurse must trust that plans will return promptly. A patient must trust that the screen encounter counts. Trust is therefore an input, not a decorative extra.\n\nThe NASSS framework widens the frame still further. Greenhalgh and colleagues examine condition, technology and value proposition. They also examine adopters, organisation and wider system context. Complexity in any domain can block spread and scale [2]. A village clinic may master the technology quickly. It may still fail on medicine supply or transport for tests. The framework predicts exactly such uneven progress. It also directs attention to adaptation over time.\n\nDigital divide research supplies the equity test. Van Dijk argues that access unfolds in successive stages. Motivation, material access, skills and usage all matter. People who clear one stage can still stall at the next [3]. In the village, the clinic owns the screen and connection. Material access is therefore partly collective rather than private. Skills and confidence, however, remain unevenly distributed. The nurse mediator compensates for that unevenness in person.\n\nThis compensation has a name in the present article. Mediated access means a trusted person operates the interface. The mediator also translates, reminds and follows up afterwards. Such mediation converts a public device into usable care. It resembles language brokering in migrant health encounters. It also resembles the work of community health workers everywhere. The work is skilled, time-consuming and easily made invisible. Budgets that fund screens but not mediators misunderstand the service.\n\nCapability theory adds a final standard of judgement. Sen asks what people are actually able to do and be. Formal availability of a service is not enough. A consultation that a patient cannot act upon expands little freedom [9]. Medicines must be obtainable and instructions intelligible. Review visits must fit work, care duties and transport. Follow-up completion is therefore a capability measure in disguise. It records whether advice became a feasible course of action.\n\nBrazilian telehealth debates ground these abstractions locally. Caetano and colleagues discuss opportunities and challenges in Brazilian telehealth. They emphasise regulation, infrastructure and integration with care networks [10]. A screen that bypasses the local network can fragment responsibility. A screen embedded in that network can strengthen it. The difference lies in referral rules and information return. It also lies in who remains accountable after the call ends.\n\nTogether, these sources predict a specific pattern. Travel savings should appear quickly and visibly. Follow-up losses should concentrate where mediation is weakest. Empty slots should reflect scheduling and connection failures together. Older and phoneless patients should need more human support. The composite record was built to test that pattern arithmetically. The next section states exactly how the audit was constructed.\n\nQueueing theory contributes one more useful distinction. A queue can be long because demand exceeds capacity. It can also be long because handoffs keep failing. The first problem calls for more specialist hours. The second calls for repair of scheduling and information flow. Confusing the two wastes money in both directions. Hiring specialists into a leaking pathway multiplies empty slots. Repairing handoffs inside a truly overloaded service only rearranges waiting. The funnel separates these diagnoses stage by stage. That separation is its main managerial value.\n\nSocial capital also travels through the pathway. Patients with relatives near the hospital once managed travel better. They had lodging, guidance and help with bureaucracy. Telemedicine weakens that particular advantage considerably. New advantages replace it, however, around phones and literacy. Relatives who read messages and book appointments become brokers. The mediator nurse formalises brokerage as a public service. That formalisation is an equity intervention in itself. It gives every patient the broker that connected families already had."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite audit, not field research. No patient was interviewed and no clinic was observed. Every count was invented to create a transparent teaching case. The construction follows patterns described in the cited literature. It does not estimate rates for any real village or service. Readers must not quote its percentages as empirical findings. They may reuse its funnel structure with their own records.\n\nThe composite clinic serves a village four hundred kilometres from hospital. The road journey takes eight hours in each direction. A return trip therefore consumes sixteen hours of travel. Waiting, meals and transfers add about two further hours. The audit counts eighteen hours per travelling person. Most patients travel with one companion for support. The audit assumes companions for seventy-five percent of completed cases. That assumption is stated so readers can challenge it.\n\nThe observation window covers twelve consecutive weeks. Local clinicians wrote 240 specialist referrals in that period. The weekly video agenda offered twenty slots. Twelve weeks therefore supplied exactly 240 specialist slots. This neat equality is deliberate in the construction. It shows how losses persist even without nominal shortage. Real services rarely enjoy such tidy balance. The simplification isolates pathway losses from capacity shortage.\n\nEach referral passes through six recorded stages. First, the referral is written and entered in the register. Second, the patient receives a scheduled video slot. Third, the patient connects from the clinic room. Fourth, the specialist consultation is completed. Fifth, a written plan returns to the local nurse. Sixth, the patient completes follow-up within thirty days. A patient counted at one stage must have passed earlier stages. The funnel is therefore cumulative and strictly decreasing.\n\nFollow-up completion has a precise composite definition. The patient attends the planned review or completes ordered tests. Prescribed medicine must also be collected or confirmed unavailable. A telephone message alone does not count as completion. This strict definition avoids inflating success with contact attempts. It also mirrors the capability standard discussed earlier. Advice counts only when the patient can act on it.\n\nThe record also classifies patients by mediation received. Mediated patients had the nurse present during the call. She explained the plan and booked the next step immediately. Unmediated patients used the room with technical help only. They received the plan later by phone message or paper. The composite assigns mediation to 140 of 240 referrals. The remaining 100 referrals form the unmediated group. Assignment reflects nurse availability, not patient choice alone.\n\nAge and phone ownership provide two equity breakdowns. Older patients are those aged sixty years or more. They form 96 of the 240 referrals in the record. Patients without a personal mobile phone number 72 referrals. These groups overlap, as they often do in real life. The audit reports each breakdown separately for clarity. It does not claim independent causal effects for either trait.\n\nThree families of indicators are calculated from the counts. Funnel indicators divide each stage by the previous stage. They also divide each stage by the original 240 referrals. Travel indicators multiply completed consultations by distance avoided. Time indicators add patient and companion hours together. Waste indicators count scheduled slots without completed consultations. Each specialist slot lasts twenty minutes in the composite. Empty slots therefore convert directly into specialist minutes.\n\nWaiting time is recorded as a median in days. Before telemedicine, the composite median wait was seventy-four days. That figure includes referral, scheduling and bus coordination. During the video clinic, the median wait fell to nineteen days. The audit treats this as a constructed before-and-after contrast. It does not control for seasonal demand or staffing changes. Its purpose is to show queue speed beside queue completion.\n\nSelection criteria for the literature were deliberately narrow. Sources had to address telemedicine, digital inequality or infrastructure. Preference went to reviews, frameworks and recognised sociological works. Brazilian telehealth context was included through one national source. Exclusion removed vendor reports and single-device success stories. The protocol favoured explanation over promotional claims. Ten references survived that selection and all are cited.\n\nAnalysis proceeded by simple, reproducible arithmetic. Percentages were rounded to one decimal place. Kilometres and hours were kept as whole numbers. Cross-checks ensured subgroup counts summed to stage totals. Mediation groups sum to 240 referrals and 120 completions. Age groups and phone groups pass the same check. Any reader with a pencil can verify every derived figure. That verifiability is the point of a composite audit.\n\nThe audit also records what it deliberately ignores. It assigns no monetary cost to equipment or salaries. It estimates no clinical outcomes such as blood pressure control. It measures no patient satisfaction scores. Those omissions keep the funnel argument clean and checkable. They also mark the boundary of its conclusions. Completion is necessary for benefit, not identical to benefit. A completed follow-up can still deliver poor treatment. Conversely, one consultation can sometimes resolve a problem completely. Frameworks for complex interventions warn against single-metric judgement [2]. The funnel should sit beside clinical and experiential measures.\n\nSensitivity checks test how fragile the headline results are. If companions accompanied only half of completed cases, time saved falls. Companion hours would drop from 2,268 to 1,512. The combined total would become 4,536 hours instead of 5,292. The qualitative conclusion survives that change easily. If each round trip took twelve hours rather than eighteen, patient savings fall. They would total 2,016 hours rather than 3,024. Again, the direction of the finding remains unchanged. Stating assumptions allows exactly this kind of stress test."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The funnel narrows at every stage. Of 240 referrals, 216 patients received a scheduled slot. Scheduling therefore retained ninety percent of referrals. The twenty-four unscheduled cases already waited beyond the window. Some referrals lacked examinations the specialist required first. Others arrived after the weekly agenda had closed. A nominal balance of supply and demand hid timing friction. Slots existed, but not always when particular patients needed them.\n\nConnection removed another twenty-four patients. Only 192 of 216 scheduled patients connected successfully. That is a connection rate of 88.9 percent. Failures included power cuts, frozen images and absent patients. Some patients reached the clinic after their slot expired. Others stayed home because rain made local roads impassable. The last mile inside the village still mattered. Digital access began with physical arrival at the clinic door.\n\nConsultation completion removed twenty-four more. Specialists completed 168 of 192 connected encounters. The completion rate among connected patients was 87.5 percent. Some calls ended because examination findings were insufficient. Others required imaging unavailable in the village. A few patients withdrew when family members disagreed with advice. Technical connection, once again, did not guarantee clinical completion. The screen transmitted voices better than it transmitted bodies.\n\nThe return of the written plan was the next leak. Plans reached the local nurse for 144 of 168 patients. That return rate equals 85.7 percent of completed consultations. Missing plans left the nurse to improvise from memory. Patients repeated their stories at the next local visit. Medicine changes sometimes waited for confirmation that never came. Information travelled up to the hospital more reliably than down. That asymmetry is an organisational choice, not a law of technology.\n\nFollow-up completion narrowed the funnel once more. Exactly 120 patients completed follow-up within thirty days. They represent half of the original 240 referrals. They also represent 83.3 percent of returned plans. The final loss looks modest beside earlier stages. Cumulatively, however, half the referred population vanished. Each stage retained roughly eighty-five to ninety percent. Multiplied together, those respectable rates produced fifty percent. Funnel arithmetic punishes services that celebrate single stages.\n\nTravel savings remain the strongest result. Each completed consultation avoided an 800-kilometre round trip. Multiplying by 168 consultations gives 134,400 kilometres avoided. That distance equals more than three trips around Earth. It also represents bus fares never paid by poor households. Food and lodging near the hospital were likewise avoided. For families counting coins, these savings are not marginal. They can decide whether care is sought at all.\n\nTime savings are equally striking. Each patient avoided about eighteen hours of travel and waiting. Patient time saved therefore totals 3,024 hours. Companions accompanied seventy-five percent of completed cases. Companion time saved adds another 2,268 hours. Combined, the clinic returned 5,292 hours to village life. Those hours became work, school, rest and care. A purely clinical evaluation would miss this social dividend entirely.\n\nWaiting time also improved in the composite. The median wait fell from seventy-four to nineteen days. That is a reduction of fifty-five days. Earlier specialist advice can prevent deterioration and anxiety. It can also start treatment while motivation remains high. Queue speed, however, is not queue justice. Patients who never completed follow-up waited in vain. Their shorter path to a screen still ended without care.\n\nEmpty slots reveal the cost of leakage to the system. Forty-eight scheduled slots produced no completed consultation. Twenty-four patients never connected at all. Twenty-four connected but did not finish the encounter. At twenty minutes each, those slots consumed 960 minutes. That equals sixteen hours of specialist time. Sixteen hours could have served forty-eight other patients. Waste and unmet need therefore coexist inside the same agenda.\n\nMediation separates success from abandonment most sharply. Mediated patients numbered 140 referrals in the record. Of those, 96 completed follow-up within thirty days. Their completion rate was 68.6 percent. Unmediated patients numbered 100 referrals. Only 24 of them completed follow-up. Their completion rate was just 24.0 percent. The gap between groups reached 44.6 percentage points. No other breakdown in the audit approaches that difference.\n\nThis gap should not be read as proof of causation. Nurses may have mediated simpler or more motivated cases. The composite cannot exclude such selection effects. Yet the mechanism is plausible and consistent with theory. The mediator explained, booked, reminded and troubleshot in person. She converted specialist advice into a dated local plan. She also noticed confusion that a distant specialist missed. Infrastructure became visible as a person doing repair work [5].\n\nAge shows a smaller but real gradient. Older patients formed 96 referrals and completed 42 follow-ups. Their completion rate was 43.8 percent. Younger patients formed 144 referrals and completed 78 follow-ups. Their completion rate was 54.2 percent. The difference equals 10.4 percentage points. Hearing loss, transport inside the village and comorbidity may contribute. So may unfamiliarity with speaking to a screen.\n\nPhone ownership shows a similar pattern. Patients without a personal phone numbered 72 referrals. Only 27 completed follow-up, a rate of 37.5 percent. Patients with a phone numbered 168 referrals. Of those, 93 completed follow-up, or 55.4 percent. The gap equals 17.9 percentage points. Reminders, rescheduling and results all travelled by phone. Phoneless patients depended on visits and word of mouth. The clinic screen was collective, but the reminder system was private.\n\nThese gradients vindicate digital divide theory in a specific way. Material access to the screen was shared at the clinic. Inequality reappeared in skills, reminders and follow-through [3]. A service designed around private phones quietly favours owners. A service designed around mediators can offset that favouritism. Design choices, not patient deficits, produce much of the gap. That is the central sociological lesson of the audit.\n\nSpecialist minutes deserve the same scrutiny as kilometres. Completed consultations used 3,360 specialist minutes. That equals fifty-six hours across twelve weeks. Empty slots consumed 960 further minutes. Total scheduled specialist time was 4,320 minutes. Only 77.8 percent of scheduled minutes produced consultations. Managers who count booked agendas overstate delivered care. Managers who count completed follow-up see still less. Each denominator tells a different story about performance.\n\nCost discussions often stop at equipment and connectivity. This audit suggests a different budget conversation. The nurse mediator's hours may yield more completions than bandwidth upgrades. Reminder visits for phoneless patients may beat new software. Guaranteed plan return within forty-eight hours may beat larger screens. None of these investments photographs as impressively as technology. All of them close the queue where patients actually disappear.\n\nFour practical repairs follow from the funnel. First, reserve mediator time inside every video clinic session. Second, require written plans to return within two working days. Third, create a non-phone reminder route through community workers. Fourth, overbook cautiously against predictable connection failures. Each repair targets a measured leak rather than a slogan. Each can be audited again with the same funnel. Improvement would appear as stage rates rising together.\n\nCounterarguments deserve a fair hearing. Some losses reflect appropriate clinical triage, not failure. A specialist may rightly redirect a patient to in-person care. Some patients may decline treatment after informed discussion. Counting them as abandonment would misrepresent good practice. The composite cannot distinguish refusal from exclusion. Real audits must record reasons at every exit point. Without reasons, managers may chase completion at any cost.\n\nPrivacy is another legitimate concern. A nurse in the room hears intimate disclosures. Family members may also overhear through thin clinic walls. Mediation improves completion while potentially reducing confidentiality. Patients should choose who stays during the consultation. Sensitive specialties may need private booths and headphones. Equity and privacy must be designed together, not traded silently. The funnel alone cannot settle that ethical balance.\n\nThe composite also simplifies geography into one distance. Real villages contain hamlets at varying removes from the clinic. Rain, rivers and harvest seasons reshape attendance weekly. Specialists differ in punctuality, clarity and respect for local staff. Patients differ in language, literacy and trust in institutions. A single funnel averages away that texture. Its purpose is orientation, not ethnographic description. Field research would need to restore the voices behind counts.\n\nEven with those limits, the audit changes the evaluation question. The old question asks whether telemedicine reached the village. The new question asks who completed care, and through whose work. That shift aligns evaluation with capability rather than availability [9]. It also aligns budgets with mediators, reminders and plan return. Screens remain necessary, but they stop being sufficient. The specialist on the screen is the beginning of care. The person beside the patient decides whether care continues.\n\nOne further comparison sharpens the mediation finding. Suppose mediation raised completion only among younger patients. The overall gap would then reflect age composition, not support. The composite assigns mediation across age groups evenly enough. Older mediated patients still completed more than older unmediated patients. The same ordering held among patients without phones. That consistency strengthens, without proving, the mechanism claim. It mirrors findings that organised support drives telemedicine benefit [6]. Future field audits should stratify every stage by mediation. Stage-specific gaps would show where mediators matter most. Perhaps they prevent connection failures more than follow-up losses. Perhaps their largest effect comes after the consultation ends. Each possibility implies a different staffing schedule. Evidence, not habit, should decide that schedule."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This audit set out to follow a telemedicine queue. The objective was to measure where village patients leave the pathway. A specialist screen four hundred kilometres from hospital promised access. The method followed 240 composite referrals through six stages. Scheduling, connection and consultation each retained most patients. Plan return and follow-up then narrowed the funnel further. Only 120 patients completed follow-up within thirty days. Half of the original referrals therefore finished the pathway.\n\nThe travel result remains genuinely impressive. Finished consultations spared patients 134,400 kilometres of return journeys. Patients saved about 3,024 hours of travel and waiting. Companions saved thousands of additional hours beside them. Median waiting fell from seventy-four to nineteen days. These gains explain why villages welcome telemedicine screens. Distance really does retreat when expertise travels by wire.\n\nYet the queue tells the fuller story. Forty-eight booked appointments ended without a finished specialist encounter. Those empty slots consumed 960 specialist minutes. Mediated patients completed follow-up at 68.6 percent. Unmediated patients completed follow-up at only 24.0 percent. Older and phoneless patients also finished less often. The screen equalised distance while reminders remained unequal. Mediation, not bandwidth alone, closed the pathway for people.\n\nThe conclusion is therefore practical rather than sceptical. Fund the mediator beside the patient, not only the screen. Require specialist plans to return to the local nurse quickly. Build reminder routes for patients without personal phones. Audit every stage from referral to completed follow-up. Judge telemedicine by completed care in the village. A specialist on a screen helps most when human hands nearby keep the queue moving until follow-up is done.\n\nServices that adopt this audit need only a simple register. One line per referral, updated at every stage, is enough. Reasons for exit should be recorded in plain categories. Mediation, age group and phone access belong on the same line. Monthly review of stage rates can then guide repairs. Small numbers demand caution in interpreting monthly swings. Quarterly aggregation gives steadier signals for village services. The register itself must not become a burden on nurses. If recording steals mediation time, the audit defeats itself. Keep the form short and the review meeting shorter.\n\nThe wider lesson extends beyond health care. Courts, schools and welfare offices also move services onto screens. Each promises to abolish distance and waiting alike. Each creates new queues at scheduling, connection and follow-through. Each rewards citizens who already hold devices and skills. Mediators appear in every such system, paid or unpaid. Naming and funding that mediation is the honest policy. Otherwise institutions celebrate access while citizens absorb failure privately. The village clinic makes that general pattern unusually visible. Its funnel is small enough to count on one page. Its lesson is large enough to govern much bigger systems.\n\nNothing here argues for returning patients to the bus. The bus imposed costs that fell hardest on the poorest. Telemedicine removed much of that burden within twelve weeks. The argument is for completing the reform, not reversing it. Screens, mediators, reminders and returned plans form one service. Funding only the visible technology leaves the service half built. Counting only consultations leaves its failures half hidden. A queue audit supplies the missing half of the picture. With that picture, managers can repair leaks in order. With repairs, more of the 240 referrals would finish. The specialist would still appear on the village screen. More patients would still be standing beside the nurse afterwards. That continuity, finally, is what access to care means."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Referral funnel in the declared composite telemedicine clinic over twelve weeks.",
+      "source": "Invented composite record stated in this article: 240 referrals, village four hundred kilometres from the referral hospital.",
+      "rows": [
+        [
+          "Stage",
+          "Patients",
+          "Share of referrals",
+          "Share of previous stage"
+        ],
+        [
+          "Referral written",
+          "240",
+          "100.0%",
+          "-"
+        ],
+        [
+          "Scheduled",
+          "216",
+          "90.0%",
+          "90.0%"
+        ],
+        [
+          "Connected",
+          "192",
+          "80.0%",
+          "88.9%"
+        ],
+        [
+          "Consultation completed",
+          "168",
+          "70.0%",
+          "87.5%"
+        ],
+        [
+          "Plan returned to nurse",
+          "144",
+          "60.0%",
+          "85.7%"
+        ],
+        [
+          "Follow-up completed",
+          "120",
+          "50.0%",
+          "83.3%"
+        ]
+      ]
+    },
+    {
+      "caption": "Follow-up completion by mediation, age and phone ownership in the composite record.",
+      "source": "Derived in this article from the stated composite counts; groups overlap between breakdowns.",
+      "rows": [
+        [
+          "Group",
+          "Referrals",
+          "Completed follow-up",
+          "Completion rate"
+        ],
+        [
+          "Mediated by nurse",
+          "140",
+          "96",
+          "68.6%"
+        ],
+        [
+          "Unmediated",
+          "100",
+          "24",
+          "24.0%"
+        ],
+        [
+          "Aged sixty or more",
+          "96",
+          "42",
+          "43.8%"
+        ],
+        [
+          "Under sixty",
+          "144",
+          "78",
+          "54.2%"
+        ],
+        [
+          "No personal phone",
+          "72",
+          "27",
+          "37.5%"
+        ],
+        [
+          "Personal phone",
+          "168",
+          "93",
+          "55.4%"
+        ]
+      ]
+    },
+    {
+      "caption": "Travel, time and specialist minutes in the composite telemedicine audit.",
+      "source": "Derived in this article: 800 kilometres and eighteen hours per avoided round trip, twenty minutes per specialist slot.",
+      "rows": [
+        [
+          "Indicator",
+          "Calculation",
+          "Result"
+        ],
+        [
+          "Kilometres avoided",
+          "168 x 800",
+          "134,400"
+        ],
+        [
+          "Patient hours saved",
+          "168 x 18",
+          "3,024"
+        ],
+        [
+          "Companion hours saved",
+          "126 x 18",
+          "2,268"
+        ],
+        [
+          "Empty scheduled slots",
+          "216 - 168",
+          "48"
+        ],
+        [
+          "Specialist minutes wasted",
+          "48 x 20",
+          "960"
+        ],
+        [
+          "Median wait change",
+          "74 to 19 days",
+          "55 days less"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Funnel retention: 216/240 = 90.0 percent; 192/216 = 88.9 percent; 168/192 = 87.5 percent; 144/168 = 85.7 percent; 120/144 = 83.3 percent",
+    "Overall completion: 120/240 = 50.0 percent of referrals completed follow-up within thirty days",
+    "Travel avoided: 168 completed consultations x 800 kilometres per round trip = 134,400 kilometres",
+    "Time saved: 168 x 18 = 3,024 patient hours; 126 companions x 18 = 2,268 companion hours; total 5,292 hours",
+    "Empty-slot waste: (216 - 168) x 20 minutes = 960 specialist minutes = 16 hours",
+    "Mediation gap: 96/140 = 68.6 percent mediated completion minus 24/100 = 24.0 percent unmediated completion = 44.6 percentage points"
+  ],
+  "references": [
+    {
+      "authors": "Kruse, C. S.; Karem, P.; Shifflett, K.; Vegi, L.; Ravi, K.; Brooks, M.",
+      "year": 2018,
+      "title": "Evaluating barriers to adopting telemedicine worldwide: A systematic review",
+      "source": "Journal of Telemedicine and Telecare",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Greenhalgh, T.; Wherton, J.; Papoutsi, C.; Lynch, J.; Hughes, G.; Hinder, S.; Fahy, N.; Procter, R.; Shaw, S.",
+      "year": 2017,
+      "title": "Beyond adoption: A new framework for theorizing and evaluating nonadoption, abandonment, and challenges to the scale-up, spread, and sustainability of health and care technologies",
+      "source": "Journal of Medical Internet Research",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "van Dijk, J.",
+      "year": 2020,
+      "title": "The Digital Divide",
+      "source": "Polity Press",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Lupton, D.",
+      "year": 2018,
+      "title": "Digital Health: Critical and Cross-Disciplinary Perspectives",
+      "source": "Routledge",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Star, S. L.; Ruhleder, K.",
+      "year": 1996,
+      "title": "Steps toward an ecology of infrastructure: Design and access for large information spaces",
+      "source": "Information Systems Research",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Bashshur, R.; Shannon, G.; Smith, B.; Alverson, D.; Antoniotti, N.; Barsan, W.; Bashshur, N.; Brown, E.; Coye, M.; Doarn, C.; Ferguson, S.; Grigsby, J.; Krupinski, E.; Kvedar, J.; Linkous, J.; Merrell, R.; Nesbitt, T.; Poropatich, R.; Rheuban, K.; Sanders, J.; Watson, A.; Weinstein, R.; Yellowlees, P.",
+      "year": 2016,
+      "title": "The empirical foundations of telemedicine interventions for chronic disease management",
+      "source": "Telemedicine and e-Health",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Wootton, R.",
+      "year": 2012,
+      "title": "Twenty years of telemedicine in chronic disease management: An evidence synthesis",
+      "source": "Journal of Telemedicine and Telecare",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Zanaboni, P.; Wootton, R.",
+      "year": 2012,
+      "title": "Adoption of telemedicine: From pilot stage to routine delivery",
+      "source": "BMC Medical Informatics and Decision Making",
+      "database": "pubmed",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/"
+    },
+    {
+      "authors": "Sen, A.",
+      "year": 1999,
+      "title": "Development as Freedom",
+      "source": "Oxford University Press",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Caetano, R.; Silva, A. B.; Guedes, A. C. C. M.; Paiva, C. C. N.; Ribeiro, G. R.; Santos, D. L.; Silva, R. M.",
+      "year": 2020,
+      "title": "Desafios e oportunidades para telessaude em tempos da pandemia pela COVID-19: Uma reflexao sobre os espacos e iniciativas no contexto brasileiro",
+      "source": "Cadernos de Saude Publica",
+      "database": "scielo",
+      "source_site": "https://www.scielo.br/",
+      "url": "https://www.scielo.br/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the village, clinic, referrals and all counts are invented composite teaching constructions declared as such in the text, and no real patient or service record was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented composite inputs, categories, assumptions and audit protocol are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
