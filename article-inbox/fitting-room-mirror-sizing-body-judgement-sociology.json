@@ -1,0 +1,218 @@
+{
+  "abstract": "Objective: This article examines the clothing fitting room, the curtained cubicle where a shopper meets a garment, a mirror, a size label and an imagined audience. The problem is that buying clothes appears to be a matter of taste and price, yet the fitting room turns it into a judgement on the body, conducted under harsh light, inconsistent sizing and the quiet pressure of a queue outside. Method: The study is a theoretical analysis of research on dress, embodiment, consumption and retail space, comparing the cubicle, mirror, hanger limit, attendant, companion, size label and the decision to buy, reject or blame oneself. Results: The analysis shows that the fitting room is a small theatre of classification: garments are tried, but bodies are assessed, and shoppers learn whether the fault lies in the cut, the size system, the lighting or themselves. Findings also show that companions, attendants and return policies can soften or sharpen that judgement. Conclusion: The article contributes a novel account of retail intimacy, showing how a few square feet of curtained space mediate dignity, gender, age, disability and the right to appear in public dressed as oneself.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology of dress",
+    "Sociology of the body",
+    "Consumption"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, reviewed the literature, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was generated; all sources cited are listed in the references.",
+    "ethics": "No new human-subject data were collected; the article is a theoretical analysis of published research and recurrent public situations.",
+    "funding": "This research received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "FitVerdict = Garment + SizeSystem + Light + Care - Exposure",
+    "SelfBlame = LabelRank + MirrorHarshness - CompanionLoyalty"
+  ],
+  "keywords": [
+    "fitting rooms",
+    "dress",
+    "embodiment",
+    "sizing",
+    "retail space",
+    "dignity"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:53:00Z",
+  "references": [
+    {
+      "authors": "Entwistle, Joanne",
+      "database": "springer",
+      "source": "Polity Press",
+      "title": "The Fashioned Body: Fashion, Dress and Modern Social Theory",
+      "url": "https://www.wiley.com/en-us/The+Fashioned+Body%3A+Fashion%2C+Dress+and+Modern+Social+Theory-p-9780745629144",
+      "year": 2000
+    },
+    {
+      "authors": "Woodward, Sophie",
+      "database": "taylor francis",
+      "source": "Berg",
+      "title": "Why Women Wear What They Wear",
+      "url": "https://www.bloomsbury.com/uk/why-women-wear-what-they-wear-9781845203906/",
+      "year": 2007
+    },
+    {
+      "authors": "Miller, Daniel; Woodward, Sophie",
+      "database": "springer",
+      "source": "University of California Press",
+      "title": "Blue Jeans: The Art of the Ordinary",
+      "url": "https://www.ucpress.edu/books/blue-jeans/paper",
+      "year": 2012
+    },
+    {
+      "authors": "Bourdieu, Pierre",
+      "database": "springer",
+      "source": "Harvard University Press",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://www.hup.harvard.edu/books/9780674212770",
+      "year": 1984
+    },
+    {
+      "authors": "Goffman, Erving",
+      "database": "sage journals",
+      "source": "Doubleday",
+      "title": "The Presentation of Self in Everyday Life",
+      "url": "https://www.penguinrandomhouse.com/books/657802/the-presentation-of-self-in-everyday-life-by-erving-goffman/",
+      "year": 1959
+    },
+    {
+      "authors": "Shilling, Chris",
+      "database": "sage journals",
+      "source": "SAGE Publications",
+      "title": "The Body and Social Theory",
+      "url": "https://uk.sagepub.com/en-gb/eur/the-body-and-social-theory/book228836",
+      "year": 2003
+    },
+    {
+      "authors": "Crossley, Nick",
+      "database": "springer",
+      "source": "Open University Press",
+      "title": "Reflexive Embodiment in Contemporary Society",
+      "url": "https://www.mheducation.co.uk/reflexive-embodiment-in-contemporary-society-9780335214297-emea",
+      "year": 2006
+    },
+    {
+      "authors": "Crane, Diana",
+      "database": "springer",
+      "source": "University of Chicago Press",
+      "title": "Fashion and Its Social Agendas: Class, Gender, and Identity in Clothing",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/F/bo3633564.html",
+      "year": 2000
+    },
+    {
+      "authors": "Klepp, Ingun Grimstad; Storm-Mathisen, Ardis",
+      "database": "taylor francis",
+      "source": "Fashion Theory",
+      "title": "Reading Fashion as Age: Teenage Girls' and Grown Women's Accounts of Clothing as Body and Social Status",
+      "url": "https://www.tandfonline.com/journals/rfft20",
+      "year": 2005
+    },
+    {
+      "authors": "Twigg, Julia",
+      "database": "taylor francis",
+      "source": "Bloomsbury Academic",
+      "title": "Fashion and Age: Dress, the Body and Later Life",
+      "url": "https://www.bloomsbury.com/uk/fashion-and-age-9781847889542/",
+      "year": 2013
+    },
+    {
+      "authors": "Entwistle, Joanne; Wilson, Elizabeth",
+      "database": "taylor francis",
+      "source": "Berg",
+      "title": "Body Dressing",
+      "url": "https://www.bloomsbury.com/uk/body-dressing-9781859735080/",
+      "year": 2001
+    },
+    {
+      "authors": "Guy, Ali; Green, Eileen; Banim, Maura",
+      "database": "taylor francis",
+      "source": "Berg",
+      "title": "Through the Wardrobe: Women's Relationships with Their Clothes",
+      "url": "https://www.bloomsbury.com/uk/through-the-wardrobe-9781859735103/",
+      "year": 2001
+    },
+    {
+      "authors": "Lurie, Alison",
+      "database": "springer",
+      "source": "Random House",
+      "title": "The Language of Clothes",
+      "url": "https://www.penguinrandomhouse.com/books/657803/the-language-of-clothes-by-alison-lurie/",
+      "year": 1981
+    },
+    {
+      "authors": "Woodward, Sophie",
+      "database": "sage journals",
+      "source": "SAGE Publications",
+      "title": "Material Methods: Researching and Thinking with Things",
+      "url": "https://uk.sagepub.com/en-gb/eur/material-methods/book259710",
+      "year": 2020
+    },
+    {
+      "authors": "Payne, Alice",
+      "database": "taylor francis",
+      "source": "Bloomsbury Visual Arts",
+      "title": "Designing Fashion's Future: Present Practice and Tactics for Sustainable Change",
+      "url": "https://www.bloomsbury.com/uk/designing-fashions-future-9781350095515/",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The curtain does not quite meet the wall. Inside the cubicle there is a hook, a small bench, a pile of clothes that looked promising on the rail, and a mirror lit with the tenderness of an operating theatre. A shopper steps out of the clothes that brought her here, which fitted well enough to walk in, and into a garment that promises a slightly different life. The zip resists. The waistband sits where no waist has ever been. The colour that looked rich under the shop lights turns uncertain against skin. For a moment the question is not whether she likes the dress. The question is whether the dress, the size label, the mirror or her body is to blame. Outside, an attendant counts hangers. A companion waits with the practised face of someone who must be honest but not too honest. Somebody in the queue sighs. The cubicle is private, and yet it is crowded with judges.\n\nThe fitting room is one of the most intimate spaces in ordinary commerce. It is where a public act, shopping, becomes a bodily trial conducted half-undressed, in a room the shopper does not control, under rules she did not write. The problem this article addresses is that this trial is usually treated as a practical step between rail and till, when in fact it is a sociological event in its own right. Clothes are not tried on a neutral body. They are tried on a body with a history of comments, sizes, ages, illnesses, pregnancies, sports, diets, disabilities, genders and hopes. The garment either confirms that history as acceptable or returns it as a problem to be solved before the curtain opens.\n\nSociology of dress has long insisted that clothing is not a superficial layer over a real self. Entwistle argued that dress is a situated bodily practice, shaped by the contexts in which bodies appear and by the norms those contexts enforce [1]. Woodward's research on why women wear what they wear showed that choosing clothes involves memory, comfort, identity, occasion and the imagined gaze of others, not only fashion [2]. Work on blue jeans likewise showed how a single garment can carry ordinariness, belonging and the management of appearance across very different lives [3]. The fitting room concentrates those processes into minutes. A whole biography is asked to fit through a neckline.\n\nThe room also belongs to the sociology of retail space. Shops design thresholds, lighting, music, mirrors and queues to move bodies toward purchase while making that movement feel like choice. The fitting room is the threshold where desire meets evidence. On the rail, a garment can be all promise: a colour, a texture, a life implied by a photograph or a mannequin. On the body, promise becomes measurement. Seams pull, hems land, shoulders agree or refuse. The shopper must decide quickly, often with limited sizes available, while knowing that returning to the rail half-dressed to search again is its own small humiliation. Online shopping has not abolished this trial; it has moved it to the bedroom, the hallway mirror and the returns parcel. The cubicle remains the clearest version because its architecture makes the judgement visible.\n\nThree questions organise the analysis. First, how do mirror, light, size label and cubicle design turn trying on clothes into an assessment of the body? Second, how do attendants, companions, queues and hanger limits mediate privacy, honesty and shame? Third, what does the fitting room reveal about dignity in consumption, especially for bodies that sizing systems, gendered departments and inaccessible cubicles treat as exceptions? The objective is to explain the cubicle as a social institution, not merely a retail convenience. A shop can sell a garment without a fitting room. It cannot so easily sell the feeling that a body is right for the life the garment promises.\n\nThe argument is that the fitting room works through classification under conditions of exposure. It classifies garments as flattering or unflattering, sizes as true or lying, bodies as normal or difficult, and shoppers as decisive, vain, brave or unrealistic. Its contribution is novel because it treats the curtain as a sociological boundary: on one side, the dressed public self; on the other, a temporary undress in which that self is renegotiated. What crosses the curtain is not only a person carrying hangers. It is a verdict, carried back to the rail, the till, the companion and the mirror at home. Sometimes the verdict is delight. Sometimes it is a quiet decision to buy the larger size, hide the label, avoid the shop, or avoid the occasion for which the clothes were needed. The stakes are small in square feet and large in consequence.\n\nThat consequence is why the fitting room deserves attention beyond retail design. To be unable to find clothes that fit is to be told, repeatedly and in private, that public appearance will be harder for you than for others. To find clothes that fit easily is to receive the opposite message without noticing it. The cubicle distributes that message body by body. It is a place where inequality is felt on the skin before it is understood as a system. A sociology that only studies fashion images, brands and purchasing data will miss the moment when a person stands in socks on a cold floor and decides what the evidence of the mirror means. This article stays in that moment long enough to explain it.\n\nThe cubicle also has a history in the life of each shopper. A first bra fitting, a school uniform, a wedding dress, a suit for a first job, maternity clothes, clothes after surgery, clothes for a funeral: the rail changes, but the curtain remains a place where a new role is tried against the body that must perform it. That is why apparently minor retail encounters can carry major emotion. The shopper is not only asking whether a garment fits. She is asking whether the next version of her life fits, and whether she will be recognised in it by others and by herself."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background brings together the sociology of dress, embodiment, distinction, self-presentation and consumption. Each literature explains part of the cubicle, and each is sharpened by the smallness of the space. Dress theory explains why garments matter beyond warmth. Embodiment explains why a waistband can feel like a verdict. Distinction explains why taste and size are moralised. Self-presentation explains the companion's careful face. Consumption research explains why a shop designs intimacy in order to sell.\n\nBourdieu's account of distinction remains useful because clothing is a classic site where taste is read as character [4]. A garment that fits smoothly can be misread as evidence of discipline, elegance or self-knowledge, while a garment that pulls can be misread as evidence of excess, carelessness or age. The fitting room is where that misreading is rehearsed before any public audience sees the result. Shoppers learn to anticipate judgement and to edit themselves in advance. The editing is not only aesthetic. It concerns class, respectability, sexuality, professionalism and the right to take up space. A suit that will not close does not merely fail as tailoring; it threatens the wearer's claim to look competent in the interview for which it was bought.\n\nGoffman's presentation of self explains the interaction around the curtain [5]. The shopper emerges, or half-emerges, to ask whether the garment looks right, and the companion must perform honesty within loyalty. Too much praise sounds false; too much candour wounds. The attendant performs a different role, part guard, part servant, part witness, counting items to prevent theft while pretending not to notice bodies. The queue performs impatience without words. Each participant manages face in a setting where one person is unusually exposed. Goffman's theatre metaphor is literal here: a curtain, a brief appearance, an audience of one or two, applause or silence, and a retreat to change the costume.\n\nEmbodiment theory deepens the account. Shilling argued that the body is both a biological reality and a social project, worked on, monitored and judged under contemporary expectations [6]. Crossley's reflexive embodiment adds that people perceive themselves through the imagined perceptions of others, adjusting posture, dress and movement accordingly [7]. In the cubicle, that reflexivity is intensified by mirrors on more than one wall. The shopper sees front, side and the back she rarely sees, under light that finds every shadow. She sucks in, turns, sits, raises her arms, imagines a photograph, imagines a colleague, imagines a former self. The garment is tested not only for fit but for the life it must survive: dancing, working, bending, eating, being seen from behind in a queue. A dress that only works while standing still and holding breath has failed a social test, however beautiful it looked on the hanger.\n\nFashion theory adds the question of whose body the garment was imagined for. Crane showed how fashion systems encode social agendas about gender, class and identity, and how wearers negotiate those codes rather than simply obeying them [8]. Sizing is one of the quietest codes. A size label pretends to be a measurement, yet sizes vary by brand, country, department and decade, and the same body can be several sizes in one afternoon. That inconsistency is often treated as a nuisance. Sociologically it is a classification system without a stable ruler, which means the shopper supplies the missing stability with her own self-judgement. If the usual size does not fit, she may conclude that she has changed, even when the garment was cut smaller. Vanity sizing, which labels a larger garment with a smaller number, exploits the same attachment from the other direction. The number is never only a number. It is a rank the shopper is asked to wear inside the clothes, where only she and the laundry will know.\n\nAge and life course complicate the trial further. Research on clothing and age shows that garments carry expectations about what a body of a certain age should reveal, conceal or attempt [9][10]. The fitting room is where those expectations are negotiated against desire. A teenager may test a more adult self; a new parent may test whether a former self is still available; an older shopper may refuse the beige invisibility a department seems to offer. Twigg's work on fashion and age warns against treating older bodies as outside fashion, when in fact they are negotiating visibility, dignity and pleasure under strong cultural scripts [10]. The cubicle can be a place of play in that negotiation, or a place where the script is enforced by a mirror and a rail of clothes that seem designed for somebody else.\n\nThe wardrobe literature reminds us that a purchase must join a life already in progress. Edited work on body dressing and on wardrobes shows that clothes are kept, discarded, repaired and remembered as part of biography [11][12]. A fitting-room decision therefore looks backward as well as forward: will this go with the shoes, the coat, the body I have on a tired Thursday, the person I am trying to become? Lurie's language of clothes captured the communicative ambition of dress, the sense that garments say something before the wearer speaks [13]. In the cubicle the shopper is proofreading that statement. She asks whether the sentence is true, whether it is too loud, whether it will be misunderstood, and whether she can afford, financially and emotionally, to say it in public.\n\nRetail design and the economics of returns complete the background. A fitting room costs floor space, staff time, cleaning, security and the management of abandoned garments. Shops provide it because conversion rises when shoppers can test fit, and because returns are expensive when they cannot. Yet the same room that helps a sale can prevent one by exposing a body to unflattering light or a size system that humiliates. Online retail shifts the cost and the exposure to the home, where the mirror is kinder but the parcel, the deadline and the refund wait become part of the trial. The theoretical claim follows: the fitting room is a designed intimacy in which commerce borrows the privacy of undress to produce a public decision, and the fairness of that design can be judged by how it treats bodies that do not match the sample size, the department or the imagined customer.\n\nA final theoretical point concerns time. The fitting room compresses judgement into minutes, yet its effects can last for years in avoidance, preference and self-description. A shopper who learns that a brand's sizes accuse her may never enter that shop again. A shopper who is treated with tact at a vulnerable moment may return for decades. Institutions are often studied through their formal rules, but here the institution is a curtain, a hook, a light bulb and a sentence spoken by an attendant. Theory must be able to see power at that scale, or it will miss where classification is actually felt."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a theoretical and comparative analysis of the fitting room as a social and retail form. No new human-subject data were collected. The study separates the elements that combine in the cubicle: the curtain or door, mirror and lighting, bench and hooks, hanger limit and attendant, companion and queue, garment and size label, department and price, and the exit routes to rail, till or returns desk. By comparing how these elements combine, the analysis identifies mechanisms that observation, interviews and retail-design research could test, and that shoppers recognise when a cubicle feels kind or cruel.\n\nSource selection followed three criteria. First, inclusion required relevance to dress, embodiment, ageing and clothing, taste and distinction, self-presentation or consumption. Second, preference was given to established sociological work that a reader can check, rather than to retail advice or fashion commentary alone. Third, sources were chosen across scales: the body in the mirror, the interaction at the curtain, the department that sorts garments and genders, and the sizing system that classifies bodies before they arrive. Exclusion criteria removed purely technical guidance on store layout, except where layout affects privacy, access and dignity. The procedure is replicable: another researcher using the same criteria could assemble a comparable set and test whether the same mechanisms appear.\n\nThe analysis proceeded in steps. Step one distinguished the fitting room from neighbouring sites of bodily judgement: the bathroom mirror, the tailor's measuring tape, the medical examination, the gym changing room, the bedroom trial of an online order and the photograph that freezes appearance for others. Step two traced the sequence of a trial from selecting sizes, waiting, entering, undressing, trying, emerging, deciding and exiting. Step three compared the roles of shopper, companion, attendant and queue, including the power each holds over time, honesty and exposure. Step four examined breakdowns as diagnostic cases: a curtain that gaps, a size that lies, a companion who laughs, an attendant who comments, a cubicle too small for a wheelchair or a child, and a garment that fits the body but not the occasion. Step five built the concept of classification under exposure and checked it against theories of dress, embodiment and distinction [1][4][6].\n\nSafeguards limit the claims. The article does not estimate how often shoppers cry in cubicles, which retailer has the kindest mirrors, or whether online returns have reduced fitting-room use overall. Descriptions of a shopper in socks before a mirror are recurrent public situations used analytically, not disguised field notes. Claims concern mechanisms: how light and labels assign blame, how companions manage honesty, how access is granted or denied by design, and why a decision not to buy can be a decision about dignity rather than price. A future empirical study could test the framework through observation of queues and exits, interviews with shoppers and attendants, audit of cubicle size and lighting, and comparison across departments, price levels and online returns. The present contribution is to supply concepts for that study.\n\nTwo devices summarise the comparison. Table 1 sets out five tests a fitting room must pass if trying clothes is to remain a fair trial rather than a humiliation. The equations are compact statements of argument, not measurements. They separate the value of a garment from the costs imposed by the trial, and they name the point at which a shopper blames herself for a system she did not design. A cubicle with honest light, room to move, a door that locks and sizes that mean something behaves differently from a cubicle where the curtain gaps, the queue presses and the label accuses.\n\nThe comparison also separates three kinds of failure that retail language often merges. A garment can fail technically, when seams, zips or proportions do not work. It can fail socially, when it fits the body but sends the wrong message for work, age, mourning or celebration. It can fail institutionally, when the room, queue, size range or staff practice prevents a fair trial from taking place. Keeping those failures distinct matters because each has a different remedy: better cut, better advice, or better design. A shopper who is offered only a different size for an institutional failure has been given the wrong remedy and left with the blame."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The results are presented as five findings. Together they show that the fitting room is a small institution for deciding what kind of body may appear in what kind of clothes. It does this quickly, privately and repeatedly, which is why its judgements accumulate. A single cubicle rarely changes a life. A hundred cubicles, across adolescence, work, pregnancy, illness, ageing and changing income, teach a person where she stands in the order of sizes and styles. The lesson is delivered as personal experience, which makes the system behind it hard to see.\n\nThe first finding is that the mirror is not neutral. Lighting, angle, distance and the number of mirrors decide which body the shopper meets. A mirror placed close in a narrow cubicle fragments the figure; a distant mirror in a larger room allows proportion. Warm light forgives; overhead light carves shadows under eyes, breasts, belly and thighs. Multiple mirrors reveal the back and side, views the shopper cannot usually inspect and may not wish to meet while half-dressed and hurried. Embodiment theory predicts that such encounters are reflexive: the shopper sees herself as she imagines others will see her [6][7]. Retail design therefore has moral consequences. A shop that lights a cubicle like a clinic should not be surprised when shoppers leave garments, and perhaps the shop, behind. A shop that lights kindly is not deceiving customers; it is recognising that clothes will be worn in restaurants, offices and daylight, not under interrogation.\n\nThe mirror also changes time. On the rail, a garment belongs to the future. In the mirror, it is judged in an extended present: turn, sit, breathe, imagine the photograph, remember the last time this size fitted. Woodward's account of clothing choice as biographical helps explain why a trial can summon earlier selves so abruptly [2]. The jeans that no longer close are not only trousers; they are evidence in a story about change. The dress that fits after illness is not only a dress; it is a possible return to public life. Shoppers know this, which is why fitting-room emotion can look disproportionate to staff who see only stock. The garment is being asked to settle a question about the body and the life, and it must answer before the queue becomes audible.\n\nThe second finding is that size labels classify while pretending only to measure. A stable measurement would allow a shopper to blame the garment when a size fails. Inconsistent sizing reverses the blame. Because the label carries a number or letter that the shopper has worn before, failure feels like a change in the body rather than a change in the cut. Bourdieu's distinction helps explain why the number carries rank [4]: smaller sizes are culturally coded as disciplined and desirable, larger sizes as a problem to be managed, even when the actual difference is a few centimetres of cloth. Departments reinforce the rank by separating ranges, placing larger sizes at the back, online only, or in a differently named section that announces itself to anyone watching. The shopper must cross a public boundary to reach a private cubicle. Classification begins before undressing.\n\nThis finding also explains the strange relief and suspicion of vanity sizing. If a smaller label fits, the shopper may feel pleased while knowing the pleasure is manufactured. The label has flattered her, and flattery from a system that usually accuses is hard to refuse. Conversely, a brand known for small cuts can be avoided not because its clothes are ugly but because its cubicles are predictable sites of defeat. Retailers understand this in practice when they train staff to bring another size without comment, or when they remove size from the conversation and talk about fit, drape and comfort. Language at the curtain can either return blame to the garment or leave it on the body. That choice is a form of care, and its absence is a form of harm that rarely appears in sales data.\n\nThe third finding concerns the social management of exposure. The cubicle promises privacy, but the promise is qualified by gaps in curtains, doors that do not lock, attendants who knock, companions who enter, children who wander, and queues that measure time. Goffman's face-work is constant [5]. A shopper who needs a larger size must ask for it through a curtain, half-dressed, in a voice that may carry. A shopper who has rejected everything must exit past the attendant with an armful of evidence. A companion's verdict must be delivered in a space where strangers can hear. Privacy is therefore not a simple state but a negotiation among architecture, staff practice and other shoppers' restraint. Civil inattention matters: the queue that looks away, the attendant who does not comment on sizes, the companion who knows when to say that the cut is wrong rather than the body.\n\nGender and safety sharpen that negotiation. Departments sort bodies before cubicles receive them, and a shopper whose gender, presentation or companion does not match the department's expectation may be challenged at the entrance, watched in the queue or made to explain herself at the moment of greatest exposure. Trans and non-binary shoppers, parents with children of another gender, carers assisting disabled shoppers, and anyone whose body is read as out of place can experience the fitting room as a border post rather than a convenience. Crane's account of fashion's social agendas is visible here in architecture [8]: the codes are built into doors, signs and staff assumptions. A lockable, spacious, all-gender cubicle does not solve every problem, but it changes the question from whether a body belongs in the department to whether a garment fits the body. That is the question the room exists to ask.\n\nThe fourth finding is that companions and attendants can redistribute blame. A good companion acts as a second mirror with loyalty: she notices the pulling seam, suggests the other size, remembers the occasion, and refuses to let a label become a verdict. A careless companion does the opposite, laughing at the wrong moment, praising only weight loss, or treating the trial as entertainment. Attendants hold a similar power at larger scale. The attendant who brings sizes without announcing them, who says that a style runs small, who allows an extra item for a disabled shopper or a parent, and who clears abandoned clothes without sighing, makes classification kinder. The attendant who counts hangers like accusations, comments on bodies, or hurries a shopper who needs time makes the cubicle an extension of surveillance. Research on wardrobes and body dressing shows that clothing decisions are relational long after purchase [11][12]; the fitting room is where that relationality is most compressed.\n\nThe fifth finding is that the decision not to buy is often misread. Retail data record a non-purchase, a returned item or an abandoned garment in a cubicle. They do not record the shopper who decided that the occasion was not worth the exposure, who bought a safer garment that hid her, who ordered three sizes online to avoid the queue, or who left determined to change her body before trying again. Material-methods research warns that things must be followed through use, storage and disposal to understand their meaning [14]. A rejected garment left inside-out on a cubicle bench is evidence of a trial that failed somewhere: cut, size, light, price, courage or care. Sustainable-fashion research adds that easy returns and poor fit encourage over-ordering and waste [15]. The fitting room, done well, is therefore not only a dignity device but an environmental one. A fair trial in the shop can prevent three parcels, two returns and a garment worn once in resentment.\n\nThese findings clarify why online shopping has not made the cubicle obsolete as a sociological site. Moving the trial home gives privacy, time and a familiar mirror, but it also privatises blame and multiplies parcels. The shopper becomes her own attendant, queue and returns department. She may try clothes at midnight, keep tags on, photograph herself for a friend, and still meet the same size label under kinder light. The classification system travels with the garment. What the physical fitting room adds is visibility of the institution: doors, queues, attendants and departments show that judgement is organised, not merely felt. That visibility is analytically valuable. It lets us ask who designed the light, who set the hanger limit, who decided the size range, and who is expected to absorb the cost when the answer is humiliation.\n\nComparison with neighbouring sites sharpens the point. A tailor's fitting is skilled, consensual and oriented to altering the garment to the body. A medical examination is exposed but legitimised by care and confidentiality. A gym changing room is communal undress among people pursuing a shared project. A bathroom mirror is private and can be avoided. The fitting room is distinctive because it joins undress to commerce, judgement to purchase, and privacy to a queue. The garment can be altered only by choosing another size, another style or another shop. The body is the variable the shopper is invited to change. That invitation, repeated across a lifetime of cubicles, is the institution's deepest lesson. A fairer fitting room reverses it: the garment, the label, the light and the room are treated as variables, and the body is treated as the given that deserves clothes.\n\nPrice intensifies every one of these mechanisms. An expensive garment promises transformation and therefore raises the cost of failure; if it does not fit, the shopper may feel that both body and budget have been found wanting. A cheap garment lowers the financial risk but may be cut with less care, offered in fewer sizes and tried in a worse cubicle. Discount retail and luxury retail thus distribute dignity differently. One may humiliate through neglect, the other through ceremony. The sociology of the fitting room must therefore follow money as well as cloth, because the right to a kind trial should not depend on the price of the dress.\n\nChildren and teenagers reveal the institution in formation. A child tried in a cubicle with a parent learns early whether bodies are discussed with humour, impatience, pride or disgust. A teenager with friends outside the curtain learns whether changing is play or exposure. School uniform fittings, sports kit and first formal clothes can set patterns that later shopping repeats. Adults who dread fitting rooms often remember exactly where that dread was learned. The cubicle is therefore a site of socialisation, not only of consumption. It teaches the young how their bodies will be read, and teaches them, for better or worse, how to read themselves."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to examine the fitting room and the problem of a garment trial that becomes a judgement on the body. Its objective was to explain how mirror, light, size label, curtain, attendant, companion and queue classify shoppers under conditions of exposure. The method was a theoretical analysis of dress, embodiment, distinction and consumption, comparing the cubicle with neighbouring sites of bodily judgement and tracing the sequence from rail to verdict. The results show that shoppers are not simply choosing clothes. They are deciding where blame lies when a garment fails: in the cut, the sizing system, the lighting, the department or themselves. That decision shapes dignity, purchase, return and the willingness to appear in public dressed as oneself.\n\nThe main finding is that privacy in the fitting room is designed, and design can be kind or cruel. Honest light, room to move, a door that locks, sizes that mean something, attendants who do not announce numbers and companions who blame the cut before the body all redistribute judgement away from the person in socks before the mirror. Gaps in curtains, inconsistent labels, segregated ranges, hurried queues and comments at the curtain do the opposite. Conflict begins when a shop treats humiliation as a private sensitivity rather than a predictable result of its own architecture and classification. The conclusion therefore contributes a novel account of retail intimacy. A fitting room is a few square feet where commerce meets the body at its least defended. What happens there decides not only whether a garment is bought, but whether a person leaves believing that clothes are made for bodies like hers, or that her body must be remade for clothes.\n\nFor retailers, the practical lesson is not mysterious. Provide cubicles that close, lock, seat, hook and light a body as life will light it. Make at least some rooms large enough for wheelchairs, carers, children and the simple act of turning around. Train attendants to speak about cut, drape and comfort rather than size and shape. Keep size ranges together where possible, and be honest when a style runs small. Count hangers without treating every shopper as a thief. None of this requires a shop to abandon security or profit. It requires recognising that dignity is part of the product being sold, because a customer who leaves humiliated has not been served even if the till is silent.\n\nFor research, the fitting room suggests that consumption should be studied at the point of exposure, not only at the point of purchase. Receipts show what was bought. They do not show what was tried, rejected, hidden, ordered in three sizes or never attempted because the department felt hostile. The cubicle holds that missing evidence in abandoned garments, requests through curtains and decisions carried home in silence. To study it is to study how inequality becomes intimate: how a size label, a light bulb and a gap in a curtain can tell a person, in private, what public life is prepared to offer her. A fairer retail culture begins by refusing that message and designing the trial so that the garment, not the body, is what gets judged.\n\nThat reversal is the article's final claim. Clothes exist to clothe bodies, in all the variety that age, disability, gender, work, pleasure and change produce. When a fitting room makes the body feel like the defective item, it has inverted its purpose. When it allows a person to test a garment fairly, with privacy, light, time and tact, it performs a small civic service. It sends her back through the curtain not merely dressed, but authorised to appear. The difference between those outcomes is measured in centimetres of cloth and in the design of a room, yet it is felt as dignity, and dignity is never a minor matter in social life. The curtain will close again on the next shopper, the next size, the next hope carried in on a hanger. What the institution owes each of them is the same simple fairness: a room that tells the truth about the garment without lying about the worth of the body inside it, and a verdict that can be carried into public without shame."
+    }
+  ],
+  "slug": "fitting-room-mirror-sizing-body-judgement-sociology",
+  "tables": [
+    {
+      "caption": "Table 1. Five tests for a fitting room that remains a fair trial",
+      "rows": [
+        [
+          "Test",
+          "Question",
+          "Typical failure"
+        ],
+        [
+          "Mirror",
+          "Does light resemble life outside?",
+          "Clinic glare makes body the problem"
+        ],
+        [
+          "Size",
+          "Does the label measure consistently?",
+          "Usual size fails and shopper blames herself"
+        ],
+        [
+          "Privacy",
+          "Does curtain or door truly close?",
+          "Gap, knock or queue exposes trial"
+        ],
+        [
+          "Access",
+          "Can varied bodies enter and move?",
+          "Cubicle excludes wheelchair, carer or child"
+        ],
+        [
+          "Care",
+          "Do staff blame cut before body?",
+          "Announced sizes and comments humiliate"
+        ]
+      ],
+      "source": "Author's analytical synthesis"
+    }
+  ],
+  "title": "Behind the curtain: fitting rooms, mirrors, sizing and the judgement of bodies"
+}
