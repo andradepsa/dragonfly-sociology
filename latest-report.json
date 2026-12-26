@@ -1,34 +1,35 @@
 {
   "approved": [
     {
-      "slug": "wikipedia-editors-edit-wars-neutrality-as-a-social-achievement",
-      "title": "Wikipedia Editors: Edit Wars, Neutrality as a Social Achievement",
+      "slug": "wildfire-firefighters-smoke-seasons-exhaustion-a-warming-landscape",
+      "title": "Wildfire Firefighters: Smoke Seasons, Exhaustion, a Warming Landscape",
       "discipline": "Sociology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "Focusing on wikipedia editors, edit wars and neutrality as a social achievement, this study asks how everyday arrangements distribute visibility and violence. Its aim is to trace status signalling in edit histories, showing why visibility accumulates for some Wikipedia editors and not others. The approach is comparative synthesis: academic sources, oral histories and practitioner accounts were coded for mechanism, timing and voice. Cases were compared by access to time, exposure to violence, and opportunities to challenge choices by charities. Results show that visibility depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Implications follow for scholars, practitioners and policymakers concerned with safety in ordinary institutional life. The discussion also considers freedom, courtesy and the politics of space allocation. Such attention matters because Wikipedia editors experience policy through routines, not abstract rules alone. Comparison with discord servers underlines that context changes what mutual monitoring does to people.",
+      "abstract": "This article examines wildfire firefighters, smoke seasons, exhaustion and a warming landscape as connected features of environment and climate. The objective is to explain how recognition seeking shapes access to attention, exposure to failure, and claims to equality among wildfire firefighters. The approach is comparative synthesis: academic sources, policy documents and practitioner accounts were coded for mechanism, timing and voice. Contrasting settings are compared, turning points traced, and counter-cases tested where workload limits weakened expected patterns. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to attention. Therefore the article contributes to environment and climate by joining risk perception, evidence and a mechanism-based explanation. Future research should follow wildfire firefighters longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers competence, courtesy and the politics of childcare allocation. Such attention matters because wildfire firefighters experience policy through routines, not abstract rules alone. Comparison with river banks underlines that context changes what network brokerage does to people.",
       "keywords": [
-        "wikipedia editors",
-        "edit wars",
-        "neutrality as a social achievement",
-        "online identity"
+        "wildfire firefighters",
+        "smoke seasons",
+        "exhaustion",
+        "a warming landscape",
+        "common-pool resources"
       ],
-      "code": "IyHKYIqsNliv"
+      "code": "1HCYWc746cI6"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48572,
+  "batch_inbox_bytes": 49127,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-IyHKYIqsNliv"
+    "Dragonfly-1HCYWc746cI6"
   ]
 }
