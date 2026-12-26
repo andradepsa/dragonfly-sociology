@@ -1,43 +1,35 @@
 {
   "approved": [
     {
-      "slug": "waste-pickers-landfill-hierarchies-recovering-value-discarded-materials",
-      "title": "Waste Pickers: Landfill Hierarchies, Recovering Value, Discarded Materials",
+      "slug": "night-bus-drivers-log-unpaid-waiting-time-between-split-shifts-on-a-shared-spreadsheet",
+      "title": "Night bus drivers log unpaid waiting time between split shifts on a shared spreadsheet",
       "discipline": "Sociology",
-      "bncc": "",
+      "bncc": "EM13CHS402",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "Focusing on waste pickers, landfill hierarchies, recovering value and discarded materials, this study asks how daily settlements distribute resentment and dependence. The objective is to explain how practical improvisation shapes access to equipment, exposure to dependence, and claims to belonging among waste pickers. Using a comparative review method, the analysis synthesises published studies, meeting minutes and documented cases chosen by explicit criteria. Contrasting settings are compared, turning points traced, and counter-cases tested where translation support weakened expected patterns. Findings indicate that belonging is honoured in speech while practical improvisation quietly allocates advantage to already recognised groups. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. Therefore the article contributes to environment and climate by joining disaster vulnerability, evidence and a mechanism-based explanation. Implications follow for scholars, practitioners and policymakers concerned with belonging in commonplace institutional life. The discussion also considers reliability, courtesy and the politics of language fluency allocation. Such attention matters because waste pickers experience policy through routines, not abstract rules alone. Comparison with dry fields underlines that context changes what status signalling does to people.",
+      "published_at": "2026-12-25T21:10:00Z",
+      "published_long": "25 December 2026, 21:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how night bus drivers log unpaid waiting time between split shifts on a shared spreadsheet, and whether that record can convert stranded hours into paid recognition. The method reviews research on sociology of work, time studies and labour indicators, then applies a declared protocol to composite depot cases, roster records and illustrative ranges. The result is that collective logging exposes waiting as roster design rather than personal misfortune, especially when entries name the depot, the interval and the missed connection home. The conclusion is that transport authorities should count imposed waiting in working time, cap split intervals and compensate stranded hours, because a roster that consumes the evening cannot honestly pay only for the driving. The analysis follows unpaid waiting hours logged per roster, split shifts shortened after logging began, drivers compensated for stranded intervals across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether paid recognition of waiting time imposed by split rosters improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "waste pickers",
-        "landfill hierarchies",
-        "recovering value",
-        "discarded materials",
-        "green consumption"
+        "split shift",
+        "unpaid waiting",
+        "bus drivers",
+        "working time",
+        "labour indicators"
       ],
-      "code": "3wtBj5deAjrb"
+      "code": "aj9nRr269nRb"
     }
   ],
-  "rejected": [
-    {
-      "file": "water-engineers-leak-repairs-public-anger-during-drought-restrictions.json",
-      "reasons": [
-        "title too similar to published 'community-gardeners-allocating-water-during-municipal-drought-restrictions' (title word overlap 50%/31%, must be under 50%; shared words: ['drought', 'during', 'restrictions', 'water']); choose a genuinely different topic/title, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: water-engineers-leak-repairs-public-anger-during-drought-restrictions | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'community-gardeners-allocating-water-during-municipal-drought-restrictions' (title word overlap 50%/31%, must be under 50%; shared words: ['drought', 'during', 'restrictions', 'water']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96749,
+  "batch_inbox_bytes": 50411,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-3wtBj5deAjrb"
+    "Dragonfly-aj9nRr269nRb"
   ]
 }
