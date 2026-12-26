@@ -1,62 +1,58 @@
 {
   "approved": [
     {
-      "slug": "offshore-platform-rotation-helicopter-mess-cabin-family-rhythm-sociology",
-      "title": "Two weeks at sea, two weeks ashore: rotation, mess rooms and family rhythm on the offshore platform",
+      "slug": "film-background-extras-holding-area-costume-continuity-visibility-sociology",
+      "title": "Paid to wait, dressed to disappear: background extras, holding areas and continuity on the film set",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:10:00Z",
-      "published_long": "26 December 2026, 20:10 UTC (GMT)",
-      "abstract": "The objective of this review is to explain how the offshore platform rotation organises belonging, authority and family rhythm across two weeks at sea and two weeks ashore. The method is a narrative synthesis of sociological, organisational and occupational-health research on North Sea installations, read against classic accounts of total institutions and social time. The evidence shows that the helicopter check-in, the survival suit, shared cabins, mess-room seating and the twelve-hour shift do more than move labour to a remote workplace. Together they sort insiders from newcomers, make fatigue and competence visible, and require households ashore to absorb repeated departure and return. Findings also show that safety talk succeeds or fails inside this social order, not outside it. The conclusion is that rotation should be studied as a rhythm shared by platform and household, therefore contributing a framework for comparing other workplaces where people live where they labour and leave on schedule.",
+      "published_at": "2026-12-26T20:14:00Z",
+      "published_long": "26 December 2026, 20:14 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how film and television background extras are paid to wait in holding areas, dressed for costume continuity, and directed to be visible without being noticed. The method is a narrative synthesis of production studies, creative-labour sociology and research on informal hiring networks in screen industries. The evidence shows that call sheets, costume fittings, meal queues, reset marks and long periods of standby organise a workforce that is essential to the image and marginal to the production hierarchy. Findings show that extras manage hope, boredom, bodily discipline and occasional recognition inside a labour market where the next booking is never guaranteed. The conclusion is that waiting should be counted as work, therefore contributing a framework for fairer scheduling, credit, catering and voice for background performers. The review also examines agency profiles, self-tapes and digital crowd replication, where reputation, consent and reuse decide whether a performer's presence remains attached to the person who supplied it.",
       "keywords": [
-        "offshore platform",
-        "work rotation",
-        "mess room",
-        "family rhythm",
-        "safety culture",
-        "total institution"
+        "background extras",
+        "holding area",
+        "costume continuity",
+        "creative labour",
+        "film set",
+        "waiting as work"
       ],
-      "code": "f7Aic4ycDnjZ"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "sociology-deviance-stratification-rural-communities-concepts-and-misconceptions-279.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-deviance-stratification-rural-communities-concepts-and-misconceptions-279 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "tMGYzqGfyq36"
     },
     {
-      "file": "sociology-religion-stratification-evening-classes-concepts-and-misconceptions-277.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' title 'Globalisation and Religion in Project Weeks: Concepts And Misconceptions' (title word overlap 50%/33%, must be under 40%; shared words: ['concepts', 'misconceptions', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      "slug": "haemodialysis-unit-chair-neighbours-machine-alarms-transplant-waiting-sociology",
+      "title": "The chair three times a week: neighbours, alarms and waiting in the haemodialysis unit",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T20:12:00Z",
+      "published_long": "26 December 2026, 20:12 UTC (GMT)",
+      "abstract": "The objective of this review is to explain how the haemodialysis unit, visited three times a week for hours in the same chair, reshapes identity, friendship, family labour and hope. The method is a narrative synthesis of medical sociology and renal-care research on chronic illness, biographical disruption, loss of self and patient priorities. The evidence shows that transport, weighing, fistula care, machine alarms, fluid restriction and chair neighbours form a durable social world rather than a sequence of technical sessions. Findings show that expertise grows alongside dependence, that an empty chair can announce death without words, and that transplant waiting mixes hope with guilt toward others in the room. The conclusion is that dialysis time should be treated as lived time, therefore contributing a framework for services that protect dignity, continuity and choice inside unavoidable repetition. The review also attends to interpreters, isolation rooms, young adults moving from paediatric care, and honest planning for conservative care when dialysis burden begins to outweigh its benefit for a particular person.",
+      "keywords": [
+        "haemodialysis unit",
+        "chronic illness",
+        "chair neighbours",
+        "transplant waiting",
+        "biographical disruption",
+        "renal care"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-religion-stratification-evening-classes-concepts-and-misconceptions-277 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' title 'Globalisation and Religion in Project Weeks: Concepts And Misconceptions' (title word overlap 50%/33%, must be under 40%; shared words: ['concepts', 'misconceptions', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-urbanisation-stratification-independent-study-concepts-and-misconceptions-278.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-urbanisation-stratification-independent-study-concepts-and-misconceptions-278 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "code": "QGxoEtk3gMAb"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 189758,
+  "batch_inbox_bytes": 83875,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-f7Aic4ycDnjZ"
+    "Dragonfly-tMGYzqGfyq36",
+    "Dragonfly-QGxoEtk3gMAb"
   ]
 }
