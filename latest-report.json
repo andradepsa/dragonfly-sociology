@@ -1,12 +1,81 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "driving-test-examiner-discretion-nerves-licence-threshold-sociology",
+      "title": "The stranger in the passenger seat: examiner discretion, nerves and the licence threshold",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:16:00Z",
+      "published_long": "26 December 2026, 16:16 UTC (GMT)",
+      "abstract": "Objective: This article examines the practical driving test as a social threshold, focusing on the examiner who sits beside a nervous candidate, gives directions, records faults and decides whether a licence may be granted. Method: The analysis synthesises automobility research, interaction theory, street-level bureaucracy and risk sociology, following the sequence from lessons and test booking to eyesight check, manoeuvres, independent driving, result and the first solo journeys afterwards. Results: The evidence reviewed shows that the test does not simply measure vehicle control. It stages composure under observation, translates fleeting road events into fault categories, and makes one official's discretion carry consequences for work, care, status and freedom. Finding that nerves are treated as individual weakness although the setting manufactures them, the article argues that examiners govern a rite of passage. Conclusion: Driving assessment therefore reveals how societies license mobility through performance, judgement and unequal access to practice, confidence and a car.",
+      "keywords": [
+        "driving test",
+        "examiner discretion",
+        "automobility",
+        "licensed composure",
+        "mobility inequality",
+        "risk"
+      ],
+      "code": "pUvd0i0y5xlp"
+    },
+    {
+      "slug": "foster-carer-home-assessment-intimacy-state-scrutiny-sociology",
+      "title": "Love under inspection: foster carer assessment, domestic intimacy and state scrutiny",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T16:17:00Z",
+      "published_long": "26 December 2026, 16:17 UTC (GMT)",
+      "abstract": "Objective: This article examines foster carer assessment, in which applicants invite social workers into their home, relationships, childhood histories, finances, health and parenting values so that the state may decide whether they can care for other people's children. Method: The analysis synthesises fostering research, theories of surveillance, emotional labour and attachment, following the sequence from enquiry and training to home visits, references, panel approval, matching, placement and review. Results: The evidence reviewed shows that assessment does not simply discover safe carers who already exist. It produces a governable form of intimacy, in which love must be documented, spare rooms inspected, partners questioned and past wounds narrated as evidence of resilience. Finding that carers must be warm but boundaried, professional but familial, the article argues that approval is a moral and bureaucratic rite. Conclusion: Foster assessment therefore reveals how welfare states protect children by scrutinising private life, while depending on the very domestic love they cannot manufacture.",
+      "keywords": [
+        "foster care",
+        "carer assessment",
+        "inspected intimacy",
+        "child protection",
+        "emotional labour",
+        "attachment"
+      ],
+      "code": "QvEzh51qdB9n"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "disability-benefit-assessment-credibility-embodied-proof-sociology.json",
+      "reasons": [
+        "theme already published or too similar to published 'benefit-claimants-assessment-interviews-proving-deservingness-strangers' title 'Benefit Claimants: Assessment Interviews, Proving Deservingness, Strangers' (title word overlap 43%/21%, must be under 40%; shared words: ['assessment', 'benefit', 'proving']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: disability-benefit-assessment-credibility-embodied-proof-sociology | discipline: Sociology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'benefit-claimants-assessment-interviews-proving-deservingness-strangers' title 'Benefit Claimants: Assessment Interviews, Proving Deservingness, Strangers' (title word overlap 43%/21%, must be under 40%; shared words: ['assessment', 'benefit', 'proving']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "poverty-highland-markets-in-peru-under-climate-change.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: poverty-highland-markets-in-peru-under-climate-change | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "wealth-transfers-and-the-timing-of-first-home-purchase.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: wealth-transfers-and-the-timing-of-first-home-purchase | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'freelance-translators-and-reputation-scores-on-digital-marketplaces' (abstract similarity 0.51, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 222761,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-pUvd0i0y5xlp",
+    "Dragonfly-QvEzh51qdB9n"
+  ]
 }
