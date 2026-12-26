@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "women-farmers-land-titles-invisibility-agricultural-statistics",
-      "title": "Women Farmers: Land Titles, Invisibility, Agricultural Statistics",
+      "slug": "women-taxi-drivers-night-passengers-strategies-personal-safety",
+      "title": "Women Taxi Drivers: Night Passengers, Strategies, Personal Safety",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand women farmers, land titles, invisibility and agricultural statistics? This article answers through mutual monitoring and recognition. Its aim is to trace mutual monitoring in rugby clubs, showing why trust accumulates for some women farmers and not others. A structured review of studies concerning women farmers supplies the evidence base, supplemented by court records and policy tangible. Cases were compared by access to reputation, exposure to burnout, and opportunities to challenge decisions by universities. Findings indicate that recognition is honoured in speech while mutual monitoring quietly allocates advantage to already recognised groups. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. In conclusion, studying women farmers uncovers how societies allocate recognition through ordinary arrangements that appear merely practical. Attention to voice, timing and criteria gives the argument practical reach beyond rugby clubs. The discussion also considers loyalty, pride and the politics of institutional backing allocation. Such attention matters because women farmers experience policy through routines, not abstract rules alone. Comparison with drag bars underlines that context changes what reciprocal obligation does to people.",
+      "abstract": "How should sociology understand women taxi drivers, night passengers, strategies and personal safety? This article answers through narrative framing and courage. The purpose is to connect gendered violence with greeting ritually, clarifying how childcare becomes security under shift patterns. Methodologically, it reviews scholarship and policy documents, selecting material that describes process in taxi ranks rather than outcomes alone. Cases were compared by access to childcare, exposure to eviction, and opportunities to challenge decisions by hospitals. Results show that security depends on timing, documentation, brokerage and confident self-presentation as much as institutional eligibility. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Implications follow for scholars, practitioners and policymakers concerned with courage in commonplace institutional life. The discussion also considers reliability, legitimacy and the politics of attention allocation. Such attention matters because women taxi drivers experience policy through routines, not abstract rules alone. Comparison with staff rooms underlines that context changes what defensive routines does to people.",
       "keywords": [
-        "women farmers",
-        "land titles",
-        "invisibility",
-        "agricultural statistics",
+        "women taxi drivers",
+        "night passengers",
+        "strategies",
+        "personal safety",
         "femininity expectations"
       ],
-      "code": "rTJZ2gr4B2nu"
+      "code": "hqdJTOgArCxp"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47681,
+  "batch_inbox_bytes": 48136,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rTJZ2gr4B2nu"
+    "Dragonfly-hqdJTOgArCxp"
   ]
 }
