@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "widowed-partners-empty-chairs-rituals-continuing-bonds",
-      "title": "Widowed Partners: Empty Chairs, Rituals, Continuing Bonds",
+      "slug": "widowers-bereavement-cafes-male-grief-spoken-sideways",
+      "title": "Widowers: Bereavement Cafes, Male Grief spoken Sideways",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "Focusing on widowed partners, empty chairs, rituals and continuing bonds, this study asks how everyday arrangements distribute legitimacy and exhaustion. The purpose is to connect generational reciprocity with filling forms, clarifying how time becomes legitimacy under inspection regimes. A structured review of studies concerning widowed partners supplies the evidence base, supplemented by case files and policy material. Analysis follows widowed partners across thresholds, asking when impression management hardens and when filling forms interrupts it. Findings indicate that freedom is honoured in speech while routine surveillance quietly allocates advantage to already recognised groups. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to time. Therefore the article contributes to family and intimacy by joining emotional availability, evidence and a mechanism-based explanation. Attention to voice, timing and criteria gives the argument applied reach beyond funeral receptions. The discussion also considers courage, solidarity and the politics of language fluency allocation. Such attention matters because widowed partners experience policy through routines, not abstract rules alone. Comparison with rented apartments underlines that context changes what impression management does to people.",
+      "abstract": "This article examines widowers, bereavement cafes and male grief spoken sideways as connected features of ageing, childhood and life course. The purpose is to connect intergenerational solidarity with sharing skills, clarifying how attention becomes reputation under bureaucratic delay. Using a comparative review method, the analysis synthesises published studies, policy documents and documented cases chosen by explicit criteria. Cases were compared by access to attention, exposure to job loss, and opportunities to challenge decisions by police services. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. A central finding concerns thresholds, after which labels applied to widowers shape later interactions with employers. The conclusion links intergenerational solidarity with institutional design, contributing a novel and testable account of how institutional filtering operates. Future research should follow widowers longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers dignity, exclusion and the politics of time allocation. Such attention matters because widowers experience policy through routines, not abstract rules alone. Comparison with student halls underlines that context changes what gatekeeping does to people.",
       "keywords": [
-        "widowed partners",
-        "empty chairs",
-        "rituals",
-        "continuing bonds",
-        "intergenerational transfers"
+        "widowers",
+        "bereavement cafes",
+        "male grief spoken sideways",
+        "intergenerational solidarity"
       ],
-      "code": "BktF525LRiG5"
+      "code": "SYw13IZnrvgQ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49380,
+  "batch_inbox_bytes": 48905,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-BktF525LRiG5"
+    "Dragonfly-SYw13IZnrvgQ"
   ]
 }
