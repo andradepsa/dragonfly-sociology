@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "youth-pastors-pizza-nights-evangelism-disguised-as-hanging-out",
-      "title": "Youth Pastors: Pizza Nights, Evangelism disguised as Hanging Out",
+      "slug": "youth-workers-detached-street-work-trust-built-without-appointments",
+      "title": "Youth Workers: Detached Street Work, Trust built without Appointments",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,25 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is youth pastors, pizza nights and evangelism disguised as hanging out, approached through secularisation debates and the organisation of youth groups. The goal is to explain these configurations without reducing outcomes to individual character, effort or cultural disposition alone. The approach is comparative synthesis: academic sources, administrative records and practitioner accounts were coded for mechanism, timing and voice. Contrasting settings are compared, turning points traced, and counter-cases tested where complaint routes weakened expected patterns. Findings indicate that competence is honoured in speech while defensive practices unobtrusively allocates advantage to already recognised groups. Counter-cases reveal that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. Therefore the article contributes to religion and ritual by joining religious freedom, evidence and a mechanism-based explanation. Attention to voice, timing and criteria gives the argument practical reach beyond youth groups. The discussion also considers dignity, safety and the politics of space allocation. Such attention matters because youth pastors experience policy through routines, not abstract rules alone. Comparison with wedding venues underlines that context changes what status signalling does to people.",
+      "abstract": "The subject here is youth workers, detached street work and trust built without appointments, approached through youth transitions and the organisation of youth centres. Its aim is to trace blame avoidance in youth centres, showing why resentment accumulates for some youth workers and not others. The approach is comparative synthesis: academic sources, photographs and practitioner narratives were coded for mechanism, timing and voice. Analysis follows youth workers across thresholds, asking when anticipatory compliance hardens and when greeting ritually interrupts it. Findings indicate that safety is honoured in speech while blame avoidance quietly allocates advantage to already recognised groups. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to time. The conclusion is that reform must redesign defaults, resource commonplace work, and audit outcomes by group. Keywords including youth workers and childhood cultures mark a problem that is organisational, symbolic and tangible at once. The discussion also considers dignity, loyalty and the politics of privacy allocation. Such attention matters because youth workers experience policy through routines, not abstract rules alone.",
       "keywords": [
-        "youth pastors",
-        "pizza nights",
-        "evangelism disguised as hanging out",
-        "religious freedom"
+        "youth workers",
+        "detached street work",
+        "trust built without appointments",
+        "retirement identities"
       ],
-      "code": "bA7YGnN6K3Gd"
+      "code": "QaU85MENGUfq"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48012,
+  "batch_inbox_bytes": 48145,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-bA7YGnN6K3Gd"
+    "Dragonfly-QaU85MENGUfq"
   ]
 }
