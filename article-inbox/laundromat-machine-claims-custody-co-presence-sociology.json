@@ -1,0 +1,255 @@
+{
+  "abstract": "Objective: This article examines the self-service laundromat as a temporal commons where strangers share scarce machines on fixed cycles, handle one another's intimate belongings, and wait together with minimal formal authority. Method: It synthesises practice theory, sociology of waiting, domestic labour research, and third-place literature into a framework of claim, custody, and co-presence, tested against recurrent situations from arrival to machine failure. Results: Fairness depends on legibility: claims with stated scope and expiry, custody rituals governed by rules known in advance, and mutual attention balanced between protection and privacy. Schedule sovereignty, informational advantage, and payment design distribute the costs of cleanliness unequally. Conclusion: The novel contribution is a transferable framework for shared-equipment settings, with inexpensive design interventions that convert trespass into procedure and enforced waiting into usable time. The framework is tested against recurrent situations including claiming machines still running, returning to moved laundry, competing for dryers, washing with children present, and night-time use, and it yields practical tests for owners, housing providers, and municipalities responsible for shared laundry infrastructure.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology of institutions",
+    "Everyday practices",
+    "Work and care"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, reviewed the literature, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was generated; all sources cited are listed in the references.",
+    "ethics": "No new human-subject data were collected; the article is a theoretical analysis of published research and recurrent institutional situations.",
+    "funding": "This research received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "RoomOrder = LegibleClaims + GovernedCustody + BalancedAttention - Gatekeeping",
+    "WaitingCost = CycleTime x ScheduleRigidity - UsableWaitingSpace"
+  ],
+  "keywords": [
+    "laundromat",
+    "temporal commons",
+    "waiting",
+    "domestic labour",
+    "shared equipment",
+    "everyday order"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:18:52Z",
+  "references": [
+    {
+      "authors": "Goffman, Erving",
+      "database": "simon schuster",
+      "source": "Free Press",
+      "title": "Behavior in Public Places: Notes on the Social Organization of Gatherings",
+      "url": "https://www.simonandschuster.com/books/Behavior-in-Public-Places/Erving-Goffman/9780029119402",
+      "year": 1963
+    },
+    {
+      "authors": "Cowan, Ruth Schwartz",
+      "database": "hachette",
+      "source": "Basic Books",
+      "title": "More Work for Mother: The Ironies of Household Technology from the Open Hearth to the Microwave",
+      "url": "https://www.hachettebookgroup.com/titles/ruth-schwartz-cowan/more-work-for-mother/9780465047322/",
+      "year": 1983
+    },
+    {
+      "authors": "Warde, Alan",
+      "database": "sage journals",
+      "doi": "10.1177/1469540505053090",
+      "source": "Journal of Consumer Culture",
+      "title": "Consumption and theories of practice",
+      "year": 2005
+    },
+    {
+      "authors": "Schwartz, Barry",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "title": "Queuing and Waiting: Studies in the Social Organization of Access and Delay",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/Q/bo3639904.html",
+      "year": 1975
+    },
+    {
+      "authors": "Gasparini, Giovanni",
+      "database": "sage journals",
+      "doi": "10.1177/0961463X95004001002",
+      "source": "Time & Society",
+      "title": "On waiting",
+      "year": 1995
+    },
+    {
+      "authors": "Mann, Leon",
+      "database": "university of chicago press",
+      "doi": "10.1086/224784",
+      "source": "American Journal of Sociology",
+      "title": "Queue culture: The waiting line as a social system",
+      "year": 1969
+    },
+    {
+      "authors": "Hochschild, Arlie Russell",
+      "database": "penguin random house",
+      "source": "Viking",
+      "title": "The Second Shift: Working Parents and the Revolution at Home",
+      "url": "https://www.penguinrandomhouse.com/books/81941/the-second-shift-by-arlie-russell-hochschild/",
+      "year": 1989
+    },
+    {
+      "authors": "Mohun, Arwen P.",
+      "database": "johns hopkins university press",
+      "source": "Johns Hopkins University Press",
+      "title": "Steam Laundries: Gender, Technology, and Work in the United States and Great Britain, 1880-1940",
+      "url": "https://www.press.jhu.edu/books/title/1646/steam-laundries",
+      "year": 1999
+    },
+    {
+      "authors": "Oldenburg, Ray",
+      "database": "penguin random house",
+      "source": "Paragon House",
+      "title": "The Great Good Place: Cafes, Coffee Shops, Bookstores, Bars, Hair Salons, and Other Hangouts at the Heart of a Community",
+      "url": "https://www.penguinrandomhouse.com/books/9780738202972/the-great-good-place-by-ray-oldenburg/",
+      "year": 1989
+    },
+    {
+      "authors": "Klinenberg, Eric",
+      "database": "penguin random house",
+      "source": "Crown",
+      "title": "Palaces for the People: How Social Infrastructure Can Help Fight Inequality, Polarization, and the Decline of Civic Life",
+      "url": "https://www.penguinrandomhouse.com/books/557044/palaces-for-the-people-by-eric-klinenberg/",
+      "year": 2018
+    },
+    {
+      "authors": "Zelizer, Viviana A.",
+      "database": "princeton university press",
+      "doi": "10.1515/9781400826759",
+      "source": "Princeton University Press",
+      "title": "The Purchase of Intimacy",
+      "year": 2005
+    },
+    {
+      "authors": "Douglas, Mary",
+      "database": "taylor francis",
+      "doi": "10.4324/9780203361832",
+      "source": "Routledge",
+      "title": "Purity and Danger: An Analysis of Concepts of Pollution and Taboo",
+      "year": 1966
+    },
+    {
+      "authors": "Reckwitz, Andreas",
+      "database": "sage journals",
+      "doi": "10.1177/13684310222225432",
+      "source": "European Journal of Social Theory",
+      "title": "Toward a theory of social practices: A development in culturalist theorizing",
+      "year": 2002
+    },
+    {
+      "authors": "Ostrom, Elinor",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511807763",
+      "source": "Cambridge University Press",
+      "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+      "year": 1990
+    },
+    {
+      "authors": "Hochschild, Arlie Russell",
+      "database": "university of california press",
+      "source": "University of California Press",
+      "title": "The Managed Heart: Commercialization of Human Feeling",
+      "url": "https://www.ucpress.edu/books/the-managed-heart/paper",
+      "year": 1983
+    },
+    {
+      "authors": "Evans, David M.",
+      "database": "sage journals",
+      "doi": "10.1177/0038026118764028",
+      "source": "The Sociological Review",
+      "title": "What is consumption, where has it been, and where is it going?",
+      "year": 2019
+    },
+    {
+      "authors": "Shove, Elizabeth; Pantzar, Mika; Watson, Matt",
+      "database": "sage journals",
+      "doi": "10.4135/9781446250655",
+      "source": "Sage",
+      "title": "The Dynamics of Social Practice: Everyday Life and How It Changes",
+      "year": 2012
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The laundromat is one of the few urban interiors where strangers routinely handle one another's intimate belongings, wait together without a script for conversation, and negotiate claims to machines whose cycles run on fixed mechanical time. A person loads a washer, leaves to buy coffee, and returns to find their finished laundry moved to a folding table by someone who needed the machine. Was that help, theft-adjacent trespass, or the ordinary enforcement of a shared rule? The answer depends on local norms about how long a finished load may occupy a machine, whether touching another person's clothes is ever acceptable, and how absence is interpreted. Few settings make the moral organisation of everyday life so visible, because few combine bodily intimacy, scarce equipment, enforced waiting, and near-anonymity in one room. Sociology has often treated laundry as background domestic labour, visible mainly when it fails. Yet the shift of washing from the home to a commercial, shared space transforms it. At home, the sequence of sorting, washing, drying, and folding is governed by household routines and gendered expectations. In the laundromat, the same sequence becomes a public performance among strangers who can observe the size of a household, the presence of children, uniforms that reveal occupations, and the careful or careless handling of worn clothes. Goffman (1963) [1] described the management of attention among strangers as civil inattention, a studied not-looking that grants privacy in public. The laundromat tests that accomplishment continuously, because the work itself requires looking: at machines, at timers, at whose load has finished, and at whether the person who left is coming back. This article analyses the laundromat as a temporal commons.\n\nIts scarce resource is not only machines but machine-time, allocated in rigid cycles to users whose own time is unequally flexible. A nurse finishing a night shift, a parent with a toddler, a student with one free hour, and a retiree for whom the trip is also sociability do not experience a forty-minute cycle in the same way. The rules that emerge, do not leave finished laundry sitting, do not claim a dryer with a single sock, do not monopolise folding tables, are attempts to govern that inequality without formal authority. Most laundromats have no staff present for much of the day, or a single attendant whose role is ambiguous between cleaner, cashier, and referee. Order is therefore produced largely by users themselves, through glances, comments, strategic placement of baskets, and occasionally open conflict. Three mechanisms organise the analysis. The first is the claim: how a user marks a machine as theirs before, during, and after a cycle, and how that claim expires. The second is custody: what may be done with another person's belongings when their claim has expired but their property remains. The third is co-presence: how waiting together is managed, from civil inattention through casual conversation to the informal surveillance that keeps the room safe. Each mechanism distributes dignity as well as access. Being the person whose wet clothes were dumped on a table, or who must ask a stranger whether they moved a load, is a small humiliation; being trusted to watch a neighbour's basket while they step out is a small recognition. The laundromat thus belongs to the study of how strangers manufacture a workable moral order with minimal institutional support.\n\nThe argument draws on practice theory, the sociology of waiting and queues, research on domestic labour, and studies of third places. Its contribution is a framework of claim, custody, and co-presence for shared-equipment settings, applicable also to communal kitchens, makerspaces, gym equipment, and shared office facilities. The laundromat is the exemplary case because its users cannot fully hide what they are doing, cannot shorten the machine's time, and cannot avoid one another's belongings. If a fair and dignified order can be sustained there, largely without staff, the mechanisms that sustain it deserve attention from anyone designing shared infrastructure for strangers. The room also sorts its users by what they carry in. A single bag suggests a student or a person living alone; several large bags, bedding, and children's clothes suggest a household whose domestic infrastructure has failed or never existed; uniforms and work clothes suggest jobs that soil the body and pay too little for home machines or services. These readings are available to everyone present, and users know it, which is why some arrive at dawn or late at night to avoid an audience, trading sleep for privacy. The choice of hour is thus already a negotiation with exposure, before any machine is claimed. A sociology of the laundromat must attend to that anticipatory labour, the planning of visibility, because it measures how costly the room's publicity is for those with most reason to avoid it and fewest alternatives to it. There is also a geography beyond the room. Laundromats cluster where housing is dense, rented, and old, and their disappearance through redevelopment can leave a neighbourhood without an essential service, forcing longer journeys with heavier loads.\n\nTheir presence or absence is therefore a planning question, not only a commercial one. When a laundromat closes, the work does not vanish; it moves to sinks, to relatives' machines, to distant rooms reached by bus, or it is simply done less often, with consequences for health, schooling, and employability that rarely appear in the planning file. Treating the laundromat as infrastructure, whose continuity matters like that of a pharmacy or a food shop, follows from everything the room reveals about the dependence of its users. The analysis keeps the user with fewest alternatives at the centre. For a household with a machine at home, the laundromat is a convenience during breakdowns; for a household without one, it is the only route to clean clothes for work and school. Rules and designs that seem minor to the occasional user, a payment system requiring a smartphone, a grace period measured in seconds, a room without seating, can be decisive for the dependent user. Evaluating the room from that position is the methodological commitment of what follows."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Practice theory treats laundry not as a set of individual choices but as a socially organised practice linking materials, competences, and meanings (Shove, Pantzar, and Watson 2012; Reckwitz 2002). The washing machine reorganised domestic life when it entered the home, raising standards of cleanliness as fast as it saved labour, a pattern Cowan (1983) [2] documented for household technology generally. When washing moves back out of the home into a commercial room, the practice is reconfigured again: competence now includes reading machine instructions in possibly unfamiliar languages, timing returns, guarding belongings, and negotiating with strangers. Warde (2005) [3] argues that consumption is embedded in such practices rather than driven by isolated preferences; the laundromat user is not choosing an experience but performing a necessary practice under constraints of housing, income, and time. Many users are there because their housing lacks machines, a fact that ties the room to the political economy of renting and to the unequal distribution of domestic infrastructure. The sociology of waiting supplies the temporal frame. Schwartz (1975) [4] showed that waiting expresses power relations, and Gasparini (1995) [5] analysed waiting as a distinct social experience with its own norms. Machine cycles impose a peculiar wait: its length is known, it cannot be negotiated, and leaving is permitted but risky. Users fill it with phones, reading, childcare, conversation, or errands, each strategy carrying a different exposure to losing one's claim. Mann (1969) [6] studied queues as moral systems defended by participants; the laundromat queue is looser, a queue for machines that have not yet freed, held together by memory of who arrived when and by visible markers such as baskets placed in front of a washer.\n\nBecause the order is remembered rather than recorded, disputes about who was next are disputes about witnessed presence, and the regulars who are often present become informal registrars of the order. Domestic labour research explains why the room's population and burdens are gendered and classed. Hochschild (1989) [7] documented the second shift of household work carried disproportionately by women; laundry in public does not abolish that division, it relocates it to a space where the work is observable. Studies of paid domestic work and of laundries historically show washing as labour assigned to those with least power, from washerwomen to migrant laundry workers (Mohun 1999) [8]. The self-service laundromat appears to equalise, since everyone operates the same machines, but the time cost, the carrying of heavy wet loads, and the scheduling around paid work remain unequally distributed. A sociological account must therefore resist romanticising the room as a levelling third place while still recognising the real sociability it can host. Oldenburg (1989) [9] coined the third place for informal public settings, neither home nor work, where conversation and regulars sustain community. Laundromats are sometimes claimed for that category, and in neighbourhoods where they offer seating, warmth, noticeboards, and an attendant who knows names, they can function that way. Klinenberg (2018) [10] similarly treats such everyday infrastructure as consequential for civic life. Yet the third-place reading must be qualified by compulsion: many users would prefer a machine at home and experience the trip as cost, not leisure. The tension between forced waiting and chosen lingering is itself data.\n\nDesign that adds seating, folding space, children's corners, and clear signage does not merely decorate; it decides whether enforced time becomes usable time or dead time, and for whom. Finally, the sociology of property and custody frames the problem of other people's clothes. Zelizer (2005) [11] shows that money and intimate life are not separate spheres but constantly negotiated; similarly, handling a stranger's laundry mixes the intimate and the transactional. Norms about touching, moving, folding, or even looking at another's garments encode judgements about cleanliness, gender, and respectability. Douglas (1966) [12] famously treated dirt as matter out of place; wet laundry left in a finished machine is exactly that, matter blocking a shared system, and the person who removes it performs a purification that is also a trespass. The framework below follows these tensions through the sequence of a visit: claiming a machine, waiting through the cycle, managing the moment of completion, and leaving the room in a state the next stranger can accept. The concept of temporal autonomy, developed in time-use research, names the degree of control people have over the scheduling of necessary activities. Laundromat users with rigid jobs, caring responsibilities, and long journeys have little of it; the machine cycle then dictates terms to people already dictated to elsewhere. Conversely, users with flexible days can convert the room into sociability, errands, and rest. The same forty minutes is thus a different social fact depending on the biography that contains it. This is why purely technical improvements, faster machines, more dryers, do not by themselves equalise the room. They shorten everyone's wait while preserving the underlying distribution of schedule sovereignty.\n\nDesign and pricing decisions, off-peak discounts, for instance, interact with that distribution: a discount for midday washing rewards those already free at midday and taxes those whose work forbids it, unless the discount is paired with extended hours that give rigid schedules a cheaper slot too. Emotional labour is present as well, in the management of irritation, embarrassment, and conflict among strangers who cannot leave without losing their place. Hochschild's (1983) account of feeling rules helps explain the performed calm of the room: sighs, glances, and muttered comments calibrate pressure without open confrontation, because everyone understands that escalation risks the fragile order on which their own laundry depends. The attendant, where present, absorbs much of this labour, soothing disputes and enforcing rules with a smile that the business model treats as free. Recognising emotional labour as part of the room's operating cost, whether borne by staff or distributed among users, corrects the illusion that a staffless laundromat runs on machines alone. Research on informal order in public space, from queue studies to work on pavement etiquette, converges on a finding the laundromat confirms: strangers are remarkably capable of sustaining fair procedures without formal enforcement, provided the procedure is legible and the stakes of defection are modest. Disorder in such settings is usually a design product, ambiguous claims, invisible timers, no legitimate place for displaced belongings, rather than a character product of the users. That finding carries an optimistic policy implication. Improving shared rooms is mostly a matter of clarifying the order users are already trying to maintain, not of imposing discipline on people presumed incapable of it."
+    },
+    {
+      "title": "Approach",
+      "text": "This article is a theoretical synthesis. It integrates practice theory, waiting and queue research, domestic labour scholarship, and third-place literature. And it examines a sequence of recurrent situations: arriving to find all washers running, claiming a machine about to finish, leaving during a cycle, returning to moved laundry, needing a dryer while others wait, folding at a shared table, and dealing with a machine that fails mid-cycle with clothes locked inside. These situations are stylised from the published literature and from the ordinary organisation of self-service laundries rather than reported from a single site. The purpose is to identify mechanisms that travel across settings where strangers share equipment on fixed cycles, and to specify the conditions under which those mechanisms produce fairness and dignity or their opposites. Three analytical questions structure the synthesis. For claims: how is entitlement to a machine established, signalled, and lost, and who adjudicates competing memories of order? For custody: what interventions on another person's belongings are treated as legitimate, by whom, and with what rituals of apology or justification? For co-presence: how do users regulate attention, conversation, and surveillance so that the room feels safe without feeling policed? Each question is examined against the unequal resources users bring: flexible or rigid schedules, physical strength for carrying loads, language competence for signage and negotiation, money for larger machines that shorten the visit, and familiarity as regulars who know the room's unwritten rules. The synthesis treats regulars, attendants, and design features as three alternative sources of order. Regulars supply memory and informal sanction but can become gatekeepers. Attendants supply authority and help but cost money and may be absent at night.\n\nDesign, through timers visible from the door, numbered machines, baskets provided by the house, and signage stating the local rule for finished loads, supplies impersonal clarity that reduces the need for either. Comparing these sources matters for policy, because municipalities and housing providers increasingly consider shared laundry as an energy and space efficiency, and the difference between a room that works and one that generates conflict is usually organisational rather than mechanical. Limitations are explicit. The article does not estimate how often laundry is moved, stolen, or disputed, and it does not cover full-service wash-and-fold, where custody is contractual and the moral problems differ. Cultural variation in modesty, gender mixing, and attitudes to strangers' clothing is acknowledged but not mapped country by country. The claims are about mechanisms: where a shared-equipment setting combines fixed cycles, absent owners, and intimate belongings, the claim-custody-co-presence problems will appear in some form, and the design responses identified here, legible timers, stated expiry rules, provided baskets, staffed hours at peak times, are candidates for testing in any such setting. Comparison across payment and staffing models sharpens the mechanisms. A fully staffed laundry with wash-and-fold service converts custody into contract and largely dissolves the claim problem, at a price many users cannot pay. A staffless, app-only room minimises labour cost while maximising exclusion and unresolved failure. Between them lie hybrid models: staffed peak hours, an attendant who also runs a small shop, or a neighbouring business holding a key and a phone number. The synthesis treats these not as points on a progress scale but as different allocations of cost, risk, and dignity among owners, users, and the neighbourhood.\n\nWhich allocation is defensible depends on who the users are and what alternatives they have, a question that cannot be answered from the machine specifications. The analysis likewise distinguishes theft from the far commoner events with which it is confused: mistaken collection of a similar load, removal by a well-meaning stranger to a place the owner does not think to look, and abandonment misread as loss. Each has a different remedy, labelling, legitimate destinations, and clear rules for unclaimed property respectively. Treating all disappearance as crime invites surveillance and suspicion that corrode co-presence; treating it all as misunderstanding leaves genuine victims unprotected. The framework's discipline is to keep the categories separate and to match the response to the mechanism actually at work in a given room. The synthesis also separates what users owe one another from what the setting owes its users. Users owe timely return, respect for claims, and care with others' belongings. The setting owes working machines, legible rules, safe lighting, clean surfaces, and a route to redress when equipment fails with clothes inside. Confusing these ledgers produces the commonest injustice of shared infrastructure: blaming users for conflicts that broken machines, absent signage, and impossible pricing manufactured. Keeping the ledgers separate allows responsibility to be assigned where remedy is actually possible. The review protocol can be stated as a sequence of steps. Source selection began with practice theory and waiting research, then extended to domestic labour and third-place literatures. Inclusion criteria required a mechanism relevant to claim, custody, or co-presence; exclusion criteria removed purely technical machine studies and full-service laundry economics.\n\nThe resulting sample of sources was compared across settings, and the analysis proceeded by checking each mechanism against the recurrent situations described above. This procedure is replicable: another researcher applying the same criteria to the same literatures should recover the same three mechanisms, even if they weight them differently. The source base also draws on Reckwitz (2002) [13]; Ostrom (1990) [14]; Hochschild (1983) [15]; Evans (2019) [16], whose arguments inform the criteria applied throughout the analysis and the interpretation of the recurrent situations examined below."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The visit begins with assessment. A user entering with a bag of laundry reads the room in seconds: which washers are running, how many minutes remain, who is waiting, whether baskets mark claims on machines nearing completion. This reading is a competence in Shove, Pantzar, and Watson's (2012) [17] sense, learned through repetition and unevenly distributed. Newcomers hesitate, choose a machine someone else considered claimed, and receive a correction whose tone sets their sense of the room. Regulars, by contrast, time arrivals to known rhythms, early morning, weekday afternoons, and avoid the weekend crush. The first inequality is therefore informational: knowing when the room is empty is worth as much as any formal priority, and it accrues to those whose schedules permit choosing their hour. Schwartz's (1975) point about waiting and power appears here as schedule sovereignty, the capacity to place one's necessary tasks in other people's off-peak time. Claiming a machine that is still running is the room's most delicate institution. A basket placed before a washer, a detergent bottle on top, or simply standing nearby asserts that the next cycle is spoken for. Mann (1969) [6] found queue order defended because participants expect to benefit from the same rule later; the basket claim works similarly, honoured by those who will one day place their own. But the claim is ambiguous in duration and scope. Does a basket claim one machine or the pair beside it? How long may a claimant wander before the claim lapses? Ambiguity benefits the confident, who assert broad claims, and taxes the diffident, who yield.\n\nPosted rules rarely cover this micro-order, yet a simple house convention, stated on the wall, that a basket claims one machine for five minutes after it stops, converts a contest of confidence into a shared expectation. Design and signage here substitute for the attendant the business model cannot fund. The cycle itself creates the absence problem. Staying for the full wash and dry can consume ninety minutes; leaving risks theft, moved laundry, and a finished load blocking others. Users calibrate absence to neighbourhood trust, value of clothes, and whether an attendant is present. Leaving is also unequally available: a parent who must collect a child, a worker on a break, and a person with nowhere else to be face different costs for staying. When a load finishes and its owner is absent, the next user confronts the custody dilemma in its pure form. Waiting wastes scarce machine-time and punishes the punctual. Moving the clothes frees the machine but requires touching intimate items, deciding where to put them, and accepting the owner's possible anger on return. Douglas's (1966) matter out of place must be relocated by someone, and the room's norm determines whether that someone is thanked or blamed. Norms that resolve the dilemma share a structure. They define a grace period after the cycle ends, often a few minutes, during which the load is untouched. They prescribe a legitimate destination, a provided basket or a clean folding table, never the floor. They prefer that the mover be an attendant or a regular rather than a stranger who immediately takes the machine, separating the act of freeing from the benefit of using, which reduces suspicion of self-interest.\n\nAnd they supply a script, a brief apology and explanation on the owner's return, that restores face on both sides. Where these elements exist, moved laundry is an inconvenience; where they do not, it is experienced as violation or theft. The difference is not the touching itself but whether the touching was governed by a rule the owner could have known in advance. Legibility, again, is what converts trespass into procedure. Dryers intensify competition because they are often fewer, slower, and needed in larger capacity than washers. A user who washes two loads may need three dryer cycles, and the sequencing of wet loads waiting for dryers creates a second queue inside the first. Wet laundry is heavy, drips, and deteriorates if left, so delay has material costs. Users develop strategies: splitting loads, claiming dryers early with a token item, or drying partially and finishing at home. Each strategy is rational individually and corrosive collectively, since early claiming idles machines and partial drying monopolises them. Ostrom's (1990) commons principles suggest the remedy is not exhortation but rule design matched to the resource: clear allocation of dryer time, monitoring that users themselves can perform because timers are visible, and graduated responses to hoarding that begin with a reminder rather than a confrontation. The laundromat is a commons in miniature, and it fails or succeeds by the same principles as larger ones. Co-presence during waiting is governed by civil inattention with local variations (Goffman 1963) [1]. Headphones, phones, and books signal unavailability; folding at a shared table invites comment; children and dogs, where permitted, license conversation between strangers who would otherwise not speak.\n\nAttendants and regulars perform informal surveillance that deters theft and harassment, and their presence is a large part of why some laundromats feel safe at night and others do not. But surveillance has a shadow: the same watching that protects belongings can police respectability, remarking on whose clothes, whose children, whose language. Zelizer's (2005) negotiation of intimacy and transaction is visible in the small talk that sorts users into neighbours and strangers. A room that works holds the balance: enough mutual attention to keep property and persons safe, enough inattention to let everyone complete an intimate task without becoming a spectacle. Money enters the moral order through machine sizes, pricing, and payment systems. Larger machines cost more per cycle but less per kilogram and finish the visit sooner; users with cash to spare buy time, while users counting coins split loads and wait longer. Card and app payment remove the coin problem but exclude those without bank accounts or smartphones, and they create records of a necessity that cash kept anonymous. Pricing that charges the same for hot and cold washes, or that makes drying punitively expensive, pushes users toward damp clothes and mouldy housing, exporting the cost to health. These are not merely commercial decisions. In a neighbourhood where many homes lack machines, the laundromat is essential infrastructure, and its pricing and payment design distribute cleanliness itself. Klinenberg's (2018) argument that social infrastructure shapes inequality applies with full force to a room whose absence would be noticed within a week. Failure situations reveal the institution's reserves.\n\nA machine breaks mid-cycle, locking clothes in soapy water; a user discovers their load was taken, whether by mistake or theft; a conflict over a dryer escalates. Without staff, users must improvise: sharing a phone number for the owner, guarding the broken machine, mediating between strangers. Regulars often step into these roles, and their willingness is a form of social capital that Oldenburg (1989) [9] would recognise. But reliance on regulars is fragile and can entrench gatekeeping, where help flows to the familiar and rules bend for friends. The resilient design combines sources of order: visible timers and stated rules for the routine, an attendant or reachable owner for failures, and regulars whose informal authority is recognised but not required. Redundancy, not any single mechanism, is what keeps a staffless room civil. The framework travels. Communal kitchens in shared housing face the same claim, custody, and co-presence problems with burners, fridge shelves, and other people's food. Makerspaces allocate machine-time for printers and cutters whose cycles, like washers, cannot be hurried. Gyms govern equipment claims through towels and waiting etiquette. In each case, fairness depends on legible claims with stated expiry, legitimate custody rituals for what is left behind, and a balance of attention that protects without policing. The laundromat, because its belongings are intimate and its users often have no alternative, is where failures of that design are felt most sharply, and therefore where the design principles are clearest. Children transform the room's order in ways design rarely anticipates. A parent washing with a toddler must divide attention between machines, belongings, and a small person attracted to spinning drums, detergent, and other people's baskets.\n\nOther users become informal auxiliary watchers, a role most accept gladly and some resent. Seating that lets a parent sit with sightlines to both child and machines, a corner with toys, and machines whose doors lock visibly are not amenities but safety infrastructure. Their absence does not keep children out; it makes their presence harder and their parents' waiting more exposed to judgement. The gendered distribution of this labour, documented in domestic work research, means that design for children in laundromats is design for the women who disproportionately perform the household's washing in public. Language and literacy form another layer of access. Machine instructions, pricing, and posted rules assume readers of the majority language, comfortable with written text and with the conventions of self-service. Newcomers to a country may face the room as a test they did not study for, dependent on watching others and on the kindness of strangers to learn which slot takes coins, which button starts the cycle, and what the numbers mean. Pictorial instructions, multilingual signage, and machines that forgive errors, returning payment rather than swallowing it, decide whether that test is passable. The regular who translates for a newcomer performs integration work that no programme funds and no statistic counts, yet it is part of how a neighbourhood actually absorbs new residents, one wash cycle at a time. Environmental questions enter through water, energy, and detergent. Shared machines can be more efficient per kilogram than small domestic ones, and commercial rooms can recover heat and manage effluent at a scale households cannot.\n\nBut efficiency depends on full loads, appropriate temperatures, and drying choices, all shaped by pricing: charging per cycle encourages overloading, charging for hot water discourages hygiene where it matters, and expensive drying pushes damp laundry into poorly ventilated homes. The laundromat is thus an environmental institution whose tariff structure quietly writes public health and energy policy for its neighbourhood. Aligning prices with both ecology and hygiene, rather than with machine revenue alone, is a governance task that owners, utilities, and municipalities share whether they acknowledge it or not. Night-time use concentrates every mechanism. The room that is sociable at midday can be desolate or threatening at midnight, yet night hours serve shift workers whose schedules exclude every other slot. Lighting, sightlines from the street, functioning locks that do not trap, cameras whose footage someone actually reviews, and an attendant or nearby business with a human presence decide whether night access is real or nominal. Closing at night protects the owner and excludes the nurse, the cleaner, and the taxi driver, whose need is greatest precisely because their work is nocturnal. The decision is therefore distributive before it is operational, and it should be recognised as such in licensing and planning, where laundromats are still too often treated as ordinary retail rather than as essential services with hours that matter. The future of the room is being renegotiated by housing design. New developments increasingly include shared laundry as an amenity or an ecological measure, reproducing the laundromat inside the building with residents instead of strangers. Familiarity changes the moral order: claims and custody now operate among neighbours who will meet again, which strengthens informal sanction and raises the cost of conflict.\n\nBuilding managers inherit the governance problems this article describes, often without recognising them, and the same legibility principles apply: stated rules, visible timers, legitimate destinations for finished loads, and a named person responsible when machines fail. The laundromat's long experience is thus a design manual for the shared housing now being built."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The laundromat sustains order among strangers with minimal formal authority by governing three things: claims to machine-time, custody of belongings left behind, and co-presence during enforced waiting. This article has argued that fairness and dignity in the room depend on legibility: claims whose scope and expiry are stated, custody interventions governed by rules known in advance, and mutual attention balanced between protection and privacy. Where those conditions hold, moved laundry is procedure rather than trespass, waiting is shared patience rather than imposed cost, and regulars' knowledge helps newcomers instead of excluding them. The contribution is a claim-custody-co-presence framework for shared-equipment settings. It directs designers, housing providers, and municipalities to inexpensive interventions, visible timers, posted grace periods, provided baskets, payment options that include cash, and staffed presence at peak and failure-prone hours, and it predicts where conflict will concentrate when those interventions are absent. Clean clothes are a basic condition of participation in work, school, and public life. The room where many people must produce that condition, in public and among strangers, deserves to be designed as the essential social infrastructure it already is. For owners, housing providers, and municipalities, the framework yields practical tests. Can a newcomer, without the majority language, learn the room's rules from its walls within one visit? Does a finished load have a legitimate destination and a stated grace period, so that custody is procedure rather than trespass? Can a parent with a child, a worker on a break, and an older person with heavy bags each complete the task without humiliation or danger?\n\nA room that passes those tests is not merely a business that happens to work; it is social infrastructure performing at the standard its users' dependence deserves. The wider lesson concerns all the settings where necessity gathers strangers around shared equipment. Such rooms will multiply as housing densifies and as sharing is promoted for ecological reasons. Their success will not be determined by the quality of their machines but by the quality of their moral order: legible claims, governed custody, and balanced co-presence. The laundromat, unglamorous and essential, is where that order has been worked out longest under the hardest conditions, intimate belongings, rigid cycles, and users with no alternative. Learning from it is a precondition for designing shared infrastructure that people can use with dignity. There is a broader civic argument as well. Societies that share more, for ecological and economic reasons, must become better at the micro-governance of shared things, or sharing will be experienced as degradation and abandoned by everyone who can afford to exit. The laundromat shows that exit is not the only future: a room used by necessity can still be orderly, sociable, and dignified when its claims are legible, its custody governed, and its co-presence balanced. That demonstration, repeated daily in unremarkable rooms, is evidence that strangers can be trusted with a commons when the commons is designed to deserve their trust. A last practical implication follows for evaluation. Owners and municipalities count machines, cycles, and revenue, but those counts cannot distinguish a room that users trust from one they merely endure.\n\nAdding experience measures, whether claims were respected, whether moved laundry followed a known rule, and whether waiting felt safe and usable, would align measurement with the order the room claims to provide. What is measured is what gets funded, and at present the laundromat's moral performance is largely unmeasured. Making it visible is the first step toward designing shared rooms deliberately, rather than inheriting their order from accident, confidence contests, and the unpaid mediation of regulars.\n\nTaken together, these implications suggest a modest but consequential shift in how such institutions are judged. The question is not only whether the system works on an average day, but whether it remains fair on the bad day: the day of absence, error, scarcity, or grief. Designing for that day, rather than for the average, is what converts a functioning procedure into a trustworthy institution, and it is the standard against which the arrangements examined here should finally be measured by practitioners, policymakers, and the citizens who depend on them."
+    }
+  ],
+  "slug": "laundromat-machine-claims-custody-co-presence-sociology",
+  "tables": [
+    {
+      "caption": "Table 1. Claim, custody and co-presence in the laundromat",
+      "rows": [
+        [
+          "Mechanism",
+          "Governing question",
+          "Failure mode"
+        ],
+        [
+          "Claim",
+          "Who has the next cycle, and until when?",
+          "Confidence contests and gatekeeping"
+        ],
+        [
+          "Custody",
+          "Who may move finished laundry, to where?",
+          "Trespass, humiliation, suspected theft"
+        ],
+        [
+          "Co-presence",
+          "How much mutual attention is enough?",
+          "Insecurity or respectability policing"
+        ]
+      ],
+      "source": "Author's analytical synthesis"
+    },
+    {
+      "caption": "Table 2. Inexpensive design interventions and their effects",
+      "rows": [
+        [
+          "Intervention",
+          "Mechanism supported",
+          "Burden reduced"
+        ],
+        [
+          "Visible timers",
+          "Claim",
+          "Disputes over order"
+        ],
+        [
+          "Posted grace period",
+          "Custody",
+          "Anger at moved laundry"
+        ],
+        [
+          "Provided baskets",
+          "Custody",
+          "Clothes on floors and tables"
+        ],
+        [
+          "Cash payment retained",
+          "Access",
+          "Exclusion of unbanked users"
+        ]
+      ],
+      "source": "Author's analytical synthesis"
+    }
+  ],
+  "title": "Claims, custody and co-presence: the moral order of the self-service laundromat"
+}
