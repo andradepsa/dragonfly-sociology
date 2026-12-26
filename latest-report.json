@@ -1,124 +1,39 @@
 {
-  "approved": [
-    {
-      "slug": "deaf-community-sign-language-interpreter-public-hearing-access-audit",
-      "title": "Present but Not Heard: Sign Language Interpreting, Turn-Taking and Democratic Access at a Public Hearing",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS401",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T23:34:03Z",
-      "published_long": "26 December 2026, 23:34 UTC (GMT)",
-      "abstract": "A deaf resident can be physically present at a public hearing and still be excluded from its decisions. The objective of this article is to audit how sign language interpreting arrangements shape that exclusion or prevent it. The method is a declared composite audit of one invented municipal hearing lasting one hundred and eighty minutes. Three arrangements are compared: one interpreter booked for the opening only, one interpreter working alone throughout, and a rotating team of two interpreters with planned breaks. The results show that opening-only coverage interprets just forty of one hundred and eighty minutes, or twenty-two percent of the hearing. A lone interpreter covers the clock but accumulates fatigue, lag and untranslated overlapping speech. A rotating team preserves coverage, shortens delay and gives deaf participants usable speaking turns. The conclusion is that democratic access must be measured by interpreted minutes, speaking opportunities, delay and error recovery, not by the mere presence of an interpreter in the room. Therefore councils should book teams, publish access plans in advance and record uninterpreted time as a procedural failure.",
-      "keywords": [
-        "sign language interpreting",
-        "deaf community",
-        "public hearing",
-        "democratic access",
-        "turn-taking",
-        "linguistic rights"
-      ],
-      "code": "wivvyJNfyLTi"
-    },
-    {
-      "slug": "outdoor-lido-lane-rope-speed-etiquette-cold-water-belonging-sociology",
-      "title": "Lane discipline: speed, cold water and belonging at the outdoor lido",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:45:00Z",
-      "published_long": "26 December 2026, 20:45 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how lane ropes at the outdoor lido organise speed, courtesy and belonging among strangers sharing cold outdoor water together. The method is a comparative analysis of published research on swimming, public pools, bodily competence and leisure publics, organised around the changing area, the lane and the poolside pause. The results show that the lane is a moving queue whose fairness depends on overtaking etiquette, honest self-sorting by speed and lifeguard judgement. A second finding is that cold water creates a distinctive solidarity: shared discomfort licenses brief talk, yet it can also become a test that excludes cautious, older or disabled swimmers. The conclusion is that the lido teaches a public ethic of pace, in which faster bodies must make room without surrendering rhythm. Its contribution is a novel account of how a floating rope turns individual exercise into a negotiated commons. Careful design widens that commons.",
-      "keywords": [
-        "outdoor lido",
-        "lane swimming",
-        "cold water",
-        "etiquette",
-        "public leisure",
-        "belonging"
-      ],
-      "code": "MTNP4f61I1w9"
-    },
-    {
-      "slug": "rooftop-beekeeping-hive-inspection-neighbour-consent-sting-risk-sociology",
-      "title": "Above the parapet: rooftop beekeeping, neighbour consent and sting risk",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:54:00Z",
-      "published_long": "26 December 2026, 20:54 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how rooftop beekeeping turns a private hobby into a negotiated neighbourhood practice. The method is a comparative analysis of published research on urban apiculture, pollinator ecology, multispecies relations and commons governance, organised around hive inspection, neighbour consent and sting risk. The results show that consent is rarely granted once and then forgotten. It is renewed through warning messages, flight-path screens, water dishes, honey gifts, swarm collection and visible competence during inspections. Evidence also shows that sting risk is judged socially as much as medically, because neighbours ask who warned them, who responds, and who accepts responsibility. The conclusion is that the rooftop hive succeeds when beekeepers make an insect colony legible, predictable and answerable to people below the parapet. This original contribution extends urban sociology by treating consent as continuing maintenance rather than a permit, and by showing how care for bees can either widen or narrow trust among human neighbours.",
-      "keywords": [
-        "rooftop beekeeping",
-        "neighbour consent",
-        "sting risk",
-        "urban pollinators",
-        "multispecies care",
-        "hive inspection"
-      ],
-      "code": "liK5XRhVIFEp"
-    },
-    {
-      "slug": "urban-fox-feeding-garden-boundaries-neighbour-conflict-wildlife-care-sociology",
-      "title": "Chicken at the fence: feeding urban foxes and negotiating garden boundaries",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T20:54:00Z",
-      "published_long": "26 December 2026, 20:54 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how putting food out for urban foxes becomes a negotiation among feeders, neighbours, animals and councils. The method is a comparative analysis of research on fox ecology, wildlife conflict, charisma and more-than-human society, focusing on feeding routines, garden boundaries, den sites, scavenging and disease. The results show that a regular bowl teaches routes and timetables, draws cubs and rivals, and shifts droppings, digging, noise and pet risk across fences. Evidence also shows that secrecy and concentrated provisioning intensify neighbour conflict, while disclosure, limits, secure waste and review soften it. The conclusion is that affection for foxes remains legitimate only when it accepts boundary work and shared responsibility. This original contribution extends environmental sociology by treating the garden fence as a multispecies institution. The analysis distinguishes tolerance from enthusiasm, and argues that streets should be judged by waste security, den timing, assistance to exposed households and willingness to reduce or stop feeding when evidence changes.",
-      "keywords": [
-        "urban foxes",
-        "wildlife feeding",
-        "garden boundaries",
-        "neighbour conflict",
-        "human-wildlife relations",
-        "more-than-human care"
-      ],
-      "code": "uuBhOt0RCOke"
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "international-migration-temple-festivals-in-tamil-nadu-under-market-pressures.json",
+      "file": "sociology-inequality-mobility-family-learning-assessment-and-feedback-297.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' title 'Inequality and Urbanisation in Family Learning: Assessment And Feedback' (title word overlap 83%/71%, must be under 40%; shared words: ['assessment', 'family', 'feedback', 'inequality', 'learning']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.70, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: international-migration-temple-festivals-in-tamil-nadu-under-market-pressures | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-inequality-mobility-family-learning-assessment-and-feedback-297 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' title 'Inequality and Urbanisation in Family Learning: Assessment And Feedback' (title word overlap 83%/71%, must be under 40%; shared words: ['assessment', 'family', 'feedback', 'inequality', 'learning']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.70, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "social-control-fish-smokers-in-senegal-under-state-surveillance.json",
+      "file": "sociology-violence-stratification-museums-assessment-and-feedback-296.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' title 'Inequality and Urbanisation in Family Learning: Assessment And Feedback' (title word overlap 40%/22%, must be under 40%; shared words: ['assessment', 'feedback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: social-control-fish-smokers-in-senegal-under-state-surveillance | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-violence-stratification-museums-assessment-and-feedback-296 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' title 'Inequality and Urbanisation in Family Learning: Assessment And Feedback' (title word overlap 40%/22%, must be under 40%; shared words: ['assessment', 'feedback']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "file": "stigma-hutterite-colonies-in-manitoba-through-friendship-networks.json",
+      "file": "sociology-youth-stratification-extension-programmes-assessment-and-feedback-295.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: stigma-hutterite-colonies-in-manitoba-through-friendship-networks | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-youth-stratification-extension-programmes-assessment-and-feedback-295 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-inequality-urbanisation-family-learning-assessment-and-feedback-27' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 317608,
+  "batch_inbox_bytes": 144416,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-wivvyJNfyLTi",
-    "Dragonfly-MTNP4f61I1w9",
-    "Dragonfly-liK5XRhVIFEp",
-    "Dragonfly-uuBhOt0RCOke"
-  ]
+  "code_check": []
 }
