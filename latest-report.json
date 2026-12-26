@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "youth-court-magistrates-school-reports-judgements-troubled-teenagers",
-      "title": "Youth Court Magistrates: School Reports, Judgements, Troubled Teenagers",
+      "slug": "youth-pastors-pizza-nights-evangelism-disguised-as-hanging-out",
+      "title": "Youth Pastors: Pizza Nights, Evangelism disguised as Hanging Out",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is youth court magistrates, school reports, judgements and troubled teenagers, approached through restorative practices and the organisation of youth courts. The objective is to explain how symbolic classification shapes access to attention, exposure to sanction, and claims to solidarity among youth court magistrates. A structured review of studies concerning youth court magistrates supplies the evidence base, supplemented by case files and policy material. Negative cases receive particular attention, especially arrangements where training reform changed defaults for youth court magistrates. Results show that confidence depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to attention. In conclusion, studying youth court magistrates uncovers how societies allocate recognition through ordinary arrangements that appear merely practical. Attention to voice, timing and criteria gives the argument practical reach beyond youth courts. The discussion also considers honesty, exclusion and the politics of credentials allocation. Such attention matters because youth court magistrates experience policy through routines, not abstract rules alone.",
+      "abstract": "The subject here is youth pastors, pizza nights and evangelism disguised as hanging out, approached through secularisation debates and the organisation of youth groups. The goal is to explain these configurations without reducing outcomes to individual character, effort or cultural disposition alone. The approach is comparative synthesis: academic sources, administrative records and practitioner accounts were coded for mechanism, timing and voice. Contrasting settings are compared, turning points traced, and counter-cases tested where complaint routes weakened expected patterns. Findings indicate that competence is honoured in speech while defensive practices unobtrusively allocates advantage to already recognised groups. Counter-cases reveal that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. Therefore the article contributes to religion and ritual by joining religious freedom, evidence and a mechanism-based explanation. Attention to voice, timing and criteria gives the argument practical reach beyond youth groups. The discussion also considers dignity, safety and the politics of space allocation. Such attention matters because youth pastors experience policy through routines, not abstract rules alone. Comparison with wedding venues underlines that context changes what status signalling does to people.",
       "keywords": [
-        "youth court magistrates",
-        "school reports",
-        "judgements",
-        "troubled teenagers",
-        "procedural justice"
+        "youth pastors",
+        "pizza nights",
+        "evangelism disguised as hanging out",
+        "religious freedom"
       ],
-      "code": "O77AbV0DQ4Xb"
+      "code": "bA7YGnN6K3Gd"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48515,
+  "batch_inbox_bytes": 48012,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-O77AbV0DQ4Xb"
+    "Dragonfly-bA7YGnN6K3Gd"
   ]
 }
