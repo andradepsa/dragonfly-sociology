@@ -1,34 +1,34 @@
 {
   "approved": [
     {
-      "slug": "white-rural-voters-resentment-narratives-perceived-metropolitan-contempt",
-      "title": "White Rural Voters: Resentment Narratives, Perceived Metropolitan Contempt",
+      "slug": "widowed-men-cooking-lessons-loneliness-after-losing-a-wife",
+      "title": "Widowed Men: Cooking Lessons, Loneliness after Losing a Wife",
       "discipline": "Sociology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand white rural voters, resentment narratives and perceived metropolitan contempt? This article answers through reciprocal obligation and reliability. The purpose is to connect racialised surveillance with sharing skills, clarifying how emotional energy becomes hope under caring duties. The approach is comparative synthesis: academic sources, focus group transcripts and practitioner accounts were coded for mechanism, timing and voice. Analysis follows white rural voters across thresholds, asking when status signalling hardens and when sharing skills interrupts it. Results indicate that hope depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. Therefore the article contributes to race, ethnicity and nation by joining segregation dynamics, evidence and a mechanism-based explanation. Future research should follow white rural voters longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers privacy, reputation and the politics of institutional backing allocation. Such attention matters because white rural voters experience policy through routines, not abstract rules alone.",
+      "abstract": "The subject here is widowed men, cooking lessons and loneliness after losing a wife, approached through queer belonging and the organisation of staff rooms. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. Methodologically, it reviews scholarship and focus group transcripts, selecting material that describes process in staff rooms rather than outcomes alone. Negative cases receive particular attention, especially arrangements where early intervention changed defaults for widowed men. Findings indicate that recognition is honoured in speech while risk shifting quietly allocates advantage to already recognised groups. Counter-cases suggest that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. In conclusion, studying widowed men reveals how societies allocate recognition through ordinary configurations that appear merely practical. Future research should follow widowed men longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers dignity, nostalgia and the politics of physical strength allocation. Such attention matters because widowed men experience policy through routines, not abstract rules alone. Comparison with school gates underlines that context changes what recognition seeking does to people.",
       "keywords": [
-        "white rural voters",
-        "resentment narratives",
-        "perceived metropolitan contempt",
-        "minority stress"
+        "widowed men",
+        "cooking lessons",
+        "loneliness after losing a wife",
+        "gender norms"
       ],
-      "code": "1Itt0FrQE2XX"
+      "code": "vi0mDD5GUvCD"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48256,
+  "batch_inbox_bytes": 47757,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1Itt0FrQE2XX"
+    "Dragonfly-vi0mDD5GUvCD"
   ]
 }
