@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "bangkok-motorcycle-taxi-vests-soi-queues",
-      "title": "Motorcycle Taxi Vests and Soi Queues in Bangkok",
+      "slug": "barbagia-sardinia-centenarian-shepherds-care",
+      "title": "Centenarian Shepherds and Village Care in Barbagia, Sardinia",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "case-study",
@@ -10,25 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:47:03Z",
       "published_long": "24 December 2026, 21:47 UTC (GMT)",
-      "abstract": "This article examines motorcycle Taxi Vests and Soi Queues in Bangkok through soi queues, vest licensing and street mobility in Bangkok in Thailand. The objective is to explain how motorcycle taxi riders and soi passengers sustain soi queues using numbered vests and queue shelters during the contemporary motorcycle taxi system. Methodologically, the analysis compares episodes of bangkok motorcycle taxi across settings, witnesses and obligations in Bangkok in Thailand. The study design codes evidence by giver, receiver, audience and the ashamed obligation each exchange creates. Results show that vest licensing depends on witnessed reciprocity, remembered through numbered vests and queue shelters and judged by neighbours. Findings indicate uneven street mobility, strong among established members and fragile for newcomers to Bangkok in Thailand. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of motorcycle taxi riders and soi passengers. The article contributes a novel framework joining soi queues, vest licensing and street mobility as social infrastructure. It concludes that motorcycle taxi riders and soi passengers are practical theorists of street mobility, converting daily encounters into durable standing. Therefore the study advances discussion of bangkok motorcycle taxi and offers criteria for policy, teaching and further research.",
+      "abstract": "This article examines centenarian Shepherds and Village Care in Barbagia, Sardinia through longevity, kin care and pastoral life in Barbagia in Sardinia, Italy. The objective is to explain how elder shepherds and their kin sustain longevity using stone houses and hillside pastures during the contemporary mountain villages. Methodologically, the analysis compares episodes of barbagia across settings, witnesses and obligations in Barbagia in Sardinia, Italy. The study design codes evidence by giver, receiver, audience and the ordinary obligation each exchange creates. Results show that kin care depends on witnessed reciprocity, remembered through stone houses and hillside pastures and judged by neighbours. Findings indicate uneven pastoral life, strong among established members and fragile for newcomers to Barbagia in Sardinia, Italy. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of elder shepherds and their kin. The article contributes a novel framework joining longevity, kin care and pastoral life as social infrastructure. It concludes that elder shepherds and their kin are practical theorists of pastoral life, converting daily encounters into durable standing. Therefore the study advances discussion of barbagia and offers criteria for policy, teaching and further research.",
       "keywords": [
-        "bangkok motorcycle taxi",
-        "vests",
-        "soi queues",
-        "riders"
+        "barbagia",
+        "sardinia centenarians",
+        "shepherds",
+        "village care"
       ],
-      "code": "zXS2SNnpkEOS"
+      "code": "ZEzP6zAUF50U"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43057,
+  "batch_inbox_bytes": 42485,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-zXS2SNnpkEOS"
+    "Dragonfly-ZEzP6zAUF50U"
   ]
 }
