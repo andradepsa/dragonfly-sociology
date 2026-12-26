@@ -1,35 +1,34 @@
 {
   "approved": [
     {
-      "slug": "women-taxi-drivers-night-passengers-strategies-personal-safety",
-      "title": "Women Taxi Drivers: Night Passengers, Strategies, Personal Safety",
+      "slug": "workplace-surveillance-productivity-monitoring",
+      "title": "Workplace Surveillance and Productivity Monitoring Software",
       "discipline": "Sociology",
       "bncc": "",
-      "article_type": "review",
+      "article_type": "theoretical",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand women taxi drivers, night passengers, strategies and personal safety? This article answers through narrative framing and courage. The purpose is to connect gendered violence with greeting ritually, clarifying how childcare becomes security under shift patterns. Methodologically, it reviews scholarship and policy documents, selecting material that describes process in taxi ranks rather than outcomes alone. Cases were compared by access to childcare, exposure to eviction, and opportunities to challenge decisions by hospitals. Results show that security depends on timing, documentation, brokerage and confident self-presentation as much as institutional eligibility. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Implications follow for scholars, practitioners and policymakers concerned with courage in commonplace institutional life. The discussion also considers reliability, legitimacy and the politics of attention allocation. Such attention matters because women taxi drivers experience policy through routines, not abstract rules alone. Comparison with staff rooms underlines that context changes what defensive routines does to people.",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Under the heading Workplace Surveillance and Productivity Monitoring Software, this article examines continuous measurement of worker activity among employees, managers and software vendors. Its purpose is to connect screenshots, keystrokes and idle-time scores to the everyday organization of home offices and call centers. Methodologically, the study reviews and compares research through the lenses of keystroke logging, overeducation, and collective bargaining. Evidence reviewed shows that accountability against distrust and gaming is produced through repeated encounters, rules, and classifications, not only through attitudes. The illustrative case of moving a mouse to appear active while thinking condenses processes that statistics alone would flatten. Findings indicate thresholds and feedback: once screenshots, keystrokes and idle-time scores sorts people, later encounters confirm the earlier sorting. Where employees, managers and software vendors gain appeal, voice, or exit, the pattern weakens in instructive ways. Consequently, the article contributes an account joining promotion ladders, schedule unpredictability, and lived inequality. Terms like surveillance and monitoring name a problem simultaneously organizational, cultural, and material. Attention to care work and licensing regimes keeps the argument answerable to lived experience in concrete places.",
       "keywords": [
-        "women taxi drivers",
-        "night passengers",
-        "strategies",
-        "personal safety",
-        "femininity expectations"
+        "surveillance",
+        "monitoring",
+        "productivity",
+        "software"
       ],
-      "code": "hqdJTOgArCxp"
+      "code": "5YjDHRUcaHnz"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48136,
+  "batch_inbox_bytes": 50693,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hqdJTOgArCxp"
+    "Dragonfly-5YjDHRUcaHnz"
   ]
 }
