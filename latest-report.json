@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "street-market-stallholders-lend-tarpaulins-to-rivals-when-sudden-rain-arrives",
-      "title": "Street market stallholders lend tarpaulins to rivals when sudden rain arrives",
+      "slug": "bus-drivers-learn-regular-passengers-by-their-shopping-bags-and-clinic-days",
+      "title": "Bus drivers learn regular passengers by their shopping bags and clinic days",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:40:00Z",
-      "published_long": "26 December 2026, 01:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine street market stallholders lend tarpaulins to rivals when sudden rain arrives and to explain what that ordinary scene reveals about competition, mutual aid and informal insurance among market traders. The method reviews research on economic sociology, informal economies and disaster studies, then applies a declared protocol to composite cases drawn from open air street markets where sudden rain threatens cloth, books, spices and electronics. The result is that tarpaulin lending works as informal insurance among rivals when covers are visible, return is expected and newcomers are included. The conclusion is that market authorities should store shared rain covers and agree lending protocols, supporting mutual aid without smothering it in forms. The analysis follows tarpaulins lent within minutes of rain starting, borrowed covers returned cleaned and folded and new stallholders receiving help without prior ties across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the spare tarpaulin as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether shared tarpaulin stores and rain protocols in street markets improves life for street market stallholders, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "published_at": "2026-12-26T01:50:00Z",
+      "published_long": "26 December 2026, 01:50 UTC (GMT)",
+      "abstract": "The objective of this review is to examine bus drivers learn regular passengers by their shopping bags and clinic days and to explain what that ordinary scene reveals about recognition, care and informal knowledge in public transport work. The method reviews research on sociology of work, mobility studies and care ethics, then applies a declared protocol to composite cases drawn from city and rural bus routes where the same passengers board at the same stops each week. The result is that driver recognition of regular passengers functions as informal care infrastructure when routes are stable and waiting is permitted. The conclusion is that transport operators should protect route stability and brief waiting discretion, because recognition is part of safe public transport. The analysis follows drivers waiting for known slow passengers, passengers greeted by stop or routine and absences noticed and reported kindly across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the familiar shopping bag as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether stable bus routes with recognised waiting discretion for drivers improves life for regular bus passengers, not by whether the practice merely looks charming, efficient or traditional from outside.",
       "keywords": [
-        "street market",
-        "tarpaulin lending",
-        "mutual aid",
-        "informal insurance",
-        "rival traders"
+        "bus drivers",
+        "regular passengers",
+        "recognition",
+        "public transport care",
+        "route stability"
       ],
-      "code": "WQrOXvqMg0kp"
+      "code": "4oiinjDULaKA"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49501,
+  "batch_inbox_bytes": 49021,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-WQrOXvqMg0kp"
+    "Dragonfly-4oiinjDULaKA"
   ]
 }
