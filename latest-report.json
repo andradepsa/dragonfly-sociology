@@ -1,12 +1,36 @@
 {
-  "approved": [],
+  "approved": [
+    {
+      "slug": "telemedicine-village-specialist-screen-travel-followup-queue-audit",
+      "title": "The Specialist on the Screen: Telemedicine Travel, Queue and Follow-Up in a Village Audit",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS202",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T18:23:33Z",
+      "published_long": "26 December 2026, 18:23 UTC (GMT)",
+      "abstract": "A telemedicine screen can bring a specialist into a village clinic. The screen alone, however, does not complete a referral. This article audits the queue between referral and follow-up in one remote village. The objective is to measure where patients are lost after telemedicine arrives. The method is an analysis of a declared composite clinic record. The record covers twelve weeks and two hundred and forty referrals. The village sits four hundred kilometres from the referral hospital. Of the referrals, 216 were scheduled and 192 connected by video. Only 168 completed a specialist consultation on the screen. A written plan returned to the local nurse for 144 patients. Just 120 completed follow-up within thirty days. Completed consultations avoided 134,400 kilometres of round-trip travel. They also avoided about 3,024 hours of patient and companion travel time. Yet 48 scheduled slots produced no completed consultation. Those empty slots consumed 960 specialist minutes. Patients helped by a local mediator completed follow-up far more often. The results show that travel falls faster than abandonment. The conclusion is that telemedicine should be judged by completed follow-up. A specialist on a screen helps most when a person beside the patient closes the queue.",
+      "keywords": [
+        "telemedicine",
+        "village clinic",
+        "referral queue",
+        "follow-up completion",
+        "digital divide",
+        "mediated access"
+      ],
+      "code": "grKJ1euBk6J8"
+    }
+  ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 45703,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-grKJ1euBk6J8"
+  ]
 }
