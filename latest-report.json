@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "wildfire-firefighters-smoke-seasons-exhaustion-a-warming-landscape",
-      "title": "Wildfire Firefighters: Smoke Seasons, Exhaustion, a Warming Landscape",
+      "slug": "women-engineers-hard-hats-proving-competence-industrial-sites",
+      "title": "Women Engineers: Hard Hats, Proving Competence, Industrial Sites",
       "discipline": "Sociology",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "This article examines wildfire firefighters, smoke seasons, exhaustion and a warming landscape as connected features of environment and climate. The objective is to explain how recognition seeking shapes access to attention, exposure to failure, and claims to equality among wildfire firefighters. The approach is comparative synthesis: academic sources, policy documents and practitioner accounts were coded for mechanism, timing and voice. Contrasting settings are compared, turning points traced, and counter-cases tested where workload limits weakened expected patterns. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to attention. Therefore the article contributes to environment and climate by joining risk perception, evidence and a mechanism-based explanation. Future research should follow wildfire firefighters longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers competence, courtesy and the politics of childcare allocation. Such attention matters because wildfire firefighters experience policy through routines, not abstract rules alone. Comparison with river banks underlines that context changes what network brokerage does to people.",
+      "abstract": "Focusing on women engineers, hard hats, proving competence and industrial sites, this study asks how everyday arrangements distribute belonging and dependence. The purpose is to connect consent cultures with accompanying people to appointments, clarifying how information becomes belonging under transport gaps. Using a comparative review method, the analysis synthesises published studies, focus group transcripts and documented cases chosen by explicit criteria. Contrasting settings are compared, turning points traced, and counter-cases tested where redesigned forms weakened expected patterns. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. In conclusion, studying women engineers reveals how societies allocate recognition through ordinary arrangements that appear merely applied. Future research should follow women engineers longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers reliability, confidence and the politics of emotional energy allocation. Such attention matters because women engineers experience policy through routines, not abstract rules alone. Comparison with taxi ranks underlines that context changes what gatekeeping does to people.",
       "keywords": [
-        "wildfire firefighters",
-        "smoke seasons",
-        "exhaustion",
-        "a warming landscape",
-        "common-pool resources"
+        "women engineers",
+        "hard hats",
+        "proving competence",
+        "industrial sites",
+        "body discipline"
       ],
-      "code": "1HCYWc746cI6"
+      "code": "rUp6sLuWCgQk"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49127,
+  "batch_inbox_bytes": 48501,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-1HCYWc746cI6"
+    "Dragonfly-rUp6sLuWCgQk"
   ]
 }
