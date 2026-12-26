@@ -1,35 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "fan-made-subtitles-spread-a-foreign-series-before-any-official-translation-arrives",
-      "title": "Fan made subtitles spread a foreign series before any official translation arrives",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS303",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T22:40:00Z",
-      "published_long": "25 December 2026, 22:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how fan made subtitles spread a foreign series before any official translation arrives, and what that speed reveals about cultural industry gatekeeping. The method reviews research on media sociology, fan studies and audiovisual translation, then applies a declared protocol to composite subtitling communities, episode records and illustrative ranges. The result is that fan subtitlers combine linguistic craft, distributed checking and emotional labour to outpace official channels, while risking error, burnout and legal exposure. The conclusion is that distributors should license, credit and pay fan translators rather than merely policing them, because audiences have already voted for understanding over waiting. The analysis follows hours between broadcast and fan subtitles, viewers reached before official release, translation errors corrected by the community across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether audiences understanding foreign stories without waiting for gatekeepers improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "fan subtitles",
-        "foreign series",
-        "fan studies",
-        "audiovisual translation",
-        "cultural industry"
-      ],
-      "code": "uuPCZemslVze"
-    }
-  ],
+  "approved": [],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49051,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-uuPCZemslVze"
-  ]
+  "code_check": []
 }
