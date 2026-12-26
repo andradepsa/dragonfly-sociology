@@ -1,0 +1,270 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Sociology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-N7UZLgqjLLy1
+% Published: 26 December 2026, 18:40 UTC (GMT) (2026-12-26T18:40:46Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF SOCIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Sociology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Sociology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={The Younger Population Advantage: Cohort Composition and the Schooling Gap by Race in a Table Audit},pdfauthor={Dragonfly Journal of Sociology},
+  pdfsubject={Dragonfly Journal of Sociology},pdfkeywords={schooling by race, age standardisation, cohort composition, median gap, credential thresholds, Brazilian racial inequality}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF SOCIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}The Younger Population Advantage: Cohort Composition and the Schooling Gap by Race in a Table Audit\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 26 December 2026, 18:40 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS606 · Sociology, Sociology of Education, Social Statistics\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+Tables of average years of schooling by colour or race are standard evidence about Brazilian inequality, yet their design quietly shapes the gap they display. This article audits three such design choices: the age composition of each group, the choice between means, medians and completion thresholds, and the grouping of preta and parda adults into the combined negra category. The objective is to show how each choice changes the measured disadvantage in one declared composite population of twelve thousand invented adults aged twenty-five to sixty-four. The raw mean gap between branca and negra adults is 1.91 years. Standardising the negra mean to the branca age distribution raises the gap to 2.13 years, revealing that a younger population masked about twelve percent of the disadvantage. The median gap is two years, while completion of twelve or more years differs by eighteen percentage points and stopping before eight years differs by twenty points. Disaggregation shows preta adults averaging 0.45 years less than parda adults. We conclude that no single figure should headline such tables; raw means, standardised means, medians, thresholds and disaggregated groups must be reported together.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} schooling by race, age standardisation, cohort composition, median gap, credential thresholds, Brazilian racial inequality}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-N7UZLgqjLLy1} (\url{https://andradepsa.github.io/dragonfly-sociology/articles/schooling-years-by-race-table-cohort-composition-median-gap-audit/})\\[3pt]
+\textbf{Published:} 26 December 2026, 18:40 UTC (GMT)\\[3pt]
+\textbf{How to cite:} The Younger Population Advantage: Cohort Composition and the Schooling Gap by Race in a Table Audit. Dragonfly Journal of Sociology. Published 26 December 2026, 18:40 UTC (GMT). \texttt{Dragonfly-N7UZLgqjLLy1}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A table of average years of schooling by colour or race looks simple. One column names the group. Another column gives the mean. A reader subtracts one number from another. The difference becomes the headline. In Brazil, such tables have carried a heavy civic burden for decades. They show, in one line, whether formal education is shared equally. They also hide almost everything that produced the gap. This article audits that hiding process rather than the gap alone \cite{ref1}.
+
+The catalogue variant behind this study is a familiar classroom object. It is the table of years of study by colour or race. The table reveals a difference that persists between generations. Students often meet it as a finished fact. They rarely ask who is inside each average. They rarely ask how old those people are. They rarely ask whether a median would tell another story. Those questions are the subject of this audit.
+
+Three design choices shape every such table. The first choice is the age window. Including teenagers mixes people still studying with people long finished. Including the very old mixes cohorts educated under another republic. The second choice is the summary statistic. A mean rewards every extra year equally, including postgraduate years. A median describes the person standing in the middle. The third choice is the racial grouping. Brazilian statistics distinguish branca, preta and parda categories. Analysts often combine preta and parda into the negra population. Each choice is defensible. None of them is neutral \cite{ref2}\cite{ref3}.
+
+Age composition deserves special attention in Brazil. The negra population is, on average, younger than the branca population. Younger cohorts studied longer than their grandparents did. A younger group therefore receives a quiet statistical advantage. Its mean rises partly because its members were born later. The comparison then understates the disadvantage faced within each generation. A table that ignores age can make inequality look smaller. It can do so while every single number remains arithmetically correct \cite{ref4}.
+
+The median creates a different kind of honesty problem. Schooling distributions are lumpy, not smooth. People cluster at completion points such as eight or twelve years. A mean of 8.4 years describes nobody in particular. It blends early leavers with university graduates. Two groups can share a similar mean and differ sharply at the top. They can also differ in the mean while sharing the same median. Reporting only the mean therefore chooses which inequality becomes visible \cite{ref5}.
+
+Grouping creates a third problem, quieter than the other two. The combined negra category is politically and statistically established. It reflects shared exposure to discrimination in Brazilian research. Yet preta and parda averages are not identical. Combining them can hide a gradient inside the combined group. Separating them without context can invite false biological readings. The honest solution is to report both levels together. This audit follows that rule throughout its calculations \cite{ref6}\cite{ref7}.
+
+The objective of this article is to audit how age composition, summary choice and racial grouping change a schooling gap. The audit uses one declared composite population of twelve thousand adults. Every number in that population is invented for teaching. No real survey respondent stands behind any cell. The construction is stated openly so readers can recompute everything. Honest invention is preferable to borrowed precision here. It lets the method be checked without pretending to measure Brazil.
+
+Four questions organise the analysis. First, how large is the raw mean gap between branca and negra adults? Second, how much does the gap change after age standardisation? Third, what do medians and completion thresholds add to the mean? Fourth, what changes when preta and parda groups are shown separately? A fifth question runs through all the others. Which single number, if any, deserves to be the headline?
+
+The argument developed below is not that tables lie. It is that tables answer narrower questions than readers ask. A raw mean answers a question about accumulated stock. A standardised mean answers a question about comparable generations. A median answers a question about the typical person. A completion share answers a question about credentials and thresholds. Confusing these questions produces false comfort or false alarm. Keeping them apart produces a usable sociology of education \cite{ref1}\cite{ref8}.
+
+International comparisons face the same design problems in larger form. Reports such as Education at a Glance compare schooling across countries \cite{ref9}. Their annexes devote many pages to definitions and age groups. That labour exists because small definitional choices move rankings. A national table by race deserves the same definitional care. The stakes are higher, not lower, inside one country. Citizens read the gap as a verdict on their own society. Schools, municipalities and movements act on that verdict.
+
+The contribution of this article is a compact audit framework. It extends the measurement warnings of the Brazilian literature. It turns those warnings into three recomputable corrections. The framework is new in its combination, not in its parts. Standardisation comes from demography. Threshold reporting comes from stratification research. Disaggregation comes from Brazilian race scholarship. Combining them in one checklist is the original step here. Teachers and editors can apply the checklist without specialist software.
+
+\section{Theoretical Background}
+Brazilian sociology has long treated racial inequality as structural. Carlos Hasenbalg argued that discrimination survived the end of slavery. He showed that racial disadvantage was reproduced, not merely inherited. Education was one of the mechanisms of that reproduction. Unequal schooling converted racial hierarchy into occupational hierarchy. The conversion then appeared natural, as if it were merit. A schooling table is therefore never only about schools \cite{ref6}.
+
+Edward Telles later described Brazil as a different racial order. He emphasised fluid classification alongside persistent inequality. Brazilians may classify the same person differently across contexts. Yet average outcomes by colour remain stubbornly unequal. Fluid identity and rigid outcomes coexist in his account. That coexistence matters for reading any table by race. Categories are social, but their consequences are material \cite{ref7}.
+
+Measurement itself became a research field in this literature. Bailey, Loveman and Muniz compared ways of measuring race in Brazil. They showed that classification method changes measured inequality. Self-identification, interviewer classification and photographs give different results. The lesson generalises beyond the race variable. Every operational choice in a table is a measurement decision. Age windows and summary statistics belong on the same list \cite{ref2}.
+
+Loveman, Muniz and Bailey studied census categories directly. They traced how Brazilian census questions changed over time. Each change altered who counted inside each category. Long comparisons therefore mix social change with instrument change. A gap that narrows across decades may partly reflect new questions. A gap that persists despite new questions is doubly informative. Readers need the category history before celebrating any trend \cite{ref3}.
+
+Telles and Paschel examined racial classification across Latin America. They found that skin colour, status and nation shape classification. Higher status can lighten how a person is classified. Education itself may therefore influence the race variable. A graduate may be classified differently from an early leaver. This creates a subtle feedback inside schooling tables. The outcome being measured can shift the group boundary \cite{ref10}.
+
+Letícia Marteleto studied educational inequality by race in Brazil. Her work covered the decades from 1982 to 2007. She separated structural change from shifts in racial classification. That separation is exactly what a naive table cannot perform. Expansion of schooling raised averages for every group. Relative gaps nevertheless proved durable across her period. Cohort succession, not only current school practice, carried the pattern \cite{ref4}.
+
+The idea of cohort succession is central to this audit. Adults carry the schooling of the decade when they were children. A sixty-year-old reports the school system of long ago. A thirty-year-old reports a more expanded system. Averaging them produces a museum of past policies. That museum is useful for measuring accumulated disadvantage. It is misleading for judging today's classrooms alone. Age standardisation partly separates the museum from the present \cite{ref5}.
+
+Bourdieu and Passeron supplied a classic theory of educational reproduction. Schools reward cultural resources that privileged families transmit at home. Formal equality of access can therefore reproduce unequal outcomes. Their argument warns against reading gaps as individual effort. It also warns against expecting expansion alone to equalise results. When everyone studies longer, competition moves to higher credentials. The threshold that matters keeps rising with the average \cite{ref8}.
+
+Buchmann and Hannum reviewed education and stratification in developing countries. They stressed that expansion and equality are different processes. Enrolment can grow while relative advantage stays intact. Families with resources capture new places earlier and better. Their review supports reporting thresholds alongside means. Completing secondary school, not average years, often gates formal jobs. A mean can rise while the credential gap remains wide \cite{ref5}.
+
+Official Brazilian statistics institutionalised these concerns. The IBGE volume on social inequalities by colour or race is a reference. It reports education, work, income, housing and political representation together. That breadth prevents schooling from being read in isolation. A schooling gap sits beside income and occupation gaps. Each gap helps explain the persistence of the others. The composite audit below imitates that breadth in miniature \cite{ref1}.
+
+Osório studied racial income inequality across three decades. He showed how education explained part, but not all, of the income gap. Equal schooling would not by itself equalise earnings. Discrimination also operates inside the labour market. This matters when schooling tables are used as policy scorecards. Closing the schooling gap is necessary but not sufficient. The table should not promise more than education can deliver \cite{ref11}.
+
+Three theoretical expectations follow for the audit. First, the raw gap should understate within-cohort disadvantage. A younger negra population should flatter its own mean. Second, threshold gaps should look larger than mean gaps. Credential completion is where reproduction bites hardest. Third, disaggregation should reveal an internal gradient. Preta adults should average fewer years than parda adults. The composite population was built to test these expectations arithmetically.
+
+A further theoretical strand concerns the meaning of a year of schooling. One year in a well resourced school differs from one year elsewhere. Years also differ across historical periods and regions. The table treats every year as an identical unit. That simplification is necessary for any summary statistic. It becomes dangerous when readers forget it was made. Quality gaps can widen while year gaps narrow. Negra students may gain years in underfunded schools. Branca students may gain years plus laboratories, libraries and stability. The mean registers the years and misses the conditions \cite{ref8}\cite{ref5}.
+
+Credential theory adds another layer to this caution. Employers use diplomas as screening devices under uncertainty. The diploma signals persistence, conformity and trainability. Its value depends partly on how many people hold it. When completion expands, employers raise the screening threshold. Yesterday's secondary diploma becomes today's minimum requirement. Groups that complete later chase a moving target. This dynamic explains why threshold gaps matter so much. It also explains public frustration with expanding schooling. More years do not automatically mean more mobility \cite{ref8}\cite{ref5}.
+
+Intersectional theory warns against single-axis tables as well. Race, sex, class and region do not act in isolation. A negra woman in a rural municipality faces combined constraints. A branca man in a capital faces combined advantages. Averaging each axis separately can hide the extremes. The composite audit splits by sex as a first step. It cannot split by region or income without new inputs. That boundary is declared rather than disguised. Real official tables should go further wherever samples allow \cite{ref1}\cite{ref7}.
+
+\section{Approach}
+The method is a declared composite audit with a fixed population. The population contains twelve thousand invented adults. Ages run from twenty-five to sixty-four years. The lower bound excludes most people still in initial education. The upper bound excludes the oldest, smallest cohorts. Six thousand adults are classified as branca. Six thousand are classified as negra. Inside the negra group, eighteen hundred are preta. The remaining forty-two hundred are parda. These proportions are teaching choices, not population estimates \cite{ref1}.
+
+Every figure in this article derives from stated inputs. No survey was conducted and no register was consulted. The composite exists so that arithmetic can be inspected. Readers can reproduce each result with a pocket calculator. That reproducibility is the point of the exercise. Real Brazilian estimates belong to IBGE publications. This article audits table logic, not Brazil itself \cite{ref1}\cite{ref2}.
+
+Age is divided into four ten-year cohorts. The cohorts are twenty-five to thirty-four and thirty-five to forty-four. They continue with forty-five to fifty-four and fifty-five to sixty-four. Each racial group has its own age distribution. The branca group is older in the composite. The negra group is younger in the composite. This mirrors the direction of real Brazilian demography. The exact shares, however, are invented and declared in the table \cite{ref4}.
+
+Each cohort and group also has a stated mean schooling. Younger cohorts have higher means in both groups. This reflects educational expansion across generations. Within every cohort, the branca mean exceeds the negra mean. The within-cohort gaps range from 1.8 to 2.3 years. Those gaps are inputs, chosen to be plausible and visible. The audit asks what aggregation does to them. Aggregation, not the inputs, is the object of study \cite{ref5}.
+
+The raw mean for each group is a weighted average. Cohort means are weighted by that group's own age shares. This is what an ordinary published table does. The standardised mean uses common weights instead. Here the negra cohort means receive the branca age shares. The comparison then holds age composition constant. The difference between raw and standardised gaps measures composition effects. Demographers call this direct standardisation \cite{ref4}\cite{ref5}.
+
+The audit also computes medians and threshold shares. Medians are stated for each group in the composite. Threshold shares use four schooling bands. The bands are under four years and four to seven years. They continue with eight to eleven years and twelve or more. Twelve years approximates completed secondary schooling. Under eight years marks incomplete fundamental education. These thresholds carry credential meaning in Brazil \cite{ref8}\cite{ref5}.
+
+Disaggregation proceeds in two directions. The negra group is split into preta and parda adults. Each subgroup receives its own stated mean. The weighted recombination must return the negra mean. That check guards against internal inconsistency. The population is also split by sex within each racial group. Women average more schooling than men in both groups. This mirrors a well documented Brazilian pattern. Intersectional cells test whether gaps add or multiply \cite{ref1}\cite{ref7}.
+
+Six equations summarise the arithmetic of the audit. They cover raw means, standardisation and threshold contrasts. Each equation can be verified from the tables alone. Rounding is declared wherever it occurs. Means are reported to two decimal places in calculations. Headline gaps are reported to one or two decimals. Percentages use one decimal place throughout.
+
+Three limitations are built into the design. First, invented inputs cannot estimate any real Brazilian quantity. Second, four broad cohorts leave residual age differences inside bands. Third, the composite ignores region, income and school quality. Regional composition could move real gaps substantially. So could the difference between public and private schooling. The audit isolates three mechanisms by holding others still. That isolation is a feature for teaching and a limit for policy \cite{ref2}\cite{ref3}.
+
+Ethical care also shapes the presentation. Racial categories are treated as social classifications. No biological interpretation is offered or implied. Group averages are never used to describe individuals. Within-group variation exceeds between-group difference in schooling. The article repeats that warning where numbers might invite misuse. A table about inequality must not become a stereotype \cite{ref6}\cite{ref7}.
+
+The procedure followed six explicit steps in sequence. Step one defined the population and its inclusion criteria. Adults aged twenty-five to sixty-four were included. Younger and older adults were excluded by design. Step two fixed the racial categories and subgroup sizes. Step three assigned age shares and cohort means. Step four computed raw weighted means for each group. Step five repeated the analysis with standardised weights. Step six compared medians, thresholds and disaggregated means.
+
+Selection of inputs followed three stated criteria. First, every input had to be visible in a table. Hidden parameters would defeat the audit purpose. Second, subgroup figures had to recombine into group figures. That criterion caught arithmetic slips during construction. Third, directions had to match documented Brazilian patterns. The negra population is younger in reality. Women average more schooling than men in reality. Preta adults average less schooling than parda adults in reality. Magnitudes remained invented even where directions were realistic \cite{ref1}\cite{ref4}.
+
+The sample language requires one clarification here. This composite is not a sample from a larger population. No sampling error, confidence interval or significance test applies. Differences are exact consequences of the stated inputs. Review of the protocol therefore means checking arithmetic and logic. It does not mean estimating uncertainty about Brazil. Data sources for real values remain the cited official publications. The search for those sources privileged IBGE and peer reviewed studies. That source hierarchy mirrors the theoretical background \cite{ref1}\cite{ref2}.
+
+\section{Development and Discussion}
+The raw table gives the first headline. Branca adults average 10.33 years of schooling. Negra adults average 8.42 years of schooling. The raw gap is therefore 1.91 years. Rounded for a headline, the gap is about 1.9 years. A reader might call this the size of racial inequality in schooling. The audit shows why that sentence needs three corrections \cite{ref1}.
+
+The first correction concerns age composition. The negra population in the composite is younger. Thirty-four percent of negra adults are under thirty-five. Only twenty-eight percent of branca adults are that young. Younger adults studied longer in both groups. Youth therefore lifts the negra mean mechanically. The raw gap compares a younger group with an older group. Part of the true generational disadvantage is hidden \cite{ref4}.
+
+Standardisation removes that hiding place. Negra cohort means are reweighted with branca age shares. The standardised negra mean falls to 8.20 years. The standardised gap rises to 2.13 years. Composition was masking 0.23 years of disadvantage. That is roughly twelve percent of the raw gap. Nothing about any individual changed in this calculation. Only the weights changed, and the story grew darker \cite{ref4}\cite{ref5}.
+
+Within-cohort gaps confirm the standardised reading. Among adults aged twenty-five to thirty-four, the gap is 1.8 years. Among those aged thirty-five to forty-four, it is 2.2 years. In the two older cohorts, it reaches 2.3 years. Every generation shows a substantial disadvantage. The youngest cohort shows the smallest gap. That narrowing is real within the composite inputs. It is also far from closure \cite{ref4}.
+
+Cohort succession will change future raw tables automatically. Older, less schooled cohorts will leave the age window. Younger, more schooled cohorts will replace them. Both group means will rise even without new policy. The raw gap may narrow through demography alone. Politicians could claim credit for that arithmetic. Standardised and cohort-specific figures prevent false credit. They separate generational replacement from present improvement \cite{ref5}.
+
+The second correction concerns the summary statistic. The median branca adult has eleven years of schooling. The median negra adult has nine years of schooling. The median gap is therefore two full years. It slightly exceeds the raw mean gap of 1.91 years. The typical person comparison looks worse than the average comparison. Means are pulled upward by graduates in both groups. That pull compresses the visible distance between groups \cite{ref5}.
+
+Threshold shares sharpen the picture further. Thirty-four percent of branca adults reach twelve or more years. Only sixteen percent of negra adults reach that threshold. The completion gap is eighteen percentage points. Branca adults are more than twice as likely to complete secondary school. At the bottom, twenty-six percent of branca adults stop before eight years. Forty-six percent of negra adults stop before eight years. The bottom gap is twenty percentage points \cite{ref1}\cite{ref8}.
+
+These threshold figures speak the language of credentials. Employers rarely ask for average years of schooling. They ask for completed secondary education or a degree. A two-year mean gap can hide a two-to-one credential ratio. Bourdieu and Passeron would recognise this mechanism immediately. Expansion raises years for everyone while gates move upward. The gate, not the average, allocates many opportunities \cite{ref8}.
+
+The third correction concerns racial grouping. Preta adults average 8.10 years in the composite. Parda adults average 8.55 years in the composite. The internal gradient is 0.45 years. The branca to preta gap reaches 2.23 years. The branca to parda gap is 1.78 years. The combined negra figure sits between those values. Reporting only the combined figure hides the gradient \cite{ref6}\cite{ref7}.
+
+Hiding the gradient has practical consequences. Policies aimed at the combined average may miss preta adults. Schools and municipalities with more preta students need attention. At the same time, the combined category remains analytically justified. Preta and parda Brazilians share exposure to discrimination. Hasenbalg and Telles both support combined analysis with disaggregation. The audit therefore reports both levels side by side \cite{ref6}\cite{ref7}.
+
+Sex disaggregation adds a further layer. Branca women average 10.63 years of schooling. Branca men average 10.03 years of schooling. Negra women average 8.72 years of schooling. Negra men average 8.12 years of schooling. Women lead men by 0.6 years in both groups. The racial gap is 1.91 years within each sex. In this composite, the two disadvantages add without multiplying \cite{ref1}.
+
+That additivity is a construction choice, not a law. Real data often show interactions between race, sex and region. Negra women may face distinct barriers in specific labour markets. The composite holds the interaction at zero for clarity. Readers should not export that simplification to Brazil. Intersectional tables in official statistics exist precisely to test it. A responsible audit states where its arithmetic stops \cite{ref1}\cite{ref11}.
+
+Classification feedback complicates even these careful numbers. Telles and Paschel showed that status can lighten classification. A negra graduate might be classified as parda or branca. Such movement would lower the measured negra mean. It would also raise the receiving group's mean slightly. Measured gaps could then overstate the underlying disadvantage. Bailey and colleagues warn that method changes the result. Self-identification reduces, but does not erase, this concern \cite{ref2}\cite{ref10}.
+
+Category history adds a final caution for trend reading. Census questions about colour changed across Brazilian decades. Loveman, Muniz and Bailey documented those changes carefully. A narrowing gap across censuses may mix real progress with reclassification. Marteleto separated those components for education specifically. Her approach should be the model for trend claims. Single-table comparisons across decades are not enough \cite{ref4}\cite{ref3}.
+
+What, then, should a published table contain? It should state the age window in the title. It should show cohort-specific means beside the raw mean. It should report a standardised gap with declared weights. It should give medians and completion shares. It should disaggregate preta and parda adults. It should split by sex where sample size allows. None of this requires new data collection. It requires editorial honesty about existing data \cite{ref1}\cite{ref2}.
+
+Classrooms can use the same checklist productively. Students can recompute the standardised gap by hand. They can debate which number deserves the headline. They can ask who benefits from the smallest figure. They can ask who benefits from the largest figure. Those questions teach statistics and sociology together. The BNCC expectation behind this variant is exactly that analysis. Data, tables and maps should support proposals against inequality \cite{ref1}.
+
+Policy reading also changes under the audit. A raw gap of 1.9 years sounds like a school problem alone. A standardised gap of 2.1 years points to generational repair. An eighteen-point completion gap points to secondary school retention. A twenty-point bottom gap points to early fundamental education. Each figure suggests a different intervention point. Choosing one figure chooses one policy imagination. Publishing all of them keeps the imagination honest \cite{ref5}\cite{ref11}.
+
+The composite nature of the numbers limits every conclusion. Real Brazilian gaps must come from IBGE sources. Real cohort patterns may differ from the invented inputs. Real classification effects may be larger or smaller. What transfers is the audit procedure, not the values. Any real table can be subjected to the same three corrections. That transferability is the contribution claimed here \cite{ref1}\cite{ref2}.
+
+A worked sensitivity check shows how fragile the raw gap is. Suppose the negra age distribution matched the branca distribution. The raw gap would immediately become the standardised gap. No school would have changed and no student would have learned more. Only the demographic weights would have moved. Conversely, suppose educational expansion accelerated for young cohorts. The raw negra mean would rise through its larger young share. The raw gap would narrow even if within-cohort gaps froze. Headlines would celebrate progress that classrooms never produced \cite{ref4}\cite{ref5}.
+
+The opposite distortion is also possible in principle. If the branca population became much younger, its mean would rise. The raw gap would widen without any new discrimination. Ageing societies will produce such movements in coming decades. Brazil is ageing quickly by historical standards. Cohort replacement will keep rewriting raw tables. Editors who ignore composition will misread those rewritings. Standardised series should therefore accompany every raw series. The two series answer different questions and both matter \cite{ref9}.
+
+Regional composition would add a second standardisation layer. Negra Brazilians are concentrated in regions with weaker school systems. Branca Brazilians are concentrated in richer southern regions. Part of the national gap is therefore a regional gap. Standardising by region would shrink the measured racial gap. That shrinkage would not make the inequality less racial. Residential and regional inequality are themselves products of history. Slavery, land policy and industrial location shaped the map. Removing region statistically can remove part of the phenomenon. Analysts must state whether region is a confounder or a mechanism \cite{ref6}\cite{ref7}.
+
+Class composition raises the same dilemma in sharper form. Parental income predicts schooling within every racial group. Standardising by income would shrink the racial gap further. Yet racial inequality helps produce the income distribution itself. Controlling for income can control away the effect under study. Sociologists call this overcontrol, and it misleads policy debate. The audit therefore standardises only by age. Age is a demographic frame, not a social outcome of schooling. That choice is principled and should be defended explicitly \cite{ref6}\cite{ref11}.
+
+School quality marks the limit of the whole exercise. Two adults with twelve years may hold very different skills. One attended a school with laboratories and stable teachers. The other attended a school with shortages and turnover. Brazilian assessments document such quality differences by race and income. A years-of-schooling table cannot see them at all. Equalising years while quality diverges would be hollow progress. The checklist proposed here is necessary but not sufficient. Learning measures must join attainment measures in public reporting \cite{ref1}\cite{ref9}.
+
+\section{Conclusion}
+This audit began with a simple classroom table. It ends with a checklist for reading that table honestly. In the declared composite population, the raw mean gap is 1.91 years. Age standardisation raises the gap to 2.13 years. The median gap is two full years. Completion of twelve or more years differs by eighteen percentage points. Stopping before eight years differs by twenty percentage points \cite{ref1}\cite{ref4}.
+
+The objective was to show how table design shapes the visible gap. Age composition hid about twelve percent of the disadvantage. The mean compressed what thresholds revealed. The combined racial category hid an internal gradient. Each mechanism operated while the arithmetic stayed correct. Correct arithmetic is therefore a minimum, not a guarantee. Honest presentation must do the remaining work \cite{ref2}\cite{ref3}.
+
+We conclude that no single number deserves the headline alone. Raw means describe accumulated historical stock. Standardised means compare equivalent generations. Medians describe typical adults in each group. Threshold shares describe credential gates. Disaggregated means locate the deepest disadvantage. Together they form a truthful picture of unequal schooling. Separately they invite selective quotation \cite{ref8}\cite{ref5}.
+
+For Brazilian sociology, the lesson joins theory to method. Hasenbalg and Telles explain why the gap persists. Measurement research explains why its size moves with design. Official statistics supply the real values for public debate. Composite audits like this one supply the reading skills. Students who can audit a table can question a headline. That capacity is a civic outcome, not only a technical one \cite{ref6}\cite{ref7}.
+
+Future work should apply this audit to published IBGE tables. Regional standardisation would be a natural extension. Urban and rural composition could be held constant as well. Income quintiles could reveal class mediation of the racial gap. Each extension must declare its weights and categories. Each must resist turning group averages into individual labels. The procedure is ready; the real numbers await their tables \cite{ref1}\cite{ref11}.
+
+Three practical recommendations follow for anyone publishing such tables. First, print the age window and weights beside every mean. Second, publish the standardised gap next to the raw gap. Third, never publish a mean without a median and thresholds. These rules cost nothing and prevent the commonest misreadings. They also respect readers enough to show the machinery. A table that hides its machinery asks for blind trust. Democratic statistics should earn trust by inspection instead \cite{ref1}\cite{ref2}.
+
+The framework also travels beyond the Brazilian case. Any country comparing groups with different age structures faces masking. Any credential system produces threshold effects beyond means. Any combined category can hide an internal gradient. The three corrections therefore extend to other inequalities. Indigenous, immigrant and rural populations raise parallel issues. Each application must respect local categories and histories. The arithmetic travels; the sociology must be relearned each time. That combination is the contribution claimed for this audit \cite{ref5}\cite{ref9}.
+
+A final word concerns the students who meet this table first. They deserve more than a gap to memorise for an examination. They deserve the tools to interrogate the gap and its construction. Those tools include weights, medians, thresholds and disaggregation. They also include the history that made the categories necessary. With both, a classroom table becomes an instrument of citizenship. Without them, it remains a number waiting to be misused. The audit offered here is a small step toward that fuller literacy.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Mean years of schooling by age cohort and colour or race in the declared composite population. Source: Invented composite population stated in this article: 12,000 adults aged 25 to 64, 6,000 branca and 6,000 negra.}\begin{tabularx}{\linewidth}{>{\hsize=1.471\hsize\raggedright\arraybackslash}X>{\hsize=0.906\hsize\raggedright\arraybackslash}X>{\hsize=0.906\hsize\raggedright\arraybackslash}X>{\hsize=0.906\hsize\raggedright\arraybackslash}X>{\hsize=0.906\hsize\raggedright\arraybackslash}X>{\hsize=0.906\hsize\raggedright\arraybackslash}X}\toprule Age cohort & Branca share & Branca mean & Negra share & Negra mean & Within-cohort gap \\ 25 to 34 & 28\% & 11.6 & 34\% & 9.8 & 1.8 \\ 35 to 44 & 27\% & 10.9 & 29\% & 8.7 & 2.2 \\ 45 to 54 & 24\% & 9.8 & 21\% & 7.5 & 2.3 \\ 55 to 64 & 21\% & 8.5 & 16\% & 6.2 & 2.3 \\ Raw weighted mean & 100\% & 10.33 & 100\% & 8.42 & 1.91 \\ Negra standardised to branca age shares & - & 10.33 & 100\% & 8.20 & 2.13 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Schooling distribution, medians and credential thresholds by colour or race in the composite population. Source: Invented composite population stated in this article: 6,000 branca and 6,000 negra adults.}\begin{tabularx}{\linewidth}{>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=0.996\hsize\raggedright\arraybackslash}X>{\hsize=1.013\hsize\raggedright\arraybackslash}X}\toprule Indicator & Branca & Negra & Difference \\ Under 4 years & 6\% & 14\% & 8 percentage points \\ 4 to 7 years & 20\% & 32\% & 12 percentage points \\ 8 to 11 years & 40\% & 38\% & 2 percentage points \\ 12 or more years & 34\% & 16\% & 18 percentage points \\ Under 8 years & 26\% & 46\% & 20 percentage points \\ Median years & 11 & 9 & 2 years \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Disaggregated mean years of schooling by racial subgroup and sex in the composite population. Source: Invented composite population stated in this article: 1,800 preta, 4,200 parda and 6,000 branca adults, split evenly by sex.}\begin{tabularx}{\linewidth}{>{\hsize=0.962\hsize\raggedright\arraybackslash}X>{\hsize=0.962\hsize\raggedright\arraybackslash}X>{\hsize=0.962\hsize\raggedright\arraybackslash}X>{\hsize=1.113\hsize\raggedright\arraybackslash}X}\toprule Group & Adults & Mean years & Gap to branca comparison \\ Branca women & 3,000 & 10.63 & - \\ Branca men & 3,000 & 10.03 & - \\ Branca total & 6,000 & 10.33 & 0.00 \\ Negra women & 3,000 & 8.72 & 1.91 \\ Negra men & 3,000 & 8.12 & 1.91 \\ Negra total & 6,000 & 8.42 & 1.91 \\ Preta total & 1,800 & 8.10 & 2.23 \\ Parda total & 4,200 & 8.55 & 1.78 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Raw branca mean: 0.28 x 11.6 + 0.27 x 10.9 + 0.24 x 9.8 + 0.21 x 8.5 = 10.33 years\end{equation}
+\begin{equation}Raw negra mean: 0.34 x 9.8 + 0.29 x 8.7 + 0.21 x 7.5 + 0.16 x 6.2 = 8.42 years; raw gap = 10.33 - 8.42 = 1.91 years\end{equation}
+\begin{equation}Standardised negra mean: 0.28 x 9.8 + 0.27 x 8.7 + 0.24 x 7.5 + 0.21 x 6.2 = 8.20 years; standardised gap = 2.13 years\end{equation}
+\begin{equation}Composition masking: 2.13 - 1.91 = 0.23 years, about 12 percent of the raw gap\end{equation}
+\begin{equation}Credential contrast: 34 percent minus 16 percent = 18 percentage points at twelve or more years; ratio 34/16 = 2.13\end{equation}
+\begin{equation}Recombination check: (1,800 x 8.10 + 4,200 x 8.55) / 6,000 = 8.42 years, the negra mean\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; the population, cohorts, groups and all 12,000 adults are invented composite teaching constructions declared as such in the text, and no real survey respondent or register record was studied.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; the invented composite inputs, categories, assumptions and audit protocol are fully stated in the text, tables and equations.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} CC BY 4.0
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Instituto Brasileiro de Geografia e Estatística (2022). Desigualdades sociais por cor ou raça no Brasil. \textit{Instituto Brasileiro de Geografia e Estatística}. \url{https://www.ibge.gov.br/}
+\bibitem{ref2} Bailey, S. R.; Loveman, M.; Muniz, J. O. (2013). Measures of race and the analysis of racial inequality in Brazil. \textit{Social Science Research}. \url{https://www.ebsco.com/}
+\bibitem{ref3} Loveman, M.; Muniz, J. O.; Bailey, S. R. (2012). Brazil in black and white? Race categories, the census, and the study of inequality. \textit{Ethnic and Racial Studies}. \url{https://www.tandfonline.com/}
+\bibitem{ref4} Marteleto, L. J. (2012). Educational inequality by race in Brazil, 1982-2007: Structural changes and shifts in racial classification. \textit{Demography}. \url{https://link.springer.com/}
+\bibitem{ref5} Buchmann, C.; Hannum, E. (2001). Education and stratification in developing countries: A review of theories and research. \textit{Annual Review of Sociology}. \url{https://www.annualreviews.org/}
+\bibitem{ref6} Hasenbalg, C. A. (1979). Discriminação e desigualdades raciais no Brasil. \textit{Graal}. \url{https://www.ebsco.com/}
+\bibitem{ref7} Telles, E. E. (2004). Race in Another America: The Significance of Skin Color in Brazil. \textit{Princeton University Press}. \url{https://press.princeton.edu/}
+\bibitem{ref8} Bourdieu, P.; Passeron, J.-C. (1977). Reproduction in Education, Society and Culture. \textit{SAGE Publications}. \url{https://journals.sagepub.com/}
+\bibitem{ref9} Organisation for Economic Co-operation and Development (2024). Education at a Glance 2024: OECD Indicators. \textit{OECD Publishing}. \url{https://www.oecd.org/}
+\bibitem{ref10} Telles, E. E.; Paschel, T. S. (2014). Who is Black, White, or Mixed Race? How skin color, status, and nation shape racial classification in Latin America. \textit{American Journal of Sociology}. \url{https://www.journals.uchicago.edu/}
+\bibitem{ref11} Osório, R. G. (2009). A desigualdade racial de renda no Brasil: 1976-2006. \textit{Instituto de Pesquisa Econômica Aplicada}. \url{https://www.ipea.gov.br/}
+\end{thebibliography}
+\end{document}
