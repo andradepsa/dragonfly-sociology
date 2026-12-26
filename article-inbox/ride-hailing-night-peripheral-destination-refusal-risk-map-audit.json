@@ -1,0 +1,358 @@
+{
+  "title": "The Red Zone at Midnight: Night Ride-Hailing Refusal, Risk Maps and Peripheral Destinations",
+  "slug": "ride-hailing-night-peripheral-destination-refusal-risk-map-audit",
+  "discipline": "Sociology",
+  "bncc": "EM13CHS202",
+  "journal": "Dragonfly Journal of Sociology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T16:50:16Z",
+  "article_type": "theoretical",
+  "abstract": "A ride-hailing screen can offer the same button to every passenger while delivering a different city after midnight. The objective of this article is to audit night refusal of peripheral destinations in one invented teaching dossier. It asks how much of the gap survives equal pickup distance, and how fares, empty returns and a risk map contribute. The method recalculates 2,400 declared requests, split evenly between central and peripheral destinations and balanced by pickup distance. The results show acceptance reaching eighty-five percent centrally but only fifty-five percent peripherally, a thirty-point gap that composition cannot explain. Cancellation then widens the completion gap to 36.75 percentage points. Peripheral trips pay more per trip yet less per working hour, because the empty return is unpaid. Raw incident counts also misrank zones once trip exposure is considered. A seven-real return bonus restores hourly parity, and combined bonus plus verified safety information reaches about 905 completions against 969 centrally. The conclusion is that refusal is a system outcome, not only individual preference. Therefore, regulators should demand stratified acceptance, cancellation, fare and map-denominator tables, and platforms should fund return time without branding neighbourhoods.",
+  "keywords": [
+    "ride-hailing refusal",
+    "risk map",
+    "peripheral neighbourhoods",
+    "algorithmic management",
+    "night mobility",
+    "service audit"
+  ],
+  "classification": [
+    "Sociology",
+    "Sociology of Technology",
+    "Urban Sociology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At eleven at night, a phone screen glows on a quiet peripheral street. A nurse finishing a late shift requests a car home. The application shows nearby vehicles moving along the avenue. Her request spins, expires, and asks her to try again. Across the city, a similar request toward a central avenue is accepted quickly. Neither passenger sees the decision that separates them. No driver announces a refusal, and no office stamps a denial. The city simply becomes easier to cross in one direction than another.\n\nThat quiet asymmetry is the problem examined in this article. The catalogue variant behind the study concerns a ride-hailing application refusing night trips. The refused trips go toward peripheral neighbourhoods, guided by a risk map. Earlier treatments of that variant can ask whether refusals happen at all. This article asks a narrower and more mechanical question instead. Which part of the gap survives after pickup distance is held constant? And which part is produced by the map, the fare, and the empty return?\n\nThe objective of this article is to audit that refusal gap. It uses one invented night dossier, declared as invented throughout. The dossier contains 2,400 requests between ten at night and two in the morning. Exactly 1,200 requests end in central destinations. Exactly 1,200 requests end in peripheral destinations. Each destination group is split evenly by pickup distance. That balanced design is deliberate, not a claim about any real city. It lets arithmetic separate composition from treatment inside each stratum.\n\nPlatform work research shows why such separation matters sociologically. Algorithmic management can govern workers through information asymmetry and soft control [1]. Drivers may see a destination, a fare, and a coloured zone. Passengers usually see only waiting time and a final price. Field experiments in transport network companies found unequal treatment by passenger identity [2]. Those findings warn against treating every refusal as a neutral market outcome. They also warn against treating every gap as proof of one motive. A careful audit must decompose before it accuses.\n\nBrazilian law gives the question a public frame as well. Law 13,640 of 2018 placed ride-hailing inside municipal transport regulation [3]. Cities may therefore ask platforms for evidence about service coverage. A coverage question is not answered by counting registered drivers. It is answered by asking whose request becomes a completed trip. Night workers, hospital visitors, and returning students all depend on that conversion. A map colour can quietly decide whether that conversion happens.\n\nThree mechanisms are separated in the pages that follow. First, pickup distance may explain part of any raw refusal gap. Second, the empty return after drop-off may make peripheral trips pay less per hour. Third, a risk map built on raw incident counts may misrank places. Each mechanism suggests a different remedy and a different responsible actor. Distance points toward dispatch radius and driver positioning. Return cost points toward fare design and deadhead compensation. Map error points toward denominators, exposure, and public audit rights.\n\nThe article proceeds as a theoretical audit, not field research. No real passenger, driver, platform, or neighbourhood was studied. Every count, fare, waiting time, and scenario is an invented teaching construction. The value lies in showing which records a real audit should demand. It also shows which conclusions a raw percentage cannot support alone. A thirty-point gap can hide several different social processes. Naming those processes is the first step toward governing them fairly.\n\nThe original contribution of this article is a decomposition discipline. It refuses to let one percentage carry four different explanations. Distance, return cost, map error, and cancellation are priced separately. That separation is a new framework for reading night-service inequality. It can travel to taxis, delivery platforms, and ambulance dispatch audits. Each setting has its own geography, but the accounting questions repeat. Who is offered service, who waits, who cancels, and who pays for emptiness?\n\nConsider the nurse again, because abstraction can hide the stakes. She has already worked a full shift caring for strangers. Her journey home is not discretionary consumption or nightlife. It is the final segment of essential urban labour. Hospitals, warehouses, bakeries, and bus depots all release workers at night. Those workers disproportionately live where housing is cheaper. A refusal system therefore taxes the very labour that sustains the centre. The centre enjoys their work and returns them slowly, or not at all.\n\nThat temporal dimension deserves emphasis in urban sociology. Daytime maps show a connected metropolitan region. Night maps can show an archipelago of unequal access. Frequency falls, alternatives vanish, and waiting becomes exposure. A thirty-point acceptance gap means something different at noon. At noon, another bus, train, or taxi may arrive soon. At midnight, refusal can end the journey altogether. Time of day is thus a multiplier of spatial inequality. Any audit averaging all hours together would dilute the harm."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sociology begins here with classification, because a risk map is a classification device. Fourcade and Healy describe classification situations that sort people into unequal chances [4]. A coloured zone does similar work before any driver decides. It attaches a reputation to an address rather than to a person. The passenger inherits that reputation through a destination pin. She may be a nurse, a student, or a grandmother. The screen reduces her journey to a direction and a colour.\n\nAlgorithms also shape what counts as relevant knowledge in a decision. Gillespie argues that algorithms promise relevance through patterned selection and anticipation [5]. A risk score selects some past events and ignores others. It anticipates danger from location, hour, and trip history. What it cannot show is the uncertainty behind that anticipation. A driver receives a colour, not a confidence interval. A passenger receives silence, not an explanation she can contest.\n\nDiscrimination through data rarely needs an explicit discriminatory rule. Barocas and Selbst show how data mining can reproduce disadvantage through proxies [6]. Postcode, destination, payment method, and trip length can all become proxies. None of those variables needs to name race, class, or gender. Yet each can correlate with the social geography of a segregated city. Removing a sensitive field therefore does not remove the underlying pattern. The audit must test outcomes, not only inspect input lists.\n\nBenjamin extends that warning to technologies presented as neutral fixes. Her account of the New Jim Code links innovation to older hierarchies [7]. A safety feature can protect drivers and still burden peripheral residents. Both effects can be real at the same time. Recognising one effect does not cancel the other. Good policy must measure protection and exclusion together. It must also ask who was consulted when the threshold was set.\n\nEubanks documents how automated systems can punish the poor through administrative design [8]. Her cases concern welfare, housing, and child protection systems. Ride-hailing differs because drivers also face genuine night risks. Still, the design lesson travels across those settings. A system can produce unequal access without any single villain. Feedback loops then make the original classification look confirmed. Fewer completed trips generate fewer ordinary records from peripheral streets. Incident reports remain, while uneventful journeys disappear from the denominator.\n\nPlatform labour research adds the driver side of that loop. Van Doorn describes platform labour as mediated by data, ratings, and algorithmic control [9]. A driver refusing a trip may be managing income, fatigue, or fear. Wood and colleagues found that platform workers combine autonomy with intense insecurity [10]. Refusal can therefore be a defensive act inside precarious work. That fact complicates any story of individual prejudice alone. It does not make the passenger burden disappear, however.\n\nCalo and Rosenblat argue that platforms can exploit information asymmetry over both sides [11]. The platform knows demand, supply, price elasticity, and refusal histories. Drivers and passengers each see a fragment of that picture. This asymmetry is itself a sociological fact, not background detail. It determines who can prove discrimination and who must merely suspect it. It also determines who can redesign the choice architecture quickly. A fare bonus, a hidden destination, or a new map threshold is a platform decision.\n\nNoble shows how search and ranking systems can encode social hierarchies [12]. Her work concerns information retrieval rather than urban transport. The shared mechanism is the authority of an ordered display. A red zone looks like knowledge even when its denominator is weak. Colour travels faster than methodology in a tired driver's mind. At midnight, nobody reads a technical appendix before tapping decline. Interface design therefore belongs inside the sociology of discrimination.\n\nThese perspectives generate three testable expectations for the audit. First, the refusal gap should persist within equal pickup-distance strata. Second, peripheral trips should show lower gross earnings per working hour. Third, raw incident counts should misrank zones once trip exposure is considered. If all three hold in the invented dossier, remedies must be combined. Hiding destinations alone would leave return costs untouched. Paying bonuses alone would leave a misleading map in place. Fixing the map alone would leave drivers bearing unpaid empty kilometres.\n\nA further concept is territorial stigma, developed in urban studies. Wacquant describes neighbourhoods burdened by reputations that precede their residents [4]. A red map zone operationalises that stigma in software. It converts reputation into a routine, repeatable decision input. Unlike gossip, it applies identically thousands of times per night. Unlike a police cordon, it leaves no visible barrier to photograph. Its very smoothness makes it hard to contest politically. Residents experience outcomes without ever seeing the classifying instrument.\n\nGender and care work intersect with that stigma at night. Women returning from care shifts may face both refusal and harassment risks. Waiting longer in public space is not gender-neutral exposure. Nor is walking home through unlit streets an equal fallback. An audit disaggregated only by destination would miss those layers. Real records should therefore include hour, trip purpose proxies, and waiting conditions. They should do so without exposing individual passengers to new surveillance. Privacy protection and inequality measurement must be designed together.\n\nThe sociology of quantification adds one more warning here. Numbers do not merely describe the night city; they reorganise it. Once a zone is scored, drivers route around it. Once drivers route around it, ordinary trip data thin out. Once data thin out, each incident weighs more heavily. The score then appears to confirm itself through its own effects. Breaking that loop requires deliberate counterfactual measurement. Auditors must ask what the rate would be under equal service."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared teaching dossier with balanced strata. It imagines 2,400 night requests in one unnamed Brazilian city. Requests occur between ten at night and two in the morning. Half end in central destinations and half in peripheral destinations. Within each destination group, 600 pickups are short. A short pickup means the nearest offered driver is within one kilometre. The other 600 pickups in each group are long. A long pickup means that driver is more than one kilometre away.\n\nAcceptance means a driver accepts within ten minutes. Cancellation means an accepted trip is cancelled before pickup. Completion means the passenger is picked up and delivered. Those three stages must not be collapsed into one rate. A platform can look inclusive at acceptance and exclusionary at completion. Conversely, a remedy can raise acceptance while raising later cancellations. The audit therefore follows each request through every stage.\n\nKitchin argues that algorithms should be studied through their data, design, and effects [13]. This audit follows that advice in a simplified form. It examines the map data, the fare design, and the outcome distribution. It does not claim access to proprietary code or real logs. Pasquale warns that black-box systems resist exactly that kind of scrutiny [14]. The invented dossier is a substitute for records a regulator should obtain. Its numbers teach the audit logic without impersonating evidence.\n\nFour calculations organise the development section. The first compares acceptance rates between destination groups. The second decomposes that gap by pickup-distance stratum. The third follows cancellations into completed trips per hundred requests. The fourth converts fares and empty returns into gross earnings per hour. A fifth calculation audits the risk map with exposure denominators. Each calculation uses only inputs stated in this article.\n\nCounterfactual protocols are then compared under explicit assumptions. Protocol A hides the destination until pickup. Protocol B pays a seven-real return bonus on peripheral trips. The third scenario promises dispatch priority toward the centre afterwards. The fourth scenario joins payment with checked safety details. These are scenarios, not forecasts about any real platform. Their purpose is to reveal trade-offs between acceptance and cancellation. A protocol that merely moves refusal later has not solved exclusion.\n\nSensitivity checks bound the headline claims. Peripheral acceptance is varied between fifty and sixty percent. Cancellation after acceptance is varied between fifteen and twenty-five percent. The return bonus is varied between four and ten reais. Those ranges show which conclusions depend on exact invented inputs. The direction of the gap should survive reasonable variation. Its precise size should not be quoted outside this teaching dossier.\n\nThree limits govern every interpretation that follows. First, invented numbers cannot prove discrimination by any real company. Second, destination is an imperfect proxy for passenger identity. Third, driver safety concerns are treated as real, not dismissed. A serious audit would need platform logs, driver interviews, and passenger records. It would also need incident data with exposure denominators and reporting rates. Until then, this article offers a method and a warning. The warning is that equal screens can produce unequal cities.\n\nTwo additional safeguards structure the interpretation of every table. First, rates are always reported with their underlying counts. A percentage without a denominator can hide tiny samples. Second, gaps are reported in percentage points, not only ratios. Ratios dramatise small bases and minimise large ones. Percentage points keep the passenger count visible behind the statistic. In a group of 1,200 requests, one point equals twelve people. That translation matters when officials discuss acceptable service standards.\n\nThe dossier also distinguishes three kinds of refusal. Silent expiry means no driver accepts within ten minutes. Explicit decline means a driver sees and rejects the request. Post-acceptance cancellation means commitment is withdrawn before pickup. Platforms may record only some of those events reliably. Passengers experience all three as the same spinning screen. Drivers experience them as different decisions with different risks. A regulator should not accept a single refusal category. Each stage has distinct causes and distinct remedies.\n\nGeography is simplified into centre and periphery for teaching clarity. Real cities contain wealthy peripheries and poor central districts. They also contain corridors, hills, rivers, and gated enclaves. A serious audit would use smaller zones and travel-time bands. It would test whether the gap follows income, race, or distance. It would also examine trips between two peripheral neighbourhoods. Those lateral journeys are often the hardest to complete. The binary design here is a lens, not a map of Brazil.\n\nFinally, the audit treats driver income in gross terms only. Fuel, maintenance, insurance, and platform commission are not deducted. That simplification affects levels more than the comparison itself. Both destination types face commission on the paid leg. Only the peripheral trip imposes the longer unpaid return. Netting out costs would widen, not narrow, the hourly penalty. Readers should therefore treat parity bonuses as lower bounds. A full costing would likely require more than seven reais."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The raw acceptance gap is large enough to demand explanation. Central destinations receive 1,020 acceptances from 1,200 requests. That is an acceptance rate of eighty-five percent. Peripheral destinations receive 660 acceptances from 1,200 requests. That is an acceptance rate of fifty-five percent. The difference is thirty percentage points. In relative terms, peripheral acceptance is about sixty-five percent of central acceptance. A passenger heading outward waits inside a different service, functionally speaking.\n\nPickup distance does not explain that gap in this dossier. Among short pickups, central acceptance is 540 of 600, or ninety percent. Among short pickups, peripheral acceptance is 420 of 600, or seventy percent. The short-pickup gap is therefore twenty percentage points. Among long pickups, central acceptance is 480 of 600, or eighty percent. Among long pickups, peripheral acceptance is 240 of 600, or forty percent. The long-pickup gap is forty percentage points.\n\nComposition explains none of the headline difference here. Both destination groups contain exactly half short pickups. Both contain exactly half long pickups as well. A standard decomposition therefore assigns zero points to composition. The within-stratum gaps average to the full thirty points. Half of twenty plus half of forty equals thirty. That arithmetic matters because distance is the easiest innocent explanation. In this constructed case, the innocent explanation fails by design. A real audit must check whether it fails in real logs too [13].\n\nThe interaction between distance and destination is itself informative. A long pickup toward the centre still succeeds eighty percent of the time. A long pickup toward the periphery succeeds only forty percent. Drivers may accept travel toward future demand but not away from it. The destination changes the meaning of the same pickup distance. That pattern fits the information-asymmetry account of platform control [11]. It also fits a simple earnings calculation by an insecure worker [10]. Both readings can be true simultaneously, and remedies differ accordingly.\n\nCancellation widens the gap after acceptance. Central trips record 51 cancellations among 1,020 acceptances. That is a cancellation rate of five percent. Peripheral trips record 132 cancellations among 660 acceptances. That is a cancellation rate of twenty percent. Completed central trips therefore number 969. Completed peripheral trips number only 528. Per hundred requests, completion is 80.75 centrally and 44 peripherally. The completion gap is 36.75 percentage points, wider than acceptance alone.\n\nMedian waiting time tells the same story in lived minutes. The invented median wait is six minutes for central destinations. The invented median wait is fourteen minutes for peripheral destinations. Eight extra minutes at midnight is not a trivial inconvenience. It can mean a missed bus connection or a long walk home. It can also mean standing alone where lighting is poor. Waiting is therefore part of the service, not a prelude to it. An audit reporting only completed-trip prices would miss that burden entirely.\n\nFare arithmetic explains part of driver reluctance without excusing the outcome. A typical central trip pays twenty-eight reais and takes thirty minutes. The empty return or repositioning then takes ten minutes. The full cycle is forty minutes for twenty-eight reais. Gross earnings equal forty-two reais per working hour. A typical peripheral trip pays forty-two reais and takes forty-five minutes. Its empty return takes twenty-five minutes toward future demand. The full cycle is seventy minutes for forty-two reais. Gross earnings equal thirty-six reais per working hour.\n\nThe peripheral trip pays more per trip and less per hour. That distinction is invisible in a passenger-facing fare display. It is highly visible to a driver deciding at midnight. A seven-real return bonus would raise the peripheral fare to forty-nine. Forty-nine reais over seventy minutes also equals forty-two per hour. The bonus exactly restores hourly parity in this invented example. Parity does not guarantee acceptance, because safety and fatigue remain. It does remove one measurable economic penalty for serving the periphery.\n\nRavenelle shows that sharing-economy workers absorb risks once carried by firms [15]. Empty return kilometres are exactly such a transferred risk. Fuel, tyre wear, and unpaid time fall on the driver. The platform still earns commission on the completed outward trip. Asking drivers individually to subsidise peripheral access is therefore unstable. It converts a public coverage problem into private moral pressure. A bonus socialises that cost through the fare or the platform margin. Which party should pay is a policy choice, not arithmetic.\n\nThe risk map adds a second, independent distortion. Consider peripheral Zone A with thirty-six reported incidents. Consider central Zone B also with thirty-six reported incidents. A raw-count map colours both zones the same shade of red. Yet Zone A generated only 18,000 night trips in the dossier. Its rate is twenty incidents per ten thousand trips. Zone B generated 72,000 night trips in the same period. Its rate is five incidents per ten thousand trips. Identical colours hide a fourfold difference in exposure-adjusted risk.\n\nThe reverse error is equally possible under raw counts. Zone C records only twelve reported incidents. A raw-count map colours Zone C reassuringly green. But Zone C generated only 4,000 night trips. Its rate is thirty incidents per ten thousand trips. That is the highest rate among the three zones. Low counts can reflect low service rather than low danger. Refusals shrink the denominator and then disguise the resulting rate. This is the feedback loop Eubanks warns about in automated systems [8].\n\nReporting bias deepens the map problem further. Incidents near cameras and police posts are more likely to be recorded. Incidents on unlit streets may never enter any database. Drivers may also report selectively after frightening experiences. None of those processes is random across urban space. Barocas and Selbst would call the resulting variables proxies with histories [6]. A responsible map would publish counts, trips, rates, and uncertainty together. It would also expire old incidents instead of branding places forever.\n\nTicona and Mateescu show how platform workers use visibility to manage risk [16]. Drivers share warnings, screenshots, and informal maps with each other. Those peer networks can correct official silence about real dangers. They can also amplify rumours about whole neighbourhoods. A formal map enters that existing information ecology. It does not replace gossip; it gives gossip an official colour. Governance must therefore include correction channels for residents and drivers. A neighbourhood should be able to contest its own label.\n\nProtocol A hides the destination until pickup. Under the stated assumption, peripheral acceptance rises to seventy-eight percent. That produces 936 acceptances from 1,200 requests. But eighteen percent of accepted trips are then cancelled after reveal. Completed trips equal about 768, still below 969 centrally. Refusal has moved later and become more confrontational. Drivers also lose information relevant to their own safety planning. Concealment treats a structural problem as an information trick. It may help some passengers while corroding driver trust.\n\nProtocol B pays the seven-real return bonus instead. Peripheral acceptance is assumed to rise to seventy-five percent. That produces 900 acceptances from 1,200 requests. Cancellation after acceptance falls to ten percent in the scenario. Completed trips equal 810, a gain of 282 over baseline. The cost is seven reais on each completed peripheral trip. Across 810 trips, that cost totals 5,670 reais in the dossier. Whether passengers, platforms, or municipalities pay remains open.\n\nProtocol C guarantees priority for a central-bound next dispatch. Acceptance rises to seventy-two percent, or 864 trips. Cancellation is assumed at twelve percent after acceptance. Completed trips equal about 760 in that scenario. The guarantee attacks the empty-return problem without immediate cash. But it depends on enough central-bound demand existing later. At two in the morning, that promise may be worth little. Priority queues can also shift waiting onto other drivers.\n\nProtocol D combines the bonus with verified safety information. Exact pickup points, lighting notes, and verified passenger identity are shown. Acceptance rises to eighty-two percent, or 984 trips. Cancellation falls to eight percent after acceptance. Completed trips equal about 905 in the combined scenario. That approaches the central completion count of 969. The remaining gap is 64 completed trips per 1,200 requests. Combination works better because the mechanisms were never only one thing.\n\nSensitivity analysis keeps those conclusions honest. If peripheral acceptance were sixty percent, acceptances would be 720. With twenty percent cancellation, completions would be 576. That still trails central completion by 393 trips. If acceptance were fifty percent, completions would fall to 480. The exact gap moves, but its direction does not. A four-real bonus yields hourly earnings near 39.4 reais. A ten-real bonus yields about 44.6 reais per hour. Seven reais remains the parity point under stated cycle times.\n\nWhat should a regulator demand from a real platform? First, acceptance and completion rates by destination zone and hour. Second, pickup-distance strata, so composition cannot hide treatment. Third, cancellation stage, distinguishing before and after destination reveal. Fourth, fare, bonus, and empty-return time per completed trip. Fifth, map inputs with counts, exposure, rates, and expiry rules. Those five tables would convert suspicion into auditable evidence [14]. They would also protect drivers from unsupported accusations of prejudice.\n\nWhat should residents demand for themselves? A public explanation of how their neighbourhood acquired its colour. A correction process when lighting, policing, or land use changes. A service standard measured in completed trips, not registered cars. Benjamin's warning applies directly to that demand [7]. A safety technology that cannot be contested becomes a governing technology. Contestability is therefore not an administrative luxury. It is the difference between protection and stigma.\n\nThe strongest objection deserves a direct answer. Drivers face real violence, robbery, and harassment at night. No audit should ask an individual driver to accept danger. But individual refusal rights and collective coverage duties can coexist. The platform can pay for return time and improve pickup safety. The city can light pickup points and staff late-night hubs. The map can show rates instead of branding whole districts. Safety and access are joint design problems, not rival slogans.\n\nA second objection concerns passenger responsibility for higher fares. Peripheral residents often earn less and travel farther already. Charging them the full return bonus would deepen spatial inequality. Platform commission, surge revenue, or municipal subsidy could share the cost. Law 13,640 gives municipalities a regulatory handle for that negotiation [3]. The exact funding mix is political and local. The audit contribution is to price the hidden subsidy drivers currently provide. Once priced, that subsidy can be debated openly.\n\nWaiting-time distribution adds detail beyond the median figures. Suppose the ninetieth percentile wait centrally is eleven minutes. Suppose the peripheral ninetieth percentile reaches twenty-eight minutes. The worst-served tenth then faces nearly half an hour outside. Averages and medians can hide that tail of abandonment. Service standards should therefore cap tail waiting, not only means. A city might require ninety percent pickup within fifteen minutes. Such a standard would make peripheral failure administratively visible. It would also give platforms a target they can engineer toward.\n\nSurge pricing interacts with refusal in a troubling way. When peripheral supply collapses, dynamic pricing may raise fares sharply. Higher fares could attract drivers, which is the intended mechanism. But the passenger least able to pay faces the highest price. She pays more precisely because her neighbourhood is underserved. That is a scarcity tax on spatial disadvantage. Bonus funding through surge revenue would recycle that tax. Whether it does so transparently is an audit question. Platforms should report where surge income is spent geographically.\n\nDriver positioning before the request also matters greatly. Drivers cluster where previous trips ended and demand is dense. Peripheral drop-offs strand them far from that density. Anticipating stranding, they decline the outward trip itself. The system thus punishes destinations for lacking future demand. Municipal late-night hubs could break that anticipation cycle. Staffed pickup points near hospitals and transport terminals would help. They would concentrate passengers, lighting, and driver confidence together. Infrastructure, not only software, belongs in the remedy set."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A red zone on a phone screen looks like information. In this audit, it behaved more like an institution. It sorted destinations, shaped driver calculations, and burdened night passengers. Classification situations produce unequal chances before any individual choice [4]. That is why the refusal gap cannot be read as simple preference. Nor can it be read as proof of one driver's prejudice. It is a system outcome with separable, measurable parts.\n\nThe invented dossier produced three clear findings. Acceptance differed by thirty percentage points between destination groups. Pickup-distance composition explained none of that difference. Cancellation then widened the completion gap to 36.75 points. Peripheral trips also paid less per working hour despite higher fares. Raw incident counts misranked zones once trip exposure was considered. Each finding points to a different lever for change.\n\nCombined remedies outperformed concealment in the scenarios tested. Hiding destinations moved refusal later and raised cancellations. A return bonus restored hourly parity and raised completions. Verified safety information strengthened that effect further. Together, bonus and information reached about 905 completions. Central destinations completed 969 trips in the same dossier. The remaining gap was smaller, visible, and therefore governable.\n\nThe conclusion is that equal screens are not equal service. A platform can offer the same button to every passenger. It can still deliver a different city after midnight. Sociological auditing must follow requests through acceptance, cancellation, and completion. It must price empty returns and interrogate map denominators. It must protect drivers without branding neighbourhoods forever. Only then can a risk map inform decisions without quietly deciding who gets home.\n\nThree practical standards follow from the analysis for any city. First, publish completion rates by zone and hour every quarter. Second, require map denominators, expiry dates, and correction procedures. Third, price the empty return instead of hiding it in refusals. Those standards are modest compared with banning platforms outright. They preserve driver choice while making collective outcomes accountable. They also give residents evidence for democratic argument. A neighbourhood with numbers can negotiate; a neighbourhood with anecdotes is dismissed.\n\nFor researchers, the next step is access to real records. Platform logs would test every mechanism proposed in this article. Driver interviews would reveal how colours are actually interpreted. Passenger diaries would capture waiting, walking, and forgone journeys. Incident records would need exposure and reporting-rate adjustments. Combining those sources would move beyond this teaching dossier. Until then, invented arithmetic still performs useful public work. It shows officials exactly which tables to request first.\n\nFor drivers, fairness requires recognising unpaid time as work. The empty return is not leisure between profitable trips. It is labour imposed by the geography of demand. Paying for it protects drivers and passengers simultaneously. That alignment is politically valuable in a polarised debate. It avoids framing access as charity extracted from workers. It frames coverage as a cost of operating a citywide service. Whoever profits from the network should help fund its edges.\n\nThe nurse on the peripheral street remains the test case. A just system gets her home safely after her shift. It does so without endangering the driver who carries her. It explains its map, pays its return costs, and publishes its gaps. Anything less converts a public city into a private archipelago. The screen will still glow, and cars will still circulate nearby. Sociological auditing exists to ask why they do not stop.\n\nOne final caution concerns the language of risk itself. Calling a whole neighbourhood risky transfers suspicion to its residents. It can affect insurance, credit, policing, and property values beyond transport. Data collected for driver safety should not leak into those domains. Purpose limitation is therefore part of responsible map governance. A colour created for midnight dispatch must stay inside that purpose. Otherwise, a narrow safety tool becomes a general stigma machine. Auditing the map means auditing its travels across institutions too.\n\nThat institutional caution completes the audit, because every classification deserves a boundary, an expiry date, and a public owner answerable for it."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented night requests, acceptance and completion by destination.",
+      "source": "Invented teaching dossier stated in this article: 2,400 requests, 1,200 central and 1,200 peripheral destinations.",
+      "rows": [
+        [
+          "Destination",
+          "Requests",
+          "Accepted",
+          "Cancelled after acceptance",
+          "Completed"
+        ],
+        [
+          "Central",
+          "1200",
+          "1020 (85 percent)",
+          "51 (5 percent)",
+          "969 (80.75 percent)"
+        ],
+        [
+          "Peripheral",
+          "1200",
+          "660 (55 percent)",
+          "132 (20 percent)",
+          "528 (44 percent)"
+        ],
+        [
+          "Gap",
+          "0",
+          "30 percentage points",
+          "15 percentage points",
+          "36.75 percentage points"
+        ]
+      ]
+    },
+    {
+      "caption": "Acceptance by pickup-distance stratum in the invented dossier.",
+      "source": "Balanced strata stated in this article: 600 short and 600 long pickups in each destination group.",
+      "rows": [
+        [
+          "Stratum",
+          "Central accepted",
+          "Peripheral accepted",
+          "Gap"
+        ],
+        [
+          "Short pickup",
+          "540 of 600 (90 percent)",
+          "420 of 600 (70 percent)",
+          "20 points"
+        ],
+        [
+          "Long pickup",
+          "480 of 600 (80 percent)",
+          "240 of 600 (40 percent)",
+          "40 points"
+        ],
+        [
+          "All requests",
+          "1020 of 1200 (85 percent)",
+          "660 of 1200 (55 percent)",
+          "30 points"
+        ]
+      ]
+    },
+    {
+      "caption": "Risk-map zones under raw counts and exposure-adjusted rates.",
+      "source": "Invented zone counts and night-trip exposure stated in this article.",
+      "rows": [
+        [
+          "Zone",
+          "Reported incidents",
+          "Night trips",
+          "Rate per 10000 trips",
+          "Raw-count colour"
+        ],
+        [
+          "A peripheral",
+          "36",
+          "18000",
+          "20",
+          "Red"
+        ],
+        [
+          "B central",
+          "36",
+          "72000",
+          "5",
+          "Red"
+        ],
+        [
+          "C low service",
+          "12",
+          "4000",
+          "30",
+          "Green"
+        ]
+      ]
+    },
+    {
+      "caption": "Four counterfactual protocols for peripheral destinations.",
+      "source": "Scenario assumptions stated in this article; baseline completion is 528 and central completion is 969.",
+      "rows": [
+        [
+          "Protocol",
+          "Accepted",
+          "Cancellation",
+          "Completed",
+          "Main trade-off"
+        ],
+        [
+          "A Hide destination",
+          "936",
+          "18 percent",
+          "768",
+          "Refusal moves later"
+        ],
+        [
+          "B Return bonus",
+          "900",
+          "10 percent",
+          "810",
+          "Seven reais per trip"
+        ],
+        [
+          "C Priority dispatch",
+          "864",
+          "12 percent",
+          "760",
+          "Depends on later demand"
+        ],
+        [
+          "D Bonus plus safety information",
+          "984",
+          "8 percent",
+          "905",
+          "Highest cost and coordination"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Acceptance gap: 1020/1200 - 660/1200 = 85 percent - 55 percent = 30 percentage points",
+    "Decomposition: 0.5 x 20 points + 0.5 x 40 points = 30 points; composition effect = 0",
+    "Central completion: 1020 - 51 = 969; 969/1200 = 80.75 percent",
+    "Peripheral completion: 660 - 132 = 528; 528/1200 = 44 percent; gap = 36.75 points",
+    "Central hourly gross: 28 reais / 40 minutes x 60 = 42 reais per hour",
+    "Peripheral hourly gross: 42 reais / 70 minutes x 60 = 36 reais per hour",
+    "Bonus parity: (42 + 7) reais / 70 minutes x 60 = 42 reais per hour",
+    "Zone A rate: 36 / 18000 x 10000 = 20 incidents per 10000 trips",
+    "Zone B rate: 36 / 72000 x 10000 = 5 incidents per 10000 trips",
+    "Zone C rate: 12 / 4000 x 10000 = 30 incidents per 10000 trips",
+    "Protocol D completion: 984 x 0.92 = 905.28, about 905 completed trips",
+    "Bonus cost in Protocol B: 810 completed trips x 7 reais = 5670 reais"
+  ],
+  "references": [
+    {
+      "authors": "Rosenblat, A.; Stark, L.",
+      "year": 2016,
+      "title": "Algorithmic Labor and Information Asymmetries: A Case Study of Uber's Drivers",
+      "source": "International Journal of Communication",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Ge, Y.; Knittel, C. R.; MacKenzie, D.; Zoepf, S.",
+      "year": 2016,
+      "title": "Racial and Gender Discrimination in Transportation Network Companies",
+      "source": "National Bureau of Economic Research",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Brazil",
+      "year": 2018,
+      "title": "Law 13640 of 26 March 2018: Regulation of Paid Private Individual Passenger Transport",
+      "source": "Presidencia da Republica",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Fourcade, M.; Healy, K.",
+      "year": 2017,
+      "title": "Seeing Like a Market",
+      "source": "Annual Review of Sociology",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Gillespie, T.",
+      "year": 2014,
+      "title": "The Relevance of Algorithms",
+      "source": "MIT Press",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Barocas, S.; Selbst, A. D.",
+      "year": 2016,
+      "title": "Big Data's Disparate Impact",
+      "source": "California Law Review",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Benjamin, R.",
+      "year": 2019,
+      "title": "Race After Technology: Abolitionist Tools for the New Jim Code",
+      "source": "Polity Press",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Eubanks, V.",
+      "year": 2018,
+      "title": "Automating Inequality: How High-Tech Tools Profile, Police, and Punish the Poor",
+      "source": "St. Martin's Press",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "van Doorn, N.",
+      "year": 2017,
+      "title": "Platform Labor: On the Gendered and Racialized Exploitation of Low-Income Service Work in the On-Demand Economy",
+      "source": "Information, Communication and Society",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Wood, A. J.; Graham, M.; Lehdonvirta, V.; Hjorth, I.",
+      "year": 2019,
+      "title": "Good Gig, Bad Gig: Autonomy and Algorithmic Control in the Global Gig Economy",
+      "source": "Work, Employment and Society",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Calo, R.; Rosenblat, A.",
+      "year": 2017,
+      "title": "The Taking Economy: Uber, Information, and Power",
+      "source": "Columbia Law Review",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Noble, S. U.",
+      "year": 2018,
+      "title": "Algorithms of Oppression: How Search Engines Reinforce Racism",
+      "source": "New York University Press",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Kitchin, R.",
+      "year": 2017,
+      "title": "Thinking Critically About and Researching Algorithms",
+      "source": "Information, Communication and Society",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Pasquale, F.",
+      "year": 2015,
+      "title": "The Black Box Society: The Secret Algorithms That Control Money and Information",
+      "source": "Harvard University Press",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Ravenelle, A. J.",
+      "year": 2019,
+      "title": "Hustle and Gig: Struggling and Surviving in the Sharing Economy",
+      "source": "University of California Press",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Ticona, J.; Mateescu, A.",
+      "year": 2018,
+      "title": "Trusted Strangers: Carework Platforms' Cultural Entrepreneurs in the On-Demand Economy",
+      "source": "New Media and Society",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the city, passengers, drivers, platform, requests, fares, zones and scenarios are invented teaching constructions declared as such in the text, and no real platform or neighbourhood was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented dossier inputs, categories, assumptions and audit protocol are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
