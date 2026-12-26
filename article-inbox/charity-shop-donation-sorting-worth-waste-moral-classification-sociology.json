@@ -1,0 +1,210 @@
+{
+  "abstract": "Objective: This article examines charity shop donation sorting, the back-room work that decides whether a donated coat, book, toy or kettle becomes stock, rag, recycling or waste. The problem is that generosity arrives unsorted, while the shop must sell order, cleanliness and trust. Method: The study uses a theoretical analysis and comparative review of research on second-hand cultures, waste, classification and moral economies. It follows donations through five moments: the doorstep handover, the sorting table, pricing, the shop floor and the unsold remainder. Result: The evidence shows that sorters perform moral classification under material pressure. They translate smell, stains, fashion, safety rules and likely buyers into judgements of worth. Donors imagine a future user, but sorters imagine a shelf, a price tag and a complaint. This gap produces gratitude at the counter and rejection behind the curtain. Conclusion: Donation sorting is therefore a small welfare institution. It redistributes goods, absorbs household surplus and quietly decides which objects deserve another social life. Recognising sorters as classifiers, not merely helpers, changes how charities should train, thank and protect them. The contribution is a framework linking worth, waste and dignity in everyday redistribution.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology of consumption",
+    "Material culture",
+    "Sociology of waste"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, reviewed the literature, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was generated; all sources cited are listed in the references.",
+    "ethics": "No new human-subject data were collected; the article is a theoretical analysis of published research and recurrent public situations.",
+    "funding": "This research received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "SellableWorth = Condition + Safety + Fashion + LocalDemand + Story - HandlingCost",
+    "HiddenInvoice = SortingTime + Storage + DisposalCost - RagValue"
+  ],
+  "keywords": [
+    "charity shops",
+    "donation sorting",
+    "moral classification",
+    "second-hand cultures",
+    "waste",
+    "redistribution"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T16:43:00Z",
+  "references": [
+    {
+      "authors": "Douglas, Mary",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Purity and Danger: An Analysis of Concepts of Pollution and Taboo",
+      "url": "https://www.routledge.com/Purity-and-Danger-An-Analysis-of-Concepts-of-Pollution-and-Taboo/Douglas/p/book/9780415289955",
+      "year": 1966
+    },
+    {
+      "authors": "Appadurai, Arjun",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Social Life of Things: Commodities in Cultural Perspective",
+      "url": "https://www.cambridge.org/core/books/social-life-of-things/",
+      "year": 1986
+    },
+    {
+      "authors": "Gregson, Nicky; Crewe, Louise",
+      "database": "bloomsbury",
+      "source": "Berg Publishers",
+      "title": "Second-hand Cultures",
+      "url": "https://www.bloomsbury.com/uk/secondhand-cultures-9781859735832/",
+      "year": 2003
+    },
+    {
+      "authors": "Horne, Suzanne; Maddrell, Avril",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "title": "Charity Shops: Retailing, Consumption and Society",
+      "url": "https://www.routledge.com/Charity-Shops-Retailing-Consumption-and-Society/Horne-Maddrell/p/book/9780415261463",
+      "year": 2002
+    },
+    {
+      "authors": "Hawkins, Gay",
+      "database": "rowman littlefield",
+      "source": "Rowman & Littlefield",
+      "title": "The Ethics of Waste: How We Relate to Rubbish",
+      "url": "https://rowman.com/ISBN/9780742542297/The-Ethics-of-Waste-How-We-Relate-to-Rubbish",
+      "year": 2006
+    },
+    {
+      "authors": "Reno, Joshua O.",
+      "database": "university of california press",
+      "source": "University of California Press",
+      "title": "Waste Away: Working and Living with a North American Landfill",
+      "url": "https://www.ucpress.edu/book/9780520287977/waste-away",
+      "year": 2016
+    },
+    {
+      "authors": "Gregson, Nicky; Metcalfe, Alan; Crewe, Louise",
+      "database": "sage journals",
+      "source": "Environment and Planning D: Society and Space",
+      "title": "Identity, Mobility, and the Throwaway Society",
+      "url": "https://doi.org/10.1068/d418t",
+      "year": 2007
+    },
+    {
+      "authors": "Evans, David",
+      "database": "sage journals",
+      "source": "Sociology",
+      "title": "Beyond the Throwaway Society: Ordinary Domestic Practice and a Sociological Approach to Household Food Waste",
+      "url": "https://doi.org/10.1177/0038038511416151",
+      "year": 2012
+    },
+    {
+      "authors": "Corvellec, Hervé; Stowell, Alison F.; Johansson, Nils",
+      "database": "wiley",
+      "source": "Journal of Industrial Ecology",
+      "title": "Critiques of the Circular Economy",
+      "url": "https://doi.org/10.1111/jiec.13187",
+      "year": 2022
+    },
+    {
+      "authors": "Gregson, Nicky; Crang, Mike",
+      "database": "annual reviews",
+      "source": "Annual Review of Environment and Resources",
+      "title": "From Waste to Resource: The Trade in Wastes and Global Recycling Economies",
+      "url": "https://doi.org/10.1146/annurev-environ-102014-021105",
+      "year": 2015
+    },
+    {
+      "authors": "Kopytoff, Igor",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "The Cultural Biography of Things: Commoditization as Process",
+      "url": "https://www.cambridge.org/core/books/social-life-of-things/",
+      "year": 1986
+    },
+    {
+      "authors": "Miller, Daniel",
+      "database": "polity",
+      "source": "Polity Press",
+      "title": "A Theory of Shopping",
+      "url": "https://politybooks.com/bookdetail/?isbn=9780745619248",
+      "year": 1998
+    },
+    {
+      "authors": "Millar, Kathleen M.",
+      "database": "duke university press",
+      "source": "Duke University Press",
+      "title": "Reclaiming the Discarded: Life and Labor on Rio's Garbage Dump",
+      "url": "https://www.dukeupress.edu/reclaiming-the-discarded",
+      "year": 2018
+    },
+    {
+      "authors": "Fredericks, Rosalind",
+      "database": "duke university press",
+      "source": "Duke University Press",
+      "title": "Garbage Citizenship: Vital Infrastructures of Labor in Dakar, Senegal",
+      "url": "https://www.dukeupress.edu/garbage-citizenship",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A black bag arrives at the counter on a wet Saturday. Inside are three jumpers, a cracked teapot, a child's shoe without its pair and a wedding dress folded with unusual care. The donor smiles and says that everything is clean. The volunteer thanks her warmly, carries the bag through a curtain and opens it beside a table already covered with books, cables and a toaster missing its crumb tray. Within four minutes, the bag has become several different futures. One jumper is steamed for the rail. One is bagged as rag by weight. The teapot goes to a box marked bric-a-brac, the single shoe to waste, and the dress to a rail where it will wait for a body, a season and a story that fit.\n\nThis article asks a simple question with a difficult answer. What happens between the gift and the sale? Charity shops present themselves as places where unwanted things find new owners and money reaches good causes. That account is true, but incomplete. Before anything can be sold, someone must decide that it is sellable. Before a price can signal value, someone must absorb the risk that an object is dirty, unsafe, unfashionable, broken or simply too strange for the neighbourhood. The sorting table is where those decisions are made, usually quickly, often by volunteers, and almost always out of sight [1][2].\n\nThe problem is not only practical. Donation is a moral act performed with material things. Donors rarely describe themselves as disposing of rubbish at a charity shop. They say they are passing things on, clearing a parent's house, helping someone else or avoiding landfill. The object carries that intention. A rejection therefore feels different from ordinary waste disposal. If the shop refuses the bag, bins the contents or sells them by weight to a textile merchant, the donor's imagined act of care appears to fail. Yet the shop cannot honour every intention. Space is finite, rent is due, safety law applies and customers expect a rail that looks chosen rather than dumped [3][4].\n\nThere is a gap in how this tension is usually described. Retail studies can treat the charity shop as a low-price store. Waste studies can treat donation as diversion from landfill. Studies of giving can treat the donor as the central actor. Each view misses the sorter, the person who stands between generosity and the market and converts one into the other. The sorter reads objects the way a triage nurse reads symptoms: quickly, comparatively and with consequences. A stain is never only a stain. It may mean a bargain for a student, a complaint from a parent, a hygiene risk, a rag payment of a few pence or an hour of washing that nobody has time to give [5][6].\n\nThe objective here is to build a sociological account of that conversion. The argument is that charity shop sorting is moral classification under material pressure. Sorters judge worth through at least five tests: condition, safety, fashion, local demand and story. Condition asks whether the thing works and looks clean. Safety asks whether law, insurance and common sense permit resale. Fashion asks whether its style belongs to this year, a revived decade or no decade anyone wants. Local demand asks who actually walks past this shop on this street. Story asks whether the object can be displayed so that a buyer feels discovery rather than pity. An item that passes all five tests becomes stock. An item that fails one test may still pass another route, as rag, recycling, export, staff use or waste.\n\nThis framework is a novel contribution because it refuses to separate value from virtue. In the sorting room, economic value and moral value are made together. A nearly new coat from a known brand is easy to price and easy to praise. A worn school uniform may have low resale value and high use value for a family nearby. A stained mattress may be needed by someone and still be impossible to accept. Sorters therefore do not simply discover worth that was hidden in the object. They produce worth by matching object, place, buyer, rule and time. When the match fails, the object becomes waste, however generous the intention behind it was [7][8].\n\nThree examples show the stakes. First, fast fashion has changed the bag. Donations now include garments designed for a short life, with thin fabric, loose seams and trends that expire before the rail is filled. Second, online resale has changed the donor. Some people sell the best items themselves and donate the remainder, so the shop receives generosity after the market has skimmed the cream. Third, textile recycling markets have changed the exit route. Rag is not a moral failure if it pays, but prices fluctuate and contaminated loads can be rejected. The sorter must know all three worlds at once: the wardrobe, the website and the waste contract [9][10].\n\nThe article proceeds as follows. The theoretical background connects classification, material culture and waste. The approach explains how the analysis was built from published research and recurrent sorting situations. The development follows donations through five moments and identifies the judgements made at each one. The conclusion returns to dignity: the dignity of donors whose gifts are refused, of buyers who need low prices without shame, and of sorters whose skilled judgement is often mistaken for simple tidying.\n\nThe stakes are visible in ordinary streets. A charity shop can anchor a parade of shops, employ local staff, train volunteers and offer affordable clothing after a rent rise or a family breakdown. It can also become a dumping point when household clearance services charge money and council tips require a car. The same doorway therefore receives generosity, necessity and avoidance. Sorting separates those motives without always naming them. That separation is socially useful, but it is not free. It consumes volunteer time, back-room space and emotional patience. A serious account of charity retail must count those inputs alongside till income. Otherwise the shop appears efficient only because its hardest work is hidden behind a curtain and performed by people who are thanked rather than paid."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mary Douglas argued that dirt is matter out of place [1]. The charity shop gives that famous claim a retail form. A jumper on a rail is clothing. The same jumper in a damp bag with a broken kettle is a problem. A book on a shelf invites browsing. A box of mildewed paperbacks threatens the books beside it. Classification is therefore not an abstract mental act. It is the physical separation of things that would contaminate one another if left together. Sorters enact purity rules with gloves, spray, steam and bin bags. They decide what may touch the public floor and what must leave by the back door.\n\nArjun Appadurai and Igor Kopytoff help explain why the same object can move between regimes of value [2][11]. A coat begins as a purchase, becomes part of a wardrobe, then a memory, then clutter, then a donation, then stock, then perhaps a costume, a rag or landfill. Its biography is not a straight decline. Value can rise again when vintage fashion returns or when a buyer needs exactly that size before a job interview. Kopytoff's cultural biography of things is visible on the sorting table, where workers ask not only what an item is but what it has been and what it could plausibly become. A christening gown, a football shirt and a funeral suit each carry a past that can help or hinder resale.\n\nNicky Gregson and Louise Crewe showed that second-hand cultures are not a single market for cheap goods [3]. Charity shops, car boot sales, vintage boutiques and online platforms create different kinds of value and different kinds of shopper. The charity shop occupies a delicate position. It must look respectable enough for donors and browsers who enjoy a bargain, while remaining cheap enough for people who depend on it. That balance shapes sorting. Too much damaged stock makes the shop look like a tip. Too much polished boutique pricing makes it look like a business exploiting donations. Sorters protect the boundary by removing the worst items and pricing the best items with care.\n\nSuzanne Horne and Avril Maddrell placed charity shops inside the history of voluntary action and retail change [4]. Their work matters because the shop is neither pure gift nor pure commerce. Money from the till funds services elsewhere, while the goods on the rail came without a purchase price. This hybrid form creates a moral accounting problem. If a donated dress sells for a high price, has the charity used the gift well or profited from generosity? If it sells for very little, has the charity honoured the donor or wasted the gift? Sorters and pricers answer those questions daily, often without naming them. A price tag is a small public theory of what a gift is worth.\n\nDaniel Miller's work on shopping warns against treating consumption as shallow [12]. Buying in a charity shop can be care for a child, thrift learned in childhood, environmental commitment, pleasure in hunting or necessity after a bill has emptied the week. The buyer is not a passive endpoint. Anticipated buyers guide sorting long before anyone reaches the till. A sorter who knows that local students arrive in September will keep bedding and pans. A sorter near a hospital will keep loose clothing and large-print books. A sorter in a wealthy suburb may receive designer labels and still struggle to sell formal wear. Local knowledge is a form of market research carried in memory.\n\nWaste theory adds the exit routes. Gay Hawkins described waste as a problem of ethics and governance, not only disposal [5]. Joshua Reno showed how waste workers make value and stigma at the same time [6]. Charity sorters resemble waste workers in one respect: they handle what households no longer want. They differ in another respect: the material arrives wrapped in praise. Nobody thanks a refuse collector for accepting a broken chair as a gift. The charity sorter must receive the chair as generosity, judge it as stock and perhaps dispose of it as waste, all while preserving the donor's feelings. That emotional sequence is part of the job.\n\nResearch on household divestment also matters. Gregson and colleagues studied how people get rid of things and how objects move through homes before disposal [7]. David Evans questioned the simple story of a throwaway society, showing that people often keep, repair and pass on goods in careful ways [8]. Donation is one of those careful ways. It allows a household to clear space without admitting wastefulness. The charity shop becomes a moral buffer between the home and the bin. That buffer works only if the back room can absorb disappointment. When donations exceed demand, the buffer fills, and the shop must refuse, redirect or pay for disposal.\n\nRecent work on circular economy warns that circulation is not automatically virtuous [9]. Moving a garment from wardrobe to shop to rag merchant to export bale may delay landfill, but it can also shift costs to workers and places with less power. Gregson and Crang traced global recycling economies and the uneven value of discarded materials [10]. Kathleen Millar and Rosalind Fredericks showed how people who work with discarded matter claim dignity and citizenship through that work [13][14]. Charity sorting sits inside these larger circuits. A bag refused in one town may become stock in another, clothing in a distant market or fibre in insulation. The sorter rarely sees the whole chain, yet each decision sends matter along one branch of it.\n\nThese literatures converge on one point. Worth is relational. It depends on condition, place, timing, rules, labour and imagined users. The sorting table is where those relations become visible because they must be decided in minutes. Theory often separates gift, commodity and waste into different spheres. The charity shop shows them as stations on a single bench. An object can pass through all three before lunch. The sociological task is to explain the switching rules, and to ask who bears the cost when the switch fails.\n\nA further concept is moral economy: the set of expectations about fair exchange, proper need and acceptable profit that people bring to a market. Charity shoppers may accept a higher price when they believe the cause is worthy. They may resent the same price when they suspect managers, landlords or online resellers are capturing the gift. Donors may accept ragging when they trust the charity and resent it when they imagine carelessness. Trust therefore changes the meaning of identical material outcomes. A jumper sold by weight can be prudent recycling inside a trusted institution and betrayal inside a distrusted one. Sorters work inside that moral economy every time they choose a route for an object. Their decisions must be defensible not only to auditors but also to neighbours who gave, bought and volunteered in the same small place."
+    },
+    {
+      "title": "Approach",
+      "text": "This article is a theoretical analysis built from published research, charity retail guidance in the public domain and recurrent situations reported across studies of second-hand exchange. No new human-subject data were collected. The method was comparative and interpretive. Sources were selected in four groups: classic theory of classification and material culture, empirical studies of charity shops and second-hand markets, waste and recycling research, and recent work on circular economy and administrative or moral classification. Inclusion criteria favoured peer-reviewed books and articles, recognised publishers and studies that described actual handling of goods rather than only attitudes to giving.\n\nThe analysis followed a single donated bag through five moments. The first moment is handover, when donor and volunteer meet at the counter. The second is sorting, when items are separated by condition, category and route. The third is pricing, when worth becomes a number. The fourth is display, when stock meets browsers and buyers. The fifth is remainder management, when unsold, damaged or surplus goods leave as rag, recycling, transfer or waste. This sequence is an analytical device, not a claim that every shop works in exactly the same order. Some shops sort at a central warehouse. Some price by category. Some refuse furniture or electrical goods. The sequence still captures the decisions that must happen somewhere.\n\nAt each moment, the review asked four questions. What test is applied to the object? Who applies it, and with what training or authority? What happens to objects that fail? What feeling must be managed so that the system can continue? These questions keep material and moral analysis together. A safety test for a child's car seat, for example, is legal and technical. It also requires telling a donor that a generous gift cannot be accepted. A pricing test for a designer handbag is economic. It also raises fairness questions for local buyers who cannot pay boutique prices. The method therefore treats emotions as evidence about institutions, not as decoration.\n\nComparison across settings was used to avoid overclaiming. Urban shops with high footfall can sell fashion quickly but pay high rent. Rural shops may receive fewer donations and know customers by name. Specialist shops for books, furniture or wedding dresses change the sorting tests. Warehouse models professionalise sorting and move judgement away from the donor encounter. Volunteer-led shops keep judgement close to the community but may depend on a few experienced sorters. The article uses these contrasts to identify mechanisms rather than to rank shop types.\n\nNumbers are used carefully. Published estimates of charity retail income, textile diversion and rag prices vary by country, year and definition. The development therefore uses ranges and illustrative quantities, such as minutes per bag, price bands and proportions of unsellable donations reported in sector discussions. These figures show scale and pressure. They are not presented as a new dataset. Where a number appears, its function is to make a mechanism visible: time pressure at the table, space pressure in the back room or price pressure on the rail.\n\nThe approach has limits. It cannot say how often each judgement occurs in a particular charity. It cannot replace observation inside sorting rooms, interviews with volunteers or audit of waste contracts. It also centres shops that accept mixed household donations. Food banks, furniture reuse projects and online charity platforms sort differently, although they face similar tests. The contribution is a framework that future fieldwork can test. If sorters really use the five tests proposed here, then training, refusal scripts and pricing guidance should name them openly instead of hiding them behind general gratitude.\n\nTwo analytical safeguards were applied throughout. First, every mechanism had to be tied to a material trace: a bag, a rail, a price tag, a waste charge, a refusal script or a storage problem. This prevents moral classification from becoming a vague claim about attitudes. Second, every moral claim had to be tied to a decision that someone could make differently. If dignity matters, then guidance, training or pricing should change. The framework follows Gregson and Crewe in treating second-hand exchange as culturally organised, and Hawkins in treating waste as an ethical relation rather than a technical residue [3][5]. It also follows recent circular economy criticism by asking where costs travel after an object leaves the shop [9][10].\n\nThe five-moment sequence was checked against contrasting cases. Furniture shops face collection, repair and delivery problems that clothing shops avoid. Bookshops face weight, mould and low unit value. Bridal and vintage specialists can invest more sorting time in each item because price and story are higher. Warehouse sorting gains scale but loses donor contact. These contrasts show that the five tests remain, while their weights change. Safety dominates car seats. Story dominates vintage. Local demand dominates school uniform. Condition dominates books after damp storage. The framework is therefore comparative rather than a fixed checklist with equal scores."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The handover is a ceremony of gratitude before inspection. Donors often arrive with a story: a house clearance, a child who has grown, a wardrobe after weight loss, a partner who has died. The volunteer receives the story and the bag together. To open the bag at the counter and reject items in public would break the ceremony. Most shops therefore thank first and sort later. This delay protects dignity, but it also transfers cost. The donor leaves feeling that the gift has been accepted. The shop inherits whatever the bag contains, including items the donor knew were doubtful. Research on giving suggests that people use donation to manage guilt about waste [7][8]. The counter ritual helps them do so.\n\nRefusal at the door is the hardest version of the same problem. A stained sofa, a broken fridge or a bag of wet clothing may be turned away for safety, space or hygiene. The refusal must be explained without accusing the donor of dumping. Experienced volunteers use impersonal language: insurance, policy, no storage, the van is full. Such language moves blame from the donor to a rule. It also hides judgement. The real reason may be that the item will not sell in this neighbourhood, but saying so would insult both donor and neighbours. Moral classification often speaks in the voice of logistics.\n\nAt the sorting table, condition becomes visible. Sorters shake garments, check seams, sniff for damp, test zips, look for moth holes and hold fabric to the light. Books are fanned for mould and missing pages. Toys are checked for batteries, sharp edges and missing pieces. Electrical items may be tested, restricted or refused. Each check takes seconds, yet a bag of twenty items can require 10 to 15 minutes of handling before pricing and display. If 40 bags arrive on a Saturday, the arithmetic is severe: 400 to 600 minutes of sorting labour, before customers are served. The back room fills because gratitude is faster than judgement.\n\nSafety rules create a special class of rejection. Child car seats, helmets, mattresses, prams and some electrical goods carry risk that a low price cannot justify. A donor may see a nearly new car seat and imagine a grateful parent. The sorter sees unknown crash history, missing instructions and liability. Here classification is not snobbery. It is a refusal to transfer risk to a poorer buyer. The same logic applies to recalled toys and damaged cables. A charity that sells unsafe goods cheaply has not redistributed opportunity. It has redistributed danger. Sorters need authority to say no, and donors need explanations that make the no intelligible [4][5].\n\nFashion is a softer test with hard effects. A rail can hold only so many black trousers, floral dresses or men's suits. Sorters judge colour, cut, brand, fabric and season. A heavy coat donated in May may wait until October, if storage exists. A party dress donated in January may miss its moment. Vintage value depends on revival cycles that sorters learn from customers and media. One decade's embarrassment becomes another decade's treasure. This is why experienced sorters are valuable. They carry a local fashion memory: which school uniforms sell in August, which football colours move after a match, which wedding styles younger buyers treat as costume rather than ceremony [3][12].\n\nPricing turns judgement into a public claim. A £1 rail, a £4 jumper and a £40 designer coat tell different stories about the shop. Low prices support access and rapid turnover. Higher prices fund the cause and recognise quality. Pricing too low can invite resellers who buy for online platforms, removing bargains from local shoppers. Pricing too high can leave stock unsold until it becomes rag. Sorters and pricers therefore balance at least three audiences: the donor who expects the gift to be valued, the buyer who needs affordability and the charity that needs income. A price tag is where those audiences meet without speaking to one another.\n\nDisplay completes the transformation from donation to stock. Steaming, sizing, colour blocking and clean shelves signal that second-hand does not mean second-rate. The shop floor must reassure browsers that sorting has already removed dirt and disorder. That reassurance depends on hidden labour. Customers rarely see the rejected shoe, the damp book or the broken kettle. They see a rail that looks intentional. In Douglas's terms, purity is produced by removing matter out of place before the public arrives [1]. The cleaner the shop looks, the more invisible the sorting becomes, and the easier it is to forget that someone handled the waste.\n\nThe remainder is where the moral story becomes uncomfortable. Unsold clothes may go to rag merchants by weight. Books may go to pulping. Metal, glass and electrical waste follow separate routes. Some items go to landfill at a cost to the charity. Sector accounts often celebrate tonnes diverted from landfill, and diversion matters. Yet diversion can hide a transfer of disposal cost from household to charity. If a donor gives unsellable goods to avoid a tip fee or a guilty conscience, the charity pays in labour, storage and waste charges. The gift then contains a hidden invoice. Naming that invoice is not ingratitude. It is honest accounting [9][10].\n\nExport adds another layer. Clothing that cannot sell locally may be baled and sold into global second-hand markets. Those markets provide affordable clothing and livelihoods in many places. They can also undercut local textile production and arrive with a rising share of low-quality fast fashion. Gregson and Crang's account of recycling economies warns against simple celebration [10]. The sorter who bags a jumper as rag is not responsible for the whole global chain. Still, the chain begins with local classification. Better sorting can raise bale quality. Poor sorting exports the problem. Quality at the table therefore has consequences far beyond the shop.\n\nDonors have changed as online resale has grown. A person may sell branded trainers, a games console and a designer bag through an app, then donate the rest. This is rational for the household. It also means charity shops receive a higher share of low-value goods while still being expected to fund services. Some charities respond with their own online shops, auctioning rare items to a wider market. That can raise income from a donated collectible. It can also remove the lucky find that once rewarded local browsers. The tension is real: maximum income for the cause may reduce local access to exceptional bargains. Sorting now includes a digital test. Is this item for the street, the website or the auction?\n\nVolunteers carry much of this system. Their knowledge is practical, social and moral. They know which donor is bereaved, which customer needs a suit for a funeral, which teenager will love a revived style and which regular reseller empties the £1 rail. Formal training often covers till use, safeguarding and health and safety. It less often names classification skill. As a result, sorters may be thanked as helpers while their judgement goes unrecognised. Millar and Fredericks show that workers with discarded matter often claim dignity by naming their skill [13][14]. Charity sorters deserve the same recognition. They are not merely tidying donations. They are governing a small redistribution system.\n\nThe five tests can be summarised as a table of decisions. Condition asks: is it clean, complete and working? Safety asks: may it legally and ethically be resold? Fashion asks: does its style have a present buyer? Local demand asks: will this street, season and shopper mix absorb it? Story asks: can display make it desirable without deception? Failure does not always mean waste. A coat failing fashion may pass as rag. A book failing condition may be pulped. A toy failing safety must leave circulation. The route matters because each route carries a different moral meaning. Rag can be honest recycling. Landfill after donation feels like betrayal. Unsafe resale is betrayal of another kind.\n\nThis framework also explains conflict. Donors judge by intention and memory. Sorters judge by condition and likely sale. Buyers judge by price and need. Managers judge by income, rent and waste cost. Each judgement is reasonable inside its own position. Conflict arises when one position claims to be the whole truth. A donor who says the dress was expensive may be right about purchase price and wrong about resale. A manager who raises prices may be right about income and wrong about access. A sorter who rejects a stained uniform may be right about display and wrong about a parent who would wash it gladly. Good charity retail does not eliminate these conflicts. It makes them discussable.\n\nPractical implications follow. First, donation guidance should be specific and kind: clean, complete, safe and sellable, with examples. Second, refusal scripts should explain safety and space without shaming. Third, sorter training should teach the five tests and local demand, not only procedures. Fourth, charities should report remainder routes honestly, including landfill cost, so donors learn that quality matters. Fifth, pricing policy should state the balance between income and access, especially when valuable items move online. These steps treat donors as partners rather than suppliers of free stock. They also protect volunteers from absorbing every disappointment in silence.\n\nThe larger sociological point is that redistribution needs classification. A society that wants goods to circulate must decide what may circulate, where, at what price and with what risk. Markets do this through price. States do it through regulation. Charities do it through sorting tables staffed by people who must be grateful and selective at the same time. That combination is the charity shop's distinctive moral labour. It accepts the gift in public and judges it in private, so that dignity and discipline can coexist. When the system works, a coat moves from surplus to need without humiliating anyone. When it fails, waste, cost and blame accumulate behind the curtain."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to examine charity shop donation sorting as moral classification under material pressure. Its objective was to follow donated goods from handover to remainder and to show how worth, waste and dignity are decided together. The method was a theoretical analysis and comparative review of second-hand cultures, waste, classification and moral economies. The result is a framework of five tests: condition, safety, fashion, local demand and story. Together, those tests explain how a coat, book, toy or kettle becomes stock, rag, recycling or waste.\n\nThe conclusion is that sorters are classifiers in a small welfare institution. They redistribute goods, absorb household surplus and decide which objects deserve another social life. Their work links the donor's intention, the buyer's need, the charity's income and the waste system's limits. Gratitude at the counter and rejection behind the curtain are not hypocrisy. They are the two faces of a system that must honour generosity while refusing dirt, danger and unsellable surplus.\n\nRecognising that labour changes practice. Charities should train sorters in judgement, thank them for classification skill and protect them from abuse when gifts are refused. Donors should be told honestly that clean, complete and safe donations help, while damaged goods transfer cost. Pricing should balance income for the cause with access for local buyers. Remainder routes should be reported without hiding landfill behind diversion language.\n\nThe contribution is a language for everyday redistribution. Worth is not inside the object alone. Waste is not a natural fate. Dignity is not preserved by gratitude alone. All three are produced at the sorting table, in minutes, by people whose decisions shape what a community keeps in circulation. Future research should observe those decisions directly, compare warehouse and shop-floor sorting, and trace remainder routes beyond the back door. Until then, the black bag at the counter should be read as a sociological document. It contains clothing, memory, surplus and hope, and it asks a volunteer to decide what kind of future each thing deserves.\n\nThere is also a lesson for how generosity should be measured. Counting bags received or tonnes diverted rewards volume, even when volume contains cost. Better measures would include the share of donations sold locally, the share sent to rag or recycling, the share landfilled, the average handling time per bag and the number of refusals explained without conflict. Such measures would show whether a charity is redistributing well or merely absorbing household surplus. They would also help donors improve the quality of giving. A smaller bag of clean, complete and sellable goods may do more good than three bags of doubtful items that consume a Saturday of volunteer labour.\n\nFor buyers, the sorting table shapes dignity in a different way. Affordable goods should not require gratitude performances, proof of need or acceptance of dirt. A well-sorted rail allows a parent, student or pensioner to choose, compare and refuse, as any shopper does. Choice is part of dignity. When sorting is poor, low-income buyers are offered the leftovers of leftovers and told to be thankful. When sorting is good, second-hand shopping becomes ordinary consumption with environmental and charitable benefits. That ordinariness is an achievement. It depends on hidden judgement that removes stigma before the customer arrives.\n\nFor towns and cities, charity shops also reveal how households manage change. Births, deaths, moves, divorces, job losses and new seasons all pass through the donation bag. The sorting room is an archive of domestic transitions, although its records are rails and rag sacks rather than files. Reading that archive sociologically shows a society negotiating abundance and scarcity in the same gesture. Some homes have too much. Some shoppers have too little. The charity shop stands between them, converting surplus into access when classification is skilled and honest. Its curtain should not hide that achievement. It should remind us that redistribution is work, and that the work deserves recognition, training and fair conditions.\n\nThe next time a bag is handed over with a smile, the important question is not only whether the donor meant well. It is whether the institution can receive that meaning, test the material honestly and pass value onward without passing cost downward. Sorting is where that promise is kept or broken, one object at a time, in the few minutes between gratitude and the rail."
+    }
+  ],
+  "slug": "charity-shop-donation-sorting-worth-waste-moral-classification-sociology",
+  "tables": [
+    {
+      "caption": "Table 1. Five tests applied at the charity shop sorting table",
+      "rows": [
+        [
+          "Test",
+          "Question",
+          "Typical failure route"
+        ],
+        [
+          "Condition",
+          "Clean, complete and working?",
+          "Rag, repair or waste"
+        ],
+        [
+          "Safety",
+          "Legal and ethical to resell?",
+          "Removal from circulation"
+        ],
+        [
+          "Fashion",
+          "Style has a present buyer?",
+          "Storage, rag or export"
+        ],
+        [
+          "Local demand",
+          "This street and season will absorb it?",
+          "Transfer or markdown"
+        ],
+        [
+          "Story",
+          "Display can make it desirable?",
+          "Bargain rail or remainder"
+        ]
+      ],
+      "source": "Author's analytical synthesis"
+    }
+  ],
+  "title": "Behind the curtain: donation sorting, worth and waste in the charity shop"
+}
