@@ -1,0 +1,255 @@
+{
+  "abstract": "Objective: This article examines the public library holds shelf as an allocation device that queues claims among absent strangers while displaying those claims in public space. Method: It synthesises library studies, sociology of waiting, privacy theory, and commons governance into three fairness conditions: legibility of claim order, discretion proportionate to sensitive reading, and tolerance for absence before expiry. Results: Procedurally fair queues still tilt toward informed and connected readers; name slips can breach confidentiality and chill sensitive reading; rigid expiry converts unequal capability into unequal access. Coded slips, narrated rules, grace periods, discovery copies, and funded staff time redistribute these burdens reciprocally. Conclusion: The novel contribution is a transferable framework for queued claims in public view, applicable wherever institutions hold named entitlements on open shelves, counters, or screens for collection by strangers who never meet. The framework is tested against recurrent situations including bestseller queues, sensitive titles on open display, expired holds, inter-branch transit, and readers without digital access, and it yields a short audit that any library can apply to its own shelf, layout, notifications, and staffing.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology of institutions",
+    "Everyday practices",
+    "Information and society"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, reviewed the literature, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was generated; all sources cited are listed in the references.",
+    "ethics": "No new human-subject data were collected; the article is a theoretical analysis of published research and stylised institutional situations.",
+    "funding": "This research received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "FairHolds = LegibleOrder + ProportionateDiscretion + AbsenceTolerance - UnfundedRules",
+    "QueueTrust = VerifiablePosition + CorrectableError - VisibleIdentity"
+  ],
+  "keywords": [
+    "library holds",
+    "queued claims",
+    "privacy",
+    "waiting",
+    "public libraries",
+    "fairness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:18:52Z",
+  "references": [
+    {
+      "authors": "Klinenberg, Eric",
+      "database": "penguin random house",
+      "source": "Crown",
+      "title": "Palaces for the People: How Social Infrastructure Can Help Fight Inequality, Polarization, and the Decline of Civic Life",
+      "url": "https://www.penguinrandomhouse.com/books/557044/palaces-for-the-people-by-eric-klinenberg/",
+      "year": 2018
+    },
+    {
+      "authors": "Mattern, Shannon",
+      "database": "places journal",
+      "doi": "10.22269/140609",
+      "source": "Places Journal",
+      "title": "Library as Infrastructure",
+      "year": 2014
+    },
+    {
+      "authors": "Goffman, Erving",
+      "database": "simon schuster",
+      "source": "Free Press",
+      "title": "Behavior in Public Places: Notes on the Social Organization of Gatherings",
+      "url": "https://www.simonandschuster.com/books/Behavior-in-Public-Places/Erving-Goffman/9780029119402",
+      "year": 1963
+    },
+    {
+      "authors": "Audunson, Ragnar; Essmat, Sophie; Aabø, Svanhild",
+      "database": "elsevier",
+      "doi": "10.1016/j.lisr.2011.01.003",
+      "source": "Library and Information Science Research",
+      "title": "Public libraries: A meeting place for immigrant women?",
+      "year": 2011
+    },
+    {
+      "authors": "Buschman, John",
+      "database": "abc-clio",
+      "source": "Libraries Unlimited",
+      "title": "Dismantling the Public Sphere: Situating and Sustaining Librarianship in the Age of the New Public Philosophy",
+      "url": "https://www.abc-clio.com/products/a1269c/",
+      "year": 2003
+    },
+    {
+      "authors": "Wiegand, Wayne A.",
+      "database": "oxford university press",
+      "doi": "10.1093/acprof:oso/9780190248009.001.0001",
+      "source": "Oxford University Press",
+      "title": "Part of Our Lives: A People's History of the American Public Library",
+      "year": 2015
+    },
+    {
+      "authors": "Schwartz, Barry",
+      "database": "university of chicago press",
+      "source": "University of Chicago Press",
+      "title": "Queuing and Waiting: Studies in the Social Organization of Access and Delay",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/Q/bo3639904.html",
+      "year": 1975
+    },
+    {
+      "authors": "Mann, Leon",
+      "database": "university of chicago press",
+      "doi": "10.1086/224784",
+      "source": "American Journal of Sociology",
+      "title": "Queue culture: The waiting line as a social system",
+      "year": 1969
+    },
+    {
+      "authors": "Gasparini, Giovanni",
+      "database": "sage journals",
+      "doi": "10.1177/0961463X95004001002",
+      "source": "Time & Society",
+      "title": "On waiting",
+      "year": 1995
+    },
+    {
+      "authors": "Nissenbaum, Helen",
+      "database": "stanford university press",
+      "source": "Stanford University Press",
+      "title": "Privacy in Context: Technology, Policy, and the Integrity of Social Life",
+      "url": "https://www.sup.org/books/law/privacy-context",
+      "year": 2010
+    },
+    {
+      "authors": "Solove, Daniel J.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "title": "Understanding Privacy",
+      "url": "https://www.hup.harvard.edu/books/9780674035072",
+      "year": 2008
+    },
+    {
+      "authors": "American Library Association",
+      "database": "american library association",
+      "source": "American Library Association",
+      "title": "Library Bill of Rights",
+      "url": "https://www.ala.org/advocacy/intfreedom/librarybill",
+      "year": 2019
+    },
+    {
+      "authors": "Ostrom, Elinor",
+      "database": "cambridge university press",
+      "doi": "10.1017/CBO9780511807763",
+      "source": "Cambridge University Press",
+      "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+      "year": 1990
+    },
+    {
+      "authors": "Sen, Amartya",
+      "database": "penguin random house",
+      "source": "Knopf",
+      "title": "Development as Freedom",
+      "url": "https://www.penguinrandomhouse.com/books/163384/development-as-freedom-by-amartya-sen/",
+      "year": 1999
+    },
+    {
+      "authors": "Bowker, Geoffrey C.; Star, Susan Leigh",
+      "database": "mit press",
+      "doi": "10.7551/mitpress/6352.001.0001",
+      "source": "MIT Press",
+      "title": "Sorting Things Out: Classification and Its Consequences",
+      "year": 1999
+    },
+    {
+      "authors": "Lipsky, Michael",
+      "database": "russell sage foundation",
+      "source": "Russell Sage Foundation",
+      "title": "Street-Level Bureaucracy: Dilemmas of the Individual in Public Services",
+      "url": "https://www.russellsage.org/publications/street-level-bureaucracy",
+      "year": 1980
+    },
+    {
+      "authors": "Tyler, Tom R.",
+      "database": "princeton university press",
+      "doi": "10.1515/9781400828609",
+      "source": "Princeton University Press",
+      "title": "Why People Obey the Law",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A public library holds shelf looks like a minor piece of furniture. Rows of books wait spine-out or face-out, each marked with a slip bearing a fragment of a name, a code, or the last digits of a card. A reader who has reserved a title through a catalogue walks in, finds the item, carries it to a self-check machine, and leaves, often without speaking to anyone. The transaction feels private, efficient, and almost invisible. Yet that small shelf concentrates several of the central tensions of contemporary public institutions: how a scarce and desired object is allocated among strangers, how much of a person's reading life may be exposed to other people's eyes, how long an absent claimant may block a present one, and who absorbs the cost when the system fails. The holds shelf is therefore not a backstage store but a public allocation device, and its design decisions are sociological decisions whether or not they are recognised as such. Libraries have long been studied as democratic infrastructure. Klinenberg (2018) [1] treats them as social infrastructure that sustains civic life precisely because entry does not depend on purchasing power or membership in a particular group. Mattern (2014) [2] similarly reads the library as a layered infrastructure of buildings, collections, staff knowledge, and maintenance routines. Within that larger institution, however, the holds system performs a distinctive operation: it converts a future desire into a present claim. A reservation says that a book not yet in the reader's hands already has a destination, and that other readers who encounter it on a shelf must yield.\n\nThat conversion is easy to overlook because it is mediated by software, but its moral content is real. It privileges the person who planned, who had digital access, who knew the catalogue existed, and who could wait, over the person who browsed, who arrived first in the building, or whose need is immediate. The tension becomes visible in ordinary frictions. A popular novel accumulates a queue of two hundred names while a single copy circulates. A reader discovers that a neighbour can see, from the slip on the spine, that they have reserved a book about debt, divorce, addiction, or a contested political question. A held item expires on the shelf because its claimant was ill, travelling, or never received the notification, and staff must decide whether to extend the hold or release it to the next person. Each friction asks the same underlying question in a different register: what does fairness require when the claimants are absent from one another and the institution must speak for all of them at once? Goffman (1963) [3] showed that conduct in public places is governed by rules about attention and exposure; the holds shelf tests those rules because it displays, in physical form, information that the catalogue keeps discreet. This article develops a framework for analysing that shelf as a site of queued claim, visible identity, and expiring entitlement. It argues that a just holds system must satisfy three conditions simultaneously. First, the order of claims must be legible and contestable, so that waiting is experienced as a rule rather than as favouritism.\n\nSecond, the identity attached to a claim must be protected in proportion to the sensitivity of what is being claimed, because reading choices can disclose health, belief, sexuality, and family trouble. Third, the expiry of a claim must be governed by a defensible account of absence, distinguishing the reader who forgot from the reader who was prevented, without turning staff into investigators of private circumstance. Where any one condition is pursued alone, the others suffer: perfect queue transparency can mean public exposure, perfect anonymity can make the queue unverifiable, and generous extensions can starve the next claimant. The argument proceeds by synthesising library studies, the sociology of queues and waiting, privacy scholarship, and theories of public goods. Its contribution is not a complaint about a shelf but a transferable model of how institutions allocate desired objects among absent strangers. The same structure appears in pharmacy collection counters, parcel lockers, ticket will-call windows, and equipment loan desks, wherever a named claim waits in public view. Understanding the holds shelf therefore clarifies a general problem of institutional design: how to make an entitlement real enough to be honoured, discreet enough to be safe, and temporary enough to remain fair to those still waiting behind it. The shelf also has a geography. In some branches it stands beside the entrance, maximising convenience and exposure together; in others it hides behind the service desk, maximising discretion at the cost of a staffed transaction for every collection. Between those poles lie screened alcoves, low shelving that cannot be read from the door, and lockers in a vestibule accessible outside opening hours.\n\nEach layout encodes a judgement about which risk the institution fears more: theft and mis-collection, or the quiet withdrawal of readers who will not display their reading to the room. Because layouts are usually inherited rather than chosen, the judgement often reflects the building's history more than any current policy, which is precisely why it deserves explicit review. A privacy policy written in a committee room and a shelf placed by a shopfitter can contradict each other for decades without anyone noticing, until a reader complains or simply stops reserving the books that matter most to them. The analysis that follows keeps the reader who waits at the centre. Institutions tend to describe holds systems from the perspective of circulation statistics, shelf capacity, and staff workflow. Those measures matter, but they cannot detect the reader who never reserves a sensitive title, who abandons a queue whose order they cannot verify, or who loses a claim to an absence they could not prevent. Starting from the waiting reader's experience reverses the usual audit and exposes costs that operational metrics record as smooth functioning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The library's claim to be a universal institution rests on a particular idea of access. Audunson and colleagues describe the public library as a meeting place whose legitimacy depends on low thresholds: anyone may enter, linger, and use resources without proving worthiness (Audunson, Essmat, and Aabø 2011) [4]. Buschman (2003) [5] defends the library as part of a democratic public sphere in which citizens encounter materials beyond those selected for them by markets or by the state. Wiegand (2015) [6] shows historically that this universality was always negotiated against moral anxieties about what particular readers, especially the young, the poor, and immigrants, might read. The holds system sits inside that history. Reserving a book is an exercise of the very autonomy the library exists to protect, yet the queue for a contested title can become a small referendum on whose reading counts as urgent. Queue theory in sociology begins from the observation that waiting is never merely technical. Schwartz (1975) [7] argued that waiting expresses power: those who can make others wait, or who can avoid waiting themselves, occupy a superior position. Mann (1969) [8] studied queues as moral orders in which position, arrival time, and the prohibition on cutting are defended by strangers who have no other relationship. More recent work on waiting emphasises its temporal politics, the way institutions distribute not only goods but also the burden of suspended time (Gasparini 1995) [9]. A library hold queue complicates the classic line because the waiters are not co-present. Nobody sees who is ahead, nobody can protest a queue-jumper in person, and the order exists only as a record in a system.\n\nThe moral order of the queue must therefore be produced by trust in the record rather than by mutual surveillance, which makes the integrity and legibility of that record a first-order fairness issue. Privacy theory supplies the second strand. Nissenbaum (2010) [10] argues that privacy is best understood as contextual integrity: information may appropriately flow in one setting and not in another, depending on the norms of the context. A reader's name attached to a reserved title is necessary information inside the circulation system, where it prevents misdelivery; the same name displayed on an open shelf, readable by any passer-by, violates the context because browsing neighbours have no legitimate need to know. Solove (2008) [11] similarly warns that privacy harms arise not only from surveillance by authorities but from exposure, aggregation, and the chilling effect of being observed. Library ethics has long recognised this: confidentiality of borrowing records is a foundational professional norm, defended precisely because readers will not explore sensitive questions if they expect their curiosity to be reported (American Library Association 2019) [12]. The holds shelf is where that norm meets physical design, and where a slip of paper can undo what a privacy policy promises. The third strand concerns entitlement and expiry. Ostrom (1990) [13] showed that common-pool resources survive when rules define who may withdraw, how much, and under what monitoring, and when sanctions are graduated rather than absolute. A circulating collection is such a resource: each copy withdrawn by one reader is unavailable to others, and the hold queue is a withdrawal rule stretched over time.\n\nSen (1999) [14] adds that formal entitlement is not the same as real capability; a reader formally entitled to collect a held book may lack transport, predictable working hours, childcare, or a functioning phone for notifications. An expiry rule that treats all absence as negligence therefore converts unequal capability into unequal access while appearing neutral. The theoretical problem is to design a rule that is simple enough to administer at scale, humane enough to absorb ordinary misfortune, and firm enough that the queue behind does not dissolve into indefinite blockage. Finally, the sociology of classification reminds us that the shelf sorts people as well as books. Bowker and Star (1999) [15] show that classification systems embed moral and political choices in apparently technical categories. The categories on a holds shelf, ready, expiring, unclaimed, in transit, are such choices. To label a reader's claim expired is to make a judgement about the value of their waiting relative to another's. To display a full name rather than a code is to decide that operational convenience outweighs discretion. None of these decisions is dictated by technology; each is a small act of institutional authorship. The framework developed below treats them as such, asking of every design feature three questions: does it make the order of claims trustworthy, does it protect the claimant from unnecessary exposure, and does it handle absence in a way that a reasonable stranger, told the rule in advance, would accept as fair? A further theoretical resource is the study of street-level bureaucracy. Lipsky (1980) [16] showed that front-line workers, facing demand that exceeds resources, develop coping routines that effectively become policy.\n\nAt the holds desk, such routines include informal grace periods for known readers, strictness toward strangers, and discretionary reactivation of expired holds. These routines are not corruption; they are the predictable product of asking staff to reconcile rigid rules with human circumstance. But they distribute fairness according to familiarity, which is the opposite of the queue's promise. Recognising the mechanism suggests a design response: build the humane exceptions into the rule itself, as automatic grace and one free reactivation, so that compassion does not depend on being known at the desk. Formalising mercy, paradoxically, is what makes it equally available. The literature on trust in institutions completes the frame. Citizens extend trust when they believe an institution is competent, honest, and acting in their interest, and they withdraw it after experiences that suggest otherwise, often generalising from a single encounter. A holds dispute is such an encounter in miniature. Its resolution teaches the reader whether the library's universal promise applies to them when something goes wrong, which is the only moment the promise is really tested. Small systems thus carry disproportionate symbolic weight, and their design deserves the seriousness usually reserved for larger services."
+    },
+    {
+      "title": "Approach",
+      "text": "This article is a theoretical synthesis rather than a report of new fieldwork. It draws together peer-reviewed research on public libraries, the sociology of waiting and queues, privacy theory, and commons governance. And it tests the resulting framework against a sequence of stylised but realistic situations at the holds shelf: the long queue for a bestseller, the sensitive title on open display, the expired hold, the reader without digital access, and the disputed claim when two readers believe the same copy is theirs. Stylised situations are used deliberately. The aim is to identify mechanisms that recur across library systems rather than to describe one branch, whose local rules, staffing, and software would limit the reach of the argument. Where empirical studies report specific findings, they are cited as evidence for a mechanism, not as estimates of its frequency everywhere. The method follows the logic of analytical generalisation. A mechanism is considered robust if it appears in independent literatures that were not written about one another: for example, if queue research predicts resentment when order is opaque, library research reports complaints when hold positions jump without explanation. And privacy research predicts withdrawal when reading is exposed, then opacity and exposure can be treated as structural risks of the design rather than as local accidents. Conversely, where literatures conflict, the conflict is preserved and examined. The sharpest conflict is between transparency and discretion. Queue fairness pulls toward showing everyone where they stand; privacy pulls toward showing no one who is standing there. The framework must hold both pulls at once instead of resolving the tension by sacrificing one value. Three evaluative criteria organise the analysis.\n\nLegibility means that a reader can discover, without staff intervention, what their position is, what would change it, and how to contest an apparent error. Discretion means that no information about a reader's claims is available to other readers beyond what is strictly needed for the system to function in public space. Absence tolerance means that the rules for expiry and extension reflect a realistic account of why people fail to collect, and distribute the costs of that failure between the absent claimant, the next claimant, and the institution in a defensible proportion. Each criterion is applied to concrete design choices: name slips versus codes, open shelves versus staff-mediated collection, fixed pickup windows versus grace periods, automatic renewal of holds versus single expiry, and the handling of multiple copies, inter-branch transit, and digital notifications. The synthesis also attends to who is missing from the queue altogether. Research on library non-use consistently finds that people who most need free access may be least equipped to navigate reservation systems, lacking connectivity, literacy in the catalogue's language, or confidence that the institution is for them (Audunson, Essmat, and Aabø 2011; Klinenberg 2018). A framework that only optimises fairness among those already queuing would therefore be incomplete. The analysis asks how design choices, such as allowing staff-mediated and telephone holds, limiting the number of simultaneous holds, or reserving some copies for browsing, affect the boundary between queuers and non-queuers. That boundary question connects the holds shelf to the library's founding promise of universality. Limitations should be stated plainly.\n\nThe article does not measure how often privacy incidents occur at holds shelves, nor does it compare commercial reservation systems whose users accept exposure in exchange for speed. Its claims are about mechanisms and design trade-offs, and they invite empirical testing through observation of shelf layouts, analysis of complaint records, and interviews with readers who have abandoned holds. The framework's value lies in making those tests sharper: it predicts where friction will appear, which readers will bear it, and which apparently small design changes, a folded slip, a code instead of a name, a two-day grace period, will move the burden from one group to another. The analysis also distinguishes three kinds of error, because each demands a different remedy. Record errors occur when the system misstates position or status; shelf errors occur when a correctly recorded item is misplaced, mislabelled, or cleared early; and notification errors occur when a reader never learns that a claim is ready or expiring. Readers experience all three identically, as the institution breaking its word, but accountability differs. Record errors call for audit trails, shelf errors for staffing and layout, notification errors for redundant channels. A framework that lumps them together as service failure cannot assign responsibility or measure improvement. Separating them also protects staff, who are often blamed for system faults they cannot see, and it directs investment to the layer where the failure actually originates rather than to generic exhortations to try harder. A note on evidence and inference is warranted.\n\nBecause the article synthesises rather than measures, its claims take the form of conditional predictions: if slips display full names beside sensitive titles, some readers will self-censor; if expiry has no grace, absence caused by misfortune will be punished as negligence. Such predictions are falsifiable by observation, complaint analysis, and reader interviews, and the framework specifies where to look. That is the appropriate ambition for theoretical work in a field where local systems differ but human responses to exposure, opacity, and rigid rules are comparatively stable. The review protocol can be stated as a sequence of steps. Source selection began with library studies, then extended to waiting, privacy, and commons literatures. Inclusion criteria required a mechanism relevant to legibility, discretion, or absence; exclusion criteria removed purely technical circulation studies. The resulting sample of sources was compared across settings, and the analysis proceeded by checking each mechanism against recurrent shelf situations. The argument builds on the framework established earlier in this article [1]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Consider first the ordinary bestseller queue. A new novel is published, reviews circulate, and within days the hold list exceeds the number of copies by an order of magnitude. Readers can see their position in the catalogue, often expressed as a number and an estimated wait. That visibility is a fairness achievement: unlike the opaque waiting lists of many public services, the library queue tells each person where they stand and moves in a predictable order. Schwartz (1975) [7] would note, however, that the ability to enter the queue early is itself unequally distributed. Readers who follow publishing news, who have the app installed, and who can place holds from home join at the front; readers who learn of the book months later, perhaps through the very browsing the library encourages, join at the back. The queue is procedurally fair and substantively tilted toward the already informed. Libraries mitigate this tilt when they buy more copies of high-demand titles, cap the ratio of holds to copies before purchasing, or keep some copies non-reservable for walk-in discovery. Each mitigation is a decision about how much the planned claim should outweigh the spontaneous encounter. The sensitive title exposes a different mechanism. A reader reserves a book about infertility, bankruptcy, leaving a religion, or a child's diagnosis. The catalogue transaction is discreet; the shelf transaction may not be. If the slip shows a full name and the spine shows the title, anyone shelving nearby can join the two. Nissenbaum's (2010) contextual integrity is breached not by malice but by layout.\n\nThe reader's likely responses are the ones Solove (2008) [11] predicts: self-censorship, choosing not to reserve such titles at all; substitution, buying the book or reading it in the building; or haste, collecting at quiet hours. Each response quietly taxes exactly the readers the confidentiality norm exists to protect. Design remedies are known and inexpensive: slips folded so the name faces inward, codes derived from card numbers, shelves behind the desk for those who request it, or lockers opened by code. The sociological point is that these are not cosmetic preferences. They determine whether a formal right to read privately survives contact with furniture. Expiry is where absence tolerance is tested. A held book waits for a fixed window, commonly several days, after which it passes to the next claimant or returns to the shelves. The rule must exist; without it, a single absent reader could block a scarce copy indefinitely, and Ostrom's (1990) withdrawal rules would collapse. But the reason for absence matters morally even when it cannot matter administratively. A reader hospitalised, bereaved, or working unpredictable shifts is not equivalent to a reader who reserved speculatively and lost interest, yet the shelf treats them identically. Sen's (1999) capability argument suggests that identical treatment of unequal situations reproduces inequality under a neutral appearance. Practical compromises include a short automatic grace period, one free reactivation of an expired hold at its original position, and notification through more than one channel so that a changed phone number does not silently annul a claim. Each compromise transfers a small cost to the next claimant, who waits slightly longer, in exchange for insuring every claimant against ordinary misfortune.\n\nBecause every reader is sometimes the absent one and sometimes the next one, that insurance is reciprocal rather than charitable. Disputes reveal the role of staff as the human face of the record. Two readers arrive for the same copy; the system says one name, the other insists they were notified. Or a reader finds their hold missing, taken by someone with a similar name or a similar code. Mann's (1969) queue morality is enforced by co-present strangers, but here enforcement falls to staff, who must defend a record they did not personally create. How they do so matters. An explanation that shows the reader the rule, the timestamp, and the remedy preserves trust even when the outcome disappoints; a bare appeal to the computer corrodes it. Research on procedural justice consistently finds that people accept unfavourable outcomes when the process is seen as neutral, respectful, and correctable (Tyler 2006) [17]. The holds desk is a small but frequent site of that lesson, and libraries that train staff to narrate the queue rather than merely enforce it convert a friction point into evidence that the institution is fair. The digital layer redistributes these burdens again. App notifications, email alerts, and online position tracking increase legibility for connected readers while potentially decreasing it for others, who must visit or telephone to learn what the app shows instantly. Gasparini (1995) [9] warned that waiting is shaped by the technologies that announce its end; a notification that arrives while a reader is at work, with a pickup window measured in days, advantages those whose schedules bend.\n\nThere is also a subtler effect: the ease of placing holds from home encourages speculative reserving, lengthening queues with claims their makers may never exercise, which then expire and churn the shelf. Some systems respond with hold limits or small fees for uncollected items. Fees, however, reintroduce the purchasing-power test the library exists to suspend, and they fall hardest on the readers whose absence was least voluntary. Limits on simultaneous holds are more egalitarian, since they ration planning capacity itself rather than punishing its failure. Browsing copies deserve separate attention because they represent the library's commitment to the unplanned encounter. Buschman (2003) [5] and Wiegand (2015) [6] both emphasise discovery as a democratic good: the reader finds what they did not know to ask for. If every copy of every desirable title is captured by the hold queue, the shelves empty of exactly the books that would reward browsing, and the building becomes a warehouse for pre-committed claims. The reader without digital access, who depends on the shelf, then encounters a collection that exists on paper but not in reach. Reserving a fraction of copies for in-library discovery, or delaying hold eligibility for a short period after acquisition, protects that reader at a modest cost to queuers. The choice is a visible statement about which mode of access the institution values, and it should be made explicitly rather than by default drift toward total reservation. Staff labour is the hidden subsidy in every version of the system. Someone pulls requested items from shelves, checks them in, prints or writes slips, shelves them in order, clears expired holds, and absorbs complaints.\n\nMattern (2014) [2] insists that maintenance is not the opposite of the library's mission but its substance. When hold volumes grow without staffing growth, errors multiply: mis-shelved items, stale slips, expired holds left blocking space. Readers experience those errors as unfairness, and they are right to, because the record and the shelf have diverged. A framework for fairness must therefore include a resourcing condition: the promised legibility, discretion, and absence tolerance must be funded in staff time, or the rules on paper will be quietly replaced by whatever an overstretched desk can manage. Unfunded fairness is a common institutional failure, and the holds shelf, precisely because it looks trivial, is where it shows first. Comparing the holds shelf with neighbouring allocation devices sharpens the model. Parcel lockers solve discretion with codes and doors but offer no browsing alternative and no staff to narrate disputes. Pharmacy counters protect sensitive claims by moving collection behind a desk and verifying identity, at the cost of queuing in person. Ticket will-call windows tolerate absence poorly because the event date annihilates the claim. The library is distinctive in combining all three values at once: a public, browsable collection; confidential reading; and a queue that must remain fair over weeks. That combination is why its small shelf repays analysis. It is a complete institutional morality in miniature, and its failures, exposure, opacity, rigid expiry, are the standard failures of allocation systems everywhere, visible here at a scale where they can still be redesigned cheaply. A final consideration is the reader who never joins the queue because the queue itself signals that the book is not for them.\n\nLong waits communicate scarcity and competition; some readers, particularly those with low institutional confidence, read a two-hundred-person list as a closed door rather than as an invitation to wait. Klinenberg (2018) [1] argues that social infrastructure works when it invites lingering and low-stakes participation. A holds system that only serves determined planners narrows that invitation. Displaying expected waits honestly, offering read-alike suggestions at the point of reserving, and keeping discovery copies visible all counteract the closed-door signal. The goal is a queue that people experience as a shared, orderly patience rather than as evidence that others got there first and the institution belongs to them. Children's and young adult holds sharpen every mechanism. A teenager reserving books about sexuality, mental health, or leaving a faith community may face exposure not to strangers but to parents who collect on their behalf or inspect the family account. Library confidentiality norms protect minors unevenly across jurisdictions, and the shelf is where abstract policy becomes a physical handover. Design that allows young readers independent collection, with their own cards and coded slips, protects a developmental space in which reading is rehearsal for adult autonomy. Conversely, systems that merge family accounts for convenience can silently abolish that space. The stakes are not hypothetical: the reader who cannot safely reserve a book about their own life is excluded from exactly the resource the public library uniquely offers, free and confidential access to knowledge that no gatekeeper has approved for them personally. Inter-branch transit adds a geography of waiting. A hold placed at a small branch may be filled from a central collection, travelling days through sorting hubs before reaching the shelf.\n\nReaders experience that transit as unexplained delay, and position numbers that stall while a copy moves. Legibility requires the system to narrate transit as a stage with its own expected duration, rather than leaving the reader to infer that their claim has been forgotten. Equity also enters: branches serving poorer neighbourhoods often hold smaller collections, so their readers depend more on transit and wait longer for the same title. A holds system that reports only queue position, without transit time by branch, can therefore be formally equal and substantively unequal, and only disaggregated reporting makes the inequality visible enough to correct. The economics of the queue deserve explicit statement. Every hold fulfilled from another branch consumes staff time in pulling, transit, and shelving; every expired hold wastes that labour entirely. Systems with high expiry rates are therefore not only unfair but expensive, and the expense is often misattributed to reader irresponsibility when its causes include notification failures, rigid windows, and speculative reserving encouraged by frictionless apps. Reducing expiry through better notification and humane windows is thus an efficiency measure as well as a fairness one, a rare alignment that budget holders should welcome. Conversely, fees for uncollected holds may improve the expiry statistic while worsening access, a reminder that a single metric, optimised alone, reliably corrupts the purpose it was meant to serve."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The holds shelf is a small institution with a complete moral structure. It allocates scarce desired objects among absent strangers, displays claims in public space, and annuls those claims when their makers fail to appear. This article has argued that its fairness depends on three conditions held together: legibility of the order of claims, discretion proportionate to the sensitivity of reading, and tolerance for absence that insures readers against ordinary misfortune without dissolving the queue. Pursued singly, each condition undermines the others; designed jointly, through coded slips, narrated rules, grace periods, discovery copies, and funded staff time, they make waiting trustworthy. The contribution is a transferable framework for queued claims in public view. Wherever an institution holds a named entitlement on an open shelf, a counter, or a screen, the same three questions apply: can claimants verify the order, who else can see the claim, and what happens when life intervenes before collection? Answering those questions explicitly, rather than letting software defaults and furniture decide, is the difference between an allocation system that merely functions and one that citizens experience as fair. The library, whose founding promise is universal and confidential access to reading, has more reason than most institutions to answer them well, and its shelf is the place where that promise is either kept in miniature or quietly broken. For practitioners, the framework yields a short audit that any library can run on its own shelf. Stand where a browsing stranger stands and read what can be read; that is the discretion test. Ask how a reader learns their position, what would change it, and how an error is corrected without staff goodwill; that is the legibility test.\n\nTrace what happens to a reader who is hospitalised for a week at the wrong moment; that is the absence test. Each test takes an afternoon and reveals more about experienced fairness than a policy document. The deeper point is that these are not three separate virtues to be traded off in a budget meeting, but one virtue, trustworthiness, seen from three positions in the queue. A library that passes all three tests has earned the patience it asks of its readers, and patience so earned is the renewable resource on which every queue, and much of public life, ultimately depends. There is a final, quieter argument for taking the shelf seriously. Public libraries are among the last institutions where strangers share a resource without buying, competing, or proving deservingness, and where the governing idea remains that curiosity itself is a sufficient claim. The holds queue tests that idea under scarcity, which is where ideals either become procedures or evaporate. A queue that is legible, discreet, and forgiving of absence demonstrates, in a form citizens can verify from their own experience, that a public institution can allocate a desired good fairly among people who will never meet. That demonstration has value far beyond the circulation desk, because trust learned in small systems is spent, or withheld, in larger ones. A last practical implication follows for evaluation. Libraries routinely count holds placed, filled, and expired, but those counts cannot distinguish a queue that citizens trust from one they merely endure.\n\nAdding three experience measures, whether readers could verify their position, whether they felt exposed while collecting, and whether an unavoidable absence was absorbed without penalty, would align measurement with the fairness the system claims to provide. What is measured is what gets funded, and at present the shelf's moral performance is largely unmeasured. Making it visible is the first step toward designing it deliberately, rather than inheriting it from furniture, software defaults, and the coping routines of an overstretched desk.\n\nTaken together, these implications suggest a modest but consequential shift in how such institutions are judged. The question is not only whether the system works on an average day, but whether it remains fair on the bad day: the day of absence, error, scarcity, or grief. Designing for that day, rather than for the average, is what converts a functioning procedure into a trustworthy institution, and it is the standard against which the arrangements examined here should finally be measured by practitioners, policymakers, and the citizens who depend on them."
+    }
+  ],
+  "slug": "library-holds-shelf-queued-claims-privacy-expiry-sociology",
+  "tables": [
+    {
+      "caption": "Table 1. Three fairness conditions at the holds shelf",
+      "rows": [
+        [
+          "Condition",
+          "Design question",
+          "Failure when neglected"
+        ],
+        [
+          "Legibility",
+          "Can readers verify position and contest error?",
+          "Suspicion of favouritism"
+        ],
+        [
+          "Discretion",
+          "Who can link a name to a title?",
+          "Self-censorship of sensitive reading"
+        ],
+        [
+          "Absence tolerance",
+          "What happens when collection is prevented?",
+          "Capability converted into exclusion"
+        ]
+      ],
+      "source": "Author's analytical synthesis"
+    },
+    {
+      "caption": "Table 2. Design choices and the burden they move",
+      "rows": [
+        [
+          "Choice",
+          "Protects",
+          "Costs"
+        ],
+        [
+          "Coded slips",
+          "Privacy of claimants",
+          "Slightly slower self-service"
+        ],
+        [
+          "Grace period",
+          "Absent readers",
+          "Longer wait for next claimant"
+        ],
+        [
+          "Discovery copies",
+          "Browsers without digital access",
+          "Fewer copies in the queue"
+        ],
+        [
+          "Hold limits",
+          "Equality of planning capacity",
+          "Less convenience for heavy readers"
+        ]
+      ],
+      "source": "Author's analytical synthesis"
+    }
+  ],
+  "title": "Queued claims in public view: privacy, expiry and fairness at the library holds shelf"
+}
