@@ -1,34 +1,34 @@
 {
   "approved": [
     {
-      "slug": "barbagia-sardinia-centenarian-shepherds-care",
-      "title": "Centenarian Shepherds and Village Care in Barbagia, Sardinia",
+      "slug": "berlin-kleingarten-allotment-colony-rules",
+      "title": "Kleingarten Allotment Colonies and Rules in Berlin",
       "discipline": "Sociology",
       "bncc": "",
-      "article_type": "case-study",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:47:03Z",
       "published_long": "24 December 2026, 21:47 UTC (GMT)",
-      "abstract": "This article examines centenarian Shepherds and Village Care in Barbagia, Sardinia through longevity, kin care and pastoral life in Barbagia in Sardinia, Italy. The objective is to explain how elder shepherds and their kin sustain longevity using stone houses and hillside pastures during the contemporary mountain villages. Methodologically, the analysis compares episodes of barbagia across settings, witnesses and obligations in Barbagia in Sardinia, Italy. The study design codes evidence by giver, receiver, audience and the ordinary obligation each exchange creates. Results show that kin care depends on witnessed reciprocity, remembered through stone houses and hillside pastures and judged by neighbours. Findings indicate uneven pastoral life, strong among established members and fragile for newcomers to Barbagia in Sardinia, Italy. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of elder shepherds and their kin. The article contributes a novel framework joining longevity, kin care and pastoral life as social infrastructure. It concludes that elder shepherds and their kin are practical theorists of pastoral life, converting daily encounters into durable standing. Therefore the study advances discussion of barbagia and offers criteria for policy, teaching and further research.",
+      "abstract": "This article examines kleingarten Allotment Colonies and Rules in Berlin through allotment rules, urban gardening and association life in Berlin in Germany. The objective is to explain how allotment gardeners and colony boards sustain allotment rules using garden plots and colony clubhouses during the contemporary allotment colonies. Methodologically, the analysis compares episodes of berlin kleingarten across settings, witnesses and obligations in Berlin in Germany. The study design codes evidence by giver, receiver, audience and the sparse obligation each exchange creates. Results show that urban gardening depends on witnessed reciprocity, remembered through garden plots and colony clubhouses and judged by neighbours. Findings indicate uneven association life, strong among established members and fragile for newcomers to Berlin in Germany. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of allotment gardeners and colony boards. The article contributes a novel framework joining allotment rules, urban gardening and association life as social infrastructure. It concludes that allotment gardeners and colony boards are practical theorists of association life, converting daily encounters into durable standing. Therefore the study advances discussion of berlin kleingarten and offers criteria for policy, teaching and further research.",
       "keywords": [
-        "barbagia",
-        "sardinia centenarians",
-        "shepherds",
-        "village care"
+        "berlin kleingarten",
+        "allotments",
+        "colony rules",
+        "gardeners"
       ],
-      "code": "ZEzP6zAUF50U"
+      "code": "xmBYrbeR90mW"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42485,
+  "batch_inbox_bytes": 44069,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ZEzP6zAUF50U"
+    "Dragonfly-xmBYrbeR90mW"
   ]
 }
