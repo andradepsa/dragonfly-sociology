@@ -1,34 +1,34 @@
 {
   "approved": [
     {
-      "slug": "appalachia-coal-camp-company-stores-scrip",
-      "title": "Coal Camp Company Stores and Scrip Debt in Appalachia",
+      "slug": "bali-subak-irrigation-temples-rice-terraces",
+      "title": "Subak Irrigation Temples and Rice Terraces in Bali",
       "discipline": "Sociology",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "case-study",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:47:03Z",
       "published_long": "24 December 2026, 21:47 UTC (GMT)",
-      "abstract": "This article examines coal Camp Company Stores and Scrip Debt in Appalachia through company towns, scrip debt and paternalist control in coal camps of Appalachia in the United States. The objective is to explain how miner families and company store clerks sustain company towns using scrip tokens and store ledgers during the early twentieth-century coal boom. Methodologically, the analysis compares episodes of appalachia coal across settings, witnesses and obligations in coal camps of Appalachia in the United States. The study design codes evidence by giver, receiver, audience and the borderland obligation each exchange creates. Results show that scrip debt depends on witnessed reciprocity, remembered through scrip tokens and store ledgers and judged by neighbours. Findings indicate uneven paternalist control, strong among established members and fragile for newcomers to coal camps of Appalachia in the United States. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of miner families and company store clerks. The article contributes a novel framework joining company towns, scrip debt and paternalist control as social infrastructure. It concludes that miner families and company store clerks are practical theorists of paternalist control, converting daily encounters into durable standing. Therefore the study advances discussion of appalachia coal and offers criteria for policy, teaching and further research.",
+      "abstract": "This article examines subak Irrigation Temples and Rice Terraces in Bali through irrigation commons, temple coordination and rice terraces in Bali in Indonesia. The objective is to explain how subak farmer members and temple priests sustain irrigation commons using irrigation weirs and water temples during the contemporary subak system. Methodologically, the analysis compares episodes of bali subak across settings, witnesses and obligations in Bali in Indonesia. The study design codes evidence by giver, receiver, audience and the legal obligation each exchange creates. Results show that temple coordination depends on witnessed reciprocity, remembered through irrigation weirs and water temples and judged by neighbours. Findings indicate uneven rice terraces, strong among established members and fragile for newcomers to Bali in Indonesia. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of subak farmer members and temple priests. The article contributes a novel framework joining irrigation commons, temple coordination and rice terraces as social infrastructure. It concludes that subak farmer members and temple priests are practical theorists of rice terraces, converting daily encounters into durable standing. Therefore the study advances discussion of bali subak and offers criteria for policy, teaching and further research.",
       "keywords": [
-        "appalachia coal",
-        "company stores",
-        "scrip",
-        "miner families"
+        "bali subak",
+        "irrigation temples",
+        "rice terraces",
+        "commons"
       ],
-      "code": "GUaY2mw5WR7D"
+      "code": "hBzZwTterwQF"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 42061,
+  "batch_inbox_bytes": 42920,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-GUaY2mw5WR7D"
+    "Dragonfly-hBzZwTterwQF"
   ]
 }
