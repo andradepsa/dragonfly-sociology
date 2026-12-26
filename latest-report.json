@@ -1,35 +1,54 @@
 {
   "approved": [
     {
-      "slug": "school-enrolment-forms-reveal-grandparents-as-emergency-contacts-in-peripheral-districts",
-      "title": "School enrolment forms reveal grandparents as emergency contacts in peripheral districts",
+      "slug": "weather-forecasters-warning-language-public-blame-after-storms",
+      "title": "Weather Forecasters: Warning Language, Public Blame after Storms",
       "discipline": "Sociology",
-      "bncc": "EM13CHS606",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:10:00Z",
-      "published_long": "26 December 2026, 01:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how school enrolment forms reveal grandparents as emergency contacts in peripheral districts, and what schools should learn from that revelation. The method reviews research on family sociology, education and social indicators, then applies a declared protocol to composite enrolment cases. The result is that forms quietly document a grandparent care infrastructure that policy rarely names or supports. The conclusion is that schools should design communication, meetings and emergencies around caregiving grandparents, because the form already knows who raises the children. The analysis follows forms naming grandparents as first contact, grandparents reached successfully in emergencies, school meetings attended by caregiving grandparents across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether school policies that recognise the grandparents actually raising and fetching children improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines weather forecasters, warning language and shared blame after storms as connected features of science, knowledge and professions. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. A structured review of studies concerning weather forecasters supplies the evidence base, supplemented by training manuals and policy material. Analysis follows weather forecasters across thresholds, asking when symbolic classification hardens and when filling forms interrupts it. Results indicate that accountability depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to childcare. The conclusion is that reform must redesign defaults, resource daily work, and audit outcomes by group. Future research should follow weather forecasters longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers freedom, fatigue and the politics of attention allocation. Such attention matters because weather forecasters experience policy through routines, not abstract rules alone. Comparison with newsrooms underlines that context changes what symbolic classification does to people.",
       "keywords": [
-        "enrolment forms",
-        "grandparents",
-        "emergency contacts",
-        "peripheral districts",
-        "care networks"
+        "weather forecasters",
+        "warning language",
+        "public blame after storms",
+        "peer review"
       ],
-      "code": "HUdbXtm5AsED"
+      "code": "Ncnyb9W3PiXY"
+    },
+    {
+      "slug": "weber-rationalization-digital-bureaucracy-state",
+      "title": "Weberian Rationalization and the Digital Bureaucratic State",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Focusing on rule-bound digital administration, the study asks how caseworkers and benefit claimants navigate online portals and automated eligibility checks. Its purpose is to connect formal procedures encoded in software to the everyday organization of online portals and automated eligibility checks. Methodologically, the study reviews and compares research through the lenses of iron cage, ritual, and mechanical solidarity. Findings across sources indicate that predictability against depersonalized refusal emerges from rules and classifications as much as from beliefs. A recurring scene, a claimant rejected by a form no official can explain, illustrates how small arrangements accumulate into durable advantage or disadvantage over time. Findings indicate thresholds and feedback: once formal procedures encoded in software sorts people, later encounters confirm the earlier sorting. The study also identifies counter-cases where caseworkers and benefit claimants interrupt the pattern by changing defaults, voice, or exit options. Therefore the conclusion contributes a mechanism-based account linking social capital and goal displacement to everyday inequality. The vocabulary of rationalization and Weber captures organizational, cultural, and material dimensions together. Attention to emergence and role strain keeps the argument answerable to lived experience in concrete places.",
+      "keywords": [
+        "rationalization",
+        "Weber",
+        "bureaucracy",
+        "digital state"
+      ],
+      "code": "x0k5ebrt7EnA"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48843,
+  "batch_inbox_bytes": 101442,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-HUdbXtm5AsED"
+    "Dragonfly-Ncnyb9W3PiXY",
+    "Dragonfly-x0k5ebrt7EnA"
   ]
 }
