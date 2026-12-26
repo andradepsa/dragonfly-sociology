@@ -1,35 +1,35 @@
 {
   "approved": [
     {
-      "slug": "bus-drivers-learn-regular-passengers-by-their-shopping-bags-and-clinic-days",
-      "title": "Bus drivers learn regular passengers by their shopping bags and clinic days",
+      "slug": "wedding-guests-seating-plans-families-displayed-each-other",
+      "title": "Wedding Guests: Seating Plans, Families displayed, Each Other",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T01:50:00Z",
-      "published_long": "26 December 2026, 01:50 UTC (GMT)",
-      "abstract": "The objective of this review is to examine bus drivers learn regular passengers by their shopping bags and clinic days and to explain what that ordinary scene reveals about recognition, care and informal knowledge in public transport work. The method reviews research on sociology of work, mobility studies and care ethics, then applies a declared protocol to composite cases drawn from city and rural bus routes where the same passengers board at the same stops each week. The result is that driver recognition of regular passengers functions as informal care infrastructure when routes are stable and waiting is permitted. The conclusion is that transport operators should protect route stability and brief waiting discretion, because recognition is part of safe public transport. The analysis follows drivers waiting for known slow passengers, passengers greeted by stop or routine and absences noticed and reported kindly across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the familiar shopping bag as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether stable bus routes with recognised waiting discretion for drivers improves life for regular bus passengers, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines wedding guests, seating plans, families displayed and each other as connected features of language, interaction and daily life. The goal is to explain these settlements without reducing outcomes to individual character, effort or symbolic disposition alone. The approach is comparative synthesis: academic sources, survey responses and practitioner accounts were coded for mechanism, timing and voice. Cases were compared by access to reputation, exposure to loneliness, and opportunities to challenge decisions by faith communities. The evidence suggests that modest routines in wedding receptions convert reputation into durable pride over time. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to reputation. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Keywords including wedding guests and politeness strategies mark a problem that is organisational, cultural and material at once. The discussion also considers competence, fatigue and the politics of physical strength allocation. Such attention matters because wedding guests experience policy through routines, not abstract rules alone. Comparison with hair salons underlines that context changes what informal triage does to people.",
       "keywords": [
-        "bus drivers",
-        "regular passengers",
-        "recognition",
-        "public transport care",
-        "route stability"
+        "wedding guests",
+        "seating plans",
+        "families displayed",
+        "each other",
+        "humour functions"
       ],
-      "code": "4oiinjDULaKA"
+      "code": "A4HQVmEA0cEd"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49021,
+  "batch_inbox_bytes": 48186,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-4oiinjDULaKA"
+    "Dragonfly-A4HQVmEA0cEd"
   ]
 }
