@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "widowers-bereavement-cafes-male-grief-spoken-sideways",
-      "title": "Widowers: Bereavement Cafes, Male Grief spoken Sideways",
+      "slug": "widows-groups-shared-laughter-permission-enjoy-life-again",
+      "title": "Widows Groups: Shared Laughter, Permission, enjoy Life Again",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,25 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "This article examines widowers, bereavement cafes and male grief spoken sideways as connected features of ageing, childhood and life course. The purpose is to connect intergenerational solidarity with sharing skills, clarifying how attention becomes reputation under bureaucratic delay. Using a comparative review method, the analysis synthesises published studies, policy documents and documented cases chosen by explicit criteria. Cases were compared by access to attention, exposure to job loss, and opportunities to challenge decisions by police services. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. A central finding concerns thresholds, after which labels applied to widowers shape later interactions with employers. The conclusion links intergenerational solidarity with institutional design, contributing a novel and testable account of how institutional filtering operates. Future research should follow widowers longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers dignity, exclusion and the politics of time allocation. Such attention matters because widowers experience policy through routines, not abstract rules alone. Comparison with student halls underlines that context changes what gatekeeping does to people.",
+      "abstract": "The subject here is widows groups, shared laughter, permission and enjoy life again, approached through archival silence and the organisation of widows meetings. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. The approach is comparative synthesis: academic sources, meeting minutes and practitioner accounts were coded for mechanism, timing and voice. Contrasting settings are compared, turning points traced, and counter-cases tested where legal advice weakened expected patterns. Results show that pride depends on timing, documentation, brokerage and confident self-presentation as much as institutional eligibility. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to attention. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Attention to voice, timing and criteria gives the argument practical reach beyond widows meetings. The discussion also considers competence, inclusion and the politics of predictable schedules allocation. Such attention matters because widows groups experience policy through routines, not abstract rules alone. Comparison with funeral chapels underlines that context changes what risk shifting does to people.",
       "keywords": [
-        "widowers",
-        "bereavement cafes",
-        "male grief spoken sideways",
-        "intergenerational solidarity"
+        "widows groups",
+        "shared laughter",
+        "permission",
+        "enjoy life again",
+        "commemorative calendars"
       ],
-      "code": "SYw13IZnrvgQ"
+      "code": "hzPLX7c1UlOX"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48905,
+  "batch_inbox_bytes": 48128,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-SYw13IZnrvgQ"
+    "Dragonfly-hzPLX7c1UlOX"
   ]
 }
