@@ -1,35 +1,19 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "teenagers-at-a-skate-park-keep-a-tin-for-single-lost-earbuds",
-      "title": "Teenagers at a skate park keep a tin for single lost earbuds",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T02:36:00Z",
-      "published_long": "26 December 2026, 02:36 UTC (GMT)",
-      "abstract": "The objective of this review is to examine teenagers at a skate park keep a tin for single lost earbuds and to explain what that ordinary scene reveals about youth culture, lost property and informal stewardship of shared space. The method reviews research on sociology of youth, public space and material culture, then applies a declared protocol to composite cases drawn from public skate parks where teenagers gather after school and at weekends. The result is that the earbud tin turns a common small loss into youth stewardship, showing teenagers governing shared space when adults give them a role. The conclusion is that councils should fund weatherproof lost property boxes and youth stewardship roles at skate parks, recognising care that already exists. The analysis follows lost earbuds reunited with owners before replacement, younger skaters trusting older teenagers with found property and park stewardship recognised by managers and residents across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the tin of single lost earbuds at the skate park as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether weatherproof lost property boxes with youth stewardship at skate parks improves life for teenagers and younger skaters using the park daily, not by whether the practice merely looks charming, efficient or traditional from outside.",
-      "keywords": [
-        "lost earbuds",
-        "skate park tin",
-        "teenage stewardship",
-        "lost property",
-        "youth public space"
-      ],
-      "code": "40pw47wHSL3d"
+      "file": "whistleblowers-newsroom-leaks-careers-destroyed-telling-truth.json",
+      "reasons": [
+        "already published as Dragonfly-9YzGZ6MALIvw; redundant inbox copy removed"
+      ]
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 49606,
+  "batch_inbox_bytes": 49165,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-40pw47wHSL3d"
-  ]
+  "code_check": []
 }
