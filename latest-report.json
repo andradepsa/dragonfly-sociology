@@ -1,34 +1,35 @@
 {
   "approved": [
     {
-      "slug": "widowed-men-cooking-lessons-loneliness-after-losing-a-wife",
-      "title": "Widowed Men: Cooking Lessons, Loneliness after Losing a Wife",
+      "slug": "widowed-partners-empty-chairs-rituals-continuing-bonds",
+      "title": "Widowed Partners: Empty Chairs, Rituals, Continuing Bonds",
       "discipline": "Sociology",
       "bncc": "",
-      "article_type": "theoretical",
+      "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is widowed men, cooking lessons and loneliness after losing a wife, approached through queer belonging and the organisation of staff rooms. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. Methodologically, it reviews scholarship and focus group transcripts, selecting material that describes process in staff rooms rather than outcomes alone. Negative cases receive particular attention, especially arrangements where early intervention changed defaults for widowed men. Findings indicate that recognition is honoured in speech while risk shifting quietly allocates advantage to already recognised groups. Counter-cases suggest that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. In conclusion, studying widowed men reveals how societies allocate recognition through ordinary configurations that appear merely practical. Future research should follow widowed men longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers dignity, nostalgia and the politics of physical strength allocation. Such attention matters because widowed men experience policy through routines, not abstract rules alone. Comparison with school gates underlines that context changes what recognition seeking does to people.",
+      "abstract": "Focusing on widowed partners, empty chairs, rituals and continuing bonds, this study asks how everyday arrangements distribute legitimacy and exhaustion. The purpose is to connect generational reciprocity with filling forms, clarifying how time becomes legitimacy under inspection regimes. A structured review of studies concerning widowed partners supplies the evidence base, supplemented by case files and policy material. Analysis follows widowed partners across thresholds, asking when impression management hardens and when filling forms interrupts it. Findings indicate that freedom is honoured in speech while routine surveillance quietly allocates advantage to already recognised groups. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to time. Therefore the article contributes to family and intimacy by joining emotional availability, evidence and a mechanism-based explanation. Attention to voice, timing and criteria gives the argument applied reach beyond funeral receptions. The discussion also considers courage, solidarity and the politics of language fluency allocation. Such attention matters because widowed partners experience policy through routines, not abstract rules alone. Comparison with rented apartments underlines that context changes what impression management does to people.",
       "keywords": [
-        "widowed men",
-        "cooking lessons",
-        "loneliness after losing a wife",
-        "gender norms"
+        "widowed partners",
+        "empty chairs",
+        "rituals",
+        "continuing bonds",
+        "intergenerational transfers"
       ],
-      "code": "vi0mDD5GUvCD"
+      "code": "BktF525LRiG5"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47757,
+  "batch_inbox_bytes": 49380,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-vi0mDD5GUvCD"
+    "Dragonfly-BktF525LRiG5"
   ]
 }
