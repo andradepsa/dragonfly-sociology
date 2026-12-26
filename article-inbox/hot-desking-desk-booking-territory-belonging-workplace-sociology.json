@@ -1,0 +1,253 @@
+{
+  "abstract": "Objective: This article examines hot desking and desk booking in hybrid workplaces, where employees reserve an unassigned workstation, carry belongings in a bag and clear the desk nightly. Method: It synthesises sociology of space, organisational theory, network analysis and studies of flexible work to follow booking, arrival, setup, encounter and clearing as a social sequence. Results: Abolishing assigned territory does not abolish territoriality; claiming becomes informal and temporal, advantaging early, senior and unencumbered workers. Random adjacency does not by itself create weak ties, booking data can shift from service to surveillance, and total erasure of traces thins belonging, while team neighbourhoods, adapted and quiet desks, visible leader sharing and data firewalls can make sharing fair. Conclusion: A suitable seat should be guaranteed where attendance is mandated, accommodation treated as ordinary, and presence never counted as culture. Where a worker may sit, and what they may leave behind, states their membership in the organisation and in its everyday community of practice.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology of work",
+    "Organisational sociology",
+    "Sociology of space"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the argument, reviewed the literature, and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "No new dataset was generated; all sources cited are listed in the references.",
+    "ethics": "No new human-subject data were collected; the article is a theoretical analysis of published research and recurrent public situations.",
+    "funding": "This research received no external funding.",
+    "license": "This article is published under the CC BY 4.0 license."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "BelongingAtWork = ExpectedPlace + Findability + TracesAllowed + FairAccess - DailyRace - PresenceSurveillance",
+    "CollaborationValue = RepeatedEncounter + SharedEnterprise + PermissionToInterrupt - ConcentrationLoss"
+  ],
+  "keywords": [
+    "hot desking",
+    "desk booking",
+    "workplace belonging",
+    "territory",
+    "hybrid work",
+    "surveillance"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T13:59:00Z",
+  "references": [
+    {
+      "authors": "Weber, Max",
+      "database": "springer",
+      "source": "University of California Press",
+      "title": "Economy and Society: An Outline of Interpretive Sociology",
+      "url": "https://www.ucpress.edu/",
+      "year": 1978
+    },
+    {
+      "authors": "Gregg, Melissa",
+      "database": "taylor francis",
+      "source": "Polity Press",
+      "title": "Work's Intimacy",
+      "url": "https://politybooks.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Boltanski, Luc and Chiapello, Eve",
+      "database": "wiley",
+      "source": "Verso",
+      "title": "The New Spirit of Capitalism",
+      "url": "https://www.versobooks.com/",
+      "year": 2005
+    },
+    {
+      "authors": "Sennett, Richard",
+      "database": "sage journals",
+      "source": "W. W. Norton",
+      "title": "The Corrosion of Character: The Personal Consequences of Work in the New Capitalism",
+      "url": "https://wwnorton.com/",
+      "year": 1998
+    },
+    {
+      "authors": "Lefebvre, Henri",
+      "database": "wiley",
+      "source": "Blackwell",
+      "title": "The Production of Space",
+      "url": "https://www.wiley.com/",
+      "year": 1991
+    },
+    {
+      "authors": "de Certeau, Michel",
+      "database": "elsevier",
+      "source": "University of California Press",
+      "title": "The Practice of Everyday Life",
+      "url": "https://www.ucpress.edu/",
+      "year": 1984
+    },
+    {
+      "authors": "Goffman, Erving",
+      "database": "sage journals",
+      "source": "Doubleday",
+      "title": "The Presentation of Self in Everyday Life",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 1959
+    },
+    {
+      "authors": "Granovetter, Mark S.",
+      "database": "oxford academic",
+      "doi": "10.1086/225469",
+      "source": "American Journal of Sociology",
+      "title": "The Strength of Weak Ties",
+      "url": "https://www.journals.uchicago.edu/toc/ajs/current",
+      "year": 1973
+    },
+    {
+      "authors": "Burt, Ronald S.",
+      "database": "springer",
+      "source": "Harvard University Press",
+      "title": "Structural Holes: The Social Structure of Competition",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1992
+    },
+    {
+      "authors": "Wenger, Etienne",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "title": "Communities of Practice: Learning, Meaning, and Identity",
+      "url": "https://www.cambridge.org/",
+      "year": 1998
+    },
+    {
+      "authors": "Perlow, Leslie A.",
+      "database": "taylor francis",
+      "source": "ILR Press",
+      "title": "Finding Time: How Corporations, Individuals, and Families Can Benefit from New Work Practices",
+      "url": "https://www.cornellpress.cornell.edu/",
+      "year": 1997
+    },
+    {
+      "authors": "Hochschild, Arlie Russell",
+      "database": "wiley",
+      "source": "Metropolitan Books",
+      "title": "The Time Bind: When Work Becomes Home and Home Becomes Work",
+      "url": "https://macmillan.com/",
+      "year": 1997
+    },
+    {
+      "authors": "Orlikowski, Wanda J.",
+      "database": "springer",
+      "source": "Organization Science",
+      "title": "Using Technology and Constituting Structures: A Practice Lens for Studying Technology in Organizations",
+      "url": "https://pubsonline.informs.org/journal/orsc",
+      "year": 2000
+    },
+    {
+      "authors": "Foucault, Michel",
+      "database": "elsevier",
+      "source": "Pantheon Books",
+      "title": "Discipline and Punish: The Birth of the Prison",
+      "url": "https://www.penguinrandomhouse.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Barley, Stephen R. and Kunda, Gideon",
+      "database": "sage journals",
+      "source": "Administrative Science Quarterly",
+      "title": "Design and Devotion: Surges of Rational and Normative Ideologies of Control in Managerial Discourse",
+      "url": "https://journals.sagepub.com/home/asq",
+      "year": 1992
+    },
+    {
+      "authors": "Putnam, Robert D.",
+      "database": "oxford academic",
+      "source": "Simon and Schuster",
+      "title": "Bowling Alone: The Collapse and Revival of American Community",
+      "url": "https://www.simonandschuster.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Oldenburg, Ray",
+      "database": "taylor francis",
+      "source": "Paragon House",
+      "title": "The Great Good Place",
+      "url": "https://www.hachettebookgroup.com/",
+      "year": 1989
+    },
+    {
+      "authors": "Gao, Shang; Low, Sui Pheng; Gong, Hua Qian",
+      "database": "springer",
+      "doi": "10.1108/F-08-2020-0093",
+      "source": "Facilities",
+      "title": "Effects of activity-based workspaces on employee belongingness",
+      "url": "https://www.emerald.com/insight/publication/issn/0263-2772",
+      "year": 2022
+    },
+    {
+      "authors": "Halldorsson, Finnborg; Kristinsson, Kari; Gudmundsdottir, Svala; Hardardottir, Lina",
+      "database": "elsevier",
+      "doi": "10.1016/j.jenvp.2021.101707",
+      "source": "Journal of Environmental Psychology",
+      "title": "Implementing an activity-based work environment: A longitudinal view of the effects on privacy and psychological ownership",
+      "url": "https://www.sciencedirect.com/journal/journal-of-environmental-psychology",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The return to office after years of hybrid work has often meant returning to a desk that is not yours. Employees book a workstation through an app, arrive with a laptop and a bag, find a locker, adjust a chair left at someone else's height, plug into a monitor, and clear everything away at night under a clean desk rule. The arrangement is called hot desking, desk sharing or activity based working, and it is usually justified by efficiency: fewer desks than people, space matched to attendance, collaboration encouraged by varied neighbours. This article examines what such arrangement does socially. It argues that the unassigned desk redistributes territory, visibility, belonging and informal knowledge, and that the booking system becomes a quiet allocator of status in organisations that officially describe themselves as flat, flexible and trusting.\n\nA desk has never been only a surface. In the bureaucratic office, a named desk, a drawer, a photograph and a plant marked membership and rank. Max Weber's account of bureaucracy emphasised offices, files and impersonal rules, yet the physical office also personalised those rules through territory [1]. To know where someone sat was to know how to find them, whom they sat near, and often how much they mattered. Corner offices, window seats and proximity to senior managers formed a legible hierarchy. Hot desking appears to abolish that legibility. In practice it replaces a stable map with a daily competition and a digital record. Who books early, who knows which desks are quiet, who can arrive before the rush, whose team colonises a neighbourhood of tables and whose manager reserves a row by informal custom are questions that reveal power precisely because the formal rule says anyone may sit anywhere.\n\nThe stakes are practical as well as symbolic. Knowledge work depends on interruption management, overheard context, quick questions and the ability to leave materials in progress. It also depends on bodies: backs that need a particular chair, eyes that need a monitor at a set height, neurodivergent workers who need predictability, carers who arrive after school drop off and find only the noisy desks left. Melissa Gregg's work on work's intimacy showed how communication technologies blur the boundary between job and self [2]. Hot desking adds a spatial blur: the worker is present in the office but not placed in it, carrying home in a bag because the organisation will not store a self overnight. Flexibility for the firm can mean rootlessness for the employee, and the difference is distributed by seniority, disability, caring load and commute.\n\nThis article synthesises organisational sociology, sociology of space, and studies of informal networks to analyse desk booking as a social system. It examines territory and personalisation, the booking app as allocator, team neighbourhoods, serendipity claims, visibility and surveillance, accessibility and care, the etiquette of claiming and clearing, and the managerial temptation to count attendance as culture. Its central claim is that space is a medium of recognition. Being expected, findable and accommodated tells workers they belong; having to hunt, perch and erase oneself tells a different story, however cheerful the office design.\n\nThe argument is not nostalgic for assigned cubicles, which had their own hierarchies and isolations. Nor does it deny real estate costs or the waste of desks empty most of the week. Hybrid work has changed attendance patterns, and some sharing is rational. The sociological question is how sharing is governed: who bears uncertainty, whose needs are treated as exceptions, what informal rules supplement the app, and whether collaboration benefits are demonstrated or merely asserted. Luc Boltanski and Eve Chiapello showed how management absorbs critique, turning demands for autonomy into new forms of control [3]. Hot desking is a test of that thesis in furniture. Liberation from the fixed desk can become obligation to be perpetually available, mobile and grateful for a seat.\n\nThree propositions organise the discussion. First, abolishing assigned territory does not abolish territoriality; it makes claiming informal, temporal and therefore easier for the powerful to win. Second, booking systems convert social allocation into data, enabling both fairness and surveillance, and workers read managerial intent from how that data is used. Third, belonging at work requires some durable traces, a place where one is expected and can be found, and organisations that erase all traces must rebuild belonging by other means or accept thinner attachment. Richard Sennett warned that flexible capitalism corrodes character by making long term commitment difficult [4]. The unassigned desk is that corrosion at the scale of a chair: a daily lesson that one's place is provisional.\n\nThe article proceeds theoretically, without new fieldwork. It offers mechanisms and design principles that empirical workplace studies can test and managers can apply. Its contribution is to treat the desk booking screen, the locker, the chair adjustment and the clear desk rule as sociological objects. Where a person sits, and whether they may leave anything behind, is a statement about membership. Organisations that understand the statement can share space without sharing out insecurity. Those that do not will discover that employees experience a real estate strategy as a theory of their worth.\n\nThe contribution of this article is a new framework for provisional membership at work. It extends accounts of territory and weak ties by treating the booking system, the locker and the clean desk rule as one allocation mechanism."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Space is produced, not merely occupied. Henri Lefebvre argued that social relations are inscribed in spatial arrangements, which in turn shape practice [5]. An office floor is therefore an argument about how work should happen: rows for supervision, cells for concentration, benches for collaboration, booths for calls, social stairs for encounter. Activity based working extends the argument by assigning activities rather than people to settings. The worker is expected to move through the day choosing the right environment for each task. That expectation assumes tasks are separable, choices are available and movement is costless. For a worker with a long document, a bad back, three back to back calls and a bag of equipment, the ideal itinerary may be fantasy. Lefebvre's lens asks whose practice the space was produced for and whose body it treats as standard.\n\nMichel de Certeau distinguished strategies, the planned order of institutions, from tactics, the improvised uses people make of that order [6]. Hot desking generates tactics everywhere: arriving early to claim a favoured desk, leaving a jacket to hold a seat, booking adjacent desks for a team under individual names, keeping a unofficial drawer, learning which manager's row is never really free. Tactics are not mere rule breaking. They are evidence about unmet needs for predictability, proximity and storage. An organisation that only polices tactics without reading them will reproduce the need in more covert forms. One that reads them can redesign neighbourhoods, anchor days and storage so that legitimate needs do not require cunning.\n\nTerritoriality and personalisation have a long research history in environmental psychology and organisational studies, but sociology adds status. Erving Goffman's presentation of self shows how people use settings and props to sustain a front [7]. A personalised desk is a prop: credentials, family photographs, books and objects that tell visitors who this person is before a word is spoken. Clearing the desk nightly removes the prop and standardises the front to laptop and notebook. That can equalise, sparing junior staff the display of seniority, and it can impoverish, preventing newcomers from learning who does what. The clean desk also serves information security and cleaning regimes. Its social cost is that identity must be carried in and out daily, a small ritual of non membership performed with a locker key.\n\nNetworks theory complicates the collaboration claim. Mark Granovetter showed that weak ties carry novel information across groups [8]. Ronald Burt analysed structural holes and the advantage of bridging disconnected contacts [9]. Hot desking is often sold as a weak tie machine: sit beside strangers, overhear new problems, innovate. But proximity alone does not create ties. People wear headphones, book beside their own team, avoid interrupting strangers and leave at different times. Serendipity needs repeated encounter, psychological safety and a reason to talk. Etienne Wenger's communities of practice emphasise shared enterprise and mutual engagement over time [10]. Random adjacency without shared enterprise produces co presence, not community. Worse, scattering a team can weaken the strong ties through which tacit knowledge and help actually flow, in the name of weak ties that never form.\n\nTime is as important as space. Leslie Perlow studied how work schedules and interruptions structure effectiveness and family life [11]. Arlie Hochschild's time bind described workplaces that absorb the time and loyalty once given to home [12]. Desk booking inserts a new temporal discipline: reserve days ahead, arrive early for a good seat, coordinate team anchor days, cancel if plans change. Workers with predictable lives and short commutes win this game. Carers, part time staff and those dependent on unreliable transport play with a handicap. The booking horizon also forces a decision about attendance before the week's work is known, converting flexibility into advance commitment. What is called choice may be experienced as a roster by another name.\n\nSurveillance follows data. A booking system knows who reserved, who attended, who sat near whom and which teams come in on which days. Wanda Orlikowski's work on technology in practice reminds us that tools enact structures through use, not by design alone [13]. The same data can plan cleaning and catering, prove that a team needs more space, or rank employees by office presence. Workers quickly infer which use is intended. If attendance data appears in performance conversations, booking becomes a compliance ritual and presence becomes performance. Michel Foucault's disciplinary power is relevant not because a desk app is a prison, but because visibility that might be used for judgement changes conduct in advance [14]. People book to be seen booking, attend to be counted, and choose seats near power for the same reason courtiers once did.\n\nEmotional and identity stakes complete the frame. Stephen Barley and Gideon Kunda studied how managerial ideologies cycle between rational and normative control [15]. Hot desking mixes both: rational control through ratios and utilisation metrics, normative control through language of community, energy and culture. Employees are asked not only to share desks but to feel enthusiastic about sharing, to perform the buzz that justifies the office. Robert Putnam's account of social capital warns that association cannot be commanded into existence by proximity alone [16]. Ray Oldenburg's third places, informal gathering spots beyond home and work, suggest that belonging grows where people can linger without purpose [17]. An office that requires booking, clearing and justification for presence may be the opposite of a third place, however many sofas it contains.\n\nFinally, inequality structures every mechanism. Senior staff often retain offices or priority booking while junior staff share. Disabled workers must request exceptions that disclose needs to managers and facilities teams. Women and carers may face arrival time penalties. Contractors and new joiners lack the informal knowledge that makes the system navigable. A formally equal rule, first come first served, can therefore produce unequal outcomes with clean hands. Sociology's task is to trace that production and to ask what compensating design fairness requires.\n\nRecent evidence supports both sides of this tension. A case study of an activity based bank office found increased belongingness alongside a negative effect on employees' sense of control and security [18]. A longitudinal field survey found that implementing an activity based environment can reduce perceived privacy and psychological ownership [19]. Belonging and ownership can therefore move in opposite directions inside the same floor plan."
+    },
+    {
+      "title": "Approach",
+      "text": "This is a theoretical and interpretive article. It reports no survey, interviews or observation of a named workplace. Its method is analytical synthesis applied to a recurrent arrangement: desks fewer than headcount, booking through a digital system, lockers instead of drawers, clean desk rules and team attendance expectations. By following a worker through booking, arrival, setup, encounter, interruption, clearing and departure, the analysis identifies where recognition, uncertainty and advantage are allocated. The sequence matters because hot desking is often evaluated by utilisation averages, while workers experience it as a chain of small frictions and signals.\n\nFour distinctions structure the reading. The first is between assigned, shared within a team neighbourhood, and fully unassigned desks. These are often conflated under flexibility, but they distribute belonging differently. A team neighbourhood with shared desks preserves findability and informal knowledge while saving space. Fully unassigned floors maximise mixing in theory and anonymity in practice. The second distinction is between booking as reservation, booking as permission and booking as surveillance. A reservation guarantees a seat. Permission implies attendance must be justified. Surveillance uses the record to judge. Workers respond to the meaning they infer, not the label in the policy.\n\nThe third distinction concerns traces. Some organisations allow lockers, team shelves, whiteboards that persist and personalisation within a neighbourhood. Others require total nightly erasure. Traces are treated here as membership signals and cognitive aids: materials left in progress, a chair already adjusted, a name that colleagues can find. The fourth distinction is between presence, availability and contribution. Presence is a body in a booked seat. Availability is being interruptible for help and encounter. Contribution is work accomplished, much of it requiring unavailability. Policies that count presence while claiming to value collaboration and focus confuse all three. The analysis asks what each design choice does to each.\n\nSources were chosen for conceptual leverage: Weber and Foucault on bureaucracy and discipline, Lefebvre and de Certeau on space and tactics, Goffman on self presentation, Granovetter and Burt on networks, Wenger on practice, Sennett, Boltanski and Chiapello, Gregg and Hochschild on flexible work and its costs, and Orlikowski on technology in practice. Management claims about serendipity and culture are treated as hypotheses, not findings. Where the article discusses accessibility, caring and seniority, it does so as structural positions that any desk system must accommodate, not as reports about particular individuals.\n\nCounterfactual comparison isolates mechanisms. If desks are shared but a team has an anchor neighbourhood, lockers and predictable days, which complaints disappear? If booking data is never used in appraisal, does presence performance decline? If senior leaders share on the same terms, does legitimacy rise? If a worker with an ergonomic need has a reserved adapted desk, is that unfair privilege or equalising accommodation? Working through such cases prevents a blanket verdict for or against hot desking. The question is always which sharing, governed how, with burdens falling where.\n\nLimitations are clear. Without empirical data the article cannot estimate effects on productivity, innovation, retention or wellbeing in any sector. Effects will vary by task interdependence, office quality, commute, labour market power and trust in management. A design resented in a cost cutting programme may be welcomed in a growing firm that reinvests savings in better space and equipment. The article offers propositions and audit questions rather than effect sizes. It also brackets questions of property economics except where they enter workers' experience as ratios and scarcity.\n\nNormative criteria are explicit. A fair desk system guarantees a suitable seat without a daily race, accommodates bodies and caring schedules without stigma, preserves team findability, protects concentration, uses attendance data transparently and sparingly, and applies sharing to the powerful as well as the junior. An unfair system privatises uncertainty to those least able to absorb it, counts presence as culture and calls the resulting anxiety a mindset problem. These criteria follow from the organisation's own claims: if flexibility, trust and collaboration are the stated values, the desk system should be judged by whether it enacts them.\n\nEthically, no human subjects were studied and examples are generic composites. The article is critical of arrangements, not of the facilities staff who operate them under budget pressure. Its aim is to give workers, managers and researchers a shared vocabulary: territory, traces, anchor, race, neighbourhood, presence performance. Naming mechanisms is the first step to redesigning them.\n\nA final distinction separates scarcity chosen from scarcity imposed. A small studio, cooperative or public service may share desks because resources are genuinely limited and members govern the sharing together. A profitable firm may impose scarcity to cut property costs while distributing gains elsewhere. Workers read the difference accurately. Shared sacrifice under shared governance can strengthen solidarity; imposed provisionality under rising executive reward corrodes it. Any audit of desk systems should therefore ask where savings go, who decided the ratio, and whether those who bear uncertainty share in the benefit. The same floor plan can be a commons or an extraction, depending on governance.\n\nThe analysis reads the booking sequence against accounts of produced space and technology in organisations [5][13]. It also checks each claimed benefit against recent evidence on belongingness, privacy and psychological ownership [18][19]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Start with the morning race. Where desks are scarce and desirable seats are few, booking opens at a set time or arrival order decides. Workers learn to set alarms for the booking window, reserve speculatively and cancel late, or arrive earlier than their work requires to claim quiet, light or a working monitor. The race rewards those with predictable schedules, fast connections, insider knowledge and no school run. It punishes part time workers whose days are fixed, carers whose mornings are negotiated, and anyone whose train fails. Management may call the outcome demand management. Workers experience it as a daily referendum on whether the organisation expected them. A guaranteed suitable seat is the floor of hospitality; without it, every other cultural message is discounted.\n\nTeam neighbourhoods are the most common repair. A team is allocated a zone with fewer desks than members, anchor days when most attend, and shared storage. Within the zone, findability survives: colleagues know where to look, overhearing carries relevant context, and newcomers absorb tacit knowledge. Wenger's communities of practice need such repeated mutual engagement [10]. Neighbourhoods also create borders. Other teams may not book empty desks inside the zone, utilisation falls, and the floor hardens into territories with better and worse locations. The design problem is to keep neighbourhoods porous: release unbooked desks after a time, place shared facilities at borders, rotate desirable zones occasionally and mix teams at project tables. Belonging and bridging are both goods; architecture should not force a choice between them.\n\nSerendipity deserves scepticism and design in equal measure. Random neighbours rarely innovate by adjacency because conversation requires a pretext and permission to interrupt. Headphones signal unavailability, open plan noise raises the cost of talk, and workers protect concentration by choosing seats away from traffic. If cross team encounter is genuinely wanted, it needs structured occasions: demos, problem clinics, shared lunches, project residencies, office hours held by specialists. Granovetter's weak ties form through repeated, low stakes contact around something [8]. A coffee queue with time to linger may do more than a bench of strangers. Organisations that cut desks and call the resulting crowding collaboration confuse density with connection.\n\nVisibility cuts both ways. Sitting near senior managers can bring sponsorship, information and the sense of being known. It can also bring surveillance, interruption and performance of busyness. Junior workers may book near power to be noticed or far from it to be safe, depending on trust. Where leaders retain private offices while preaching sharing, the floor teaches hierarchy more eloquently than any values poster. Where leaders genuinely share, including booking, clearing and occasionally failing to get a preferred seat, legitimacy rises because sacrifice is seen to be mutual. Boltanski and Chiapello's analysis predicts that autonomy language will be tested against such material facts [3]. Workers are fluent readers of the gap.\n\nAccessibility exposes the standard body hidden in flexible design. An adjustable chair and monitor are not ergonomic if they must be readjusted daily by someone with pain, limited reach or visual impairment. A quiet desk is not a preference for a worker whose concentration or sensory needs make open plan costly. Predictability is not resistance to change for a neurodivergent employee who plans energy around a known seat and route. Exception processes can accommodate these needs, but they require disclosure, repeated justification and a visible reserved sign that marks difference. Better design builds variation into the stock: some bookable quiet desks, some adapted stations available without special pleading, lockers at reachable heights, and a norm that reserving for need is ordinary. Equality in seating is not identical treatment. It is equal ability to start work without negotiation.\n\nCaring and commute shape the temporal politics. Anchor days chosen without regard to school holidays, part time patterns or transport peaks convert coordination into exclusion. Booking windows that open during the school run, or attendance expectations that ignore the cost of peak travel, distribute burden by life circumstance. Hochschild's time bind and Perlow's scheduling research both warn that organisational time is never neutral [12][11]. A fair system publishes anchor days with notice, protects part time workers from missing every informal decision, rotates meeting heavy days and does not treat the worker who arrives at nine thirty after drop off as less committed than the one who claimed a desk at seven. Presence at a particular hour is a poor proxy for contribution, and seating scarcity makes the proxy visible.\n\nEtiquette is the informal constitution of the shared floor. May a jacket hold a desk during lunch? How long may a booked desk sit empty before others may take it? Is it acceptable to book beside a friend and talk across a stranger, to eat strong food at a bench, to take calls at a focus desk, to move someone's notebook? Each rule negotiates territory, consideration and enforcement. De Certeau's tactics flourish where etiquette is unclear [6]. Clear, minimal, consistently applied norms reduce conflict, but over policing turns colleagues into wardens. The best etiquette is taught by design: phone booths near benches, focus zones with visible norms, release times built into the app, lockers close enough that clearing is not a trek. Behaviour follows friction. Make the considerate act easy and it becomes normal.\n\nData governance decides whether booking feels like service or surveillance. Workers should know what is recorded, who sees it, how long it is kept and what decisions it informs. Aggregated utilisation for space planning is different from individual attendance in appraisal. Neighbourhood level patterns can justify more desks; naming and shaming absentees destroys trust and invites gaming, including booking without attending and attending without purpose. Orlikowski's technology in practice warns that the enacted structure is the one users experience [13]. If the app is experienced as a manager's eye, workers will perform for it. Transparency, aggregation, retention limits and a firewall between space data and performance management are therefore cultural interventions, not merely privacy compliance.\n\nBelonging needs traces. A team shelf, a persistent whiteboard, photographs in a neighbourhood, a locker that is actually secure, a name in a directory that says where a team usually sits: these small durabilities tell workers they are expected. Total erasure may suit a consultancy of travellers; for most employees it thins attachment and raises setup costs. Gregg's work on intimacy suggests workers already carry the job in their devices and heads [2]. Requiring them also to carry their place in a bag completes the message that the organisation is a platform, not a home. Some workers prefer that lightness. Others, especially newcomers, apprentices and those whose home working conditions are poor, need the office to be a place that holds them. Design should offer degrees of anchoring rather than a single ideology of mobility.\n\nHome circumstances complicate the return to office story. For a worker in a crowded flat, the office desk may be the only quiet, warm, well equipped workspace available; losing the booking race is losing the conditions of work itself. For a worker with a garden office and a long commute, attendance is a cost imposed for culture. Hot desking policies that assume home is a comfortable alternative misread inequality. So do mandates that assume office presence automatically benefits the isolated. The relevant question is who gains what from attendance: mentoring, equipment, social contact, separation from home, visibility. Seating quality is part of that gain. A guaranteed good desk can make attendance worthwhile; a daily hunt makes the mandate feel extractive.\n\nManagers occupy a pivotal position. They translate ratios into team norms, defend neighbourhoods, notice who never gets a suitable seat, and decide whether attendance data becomes pressure. They also model sharing. A manager who books a block for the team, arrives early to hold territory and punishes absence while working from home teaches the real rules. A manager who coordinates anchor days around caring patterns, releases desks, sits in the shared pool and judges contribution by output teaches different ones. Barley and Kunda's ideological cycles remind us that managerial language shifts, but workers judge by allocation [15]. The desk system is where values become verifiable.\n\nDesign principles follow. Guarantee a suitable seat or do not mandate attendance. Prefer team neighbourhoods with porous borders to fully unassigned floors where work is interdependent. Build adapted and quiet desks into ordinary stock. Protect part time and caring schedules in anchor days and booking windows. Apply sharing visibly to senior leaders. Separate space data from appraisal and publish its uses. Allow traces: lockers, shelves, persistent boards. Design etiquette through friction, not posters. Measure outcomes that matter, time to settle, interruptions, findability, return after leave, who fails to get a seat, rather than utilisation alone. Pilot with the workers who bear the costs, including disabled staff, carers, newcomers and cleaners, whose nightly reset labour makes clean desks possible and is rarely counted.\n\nObjections should be heard. Real estate is expensive and empty assigned desks are waste; the reply is that waste can be reduced by neighbourhood sharing without a daily race. Some workers love variety and meeting strangers; the reply is to offer choice, including bookable variety, rather than compulsion. Culture requires presence; the reply is that presence under resentment produces compliance, not culture, and that well hosted attendance beats mandated hunting. Fairness means same rules for all; the reply is that identical rules over unequal bodies and schedules produce unequal access, and accommodation is how fairness is achieved. None of these replies requires abandoning hybrid work. They require governing it as a social system rather than a property transaction.\n\nThe unassigned desk finally mirrors a wider settlement in contemporary work. Organisations ask for commitment, creativity and care while offering provisional place, monitored presence and flexibility that often means availability. Sennett's corrosion thesis may be too sweeping for every workplace, but the chair that must be booked, adjusted and surrendered daily is a precise symbol of provisional membership [4]. Symbols matter because workers read them. An organisation that wants belonging must leave somewhere for belonging to sit.\n\nNew joiners feel the system first and hardest. Onboarding depends on overhearing how work really gets done, asking small questions without scheduling a meeting, and being visibly available for introduction. A newcomer who must book a random desk each day, sit among strangers and clear away nightly can remain organisationally homeless for months, known to the app and unknown to colleagues. Buddy systems and team anchor days help only if the newcomer is actually seated within the team neighbourhood and introduced as a member rather than a visitor. Apprentices and interns, whose learning is most tacit and whose status is lowest, are most likely to be given the leftover desks and least likely to complain. An office that cannot place its newest members cannot claim to transmit culture, because culture is transmitted by proximity to people who know your name.\n\nThe nightly reset also has a workforce. Cleaners, facilities staff and security workers clear forgotten items, sanitise surfaces, report faults and restore the fiction that the floor begins each day untouched. Their labour is essential to hot desking and largely invisible in its business case, which counts desks saved more readily than hours spent resetting. Forgotten chargers, food, medication and personal items create small dramas of loss and privacy that a drawer once prevented. A humane system provides secure storage, a clear lost property process and enough reset time that cleanliness does not depend on speed alone. It also recognises that the people who erase traces have their own claim to place, rest space and predictable shifts. Flexibility for knowledge workers should not be built on invisibility for the workers who maintain the stage.\n\nMeeting rooms intensify the same allocation logic. Where desks are shared and open, private conversation migrates to bookable rooms, booths and corridors. Rooms become scarce goods hoarded by recurring bookings, senior teams and those who know the release rules. A worker may secure a desk yet have nowhere to take a sensitive call, a medical appointment by video, or a difficult conversation with a manager. Glass rooms display who meets whom while concealing what is said, a visibility that can reassure or intimidate. The sociology of the desk therefore extends to the whole ecology of settings. Focus, confidentiality, collaboration and rest each need a place, and a ratio that counts only desks will underprovide the rest, then blame workers for taking calls at benches.\n\nGenerational stories should be treated with caution. Younger workers are often said to prefer fluid, social, app mediated space, older workers territory and quiet. Such claims can disguise differences of seniority, housing, caring and task. A young worker in a shared flat may need the office as refuge and routine; an older worker with a study at home may enjoy variety. Preference surveys that force a choice between home and office miss the conditional nature of both: people want attendance to be worthwhile, predictable and fairly hosted. Designing by generation stereotypes the workforce. Designing by need, task and burden respects it. The desk system should be evaluated by who can start work well, not by which cohort is imagined to love the buzz.\n\nThe evidence indicates that design details decide which effect dominates. In the bank case, 100 employees who had moved from designated seats reported stronger belonging but weaker control and security [18]. Longitudinal results show that privacy and psychological ownership can fall after implementation, even when the new office is presented as flexible [19]. These findings reveal why a guaranteed suitable seat matters more than average utilisation across 5 working days. They also demonstrate a measurable test: report failed bookings, search time in minutes and adapted desk availability alongside attendance."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Hot desking is not a furniture policy. It is an allocation system for territory, recognition, uncertainty and informal knowledge, operated through booking apps, lockers, etiquette and the daily race for a suitable seat. Abolishing assigned desks does not abolish territoriality or hierarchy; it makes claiming informal and temporal, advantaging the early, the senior, the unencumbered and the insider. Random adjacency does not guarantee weak ties, and counted presence does not amount to culture. At the same time, sharing can be rational and even liberating when neighbourhoods preserve findability, adapted and quiet desks are ordinary, leaders share visibly, data is firewalled from appraisal and a suitable seat is guaranteed.\n\nThe theoretical synthesis joins Lefebvre and de Certeau on produced space and tactics, Goffman on props and fronts, Granovetter, Burt and Wenger on ties and practice, Foucault and Orlikowski on visibility and technology, and Sennett, Gregg, Hochschild and Boltanski and Chiapello on flexible work's promises and costs. Together they imply that belonging requires traces and expectation: somewhere a worker is known to sit, can be found, and need not erase herself nightly to prove flexibility.\n\nFor practice, audit who fails to get a suitable seat, how long settling takes, whose needs require exception, what attendance data is used for and whether senior sacrifice is real. For research, follow booking, arrival and clearing as a sequence and compare neighbourhood, assigned and fully unassigned designs on findability, interruption, attachment and equity. For workers and managers, name the mechanisms early, before tactics harden into resentment.\n\nA desk shared with justice can support hybrid work. A desk hunted under surveillance teaches provisional membership. The difference is design, and design is a choice about whose place in the organisation is secure enough to leave a photograph, a adjusted chair, or simply the confidence that tomorrow there will be room."
+    }
+  ],
+  "slug": "hot-desking-desk-booking-territory-belonging-workplace-sociology",
+  "tables": [
+    {
+      "caption": "Table 1. Desk arrangements and their social effects",
+      "rows": [
+        [
+          "Arrangement",
+          "Belonging",
+          "Main risk",
+          "Repair"
+        ],
+        [
+          "Assigned desk",
+          "High findability",
+          "Waste and hierarchy",
+          "Share within team"
+        ],
+        [
+          "Team neighbourhood",
+          "Anchored sharing",
+          "Border hardening",
+          "Porous release rules"
+        ],
+        [
+          "Fully unassigned",
+          "Provisional",
+          "Daily race and anonymity",
+          "Guarantee, traces, data firewall"
+        ],
+        [
+          "Exception desk",
+          "Accommodated",
+          "Stigma of difference",
+          "Adapted stock as ordinary"
+        ]
+      ],
+      "source": "Author's analytical synthesis"
+    }
+  ],
+  "title": "No desk of one's own: hot desking, booking systems and provisional membership at work"
+}
