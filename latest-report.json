@@ -1,56 +1,56 @@
 {
   "approved": [
     {
-      "slug": "domestic-workers-swap-remittance-advice-at-a-sunday-picnic-under-fig-trees",
-      "title": "Domestic workers swap remittance advice at a Sunday picnic under fig trees",
+      "slug": "fathers-braid-their-daughters-hair-along-the-touchline-at-football-training",
+      "title": "Fathers braid their daughters hair along the touchline at football training",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:08:00Z",
-      "published_long": "26 December 2026, 03:08 UTC (GMT)",
-      "abstract": "The objective of this review is to examine domestic workers swap remittance advice at a sunday picnic under fig trees and to explain what that ordinary scene reveals about paid domestic work, remittance decisions and the fragile ownership of a day of rest. The method reviews research on sociology of domestic work, migration and remittances, then applies a declared protocol to composite cases drawn from public parks and churchyards where domestic workers gather on their one weekly day off. The result is that the picnic cloth becomes an informal financial advice desk that saves fees and protects rest, while exposing how little formal support reaches these workers. The conclusion is that transfer pricing should be published plainly and the weekly day off defended in writing, treating picnic advice as evidence of unmet need. The analysis follows transfer fees and exchange losses avoided each month, urgent family requests answered without dangerous borrowing and Sunday rest protected from employer calls and extra errands across generous, typical and strained conditions. This contribution is original because it treats the shared picnic cloth with phones, receipts and food containers on it as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether plain total cost transfer pricing with a protected written day off improves life for domestic workers sending money to families in another town or country.",
+      "published_at": "2026-12-26T03:14:00Z",
+      "published_long": "26 December 2026, 03:14 UTC (GMT)",
+      "abstract": "The objective of this review is to examine fathers braid their daughters hair along the touchline at football training and to explain what that ordinary scene reveals about fatherhood, hair care as everyday labour and belonging at youth football. The method reviews research on sociology of fatherhood, care work and youth sport, then applies a declared protocol to composite cases drawn from grass touchlines and benches at youth football training grounds. The result is that the touchline braid turns waiting time into visible care that keeps girls playing, while mockery can still tax fathers who do it. The conclusion is that clubs should stock hair ties, protect arrival time and honour care work, treating the braid as part of keeping girls in sport. The analysis follows daughters starting training on time with hair secured comfortably, fathers sharing hair care skill rather than one expert doing all and girls staying in the club through the teenage years across generous, typical and strained conditions. This contribution is original because it treats the small bag of hair ties, brush and clips kept in a kit bag as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether spare hair ties and protected arrival time at youth clubs improves life for fathers and daughters at weekly football training.",
       "keywords": [
-        "domestic workers",
-        "remittance advice",
-        "Sunday picnic",
-        "day of rest",
-        "transfer fees"
+        "fathers braiding",
+        "daughters football",
+        "touchline care",
+        "hair ties",
+        "girls in sport"
       ],
-      "code": "ozEoMEY19nA0"
+      "code": "ytZ4gubLHQka"
     },
     {
-      "slug": "grandfathers-teach-domino-scoring-to-teenagers-outside-a-credit-union",
-      "title": "Grandfathers teach domino scoring to teenagers outside a credit union",
+      "slug": "night-bakers-share-childcare-lifts-before-the-first-oven-is-lit",
+      "title": "Night bakers share childcare lifts before the first oven is lit",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T03:10:00Z",
-      "published_long": "26 December 2026, 03:10 UTC (GMT)",
-      "abstract": "The objective of this review is to examine grandfathers teach domino scoring to teenagers outside a credit union and to explain what that ordinary scene reveals about intergenerational teaching, small money lessons and the social life of a pavement table. The method reviews research on sociology of ageing, youth and informal financial education, then applies a declared protocol to composite cases drawn from pavement tables and benches outside neighbourhood credit unions and small shops. The result is that the score pad becomes a numeracy lesson and a savings invitation, while the same table can harden into a closed club if nobody guards its welcome. The conclusion is that credit unions should shelter the domino table and offer youth accounts beside it, treating the game as community infrastructure. The analysis follows teenagers keeping score honestly without being reminded, small savings accounts opened after months at the table and older players greeted by name and missed when absent across generous, typical and strained conditions. This contribution is original because it treats the worn domino set with a score pad and pencil beside it as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether shaded domino benches with no minimum youth savings accounts improves life for older men and teenagers sharing a domino table.",
+      "published_at": "2026-12-26T03:12:00Z",
+      "published_long": "26 December 2026, 03:12 UTC (GMT)",
+      "abstract": "The objective of this review is to examine night bakers share childcare lifts before the first oven is lit and to explain what that ordinary scene reveals about night shift work, informal childcare transport and trust among bakers before dawn. The method reviews research on sociology of night work, care and transport, then applies a declared protocol to composite cases drawn from bakery yards and quiet streets in the hours before dawn. The result is that the chalked rota turns private panic into shared logistics, while depending on one driver can turn solidarity into a new burden. The conclusion is that bakeries should publish rotas early and fund the lift pool, treating childcare transport as part of night work. The analysis follows children reaching minders safely without waking whole households, bakers arriving for shifts without last minute childcare panic and lift duties shared fairly rather than falling on one driver across generous, typical and strained conditions. This contribution is original because it treats the shared lift rota chalked beside the bakery time clock as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether early shift rotas with a funded childcare lift pool improves life for night bakers arranging childcare around oven schedules.",
       "keywords": [
-        "domino scoring",
-        "grandfathers",
-        "teenagers",
-        "credit union",
-        "informal numeracy"
+        "night bakers",
+        "childcare lifts",
+        "shift rota",
+        "pre dawn care",
+        "shared transport"
       ],
-      "code": "K3AS5M88JOLr"
+      "code": "sxxQ8Ff0s3nv"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96900,
+  "batch_inbox_bytes": 95012,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-ozEoMEY19nA0",
-    "Dragonfly-K3AS5M88JOLr"
+    "Dragonfly-ytZ4gubLHQka",
+    "Dragonfly-sxxQ8Ff0s3nv"
   ]
 }
