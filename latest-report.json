@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "accra-susu-collectors-daily-deposit-trust",
-      "title": "Susu Collectors and Daily Deposit Trust in Accra Markets",
+      "slug": "aotearoa-marae-tangihanga-funeral-gatherings",
+      "title": "Marae Tangihanga and Funeral Gatherings in Aotearoa",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,45 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:47:03Z",
       "published_long": "24 December 2026, 21:47 UTC (GMT)",
-      "abstract": "This article examines susu Collectors and Daily Deposit Trust in Accra Markets through daily savings, interpersonal trust and informal banking in Accra in Ghana. The objective is to explain how susu collectors and their trader clients sustain daily savings using deposit cards and locked cash boxes during recent decades of informal banking. Methodologically, the analysis compares episodes of susu collectors across settings, witnesses and obligations in Accra in Ghana. The study design codes evidence by giver, receiver, audience and the suburban obligation each exchange creates. Results show that interpersonal trust depends on witnessed reciprocity, remembered through deposit cards and locked cash boxes and judged by neighbours. Findings indicate uneven informal banking, strong among established members and fragile for newcomers to Accra in Ghana. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of susu collectors and their trader clients. The article contributes a novel framework joining daily savings, interpersonal trust and informal banking as social infrastructure. It concludes that susu collectors and their trader clients are practical theorists of informal banking, converting daily encounters into durable standing. Therefore the study advances discussion of susu collectors and offers criteria for policy, teaching and further research.",
+      "abstract": "This article examines marae Tangihanga and Funeral Gatherings in Aotearoa through funeral ritual, marae belonging and collective mourning in Maori communities in Aotearoa New Zealand. The objective is to explain how whanau mourners and marae hosts sustain funeral ritual using meeting houses and woven cloaks during the contemporary marae tradition. Methodologically, the analysis compares episodes of marae tangihanga across settings, witnesses and obligations in Maori communities in Aotearoa New Zealand. The study design codes evidence by giver, receiver, audience and the hurried obligation each exchange creates. Results show that marae belonging depends on witnessed reciprocity, remembered through meeting houses and woven cloaks and judged by neighbours. Findings indicate uneven collective mourning, strong among established members and fragile for newcomers to Maori communities in Aotearoa New Zealand. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of whanau mourners and marae hosts. The article contributes a novel framework joining funeral ritual, marae belonging and collective mourning as social infrastructure. It concludes that whanau mourners and marae hosts are practical theorists of collective mourning, converting daily encounters into durable standing. Therefore the study advances discussion of marae tangihanga and offers criteria for policy, teaching and further research.",
       "keywords": [
-        "susu collectors",
-        "accra",
-        "daily deposits",
-        "trader savings"
+        "marae tangihanga",
+        "aotearoa",
+        "funeral gatherings",
+        "whanau"
       ],
-      "code": "NMYeEXVIsGOG"
-    },
-    {
-      "slug": "amsterdam-houseboat-mooring-rights-canals",
-      "title": "Houseboat Residents and Mooring Rights on Amsterdam Canals",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T21:47:03Z",
-      "published_long": "24 December 2026, 21:47 UTC (GMT)",
-      "abstract": "This article examines houseboat Residents and Mooring Rights on Amsterdam Canals through mooring rights, canal housing and residential claims in Amsterdam in the Netherlands. The objective is to explain how houseboat residents and canal authorities sustain mooring rights using houseboats and mooring permits during the contemporary canal houseboat community. Methodologically, the analysis compares episodes of amsterdam houseboats across settings, witnesses and obligations in Amsterdam in the Netherlands. The study design codes evidence by giver, receiver, audience and the elderly obligation each exchange creates. Results show that canal housing depends on witnessed reciprocity, remembered through houseboats and mooring permits and judged by neighbours. Findings indicate uneven residential claims, strong among established members and fragile for newcomers to Amsterdam in the Netherlands. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of houseboat residents and canal authorities. The article contributes a novel framework joining mooring rights, canal housing and residential claims as social infrastructure. It concludes that houseboat residents and canal authorities are practical theorists of residential claims, converting daily encounters into durable standing. Therefore the study advances discussion of amsterdam houseboats and offers criteria for policy, teaching and further research.",
-      "keywords": [
-        "amsterdam houseboats",
-        "mooring rights",
-        "canals",
-        "residents"
-      ],
-      "code": "Mlgf84UMPeot"
+      "code": "DO3h8sAMsTV6"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 87644,
+  "batch_inbox_bytes": 43101,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-NMYeEXVIsGOG",
-    "Dragonfly-Mlgf84UMPeot"
+    "Dragonfly-DO3h8sAMsTV6"
   ]
 }
