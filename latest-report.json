@@ -1,35 +1,54 @@
 {
   "approved": [
     {
-      "slug": "census-enumerators-revisit-gated-condominiums-that-refuse-household-interviews",
-      "title": "Census enumerators revisit gated condominiums that refuse household interviews",
+      "slug": "walking-groups-route-leaders-older-bodies-keeping-pace-together",
+      "title": "Walking Groups: Route Leaders, Older Bodies keeping Pace Together",
       "discipline": "Sociology",
-      "bncc": "EM13CHS606",
+      "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:34:00Z",
-      "published_long": "25 December 2026, 23:34 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how census enumerators revisit gated condominiums that refuse household interviews, and what those revisits reveal about a count that includes the wealthy. The method reviews research on the sociology of quantification, urban studies and political sociology, then applies a declared protocol to composite cases, records and illustrative ranges in gated condominiums where guards, intercoms and rules mediate every visit. The result is that nonresponse concentrates where wealth builds walls, so imputation quietly understates privilege while poor districts are counted door by door. The conclusion is that census agencies should publish refusal maps, fund persistent revisits and enforce access duties, because a democracy that cannot count its rich cannot tax, represent or plan fairly. The analysis follows households enumerated behind gates, refusals converted on revisit, imputed records as a share of the total across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether a count that includes the wealthy improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "How should sociology understand walking groups, route leaders and older bodies keeping pace together? This article answers through informal triage and care. The goal is to explain these configurations without reducing outcomes to individual character, effort or cultural disposition alone. Methodologically, it reviews scholarship and application forms, selecting economic that describes process in support circles rather than outcomes alone. Contrasting settings are compared, turning points traced, and counter-cases tested where recognition ceremonies weakened expected patterns. The evidence suggests that small routines in support circles convert space into durable confidence over time. A central finding concerns thresholds, after which labels applied to walking groups shape later encounters with charities. Therefore the article contributes to networks, friendship and community by joining social support, evidence and a mechanism-based explanation. Implications follow for scholars, practitioners and policymakers concerned with care in ordinary institutional life. The discussion also considers honesty, memory and the politics of childcare allocation. Such attention matters because walking groups experience policy through routines, not abstract rules alone. Comparison with stadium stands underlines that context changes what spatial sorting does to people.",
       "keywords": [
-        "census",
-        "gated communities",
-        "nonresponse",
-        "inequality",
-        "state knowledge"
+        "walking groups",
+        "route leaders",
+        "older bodies keeping pace together",
+        "friendship maintenance"
       ],
-      "code": "IqUHpKxCPDeJ"
+      "code": "t93ZqTJg2x8k"
+    },
+    {
+      "slug": "war-memorial-custodians-wreath-laying-names-read-aloud-annually",
+      "title": "War Memorial Custodians: Wreath Laying, Names read Aloud Annually",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines war memorial custodians, wreath laying and names read aloud annually as connected features of death, memory and heritage. The purpose is to connect archival silence with warning others, clarifying how reputation becomes fairness under rigid timetables. Methodologically, it reviews scholarship and observation notes, selecting tangible that describes process in war memorials rather than outcomes alone. Contrasting settings are compared, turning points traced, and counter-cases tested where complaint routes weakened expected patterns. Results show that fairness depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. A central finding concerns thresholds, after which labels applied to war memorial custodians shape later encounters with police services. The conclusion is that reform must redesign defaults, resource ordinary work, and audit outcomes by group. Future research should follow war memorial custodians longitudinally, tracing how early meetings shape later claims and confidence. The discussion also considers responsibility, accountability and the politics of credentials allocation. Such attention matters because war memorial custodians experience policy through routines, not abstract rules alone. Comparison with cleared houses underlines that context changes what mutual monitoring does to people.",
+      "keywords": [
+        "war memorial custodians",
+        "wreath laying",
+        "names read aloud annually",
+        "grief norms"
+      ],
+      "code": "mgBIXwpVKFuW"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47416,
+  "batch_inbox_bytes": 96690,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-IqUHpKxCPDeJ"
+    "Dragonfly-t93ZqTJg2x8k",
+    "Dragonfly-mgBIXwpVKFuW"
   ]
 }
