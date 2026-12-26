@@ -1,34 +1,56 @@
 {
   "approved": [
     {
-      "slug": "youth-workers-detached-street-work-trust-built-without-appointments",
-      "title": "Youth Workers: Detached Street Work, Trust built without Appointments",
+      "slug": "domestic-workers-swap-remittance-advice-at-a-sunday-picnic-under-fig-trees",
+      "title": "Domestic workers swap remittance advice at a Sunday picnic under fig trees",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is youth workers, detached street work and trust built without appointments, approached through youth transitions and the organisation of youth centres. Its aim is to trace blame avoidance in youth centres, showing why resentment accumulates for some youth workers and not others. The approach is comparative synthesis: academic sources, photographs and practitioner narratives were coded for mechanism, timing and voice. Analysis follows youth workers across thresholds, asking when anticipatory compliance hardens and when greeting ritually interrupts it. Findings indicate that safety is honoured in speech while blame avoidance quietly allocates advantage to already recognised groups. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to time. The conclusion is that reform must redesign defaults, resource commonplace work, and audit outcomes by group. Keywords including youth workers and childhood cultures mark a problem that is organisational, symbolic and tangible at once. The discussion also considers dignity, loyalty and the politics of privacy allocation. Such attention matters because youth workers experience policy through routines, not abstract rules alone.",
+      "published_at": "2026-12-26T03:08:00Z",
+      "published_long": "26 December 2026, 03:08 UTC (GMT)",
+      "abstract": "The objective of this review is to examine domestic workers swap remittance advice at a sunday picnic under fig trees and to explain what that ordinary scene reveals about paid domestic work, remittance decisions and the fragile ownership of a day of rest. The method reviews research on sociology of domestic work, migration and remittances, then applies a declared protocol to composite cases drawn from public parks and churchyards where domestic workers gather on their one weekly day off. The result is that the picnic cloth becomes an informal financial advice desk that saves fees and protects rest, while exposing how little formal support reaches these workers. The conclusion is that transfer pricing should be published plainly and the weekly day off defended in writing, treating picnic advice as evidence of unmet need. The analysis follows transfer fees and exchange losses avoided each month, urgent family requests answered without dangerous borrowing and Sunday rest protected from employer calls and extra errands across generous, typical and strained conditions. This contribution is original because it treats the shared picnic cloth with phones, receipts and food containers on it as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether plain total cost transfer pricing with a protected written day off improves life for domestic workers sending money to families in another town or country.",
       "keywords": [
-        "youth workers",
-        "detached street work",
-        "trust built without appointments",
-        "retirement identities"
+        "domestic workers",
+        "remittance advice",
+        "Sunday picnic",
+        "day of rest",
+        "transfer fees"
       ],
-      "code": "QaU85MENGUfq"
+      "code": "ozEoMEY19nA0"
+    },
+    {
+      "slug": "grandfathers-teach-domino-scoring-to-teenagers-outside-a-credit-union",
+      "title": "Grandfathers teach domino scoring to teenagers outside a credit union",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T03:10:00Z",
+      "published_long": "26 December 2026, 03:10 UTC (GMT)",
+      "abstract": "The objective of this review is to examine grandfathers teach domino scoring to teenagers outside a credit union and to explain what that ordinary scene reveals about intergenerational teaching, small money lessons and the social life of a pavement table. The method reviews research on sociology of ageing, youth and informal financial education, then applies a declared protocol to composite cases drawn from pavement tables and benches outside neighbourhood credit unions and small shops. The result is that the score pad becomes a numeracy lesson and a savings invitation, while the same table can harden into a closed club if nobody guards its welcome. The conclusion is that credit unions should shelter the domino table and offer youth accounts beside it, treating the game as community infrastructure. The analysis follows teenagers keeping score honestly without being reminded, small savings accounts opened after months at the table and older players greeted by name and missed when absent across generous, typical and strained conditions. This contribution is original because it treats the worn domino set with a score pad and pencil beside it as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether shaded domino benches with no minimum youth savings accounts improves life for older men and teenagers sharing a domino table.",
+      "keywords": [
+        "domino scoring",
+        "grandfathers",
+        "teenagers",
+        "credit union",
+        "informal numeracy"
+      ],
+      "code": "K3AS5M88JOLr"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48145,
+  "batch_inbox_bytes": 96900,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-QaU85MENGUfq"
+    "Dragonfly-ozEoMEY19nA0",
+    "Dragonfly-K3AS5M88JOLr"
   ]
 }
