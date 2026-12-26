@@ -1,35 +1,56 @@
 {
   "approved": [
     {
-      "slug": "grandparents-forward-voice-notes-about-pension-dates-through-a-family-messaging-group",
-      "title": "Grandparents forward voice notes about pension dates through a family messaging group",
+      "slug": "domestic-workers-negotiate-day-off-swaps-through-a-church-hall-noticeboard",
+      "title": "Domestic workers negotiate day off swaps through a church hall noticeboard",
       "discipline": "Sociology",
-      "bncc": "EM13CHS202",
+      "bncc": "EM13CHS403",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T00:40:00Z",
-      "published_long": "26 December 2026, 00:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how grandparents forward voice notes about pension dates through a family messaging group, and whether that forwarding builds verification or merely speed. The method reviews research on digital sociology, ageing and family communication, then applies a declared protocol to composite group cases and illustrative ranges. The result is that voice notes succeed when a trusted relative anchors each date to an official calendar, a bank message or a printed notice. The conclusion is that pension agencies should publish short audio calendars that families can forward intact, because older citizens deserve information in the format they already trust. The analysis follows pension dates confirmed before payment day, false dates corrected inside the group, grandparents checking official calendars unaided across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether reliable pension information that older relatives can verify without shame improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-26T00:50:00Z",
+      "published_long": "26 December 2026, 00:50 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how domestic workers negotiate day off swaps through a church hall noticeboard, and whether that low technology institution protects rest. The method reviews research on sociology of work, care studies and informal institutions, then applies a declared protocol to composite noticeboard cases. The result is that swaps succeed when the board makes commitments public, reciprocal and witnessed by peers. The conclusion is that labour protection should recognise worker run scheduling institutions, because rest negotiated collectively survives employer pressure better than rest begged individually. The analysis follows rest days actually taken each month, swaps honoured by employers, workers refusing Sunday work without penalty across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether predictable rest days that employers respect and workers control improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "voice notes",
-        "pension dates",
-        "family messaging",
-        "ageing",
-        "digital inclusion"
+        "domestic workers",
+        "day off swaps",
+        "church hall",
+        "rest days",
+        "informal institutions"
       ],
-      "code": "tjVm7oFpCoNP"
+      "code": "aOLvvIoZ3Sb0"
+    },
+    {
+      "slug": "street-vendors-share-a-water-tap-rota-with-shopkeepers-during-a-heat-wave",
+      "title": "Street vendors share a water tap rota with shopkeepers during a heat wave",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS401",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T01:00:00Z",
+      "published_long": "26 December 2026, 01:00 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how street vendors share a water tap rota with shopkeepers during a heat wave, and whether that rota governs a scarce commons fairly. The method reviews research on urban sociology, informal economies and climate adaptation, then applies a declared protocol to composite street cases. The result is that rotas work when turns are public, timed and defended by both vendors and shopkeepers against capture. The conclusion is that cities should install and protect public taps where informal work concentrates, because drinking water in extreme heat is occupational safety, not charity. The analysis follows rota turns honoured during heat peaks, vendors drinking without paying informal fees, disputes settled without police involvement across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether fair access to drinking water for everyone working the street in extreme heat improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "keywords": [
+        "street vendors",
+        "water tap rota",
+        "heat wave",
+        "informal economy",
+        "urban commons"
+      ],
+      "code": "08JSlKsFlscB"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 50583,
+  "batch_inbox_bytes": 95898,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-tjVm7oFpCoNP"
+    "Dragonfly-aOLvvIoZ3Sb0",
+    "Dragonfly-08JSlKsFlscB"
   ]
 }
