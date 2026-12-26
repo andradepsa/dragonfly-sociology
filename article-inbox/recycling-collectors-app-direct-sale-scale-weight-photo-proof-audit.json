@@ -1,0 +1,322 @@
+{
+  "title": "Who Owns the Scale? Recycling Collectors, Direct App Sales and Photo Proof",
+  "slug": "recycling-collectors-app-direct-sale-scale-weight-photo-proof-audit",
+  "discipline": "Sociology",
+  "bncc": "EM13CHS403",
+  "journal": "Dragonfly Journal of Sociology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "language": "en",
+  "published_at": "2026-12-26T15:30:00Z",
+  "article_type": "theoretical",
+  "abstract": "Twenty recycling collectors sell sorted material through a scrap dealer who owns the only scale. An application now promises direct sale to industry, without the middleman. The objective is to audit who owns the scale, who proves the weight, and who waits for payment. The method is an invented teaching model with stated inputs, held constant across three arrangements. The baseline dealer records 9,200 of 10,000 true kilograms and pays cash on the day. Direct app sale records 9,850 kilograms at a higher price, minus fees, transport and data costs. A cooperative hub records 9,900 kilograms with a calibrated scale and shared transport. The result is a weekly net of 7,160 units in the baseline, 9,593 under the app and 9,863 at the hub. Photo proof helps only when both sides can photograph, appeal and retain a sample. The conclusion is that removing the middleman does not remove his functions. Credit, transport, sorting and risk move to collectors unless a hub carries them collectively. This new framework treats measurement itself as a social relation, not a technical detail.",
+  "keywords": [
+    "recycling collectors",
+    "direct app sales",
+    "scale ownership",
+    "photo proof",
+    "cooperative hub",
+    "middleman"
+  ],
+  "classification": [
+    "Sociology of Work and Platforms",
+    "Technology, Work and Social Relations"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The scale sits inside the dealer's shed, beside the gate. A collector pushes a loaded cart onto its platform. The needle settles, or the display flickers, and a number appears. That number decides the day's income. The collector rarely owns a second scale for comparison. Challenging the reading means challenging the buyer himself. Most collectors therefore accept the number and take the cash. The scene is invented here as a teaching construction. Its social pattern, however, is widely documented in waste work [1].\n\nRecycling collectors recover material that cities discard without payment. They sort cardboard, plastic, metal and glass by hand. Their labour returns resources to industry and reduces landfill. Yet their position in the chain is usually the weakest. Buyers above them set prices, grades and deductions. Collectors below rarely see the final industrial price. Research on waste pickers stresses this asymmetry of information [1]. Historical accounts show the same structure across many countries [2].\n\nA phone application now enters this old arrangement. The app promises to connect collectors directly to industry. It displays a price per kilogram on a bright screen. It asks for photographs of each sorted load. It promises payment by transfer after industrial weighing. The middleman, the app suggests, can simply disappear. That promise sounds like pure gain for collectors. This article tests the promise rather than celebrating it. The test asks what the middleman actually did all along.\n\nThe dealer was never only a pair of hands taking margin. He advanced cash before material was resold. He accepted mixed loads on rainy, difficult days. He stored material until a truckload was complete. He knew which factory wanted which grade that week. He also absorbed price falls between purchase and resale. Some of these services were exploitative and overpriced. Others were real work that somebody must still perform. Removing the person does not remove the functions.\n\nMeasurement is the quiet centre of this dispute. Price per kilogram means nothing without trusted kilograms. A generous price on a shaved weight can pay less. A modest price on an honest weight can pay more. Collectors therefore need to audit two numbers, not one. They need the price and the recorded weight together. They also need the deductions hidden between both numbers. Moisture, contamination and grade can each reduce payment. The scale display alone never tells the whole story.\n\nPhoto proof enters as the app's answer to distrust. The collector photographs the load before dispatch. Industry photographs contamination after arrival. Each side keeps images as evidence for disputes. Yet photographs are not neutral witnesses by themselves. Framing, timing and custody decide what an image proves. A photo of a load proves existence, not weight. A photo of a display proves a reading, not calibration. Evidence rules matter as much as camera quality.\n\nPayment timing is the third hidden term of trade. Cash today buys food, rent and medicine tonight. Transfer next week requires savings or borrowed money. Poor sellers discount the future because needs are urgent. A higher price paid late can still hurt. The dealer exploited urgency, but he also solved it. Any replacement must solve it without the exploitation. Otherwise collectors will return to the dealer's gate. They will return even while knowing his scale shaves weight.\n\nThe objective of this article is an audit, not an advertisement. It compares a dealer baseline, direct app sale and a cooperative hub. All three arrangements handle the same invented material flow. Twenty collectors deliver 10,000 true kilograms every week. Prices, fees, weights and costs are stated openly. Readers can recompute every result from the tables. The contribution is a new framework for judging disintermediation. It asks who measures, who proves, who transports and who waits.\n\nSociology helps because markets are embedded in social relations [3]. Trust, dependence and reputation shape what prices mean. A scale is therefore also an instrument of power. Whoever controls measurement controls part of the bargain. Digital platforms change that control without abolishing it. They move it into software, deductions and appeal queues. The sections below build this argument step by step. Theory comes first, then method, then the arithmetic of outcomes.\n\nThe research problem can now be stated plainly. The problem is not simply a low price per kilogram. The problem is a bundle of measurement, proof, timing and dependence. The central question follows from that bundle. When an app removes the dealer, who inherits each function he performed? A second question concerns distribution inside the collector group. Who gains first, who gains later and who is excluded entirely? These questions guide every comparison that follows.\n\nA gap in popular debate makes these questions necessary. Promotional accounts celebrate cutting out the middleman. Critical accounts sometimes defend informal dealers as community figures. Both positions skip the detailed audit of functions. Neither asks how recorded weight is produced and contested. Neither prices the waiting time between delivery and payment. This article fills that gap with explicit, recomputable numbers. Its challenge is to stay critical without denying real gains.\n\nThe stakes extend beyond one invented group of collectors. Cities everywhere are digitising informal waste chains. Municipal contracts, producer-responsibility schemes and apps are converging. Design choices made now will lock in measurement power for years. A scale owned by buyers will keep producing buyer-friendly numbers. A scale governed by sellers can produce shared, contestable numbers. The difference is institutional, not technological. That is why a sociological audit matters before systems scale up."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Embeddedness offers the first theoretical lens for this case. Granovetter argued that economic action sits inside social relations [3]. Buyers and sellers are not anonymous atoms meeting once. They meet repeatedly, remember favours and anticipate retaliation. The dealer knows each collector's family and debts. The collector knows the dealer's moods and cash days. This knowledge can protect, but it can also trap. Debt to a dealer quietly forbids selling elsewhere.\n\nQuantification offers the second lens, about numbers themselves. Espeland and Stevens show that measurement reshapes what it measures [4]. Once weight becomes the basis of pay, behaviour follows weight. Collectors may wet cardboard if moisture is not deducted. Buyers may invent deductions if collectors cannot verify them. Each side games the metric that governs income. A sociology of quantification therefore asks who defines the metric. It also asks who can contest a particular reading.\n\nCommons governance offers the third lens, about shared facilities. Ostrom showed that shared resources survive under crafted rules [5]. A cooperative scale, truck and storage shed are shared resources. They need boundaries, monitoring and graduated sanctions. They also need cheap conflict resolution for daily disputes. Without such rules, a hub becomes a new private gate. With them, members can govern measurement collectively. The hub arrangement below follows this institutional logic.\n\nSocial capital offers the fourth lens, about networks and access. Portes distinguished resources gained through group membership [6]. A collectors' association can negotiate prices no individual could. It can also guarantee quality to an industrial buyer. Yet networks exclude as well as include. Newcomers without sponsors may wait outside the hub. Women collectors may face extra barriers to membership. Any hub design must audit its own exclusions.\n\nPlatform capitalism offers the fifth lens, about digital intermediaries. Srnicek described platforms as infrastructures that extract value from interaction [7]. An app that removes one middleman may become another. Its fee, ranking and data rules then govern the trade. Collectors supply material, photographs and location data. Industry gains a screened, sorted supply chain. The platform gains a percentage of every transaction. Disintermediation can thus mean re-intermediation under new ownership.\n\nAlgorithmic control sharpens that warning about platform power. Kellogg and colleagues mapped how algorithms direct, evaluate and discipline workers [8]. In app sale, evaluation appears as grade and deduction. A photograph judged contaminated lowers the whole load's price. Repeated downgrades may reduce a collector's visibility to buyers. The collector rarely sees the full evaluation rule. Appeal buttons exist, but answers may be automated. Control becomes less personal and less negotiable at once.\n\nGig economy research adds the question of shifted costs. Woodcock and Graham show how platforms transfer risk to workers [9]. Transport, waiting time and equipment become worker expenses. In direct sale, collectors sort to stricter specifications unpaid. They photograph, upload and answer messages unpaid. They travel farther to an industrial depot unpaid. The higher kilogram price must cover all this extra labour. Otherwise the apparent gain is partly an accounting illusion.\n\nRosenblat's study of ride-hailing shows information asymmetry by design [10]. Platforms know aggregate demand while workers see fragments. A recycling app similarly knows prices across many buyers. The collector sees one offered price on one screen. She cannot tell whether waiting would pay more. She cannot see other collectors' deductions that week. Transparency of a single price is not market transparency. Collective price information would change that balance.\n\nPrecarity theory names the background condition of this work. Standing described a class living without secure occupational identity [11]. Collectors often lack contracts, pensions and injury protection. A cut hand or broken cart immediately stops income. Income volatility is therefore not a minor inconvenience. It threatens food and housing within days. Payment delay and rejected loads hit precarious workers hardest. Design choices must be judged against this fragility.\n\nCooperative recycling research provides the constructive counterpoint. Gutberlet documented collective practices in Brazilian selective collection [12]. Cooperatives there negotiated with municipalities and industry together. Shared sorting sheds improved quality and bargaining power. Public recognition also changed how collectors saw themselves. Such evidence does not romanticise cooperatives, which face conflicts. It shows that collective infrastructure can alter market position. The hub below borrows that lesson in simplified form.\n\nThese lenses converge on four audit questions for any arrangement. First, who owns and calibrates the scale that decides pay? Second, who produces proof, and who judges disputes over it? Third, who performs transport, sorting, storage and credit functions? Fourth, who bears delay, rejection and price-fall risks? A reform that answers all four questions fairly deserves support. A reform that answers only the price question does not. The approach section turns these questions into comparable numbers.\n\nRecognition adds a further dimension that income figures miss. Collectors are often treated as dirty, disorderly or illegal [1]. Being weighed honestly is also being treated as a legitimate seller. A printed receipt with name, weight and price carries symbolic weight. It says the transaction happened between recognised economic parties. Cooperative organisation has repeatedly produced this recognition effect [12]. Digital records can support recognition or erase it. An anonymous app account number recognises nobody in particular.\n\nTrust theory helps separate personal trust from procedural trust. Personal trust depends on knowing the dealer's character over years [3]. It fails when he sells the shed to a stranger. Procedural trust depends on calibration, receipts and appeal rules [4]. It survives changes of clerk, buyer or software version. The baseline runs almost entirely on personal trust. The app promises procedural trust but keeps procedures opaque. The hub aims at procedures members can inspect themselves.\n\nPower in markets also works through agenda setting. Whoever defines material grades defines what counts as quality. Cardboard grades, plastic types and metal purity are buyer categories. Collectors learn them, but rarely help revise them. When categories change, yesterday's good load becomes contaminated. Quantification research predicts exactly this kind of definitional power [4]. A hub negotiating grades collectively contests that agenda. Individual app users can only accept or refuse each offer."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a comparative audit of three arrangements. All three use the same invented group of collectors. Twenty collectors each deliver 500 kilograms every week. Total true material is therefore 10,000 kilograms weekly. Material quality is held constant across arrangements. Only measurement, price, fees, costs and timing change. This constancy isolates the institutional effect being studied. No real person, firm or application was investigated.\n\nUnits are abstract money units, not a named currency. This avoids pretending to report a real local market. Prices are chosen to be plausible in relative terms. The dealer pays 0.80 units per recorded kilogram. Industry pays 1.10 units per recorded kilogram. The gap represents the margin under dispute. Readers in any country can rescale the units. Ratios and break-even points carry the argument.\n\nIn the baseline, collectors sell to a neighbourhood dealer. His scale records 9,200 kilograms from 10,000 true kilograms. The shortfall is eight percent of true weight. Some shortfall may reflect moisture and contamination. The model treats the full gap as recorded-weight loss. He pays cash on the same day as delivery. Transport to his nearby shed costs 200 units weekly in total. No photographs, receipts or appeal procedure exist.\n\nIn the app arrangement, collectors sell directly to industry. Industrial weighing records 9,850 kilograms after stated deductions. The recorded loss falls to one and a half percent. Industry pays 1.10 units per recorded kilogram. The platform charges five percent of gross value. Transport to a distant depot costs 600 units weekly. Phone data and charging cost 100 units weekly. Payment arrives seven days after delivery, by transfer.\n\nIn the hub arrangement, collectors form a small cooperative. The hub owns a calibrated scale at a shared shed. Members weigh loads before dispatch, with photo proof. Recorded weight reaches 9,900 kilograms after honest deductions. Industry still pays 1.10 units per recorded kilogram. Collective negotiation lowers the platform fee to three percent. Shared transport costs 400 units weekly in total. A clerk, calibration and data together cost 300 units weekly.\n\nThe hub also operates a small revolving advance fund. Members receive eighty percent of expected net on delivery day. The remainder follows when industry payment arrives. This restores much of the dealer's same-day liquidity. It does so without tying members to a private creditor. The fund needs roughly one week of advances in reserve. Financing that reserve has a cost, examined below. Governance rules for the fund follow commons principles [5].\n\nTime costs are counted separately from money costs. Baseline selling takes each collector about one hour weekly. App sale adds sorting to specification, photography and travel. The model assigns three extra hours per collector weekly. That equals sixty extra hours, plus ten waiting hours. Hub sale adds sorting time but shares other tasks. A clerk photographs and uploads for all members. Rotating transport duty spreads travel across the group.\n\nRisk events are counted as loads, not only as money. Each collector makes two deliveries weekly, forty loads total. Baseline disputes affect two loads, without records to settle them. App downgrades affect five loads, judged from industry photographs. Hub disputes affect two loads, with samples retained for review. Recorded weights already include average deduction effects. Load counts therefore show dispute exposure, not double-counted losses. This separation keeps the arithmetic honest and checkable.\n\nSensitivity checks test how fragile each conclusion is. One check lowers the app-era industrial price. Another lowers recorded weight under app sale. A third prices the cost of borrowing during payment delay. A fourth prices financing the hub advance fund. Break-even calculation finds the price where app gains vanish. These checks prevent a single favourable scenario from dominating. They also show which variables managers should monitor first.\n\nDigital exclusion is treated as a design variable, not an afterthought. Five of the twenty collectors lack a personal smartphone. They share phones with relatives or use basic handsets. An app-only system would exclude a quarter of the group. Excluded collectors would remain with the dealer alone. The hub clerk mediates digital tasks for all members. Paper receipts duplicate every digital record at the shed. Inclusion is thus built into the hub's cost structure.\n\nThe method has clear limits that readers should keep. Invented inputs cannot prove what any real market will do. Real prices vary by material, season and city. Real deductions depend on contamination that varies daily. The model uses one blended material for simplicity. It also omits taxes, licences and municipal contracts. Its value lies in structured comparison, not prediction. Field research would need to replace every input with observations.\n\nMaterial composition is simplified into one blended stream. Real loads mix cardboard, plastic, aluminium, steel and glass. Each material carries a different price and contamination risk. Blending keeps the arithmetic readable for teaching purposes. It also hides cross-subsidies between easy and difficult materials. A field version should model at least three material streams. The institutional comparison would remain the same in structure. Measurement, proof, timing and risk would still be audited.\n\nThe audit protocol for a real hub can be specified now. Weigh each load twice, once empty-cart and once loaded. Photograph display, tag and load in a single frame. Seal a sample bag from every tenth load. Post the day's price formula on the shed wall. Issue a paper receipt before the collector leaves. Record appeals in a bound book with dates and outcomes. These steps cost little and create the evidence trail.\n\nUncertainty is handled through ranges rather than false precision. Recorded weights vary with weather, moisture and sorting care. Prices vary with industrial demand and exchange rates. The sensitivity checks therefore matter more than point estimates. A conclusion that survives pessimistic inputs deserves confidence. A conclusion needing perfect inputs deserves suspicion. Readers should test the model with their own local numbers. The tables are built to make that substitution easy."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with recorded weight, the quiet variable. The baseline records 9,200 of 10,000 true kilograms. App sale records 9,850 kilograms after industrial deductions. The hub records 9,900 kilograms with pre-dispatch weighing. Moving from dealer to app recovers 650 recorded kilograms. Moving from app to hub recovers only 50 more. Most measurement gain therefore comes from leaving the dealer's scale. The hub's extra gain lies elsewhere, in fees and liquidity.\n\nMoney results follow from weight multiplied by price. Baseline gross pay is 9,200 times 0.80, or 7,360 units. After 200 units of transport, baseline net is 7,160. App gross pay is 9,850 times 1.10, or 10,835 units. The five percent platform fee removes 541.75 units. Transport and data remove another 700 units. App net therefore reaches 9,593.25 units weekly.\n\nHub gross pay is 9,900 times 1.10, or 10,890 units. The three percent fee removes 326.70 units. Shared transport removes 400 units weekly. Clerk, calibration and data remove 300 units. Hub net therefore reaches 9,863.30 units weekly. The hub beats app sale by 270.05 units. It beats the baseline by 2,703.30 units weekly. Per collector, hub net equals about 493 units.\n\nPercentage gains clarify the size of each step. App sale raises net income by about 34 percent over baseline. The hub raises net income by about 38 percent over baseline. These are large gains in a precarious occupation [11]. They could fund protective gloves, cart repairs and savings. Yet percentages hide who inside the group gains. Smartphone owners gain first under app sale. The five collectors without phones may gain nothing.\n\nExclusion arithmetic deserves its own careful look. If five collectors stay with the dealer, they keep baseline income. Fifteen app users share the app arrangement's gains. Group income still rises, but inequality inside the group widens. Resentment can then break collective sorting and transport sharing. Platform design that ignores access thus corrodes solidarity [6]. The hub avoids this split by mediating access collectively. Every member receives the same recorded-weight procedure.\n\nPayment delay erodes the app gain for cash-poor collectors. Borrowing the full app net for one week costs three percent. That borrowing cost equals about 287.80 units weekly. Net after borrowing falls to about 9,305 units. The app still beats the baseline by a wide margin. But borrowing from the old dealer recreates dependence. He may demand future loads as loan security. Liquidity, not price, can pull collectors back to him.\n\nThe hub advance fund answers this liquidity problem directly. Eighty percent of hub net equals about 7,890 units weekly. A reserve near 8,680 units covers advances plus a buffer. Financing that advance at one percent weekly costs 78.91 units. Hub net after financing remains about 9,784 units. That still exceeds app net by about 191 units. Collective credit is cheaper than individual emergency borrowing. It also keeps the creditor inside the group.\n\nPhoto proof shows a more ambiguous result than promoters suggest. Under the app, collectors photograph loads before dispatch. Industry photographs contamination after arrival at the depot. Five of forty loads suffer downgrades under this regime. Collectors can appeal, but industry holds the material by then. Their own photographs cannot prove internal load quality. Evidence without custody favours the party holding the goods. This asymmetry mirrors algorithmic evaluation elsewhere [8].\n\nHub photo proof changes custody and timing of evidence. Loads are photographed on the calibrated scale at the shed. The display, sealed tag number and load appear together. A retained sample bag represents each disputed load. Industry receives the same images before the truck departs. Disputes fall to two of forty loads in the model. More importantly, disputes become decidable from shared records. Proof works when both sides create it before transfer.\n\nScale calibration is the hub's least glamorous, most important ritual. A certified 20-kilogram test weight checks the scale monthly. Results are written on a wall chart beside the platform. Tolerance is set at half a percent of reading. Readings beyond tolerance suspend weighing until repair. Members witness the test on a rotating roster. This public ritual converts trust from persons to procedure. It embodies the monitoring principle from commons research [5].\n\nTime costs qualify the money gains in both new arrangements. App sale adds seventy hours of group labour weekly. The money gain over baseline is 2,433.25 units. That equals about 34.76 units per extra hour. The rate looks attractive against collector earnings. Still, extra hours fall on bodies already tired from sorting. Older collectors may be unable to supply them. Averages again hide unequal capacity to comply.\n\nHub time costs are lower because tasks are shared. Sorting to specification still adds forty hours weekly. Clerk photography and uploads add five hours. Rotating transport duty adds ten hours across members. Total extra time is fifty-five hours, not seventy. Hub gain per extra hour reaches about 49.15 units. Specialisation inside the cooperative creates this efficiency. It is the same logic industry uses, turned to members' benefit.\n\nSensitivity analysis shows where app gains could disappear. If industrial price falls to 0.95 units, app net drops sharply. Gross becomes 9,357.50 units before fees and costs. After the five percent fee and 700 units of costs, net is 8,189.63. That still exceeds the 7,160 baseline net. Break-even price is about 0.84 units per recorded kilogram. Below that price, direct sale no longer beats the dealer. Price monitoring is therefore a collective necessity.\n\nRecorded-weight sensitivity tells a similar story of robustness. If app recorded weight fell to 9,000 kilograms, gross would be 9,900. After fee and costs, net would be 8,705 units. Even that pessimistic case beats the baseline. The dealer's combined price and weight disadvantage is deep. Direct sale is thus genuinely better on money alone. Criticism of the app should not deny this gain. It should ask who is excluded and who bears risk.\n\nThe dealer's gross spread explains why he resists change. He buys at 7,360 units and resells near industrial value. Resale of 9,850 recorded kilograms yields about 10,835 units. The gross spread approaches 3,475 units weekly. Storage, transport, sorting and credit costs consume part of it. The remainder is margin protected by collectors' weak alternatives. Apps attack that margin by creating an alternative channel. Hubs attack it while also replacing his useful functions.\n\nNew dependencies replace old ones under platform mediation. Collectors depend on phone coverage, data prices and app rules. A software update can change deduction categories overnight. Account suspension can cut a collector from buyers instantly. Data about routes and volumes accumulates on platform servers. That data could later support competing collection services. Platform power grows quietly through such informational advantages [7]. Contracts should limit data use and guarantee appeal rights.\n\nGender and age shape who can use each arrangement. Women collectors may face safety risks travelling to distant depots. App travel at fixed industrial hours can clash with care work. Older collectors may struggle with small screens and passwords. The hub's nearby shed and clerk reduce these barriers. Rotating duties can be scheduled around care responsibilities. Design details decide whether gains reach the whole group. Sociology insists on asking this distributional question [6].\n\nMunicipal policy can tilt the balance toward the hub model. Cities already benefit from collectors' unpaid environmental service [1]. Providing a shed, scale and calibration support costs little. Recognising cooperatives in waste contracts stabilises their income [12]. Such support treats collectors as service providers, not nuisances. It also improves material quality entering recycling industry. Public investment here buys both income and environmental returns. The model suggests the sums involved are modest.\n\nIndustry also gains from the hub arrangement, which matters politically. Pre-sorted, pre-weighed loads reduce depot inspection time. Photo records arrive before trucks, easing scheduling. A single cooperative counterpart simplifies contracting and payment. Quality disputes shrink because samples and images exist. Industry may therefore accept the lower three percent fee structure. It may even co-fund calibration to secure supply. Mutual gain makes the hub more durable than protest alone.\n\nFailure modes must be stated as plainly as gains. A hub clerk could favour relatives in weighing queues. Fund managers could lend reserves outside the group. Members could side-sell best material and dump poor loads collectively. Industry could capture the hub through exclusive contracts. Each failure mode needs a rule before it occurs. Rotation, open books and graduated sanctions address them [5]. Governance is not bureaucracy here; it is income protection.\n\nThe comparison finally reframes what disintermediation should mean. Removing a person is easy; replacing functions is the work. Credit, transport, storage, sorting, proof and risk-bearing remain. The app replaces some functions and dumps others on collectors. The hub replaces them collectively and prices them openly. Its net advantage over the app is modest in money. Its advantage in inclusion, liquidity and evidence is larger. Judging by price alone would miss that difference entirely.\n\nGrade downgrades show how deductions can swallow price gains. Suppose one 250-kilogram load is downgraded by twenty percent. The collector loses payment on fifty recorded kilograms. At 1.10 units, that single decision costs 55 units. Five such downgrades weekly cost 275 units across the group. That erases most of the hub's money edge over the app. Transparent grade criteria are therefore worth real income. Sample retention turns downgrade disputes into checkable claims.\n\nSeasonality tests the arrangements in another direction. Rainy weeks raise moisture and lower recorded weights everywhere. Festive weeks raise cardboard volumes and industrial demand. Dealer cash may run short exactly when volumes peak. App payment delays hurt more when expenses also peak. A hub fund with a buffer smooths these seasonal swings. It can also negotiate storage to sell after price dips. Storage, another old dealer function, becomes collective strategy.\n\nReceipt design is a small detail with large consequences. A good receipt shows true weight, recorded weight and deductions separately. It shows price, fee and net in distinct lines. It names the scale, the clerk and the appeal deadline. Collectors can compare receipts across weeks and buyers. Patterns of deduction become visible to the whole group. Visibility is the precondition for collective negotiation [6]. Opaque single-number payments keep each collector isolated and guessing."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit scale ownership, photo proof and payment waiting. Twenty recycling collectors sold 10,000 true kilograms weekly. The dealer baseline recorded 9,200 kilograms and netted 7,160 units. Direct app sale recorded 9,850 kilograms and netted 9,593 units. The cooperative hub recorded 9,900 kilograms and netted 9,863 units. The method held material constant across all three arrangements. Only measurement, fees, costs, timing and proof rules changed.\n\nThe result is that direct sale genuinely raises collector income. The gain survives price falls, weight pessimism and borrowing costs. Yet app sale excludes collectors without smartphones. It shifts sorting, photography, travel and waiting onto collectors. It leaves evidence custody with industry after delivery. It pays late, forcing some collectors back toward dealer credit. Higher price alone does not settle these social costs.\n\nThe hub conclusion is stronger because it replaces middleman functions. Calibrated weighing and shared photo proof make disputes decidable. Shared transport and a clerk reduce duplicated individual labour. A revolving fund restores same-day liquidity without private dependence. Collective negotiation lowers the platform fee from five to three percent. Inclusion is designed in, through mediated digital access and paper receipts. The hub's money edge is modest; its institutional edge is large.\n\nThis new framework contributes four questions for any disintermediation promise. Who owns and calibrates the scale that decides pay? Who produces proof, and who judges disputes over it? Who performs transport, sorting, storage and credit functions? Who bears delay, rejection and price-fall risks? Programmes that answer all four deserve collector trust. Programmes answering only price should expect quiet resistance. The scale, in the end, is a social relation.\n\nFor policy, the scale question should enter programme design early. Funders of recycling apps should require calibrated, contestable weighing. They should require photo proof that both sides can use. They should require payment timing that precarious sellers can survive. They should ask who is excluded by smartphone-only access. These requirements cost little beside platform development budgets. They decide whether direct sale empowers collectors or merely re-intermediates them. Measurement governance is social policy, not technical fine print.\n\nFor collectors' organisations, the hub sequence matters practically. Start with the shared scale and public calibration ritual. Add paper receipts and retained samples next. Build the advance fund from a small levy on each sale. Negotiate platform fees only after volume and quality are documented. Each step creates evidence for the following negotiation. Credit, transport, sorting and risk move gradually into collective hands. The middleman's functions are replaced before his gate is abandoned.\n\nFuture field research should replace every invented input with observation. Weighing collectors' loads beside them would reveal real deduction patterns. Interviewing dealers would document the credit and storage functions honestly. Following app appeals would show how proof is judged in practice. Comparing hubs across cities would separate local accidents from structure. Such research would test whether the hub advantage survives reality. The present model gives that research a precise set of questions.\n\nThe framework travels beyond recycling to other platform promises. Farm produce, scrap metal, garments and domestic work face similar audits. In each case, price headlines hide measurement and timing terms. In each case, proof rules decide whose account of quality counts. In each case, waiting for payment is a cost borne unequally. Asking who owns the scale generalises to who owns the metric. That question, with photo proof and payment timing beside it, is the contribution. Removing the middleman is only the beginning of the audit."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Recorded weight, price and weekly net by arrangement.",
+      "source": "Invented teaching model stated in this article: twenty collectors, 10,000 true kilograms weekly, inputs held constant.",
+      "rows": [
+        [
+          "Outcome",
+          "Dealer baseline",
+          "Direct app sale",
+          "Cooperative hub"
+        ],
+        [
+          "True kilograms weekly",
+          "10,000",
+          "10,000",
+          "10,000"
+        ],
+        [
+          "Recorded kilograms",
+          "9,200",
+          "9,850",
+          "9,900"
+        ],
+        [
+          "Price per recorded kilogram",
+          "0.80 units",
+          "1.10 units",
+          "1.10 units"
+        ],
+        [
+          "Gross pay (units)",
+          "7,360",
+          "10,835",
+          "10,890"
+        ],
+        [
+          "Platform fee (units)",
+          "0",
+          "541.75",
+          "326.70"
+        ],
+        [
+          "Transport and other costs (units)",
+          "200",
+          "700",
+          "700"
+        ],
+        [
+          "Weekly net (units)",
+          "7,160",
+          "9,593.25",
+          "9,863.30"
+        ],
+        [
+          "Net per collector (units)",
+          "358",
+          "479.66",
+          "493.17"
+        ]
+      ]
+    },
+    {
+      "caption": "Proof, timing, time and dispute exposure by arrangement.",
+      "source": "Invented teaching model stated in this article: forty loads weekly, five of twenty collectors without a personal smartphone.",
+      "rows": [
+        [
+          "Feature",
+          "Dealer baseline",
+          "Direct app sale",
+          "Cooperative hub"
+        ],
+        [
+          "Scale owner",
+          "Dealer",
+          "Industry",
+          "Cooperative"
+        ],
+        [
+          "Photo proof",
+          "None",
+          "Both sides, industry holds goods",
+          "Shared before dispatch, sample retained"
+        ],
+        [
+          "Payment timing",
+          "Cash same day",
+          "Transfer after 7 days",
+          "80 percent same day, rest later"
+        ],
+        [
+          "Extra group hours weekly",
+          "0",
+          "70",
+          "55"
+        ],
+        [
+          "Disputed or downgraded loads",
+          "2 of 40",
+          "5 of 40",
+          "2 of 40"
+        ],
+        [
+          "Collectors excluded by design",
+          "0",
+          "5 of 20",
+          "0"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity checks on app sale and hub financing.",
+      "source": "Invented teaching model stated in this article: calculations from the inputs in the Approach section.",
+      "rows": [
+        [
+          "Scenario",
+          "Calculation",
+          "Weekly net (units)"
+        ],
+        [
+          "App price falls to 0.95",
+          "9,850 x 0.95 x 0.95 - 700",
+          "8,189.63"
+        ],
+        [
+          "App recorded weight 9,000 kg",
+          "9,000 x 1.10 x 0.95 - 700",
+          "8,705"
+        ],
+        [
+          "App net borrowed at 3 percent",
+          "9,593.25 - 287.80",
+          "9,305.45"
+        ],
+        [
+          "Hub advance financed at 1 percent",
+          "9,863.30 - 78.91",
+          "9,784.39"
+        ],
+        [
+          "App break-even price",
+          "7,860 / (9,850 x 0.95)",
+          "0.84 per kg"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Baseline net: 9,200 x 0.80 - 200 = 7,160 units",
+    "App net: 9,850 x 1.10 x 0.95 - 700 = 9,593.25 units",
+    "Hub net: 9,900 x 1.10 x 0.97 - 700 = 9,863.30 units",
+    "App gain over baseline: (9,593.25 - 7,160) / 7,160 x 100 = 34.0 percent",
+    "Hub gain over baseline: (9,863.30 - 7,160) / 7,160 x 100 = 37.8 percent",
+    "App break-even price: (7,160 + 700) / (9,850 x 0.95) = 0.84 units per kilogram",
+    "Hub same-day advance: 0.80 x 9,863.30 = 7,890.64 units",
+    "App gain per extra hour: 2,433.25 / 70 = 34.76 units per hour"
+  ],
+  "references": [
+    {
+      "authors": "Dias, S. M.",
+      "year": 2016,
+      "title": "Waste Pickers and Cities",
+      "source": "Environment and Urbanization",
+      "url": "https://journals.sagepub.com/",
+      "database": "sage journals",
+      "source_site": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Medina, M.",
+      "year": 2007,
+      "title": "The World's Scavengers: Salvaging for Sustainable Consumption and Production",
+      "source": "AltaMira Press",
+      "url": "https://www.proquest.com/",
+      "database": "ibss",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Granovetter, M.",
+      "year": 1985,
+      "title": "Economic Action and Social Structure: The Problem of Embeddedness",
+      "source": "American Journal of Sociology",
+      "url": "https://www.ebsco.com/",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/"
+    },
+    {
+      "authors": "Espeland, W. N.; Stevens, M. L.",
+      "year": 2008,
+      "title": "A Sociology of Quantification",
+      "source": "European Journal of Sociology",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Ostrom, E.",
+      "year": 1990,
+      "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/",
+      "database": "cambridge university press",
+      "source_site": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Portes, A.",
+      "year": 1998,
+      "title": "Social Capital: Its Origins and Applications in Modern Sociology",
+      "source": "Annual Review of Sociology",
+      "url": "https://www.annualreviews.org/",
+      "database": "annual review of sociology",
+      "source_site": "https://www.annualreviews.org/"
+    },
+    {
+      "authors": "Srnicek, N.",
+      "year": 2017,
+      "title": "Platform Capitalism",
+      "source": "Polity Press",
+      "url": "https://www.proquest.com/",
+      "database": "ibss",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Kellogg, K. C.; Valentine, M. A.; Christin, A.",
+      "year": 2020,
+      "title": "Algorithms at Work: The New Contested Terrain of Control",
+      "source": "Academy of Management Annals",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Woodcock, J.; Graham, M.",
+      "year": 2020,
+      "title": "The Gig Economy: A Critical Introduction",
+      "source": "Polity Press",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Rosenblat, A.",
+      "year": 2018,
+      "title": "Uberland: How Algorithms Are Rewriting the Rules of Work",
+      "source": "University of California Press",
+      "url": "https://www.proquest.com/",
+      "database": "ibss",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Standing, G.",
+      "year": 2011,
+      "title": "The Precariat: The New Dangerous Class",
+      "source": "Bloomsbury Academic",
+      "url": "https://www.proquest.com/",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/"
+    },
+    {
+      "authors": "Gutberlet, J.",
+      "year": 2015,
+      "title": "Cooperative Urban Mining in Brazil: Collective Practices in Selective Household Waste Collection and Recycling",
+      "source": "Waste Management",
+      "url": "https://www.sciencedirect.com/",
+      "database": "elsevier",
+      "source_site": "https://www.sciencedirect.com/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved in this article; the collectors, dealer, application, hub, prices and weights are invented teaching constructions declared as such in the text, and no real institution or person was studied.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the invented model, inputs, scenarios and calculations are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
