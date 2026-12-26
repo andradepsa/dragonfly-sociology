@@ -1,56 +1,35 @@
 {
   "approved": [
     {
-      "slug": "domestic-workers-negotiate-paid-rest-days-through-neighbourhood-savings-circles",
-      "title": "Domestic workers negotiate paid rest days through neighbourhood savings circles",
+      "slug": "census-enumerators-revisit-gated-condominiums-that-refuse-household-interviews",
+      "title": "Census enumerators revisit gated condominiums that refuse household interviews",
       "discipline": "Sociology",
-      "bncc": "EM13CHS402",
+      "bncc": "EM13CHS606",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:18:00Z",
-      "published_long": "25 December 2026, 23:18 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how domestic workers negotiate paid rest days through neighbourhood savings circles, and what that negotiation reveals about paid rest without losing the job. The method reviews research on the sociology of work, care studies and feminist economics, then applies a declared protocol to composite cases, records and illustrative ranges in a neighbourhood where domestic workers meet after Sunday shifts. The result is that pooled savings convert a solitary, punishable request into a backed claim, because a worker who can survive dismissal negotiates differently from one who cannot. The conclusion is that labour inspection, written contracts and circle recognition should reinforce one another, since rest that depends on an employer's mood is not yet a right. The analysis follows paid rest days actually taken, dismissals after rest requests, savings circle loans covering unpaid weeks across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether paid rest without losing the job improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-25T23:34:00Z",
+      "published_long": "25 December 2026, 23:34 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how census enumerators revisit gated condominiums that refuse household interviews, and what those revisits reveal about a count that includes the wealthy. The method reviews research on the sociology of quantification, urban studies and political sociology, then applies a declared protocol to composite cases, records and illustrative ranges in gated condominiums where guards, intercoms and rules mediate every visit. The result is that nonresponse concentrates where wealth builds walls, so imputation quietly understates privilege while poor districts are counted door by door. The conclusion is that census agencies should publish refusal maps, fund persistent revisits and enforce access duties, because a democracy that cannot count its rich cannot tax, represent or plan fairly. The analysis follows households enumerated behind gates, refusals converted on revisit, imputed records as a share of the total across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether a count that includes the wealthy improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "domestic work",
-        "rest days",
-        "savings circles",
-        "care labour",
-        "informal negotiation"
+        "census",
+        "gated communities",
+        "nonresponse",
+        "inequality",
+        "state knowledge"
       ],
-      "code": "nDP9wcn5wLXd"
-    },
-    {
-      "slug": "warehouse-pickers-share-wrist-strain-stretches-during-scanner-enforced-breaks",
-      "title": "Warehouse pickers share wrist strain stretches during scanner enforced breaks",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS403",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T23:26:00Z",
-      "published_long": "25 December 2026, 23:26 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how warehouse pickers share wrist strain stretches during scanner enforced breaks, and what that sharing reveals about hands that survive the shift. The method reviews research on the sociology of work, ergonomics and science and technology studies, then applies a declared protocol to composite cases, records and illustrative ranges in a fulfilment warehouse where handheld scanners pace every task. The result is that ninety seconds of enforced pause becomes a peer health system, transmitting stretches, symptom warnings and claim knowledge faster than official training. The conclusion is that employers should lengthen and protect micro-breaks, redesign scanner grips and treat picker knowledge as ergonomic evidence, because the body keeps the true productivity ledger. The analysis follows wrist pain reported at shift end, stretch routines passed between pickers, injury claims filed without retaliation across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether hands that survive the shift improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
-      "keywords": [
-        "warehouse work",
-        "ergonomics",
-        "wrist strain",
-        "algorithmic management",
-        "worker health"
-      ],
-      "code": "Lk9bfipCupbV"
+      "code": "IqUHpKxCPDeJ"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 96670,
+  "batch_inbox_bytes": 47416,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-nDP9wcn5wLXd",
-    "Dragonfly-Lk9bfipCupbV"
+    "Dragonfly-IqUHpKxCPDeJ"
   ]
 }
