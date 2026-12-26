@@ -1,55 +1,35 @@
 {
   "approved": [
     {
-      "slug": "wealth-inheritance-intergenerational-advantage",
-      "title": "Inherited Wealth and the Quiet Transmission of Advantage",
+      "slug": "grandparents-forward-voice-notes-about-pension-dates-through-a-family-messaging-group",
+      "title": "Grandparents forward voice notes about pension dates through a family messaging group",
       "discipline": "Sociology",
-      "bncc": "",
+      "bncc": "EM13CHS202",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T12:00:00Z",
-      "published_long": "21 December 2026, 12:00 UTC (GMT)",
-      "abstract": "Under the heading Inherited Wealth and the Quiet Transmission of Advantage, this article examines assets passed between generations among heirs, renters and first-time buyers. Its purpose is to connect deposits, guarantees and unpaid internships funded by parents to the everyday organization of housing markets and family firms. Methodologically, the study reviews and compares research through the lenses of sexuality, bridging capital, and debt bondage. The evidence suggests earned income against inherited security is manufactured in routine encounters, then misread as natural difference. The illustrative case of a flat bought with a grandparent's gift condenses processes that statistics alone would flatten. A central finding concerns thresholds, after which deposits, guarantees and unpaid internships funded by parents becomes self-confirming for those involved. Counter-cases matter too, showing heirs, renters and first-time buyers interrupting the pattern through voice, exit, or redesigned defaults. Therefore the conclusion contributes a mechanism-based account linking network hiring and tokenism to everyday inequality. Keywords such as inheritance and wealth mark a problem that is organizational, cultural, and material at once. Attention to statistical discrimination and eviction keeps the argument answerable to lived experience in concrete places.",
+      "published_at": "2026-12-26T00:40:00Z",
+      "published_long": "26 December 2026, 00:40 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how grandparents forward voice notes about pension dates through a family messaging group, and whether that forwarding builds verification or merely speed. The method reviews research on digital sociology, ageing and family communication, then applies a declared protocol to composite group cases and illustrative ranges. The result is that voice notes succeed when a trusted relative anchors each date to an official calendar, a bank message or a printed notice. The conclusion is that pension agencies should publish short audio calendars that families can forward intact, because older citizens deserve information in the format they already trust. The analysis follows pension dates confirmed before payment day, false dates corrected inside the group, grandparents checking official calendars unaided across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether reliable pension information that older relatives can verify without shame improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
       "keywords": [
-        "inheritance",
-        "wealth",
-        "advantage",
-        "generations"
+        "voice notes",
+        "pension dates",
+        "family messaging",
+        "ageing",
+        "digital inclusion"
       ],
-      "code": "M3q2eMytv0t1"
-    },
-    {
-      "slug": "wealth-managers-inheritance-planning-dynastic-thinking-rich-families",
-      "title": "Wealth Managers: Inheritance Planning, Dynastic Thinking, Rich Families",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand wealth managers, inheritance planning, dynastic thinking and rich families? This article answers through ethical licensing and dignity. The objective is to explain how moral licensing shapes access to information, exposure to job loss, and claims to dignity among wealth managers. A structured review of studies concerning wealth managers supplies the evidence base, supplemented by media reports and policy tangible. Analysis follows wealth managers across thresholds, asking when mutual monitoring hardens and when sharing meals interrupts it. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. Therefore the article contributes to inequality, class and mobility by joining opportunity hoarding, evidence and a mechanism-based explanation. Future research should follow wealth managers longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers respect, nostalgia and the politics of legal protection allocation. Such attention matters because wealth managers experience policy through routines, not abstract rules alone.",
-      "keywords": [
-        "wealth managers",
-        "inheritance planning",
-        "dynastic thinking",
-        "rich families",
-        "deprivation measures"
-      ],
-      "code": "dDy1pyfZfXw1"
+      "code": "tjVm7oFpCoNP"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 98070,
+  "batch_inbox_bytes": 50583,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-M3q2eMytv0t1",
-    "Dragonfly-dDy1pyfZfXw1"
+    "Dragonfly-tjVm7oFpCoNP"
   ]
 }
