@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "buskers-agree-pitch-rotation-with-a-chalk-list-under-a-railway-arch",
-      "title": "Buskers agree pitch rotation with a chalk list under a railway arch",
+      "slug": "cleaners-hired-through-an-app-rate-client-homes-in-a-private-chat-group",
+      "title": "Cleaners hired through an app rate client homes in a private chat group",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-26T07:00:00Z",
       "published_long": "26 December 2026, 07:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine buskers agree pitch rotation with a chalk list under a railway arch and to explain what that ordinary scene reveals about street performance, informal pitch rights and sharing scarce public space without a booking office. The method reviews research on sociology of public space, informal work and street performance, then applies a declared protocol to composite cases drawn from railway arches, market corners and pedestrian streets where buskers gather before the morning crowds. The result is that the chalk list turns a daily scramble into a visible rota that protects weaker performers, while its erasability shows how fragile informal rights remain. The conclusion is that pitch rotation lists should be recognised and photographed rather than banned, treating chalk order as evidence of self management in public space. The analysis follows prime pitch hours shared across performers each week, disputes over pitch order settled without wardens being called and newcomers given a first slot without paying for access across generous, typical and strained conditions. This contribution is original because it treats the chalk list written on the arch wall with names and time slots as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether recognised pitch rotation with mediation before fines improves life for buskers who depend on passing crowds for daily income.",
+      "abstract": "The objective of this review is to examine cleaners hired through an app rate client homes in a private chat group and to explain what that ordinary scene reveals about platform work, reciprocal rating and informal warning networks among domestic cleaners. The method reviews research on sociology of platform work, domestic labour and digital communication, then applies a declared protocol to composite cases drawn from private messaging groups where cleaners compare bookings between shifts in client homes. The result is that the private chat reverses the rating gaze and warns cleaners about unsafe homes, while secrecy leaves the same network open to rumour, leaks and platform retaliation. The conclusion is that two way rating with stated reasons should replace secret lists, treating cleaner warnings as safety evidence rather than misconduct. The analysis follows dangerous or abusive homes flagged before another cleaner accepts, good clients praised so reliable cleaners keep steady bookings and new cleaners warned about unpaid extra tasks hidden in listings across generous, typical and strained conditions. This contribution is original because it treats the private chat thread where addresses, warnings and praise are posted as evidence rather than decoration, and offers a novel account of how small arrangements distribute recognition and cost. Readers should judge the verdict by whether transparent two way ratings with protected cleaner reporting improves life for cleaners hired through digital platforms to work in private homes.",
       "keywords": [
-        "buskers",
-        "pitch rotation",
-        "chalk list",
-        "public space",
-        "street performance"
+        "app cleaners",
+        "client ratings",
+        "private chat group",
+        "platform work",
+        "domestic labour"
       ],
-      "code": "9torKCRisMyd"
+      "code": "nJHTrfK8Q6NO"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48811,
+  "batch_inbox_bytes": 49220,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-9torKCRisMyd"
+    "Dragonfly-nJHTrfK8Q6NO"
   ]
 }
