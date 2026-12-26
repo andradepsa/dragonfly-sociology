@@ -1,35 +1,64 @@
 {
   "approved": [
     {
-      "slug": "wedding-guests-seating-plans-families-displayed-each-other",
-      "title": "Wedding Guests: Seating Plans, Families displayed, Each Other",
+      "slug": "a-street-sweeper-collects-lost-gloves-on-a-fence-for-owners-to-reclaim",
+      "title": "A street sweeper collects lost gloves on a fence for owners to reclaim",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "This article examines wedding guests, seating plans, families displayed and each other as connected features of language, interaction and daily life. The goal is to explain these settlements without reducing outcomes to individual character, effort or symbolic disposition alone. The approach is comparative synthesis: academic sources, survey responses and practitioner accounts were coded for mechanism, timing and voice. Cases were compared by access to reputation, exposure to loneliness, and opportunities to challenge decisions by faith communities. The evidence suggests that modest routines in wedding receptions convert reputation into durable pride over time. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to reputation. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Keywords including wedding guests and politeness strategies mark a problem that is organisational, cultural and material at once. The discussion also considers competence, fatigue and the politics of physical strength allocation. Such attention matters because wedding guests experience policy through routines, not abstract rules alone. Comparison with hair salons underlines that context changes what informal triage does to people.",
+      "published_at": "2026-12-26T02:24:00Z",
+      "published_long": "26 December 2026, 02:24 UTC (GMT)",
+      "abstract": "The objective of this review is to examine a street sweeper collects lost gloves on a fence for owners to reclaim and to explain what that ordinary scene reveals about invisible street work, lost property and everyday trust in public space. The method reviews research on sociology of work, urban studies and material culture, then applies a declared protocol to composite cases drawn from city streets where one sweeper covers the same route daily and knows its regulars. The result is that the glove fence converts invisible cleaning labour into a small public service that builds trust, provided supervisors protect rather than punish it. The conclusion is that municipal cleaning contracts should recognise route knowledge and lost property care as part of street work, not as deviation from it. The analysis follows gloves reclaimed by owners within a week, route regulars greeting the sweeper by name and supervisors tolerating the fence instead of ordering removal across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the fence of lost gloves as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether agreed lost property fence sections credited in cleaning contracts improves life for pedestrians, school children and shopkeepers on the route, not by whether the practice merely looks charming, efficient or traditional from outside.",
       "keywords": [
-        "wedding guests",
-        "seating plans",
-        "families displayed",
-        "each other",
-        "humour functions"
+        "street sweeper",
+        "lost gloves",
+        "lost property fence",
+        "invisible work",
+        "urban trust"
       ],
-      "code": "A4HQVmEA0cEd"
+      "code": "liUjYe6qDKSL"
+    },
+    {
+      "slug": "widows-in-a-village-choir-reserve-front-seats-for-neighbours-with-poor-hearing",
+      "title": "Widows in a village choir reserve front seats for neighbours with poor hearing",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T02:22:00Z",
+      "published_long": "26 December 2026, 02:22 UTC (GMT)",
+      "abstract": "The objective of this review is to examine widows in a village choir reserve front seats for neighbours with poor hearing and to explain what that ordinary scene reveals about ageing, belonging and informal accessibility in community music. The method reviews research on sociology of ageing, music sociology and disability studies, then applies a declared protocol to composite cases drawn from village halls where a community choir rehearses weekly and seating is arranged by habit. The result is that seat reservation by widows is informal accessibility work that keeps neighbours with hearing loss inside village music, while quietly assigning care labour to older women. The conclusion is that choirs and hall committees should formalise hearing access with loops and large print, while honouring the widows whose custom kept people attending. The analysis follows neighbours with hearing loss attending rehearsals regularly, front seats kept free without argument each week and new members learning the seating custom within a month across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. This contribution is original because it treats the reserved front row chairs as evidence rather than decoration, and it offers a novel account of how small arrangements distribute recognition, cost and risk. Readers should judge the verdict by whether hearing loops and large print sheets supporting the front row custom improves life for older choir members and neighbours with hearing loss, not by whether the practice merely looks charming, efficient or traditional from outside.",
+      "keywords": [
+        "village choir",
+        "front seats",
+        "hearing loss",
+        "widows",
+        "informal accessibility"
+      ],
+      "code": "Ehm3MJX3WPnA"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "grandmothers-in-a-housing-block-run-a-lift-booking-notebook-for-clinic-mornings.json",
+      "reasons": [
+        "title too similar to published 'residents-repainting-a-stairwell-together-in-a-housing-block' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'block', 'housing', 'in']); choose a genuinely different topic/title, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grandmothers-in-a-housing-block-run-a-lift-booking-notebook-for-clinic-mornings | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. title too similar to published 'residents-repainting-a-stairwell-together-in-a-housing-block' (title word overlap 50%/25%, must be under 50%; shared words: ['a', 'block', 'housing', 'in']); choose a genuinely different topic/title, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48186,
+  "batch_inbox_bytes": 150077,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-A4HQVmEA0cEd"
+    "Dragonfly-liUjYe6qDKSL",
+    "Dragonfly-Ehm3MJX3WPnA"
   ]
 }
