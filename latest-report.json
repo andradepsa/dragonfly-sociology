@@ -1,88 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "church-bell-ringing-tower-apprenticeship-soundscape-recruitment-sociology",
-      "title": "Heard but seldom seen: apprenticeship, soundscape and recruitment in church bell ringing",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:21:00Z",
-      "published_long": "26 December 2026, 16:21 UTC (GMT)",
-      "abstract": "Objective: This review examines church bell ringing, especially English change ringing, as a social institution that is heard by whole neighbourhoods yet produced by small, ageing and largely invisible bands in towers. Method: The analysis synthesises historical work on bell sound, soundscape and heritage research, practitioner surveys and current recruitment initiatives, comparing the tower as workplace, classroom and voluntary association. Results: The evidence shows three linked mechanisms. First, ringing is an apprenticeship of the body, in which rope handling, listening and method learning require years of supervised practice that cannot be downloaded or automated without changing the practice. Second, bells create a public soundscape whose meanings exceed worship, marking weddings, mourning, time and place for listeners who may never enter the church. Third, recruitment now depends on translating that public value into new entrants, because the older pathways of family, parish and village obligation no longer supply enough ringers. Findings show a demographic cliff, with most ringers older and few in early adulthood, alongside experiments in structured teaching, simulators, heritage recognition and open tower events. Conclusion: Bell ringing therefore offers sociology a precise case of living heritage under strain. Its survival depends not on preserving bells as objects, but on reproducing the social relations that teach hands, ears and judgement in time.",
-      "keywords": [
-        "church bell ringing",
-        "change ringing",
-        "soundscape",
-        "apprenticeship",
-        "living heritage",
-        "voluntary association"
-      ],
-      "code": "W2QUNinjUaUD"
-    },
-    {
-      "slug": "family-budget-food-share-poor-households-price-rise-audit",
-      "title": "The Price of Dinner: A Family Budget Audit of Food Shares and Unequal Inflation",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS606",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T18:16:28Z",
-      "published_long": "26 December 2026, 18:16 UTC (GMT)",
-      "abstract": "A family budget survey records more than what households buy. It also records how much room each household has to absorb a shock. Poor households spend a larger share of income on food. Richer households spend more money on food in absolute terms. That contrast is old, stable and easily misread. The objective of this article is to audit what a common food price rise does to households at different income levels. The method is an analysis of a declared composite budget survey of one thousand households. Four income quartiles each contain two hundred and fifty households. Median monthly income rises from 1,800 to 11,000 across the quartiles. Food spending rises only from 810 to 1,320 over the same range. Food therefore falls from 45.0 percent of income to 12.0 percent. A uniform ten percent food price rise then costs the poorest quartile 4.5 percent of income. The same rise costs the richest quartile only 1.2 percent of income. After rent, transport and other essentials, the poorest leftover falls by 27.9 percent. The richest leftover falls by only 1.8 percent. The results show that equal food inflation is not an equal burden. The conclusion is that budget shares should be published beside headline inflation. Budget shares convert one price movement into sharply unequal losses of freedom.",
-      "keywords": [
-        "family budget survey",
-        "food budget share",
-        "Engel law",
-        "food inflation",
-        "leftover margin",
-        "relative deprivation"
-      ],
-      "code": "N02EG7sNwAWt"
-    },
-    {
-      "slug": "tattoo-studio-consultation-permanence-stigma-mainstreaming-sociology",
-      "title": "Permanent, but negotiable: consultation, stigma and mainstreaming in the tattoo studio",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T16:22:00Z",
-      "published_long": "26 December 2026, 16:22 UTC (GMT)",
-      "abstract": "Objective: This review examines the tattoo studio as a social setting where a permanent mark is negotiated before it is made, through consultation, design, placement, pain, price and aftercare. Method: The analysis synthesises sociological and cultural research on tattooing, comparing ethnographies of studios and enthusiasts with studies of stigma, artification, removal and prevalence. It treats the appointment as a sequence of decisions rather than as a single act of self-expression. Results: The evidence shows three linked mechanisms. First, permanence is made manageable by dividing it into reversible steps: choosing an artist, approving a stencil, testing placement on the body and retaining the right to stop. Second, stigma has not disappeared with mainstreaming; it has changed form, attaching less to tattooed people in general and more to particular designs, placements, occupations and perceived taste. Third, the studio mediates between art and service, because the artist must claim creative authority while the client retains sovereignty over a body that will carry the result for life. Findings also show removal and cover-up as later chapters of the same negotiation, not as simple proof of regret. Conclusion: Tattooing therefore contributes a precise lesson for sociology of the body. Permanence is not the opposite of negotiation; it is the reason negotiation becomes so elaborate, consequential and revealing.",
-      "keywords": [
-        "tattoo studio",
-        "negotiated permanence",
-        "stigma",
-        "mainstreaming",
-        "sociology of the body",
-        "artification"
-      ],
-      "code": "dTlzpukKnL6U"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "charity-shop-donation-sorting-worth-waste-moral-classification-sociology.json",
-      "reasons": [
-        "theme already published or too similar to published 'charity-shop-sorting-rooms-and-the-hierarchy-of-donations' title 'Charity shop sorting rooms and the hierarchy of donations' (title word overlap 50%/27%, must be under 40%; shared words: ['charity', 'shop', 'sorting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: charity-shop-donation-sorting-worth-waste-moral-classification-sociology | discipline: Sociology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'charity-shop-sorting-rooms-and-the-hierarchy-of-donations' title 'Charity shop sorting rooms and the hierarchy of donations' (title word overlap 50%/27%, must be under 40%; shared words: ['charity', 'shop', 'sorting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 169276,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-W2QUNinjUaUD",
-    "Dragonfly-N02EG7sNwAWt",
-    "Dragonfly-dTlzpukKnL6U"
-  ]
+  "code_check": []
 }
