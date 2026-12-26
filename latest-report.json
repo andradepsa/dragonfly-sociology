@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "widows-groups-shared-laughter-permission-enjoy-life-again",
-      "title": "Widows Groups: Shared Laughter, Permission, enjoy Life Again",
+      "slug": "wikipedia-editors-edit-wars-neutrality-as-a-social-achievement",
+      "title": "Wikipedia Editors: Edit Wars, Neutrality as a Social Achievement",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is widows groups, shared laughter, permission and enjoy life again, approached through archival silence and the organisation of widows meetings. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. The approach is comparative synthesis: academic sources, meeting minutes and practitioner accounts were coded for mechanism, timing and voice. Contrasting settings are compared, turning points traced, and counter-cases tested where legal advice weakened expected patterns. Results show that pride depends on timing, documentation, brokerage and confident self-presentation as much as institutional eligibility. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to attention. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Attention to voice, timing and criteria gives the argument practical reach beyond widows meetings. The discussion also considers competence, inclusion and the politics of predictable schedules allocation. Such attention matters because widows groups experience policy through routines, not abstract rules alone. Comparison with funeral chapels underlines that context changes what risk shifting does to people.",
+      "abstract": "Focusing on wikipedia editors, edit wars and neutrality as a social achievement, this study asks how everyday arrangements distribute visibility and violence. Its aim is to trace status signalling in edit histories, showing why visibility accumulates for some Wikipedia editors and not others. The approach is comparative synthesis: academic sources, oral histories and practitioner accounts were coded for mechanism, timing and voice. Cases were compared by access to time, exposure to violence, and opportunities to challenge choices by charities. Results show that visibility depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Implications follow for scholars, practitioners and policymakers concerned with safety in ordinary institutional life. The discussion also considers freedom, courtesy and the politics of space allocation. Such attention matters because Wikipedia editors experience policy through routines, not abstract rules alone. Comparison with discord servers underlines that context changes what mutual monitoring does to people.",
       "keywords": [
-        "widows groups",
-        "shared laughter",
-        "permission",
-        "enjoy life again",
-        "commemorative calendars"
+        "wikipedia editors",
+        "edit wars",
+        "neutrality as a social achievement",
+        "online identity"
       ],
-      "code": "hzPLX7c1UlOX"
+      "code": "IyHKYIqsNliv"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48128,
+  "batch_inbox_bytes": 48572,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-hzPLX7c1UlOX"
+    "Dragonfly-IyHKYIqsNliv"
   ]
 }
