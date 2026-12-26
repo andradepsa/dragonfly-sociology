@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "women-engineers-hard-hats-proving-competence-industrial-sites",
-      "title": "Women Engineers: Hard Hats, Proving Competence, Industrial Sites",
+      "slug": "women-farmers-land-titles-invisibility-agricultural-statistics",
+      "title": "Women Farmers: Land Titles, Invisibility, Agricultural Statistics",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,26 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "Focusing on women engineers, hard hats, proving competence and industrial sites, this study asks how everyday arrangements distribute belonging and dependence. The purpose is to connect consent cultures with accompanying people to appointments, clarifying how information becomes belonging under transport gaps. Using a comparative review method, the analysis synthesises published studies, focus group transcripts and documented cases chosen by explicit criteria. Contrasting settings are compared, turning points traced, and counter-cases tested where redesigned forms weakened expected patterns. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. In conclusion, studying women engineers reveals how societies allocate recognition through ordinary arrangements that appear merely applied. Future research should follow women engineers longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers reliability, confidence and the politics of emotional energy allocation. Such attention matters because women engineers experience policy through routines, not abstract rules alone. Comparison with taxi ranks underlines that context changes what gatekeeping does to people.",
+      "abstract": "How should sociology understand women farmers, land titles, invisibility and agricultural statistics? This article answers through mutual monitoring and recognition. Its aim is to trace mutual monitoring in rugby clubs, showing why trust accumulates for some women farmers and not others. A structured review of studies concerning women farmers supplies the evidence base, supplemented by court records and policy tangible. Cases were compared by access to reputation, exposure to burnout, and opportunities to challenge decisions by universities. Findings indicate that recognition is honoured in speech while mutual monitoring quietly allocates advantage to already recognised groups. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. In conclusion, studying women farmers uncovers how societies allocate recognition through ordinary arrangements that appear merely practical. Attention to voice, timing and criteria gives the argument practical reach beyond rugby clubs. The discussion also considers loyalty, pride and the politics of institutional backing allocation. Such attention matters because women farmers experience policy through routines, not abstract rules alone. Comparison with drag bars underlines that context changes what reciprocal obligation does to people.",
       "keywords": [
-        "women engineers",
-        "hard hats",
-        "proving competence",
-        "industrial sites",
-        "body discipline"
+        "women farmers",
+        "land titles",
+        "invisibility",
+        "agricultural statistics",
+        "femininity expectations"
       ],
-      "code": "rUp6sLuWCgQk"
+      "code": "rTJZ2gr4B2nu"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48501,
+  "batch_inbox_bytes": 47681,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-rUp6sLuWCgQk"
+    "Dragonfly-rTJZ2gr4B2nu"
   ]
 }
