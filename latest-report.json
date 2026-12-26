@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "aotearoa-marae-tangihanga-funeral-gatherings",
-      "title": "Marae Tangihanga and Funeral Gatherings in Aotearoa",
+      "slug": "appalachia-coal-camp-company-stores-scrip",
+      "title": "Coal Camp Company Stores and Scrip Debt in Appalachia",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "theoretical",
@@ -10,25 +10,25 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-24T21:47:03Z",
       "published_long": "24 December 2026, 21:47 UTC (GMT)",
-      "abstract": "This article examines marae Tangihanga and Funeral Gatherings in Aotearoa through funeral ritual, marae belonging and collective mourning in Maori communities in Aotearoa New Zealand. The objective is to explain how whanau mourners and marae hosts sustain funeral ritual using meeting houses and woven cloaks during the contemporary marae tradition. Methodologically, the analysis compares episodes of marae tangihanga across settings, witnesses and obligations in Maori communities in Aotearoa New Zealand. The study design codes evidence by giver, receiver, audience and the hurried obligation each exchange creates. Results show that marae belonging depends on witnessed reciprocity, remembered through meeting houses and woven cloaks and judged by neighbours. Findings indicate uneven collective mourning, strong among established members and fragile for newcomers to Maori communities in Aotearoa New Zealand. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of whanau mourners and marae hosts. The article contributes a novel framework joining funeral ritual, marae belonging and collective mourning as social infrastructure. It concludes that whanau mourners and marae hosts are practical theorists of collective mourning, converting daily encounters into durable standing. Therefore the study advances discussion of marae tangihanga and offers criteria for policy, teaching and further research.",
+      "abstract": "This article examines coal Camp Company Stores and Scrip Debt in Appalachia through company towns, scrip debt and paternalist control in coal camps of Appalachia in the United States. The objective is to explain how miner families and company store clerks sustain company towns using scrip tokens and store ledgers during the early twentieth-century coal boom. Methodologically, the analysis compares episodes of appalachia coal across settings, witnesses and obligations in coal camps of Appalachia in the United States. The study design codes evidence by giver, receiver, audience and the borderland obligation each exchange creates. Results show that scrip debt depends on witnessed reciprocity, remembered through scrip tokens and store ledgers and judged by neighbours. Findings indicate uneven paternalist control, strong among established members and fragile for newcomers to coal camps of Appalachia in the United States. Evidence also reveals hidden subsidies, since unpaid care by kin underwrites the visible success of miner families and company store clerks. The article contributes a novel framework joining company towns, scrip debt and paternalist control as social infrastructure. It concludes that miner families and company store clerks are practical theorists of paternalist control, converting daily encounters into durable standing. Therefore the study advances discussion of appalachia coal and offers criteria for policy, teaching and further research.",
       "keywords": [
-        "marae tangihanga",
-        "aotearoa",
-        "funeral gatherings",
-        "whanau"
+        "appalachia coal",
+        "company stores",
+        "scrip",
+        "miner families"
       ],
-      "code": "DO3h8sAMsTV6"
+      "code": "GUaY2mw5WR7D"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 43101,
+  "batch_inbox_bytes": 42061,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-DO3h8sAMsTV6"
+    "Dragonfly-GUaY2mw5WR7D"
   ]
 }
