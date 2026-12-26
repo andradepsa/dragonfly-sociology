@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "yoga-teachers-studio-mirrors-spiritual-language-sold-as-wellness",
-      "title": "Yoga Teachers: Studio Mirrors, Spiritual Language sold as Wellness",
+      "slug": "youth-court-magistrates-school-reports-judgements-troubled-teenagers",
+      "title": "Youth Court Magistrates: School Reports, Judgements, Troubled Teenagers",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,25 +10,26 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is yoga teachers, studio mirrors and spiritual language sold as wellness, approached through playfulness norms and the organisation of yoga studios. Its aim is to trace impression management in yoga studios, showing why autonomy accumulates for some yoga teachers and not others. Methodologically, it reviews scholarship and meeting minutes, selecting material that describes process in yoga studios rather than outcomes alone. Negative cases receive particular attention, especially arrangements where transparent criteria changed defaults for yoga teachers. The evidence suggests that small habits in yoga studios convert physical strength into lasting autonomy over time. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to physical strength. The conclusion links playfulness norms with institutional design, contributing a novel and testable account of how impression management operates. Future research should follow yoga teachers longitudinally, tracing how early meetings shape later claims and confidence. The discussion also considers recognition, predictability and the politics of physical strength allocation. Such attention matters because yoga teachers experience policy through routines, not abstract rules alone.",
+      "abstract": "The subject here is youth court magistrates, school reports, judgements and troubled teenagers, approached through restorative practices and the organisation of youth courts. The objective is to explain how symbolic classification shapes access to attention, exposure to sanction, and claims to solidarity among youth court magistrates. A structured review of studies concerning youth court magistrates supplies the evidence base, supplemented by case files and policy material. Negative cases receive particular attention, especially arrangements where training reform changed defaults for youth court magistrates. Results show that confidence depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to attention. In conclusion, studying youth court magistrates uncovers how societies allocate recognition through ordinary arrangements that appear merely practical. Attention to voice, timing and criteria gives the argument practical reach beyond youth courts. The discussion also considers honesty, exclusion and the politics of credentials allocation. Such attention matters because youth court magistrates experience policy through routines, not abstract rules alone.",
       "keywords": [
-        "yoga teachers",
-        "studio mirrors",
-        "spiritual language sold as wellness",
-        "inclusive participation"
+        "youth court magistrates",
+        "school reports",
+        "judgements",
+        "troubled teenagers",
+        "procedural justice"
       ],
-      "code": "j4tQM3rAdakY"
+      "code": "O77AbV0DQ4Xb"
     }
   ],
   "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 48052,
+  "batch_inbox_bytes": 48515,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-j4tQM3rAdakY"
+    "Dragonfly-O77AbV0DQ4Xb"
   ]
 }
