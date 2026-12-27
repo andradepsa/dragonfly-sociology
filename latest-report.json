@@ -1,12 +1,66 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "dentist-chair-reclined-vulnerability-small-talk-pain-sociology",
+      "title": "Reclined and unable to answer: vulnerability, small talk and pain at the dentist",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:06:00Z",
+      "published_long": "26 December 2026, 21:06 UTC (GMT)",
+      "abstract": "This article explores the dentist chair as a social setting where reclined vulnerability, small talk, pain, shame and trust shape whether people seek and continue dental care. Its objective is to explain why technically competent treatment can still feel unsafe when patients cannot speak, signal, pause or understand what happens next. The method is an analysis of dental anxiety research, medical sociology and studies of professional interaction, organised around booking, waiting, reclining, treatment and departure. The findings show that control signals, honest pacing, non-shaming language and explanations before instruments enter the mouth reduce helplessness more reliably than cheerful distraction alone. Evidence also indicates that cost, class, previous trauma and fear of judgement turn a short appointment into a moral examination. The conclusion is that good dentistry is interactional as well as clinical. Therefore practices should design consent, pause rights, pain communication and recall systems that protect dignity for anxious and low-income patients, not only efficiency for regular attenders.",
+      "keywords": [
+        "dentist chair",
+        "dental anxiety",
+        "vulnerability",
+        "small talk",
+        "pain communication",
+        "trust"
+      ],
+      "code": "FsItR5Z8pxHA"
+    },
+    {
+      "slug": "driving-test-examiner-dual-controls-failure-rite-sociology",
+      "title": "The examiner beside you: dual controls, failure and the driving test rite",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T21:06:00Z",
+      "published_long": "26 December 2026, 21:06 UTC (GMT)",
+      "abstract": "This article examines the practical driving test as a rite where an examiner, dual controls, route uncertainty and pass or fail judgement convert private learning into public permission to drive. Its objective is to explain why a short assessed drive carries emotional and economic weight far beyond vehicle handling. The method is an analysis of driving examination research, mobility sociology and studies of assessment, organised around preparation, arrival, the assessed drive, verdict and retest. The findings show that examiner silence, note-taking, intervention through dual controls and the wording of failure shape whether candidates experience the test as fair measurement or personal exposure. Evidence also indicates that money for lessons, access to a car, language, disability, local routes and test availability stratify the chance to appear calm and competent. The conclusion is that licensing should protect road safety without humiliating candidates or hiding inequality behind individual nerves. Therefore reform should clarify criteria, feedback, examiner conduct and retest support while keeping the safety threshold firm.",
+      "keywords": [
+        "driving test",
+        "examiner",
+        "dual controls",
+        "failure",
+        "licensing",
+        "mobility inequality"
+      ],
+      "code": "MYopMAyl6yox"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "jury-summons-deferral-deliberation-secrecy-civic-duty-sociology.json",
+      "reasons": [
+        "theme already published or too similar to published 'jury-members-deliberation-rooms-persuasion-strangers' title 'Jury Members: Deliberation Rooms, Persuasion, Strangers' (title word overlap 50%/27%, must be under 40%; shared words: ['deliberation', 'jury', 'strangers']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: jury-summons-deferral-deliberation-secrecy-civic-duty-sociology | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'jury-members-deliberation-rooms-persuasion-strangers' title 'Jury Members: Deliberation Rooms, Persuasion, Strangers' (title word overlap 50%/27%, must be under 40%; shared words: ['deliberation', 'jury', 'strangers']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 136202,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-FsItR5Z8pxHA",
+    "Dragonfly-MYopMAyl6yox"
+  ]
 }
