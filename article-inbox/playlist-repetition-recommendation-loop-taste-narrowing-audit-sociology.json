@@ -1,0 +1,268 @@
+{
+  "title": "Playlist Repetition and the Recommendation Loop: How Streaming Narrows Cultural Taste",
+  "slug": "playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology",
+  "discipline": "Sociology",
+  "bncc": "EM13CHS303",
+  "journal": "Dragonfly Journal of Sociology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T00:43:14Z",
+  "language": "en",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to audit how playlist repetition inside the streaming recommendation loop narrows taste and cultural consumption over time. This novel audit offers a new framework for judging personalization. The method is a theoretical analysis of an invented composite of 240 listeners followed for twelve weeks. Each of 144,000 plays is classified as self-chosen or recommended. Unique artists, top-ten concentration, new-artist share, genre breadth and skip rates are tracked weekly. Results show the recommended share rising from 38 to 71 percent of plays. Unique artists fall from 46 to 29 per listener per week. Top-ten artists rise from 22 to 41 percent of plays. New artists fall from 18 to 7 percent of plays. Those who listen most, and those still forming their taste, lose range fastest. A labelled diversity slot recovers much of the lost range at a modest skip cost. The conclusion is that abundance of catalogue does not guarantee variety of listening. Recommendation objectives should therefore include repertoire breadth, not only continuation.",
+  "keywords": [
+    "culture industry",
+    "music streaming",
+    "recommendation algorithms",
+    "cultural consumption",
+    "taste",
+    "consumerism"
+  ],
+  "classification": [
+    "Sociology",
+    "Sociology of Culture",
+    "Sociology of Consumption"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Music streaming promises a catalogue larger than any record shop could hold. A listener can move from samba to string quartets in seconds. Yet abundance on the shelf does not guarantee variety in the ear. What people actually hear depends on the path placed in front of them. Playlists, autoplay queues and recommendation rows quietly order that path. This article asks whether that ordering narrows cultural consumption over time. The question belongs to the sociology of the culture industry and consumerism. It concerns how commercial systems shape taste while presenting themselves as neutral helpers.\n\nThe classic critique of the culture industry warned that standardized products train standardized responses [1]. That warning was written for radio, cinema and popular song. Streaming changes the mechanism but not necessarily the result. The product is no longer identical for everyone. Instead, each listener receives a personalized sequence built from past behaviour. Personalization can feel like freedom while repeating a narrow slice of the catalogue. The sociological problem is therefore subtle. Choice expands at the level of inventory. It may contract at the level of lived listening.\n\nTaste is also a social signal, not only a private preference [2]. People use music to mark belonging, distinction and mood. A recommendation system reads those signals as data. It then returns more of what already fits the profile. This feedback can protect identity while reducing surprise. A listener who once explored several genres may slowly become a single-genre listener. Nothing dramatic happens on any single day. The narrowing is cumulative, and cumulative effects are easy to miss. They become visible only when listening is compared across weeks.\n\nThis article audits that cumulative narrowing in an invented composite. The composite follows 240 adult listeners for twelve weeks. Each listener averages fifty recorded plays per week. The total is 144,000 plays across the period. Every play is classified as self-chosen or recommended. Unique artists, top-ten concentration, new-artist share and genre breadth are tracked weekly. The figures are teaching constructions, not estimates for any real platform. Their purpose is to make a mechanism measurable and discussable. A transparent invented case is preferable to invented precision about real users.\n\nThree findings organize the argument. First, the recommended share of plays rises from 38 to 71 percent. Second, unique artists per listener fall from 46 to 29 per week. Third, the ten most played artists absorb a growing share of attention. Their share rises from 22 to 41 percent of plays. New artists, meanwhile, fall from 18 to 7 percent of plays. The listener still presses play voluntarily. The menu, however, has been rearranged around yesterday's choices. Convenience and narrowing arrive in the same gesture.\n\nThe argument is not that recommendations are simply bad. They reduce search costs and can surface forgotten favourites. They also help smaller artists reach listeners who might love them. The problem begins when similarity becomes the only organizing principle. A system optimized for immediate continuation will prefer the familiar. Familiar tracks are skipped less often, so the metric rewards repetition. Each repetition then becomes fresh evidence that repetition is desired. The audit below separates that loop into measurable parts. It also tests a simple diversity-slot counterfactual.\n\nA queue is easy to overlook because it feels like mere convenience. Nobody experiences a percentage point. People experience one more song that fits the mood. The sociological imagination, however, asks what repeated small conveniences add up to. It also asks who designed the default and who profits from it. Those questions turn a private habit into a public issue. Cultural consumption is never only private anyway. Shared songs become shared references across generations and neighbourhoods. When profiles diverge into private corridors, that common stock thins. The stakes therefore exceed individual satisfaction with a playlist.\n\nConsumerism is usually pictured as buying too many objects. Streaming suggests a quieter form: consuming too little variety at high volume. The listener pays monthly for access to almost everything. The system then delivers a fraction of that everything, repeatedly. Value is extracted from predictability rather than from exploration. This article extends the classic culture-industry critique to that arrangement [1]. It also extends taste theory by treating the profile as an actor [2]. The profile remembers, predicts and nudges. Sociology should grant it analytical attention without granting it innocence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Adorno and Horkheimer treated mass culture as an industry that standardizes both products and audiences [1]. Their account is often read as contempt for popular pleasure. Read sociologically, it is better understood as a claim about production incentives. When culture must sell at scale, difference becomes a managed variation. Songs differ, yet formulas for hooks, lengths and moods converge. Streaming adds a second layer of standardization. Even when the catalogue contains radical variety, the interface can rank variety out of sight. Standardization then moves from the product to the pathway.\n\nBourdieu showed that taste classifies the classifier [2]. Preferences for genres, artists and venues signal education and social position. Recommendation systems do not abolish that signalling. They automate its recognition and feed it back to the listener. A profile becomes a mirror that flatters an existing identity. Exploration, by contrast, risks moments of dislike or embarrassment. The system learns to avoid those moments. In doing so, it may freeze a social identity that real life would have revised. Taste becomes less a biography and more a loop.\n\nPeterson and Kern complicated the picture with the cultural omnivore [3]. High-status consumers increasingly sample across many genres. Breadth itself can become a form of distinction. This matters because narrowing is not evenly distributed. Confident listeners may treat recommendations as raw material for exploration. Less confident listeners may treat them as authoritative guidance. The same interface can therefore widen one repertoire and shrink another. Any audit must look at subgroups, not only at averages. Averages can hide a polarizing effect behind a calm mean.\n\nHesmondhalgh argues that music matters because it connects feeling, identity and social life [4]. That defence of music also clarifies what narrowing costs. A repeated playlist can regulate mood very effectively. It is less effective at introducing new emotional vocabularies. Songs carry memories of places, generations and political moments. When discovery declines, those encounters decline with it. The loss is not measured in minutes listened. It is measured in worlds not entered. Sociology should count that loss even when satisfaction scores remain high.\n\nSeaver's ethnography of recommendation shows that algorithmic taste is made by people, metrics and organizational routines [5]. Engineers choose what counts as a good recommendation. Usually the test is whether the listener keeps listening. Continuation is a commercial metric before it is a cultural one. A track that challenges the listener may fail the test. A track that soothes may pass it easily. Over weeks, the system learns a conservative definition of relevance. The listener's future is predicted from a past that the system itself helped to produce. That circularity is the heart of the loop.\n\nBonini and Gandini describe playlist curation as a mix of editorial judgement and algorithmic selection [6]. Editors can deliberately place unfamiliar artists beside famous ones. Algorithms, left alone, tend to follow engagement gradients. The distinction matters for policy inside platforms. Human curation is not automatically democratic, since editors have their own biases. Still, an editor can intend surprise in a way a similarity score cannot. The audit therefore treats recommendation as an institutional arrangement. It is not a law of technology. Different rules would produce different listening histories.\n\nPrey shows how streaming platforms individuate listeners while governing them through data [7]. Each profile feels personal, yet the categories behind it are collective. Listeners are sorted into taste clusters they never see. Recommendations then confirm the cluster assignment. This is a quiet form of social sorting. It differs from older gatekeeping because no one is formally excluded. Everyone may listen to everything in principle. In practice, visibility is rationed by predicted fit. Inequality of cultural exposure can grow inside formally equal access.\n\nDrott examines how recommendation reshapes musical value by privileging the next song that keeps a session alive [8]. The unit of success becomes the transition, not the work. A difficult album track may be a poor transition and a great piece of music. When transitions rule, catalogues are mined for smoothness. Genres with abrupt dynamics or long introductions become disadvantaged. The effect is aesthetic before it is economic. Listeners hear a world edited for continuity. Discontinuity, which often teaches the ear, is treated as friction to remove.\n\nEmpirical studies of streaming adoption find real discovery benefits alongside concentration risks [9]. Datta, Knox and Bronnenberg show that streaming can broaden consumption for some users. Anderson and colleagues likewise find that algorithmic recommendations can increase diversity under some conditions [10]. These findings warn against a simple decline story. The question is conditional: which design, which metric, which listener, which time horizon? A short session may diversify while a twelve-week habit narrows. This article therefore audits trajectories rather than snapshots. It asks what repeated optimization does to a repertoire over time.\n\nTwo further distinctions sharpen the framework. First, exposure is not the same as encounter. A track can play in the background without registering as a discovery. Second, preference is not the same as acceptance. Accepting a queue while cooking says little about deep taste. Recommendation systems often collapse these distinctions. They read continuation as endorsement and repetition as love. A sociological audit must reopen the collapsed categories. It should ask what the listener noticed, chose and remembered. Only then can narrowing be separated from harmless background listening. The indicators below approximate that separation with source and novelty measures.\n\nTime is the final theoretical ingredient. Taste formation is slow, biographical and revisable. Algorithmic prediction is fast, statistical and conservative. When fast prediction governs slow formation, the future shrinks toward the past. Young listeners are especially exposed because their biographies are still forming. A profile built at nineteen may govern listening at twenty-five. Genres never tried cannot become part of an adult identity. The loop thus has a life-course dimension. It can freeze the very years when exploration normally widens a repertoire. That possibility justifies tracking trajectories rather than single sessions."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite. No real listeners, platforms or personal data are involved. The composite contains 240 adults followed for twelve weeks. Each listener contributes an average of fifty plays per week. Total plays therefore equal 240 times 12 times 50, or 144,000. A play counts when at least thirty seconds are heard. Skips before thirty seconds are recorded separately. This threshold separates exposure from a mere accidental start. All definitions are stated so that readers can rebuild the arithmetic.\n\nEach play is classified by its immediate source. Self-chosen plays begin from search, a saved library or a personal playlist. Recommended plays begin from autoplay, algorithmic playlists or recommendation rows. Editorial playlists with named human curators are counted as recommended here. That choice is conservative for the argument. It mixes human surprise into the recommended category. If narrowing still appears, it is not because editors were excluded. A stricter study would separate editorial and algorithmic sources. The composite keeps the simpler binary so the mechanism stays visible.\n\nFour weekly indicators measure repertoire breadth. Unique artists count distinct performers heard by each listener. Top-ten share measures the fraction of plays captured by the listener's ten most played artists. New-artist share counts plays by artists absent from the previous four weeks. Genre breadth counts distinct genre labels heard at least twice. Together these indicators separate variety, concentration, discovery and range. A repertoire can score well on one and badly on another. Reporting all four prevents a single flattering metric from hiding the rest. The tables report listener-level averages for weeks one, six and twelve.\n\nSkip rates provide the behavioural incentive inside the loop. A skip is a stop before thirty seconds. In the composite, recommended tracks are skipped in 12 percent of starts. Self-chosen tracks are skipped in 19 percent of starts. The seven-point gap is the signal a continuation metric would reward. It does not prove that recommended tracks are better. It may only prove that they are safer. The audit treats that distinction as central. A system that cannot tell safety from quality will manufacture safety. It will then call the result personalization.\n\nSubgroups test whether narrowing is evenly shared. Heavy listeners are the top quartile by weekly plays. Light listeners are the bottom quartile. Younger listeners are aged eighteen to twenty-nine in the composite. Older listeners are aged fifty or more. These groups are invented strata, not population estimates. Their role is to check the omnivore hypothesis from the literature [3]. If breadth protects some listeners, subgroup trajectories should diverge. If the loop dominates everyone, trajectories should converge downward. Either result teaches something about where intervention belongs.\n\nA counterfactual scenario closes the audit. One in five recommended plays is replaced by a diversity slot. The slot offers an artist from a genre the listener rarely hears. The replacement is clearly labelled and easy to skip. Assumed outcomes are stated as assumptions, not forecasts. Unique artists recover from 29 to 38 per week in the scenario. Top-ten share falls from 41 to 33 percent. New-artist share doubles from 7 to 14 percent. The scenario asks whether modest friction can reopen the repertoire. It also prices that friction in extra skips.\n\nLimitations are explicit. The composite cannot estimate effects on any real platform. Genre labels are treated as stable, although real genres blur. Thirty seconds is an arbitrary exposure threshold. Household sharing of accounts is ignored. Seasonal releases and social recommendations from friends are excluded. These simplifications are acceptable for a mechanism audit. They would not be acceptable for a market claim. Readers should therefore take the numbers as a worked example. The transferable product is the audit protocol, not the percentages.\n\nThe audit protocol proceeds in explicit steps. Step one defines the sample of 240 invented listeners. Step two fixes inclusion criteria for a counted play. Step three records the source of every play in the data. Step four applies the selection rules for subgroups and strata. Step five compares week one, week six and week twelve. The analysis then checks each indicator against the others. This procedure is deliberately simple enough to replicate in a classroom. Simplicity is a feature of the method, not an oversight. A protocol that students can run by hand can also discipline platform claims.\n\nReliability checks guard the arithmetic. Weekly shares must sum with their complements to one hundred percent. Subgroup changes are recomputed from the stated endpoints. Scenario outcomes are kept separate from baseline outcomes. No scenario figure is allowed to masquerade as an observed result. The review of definitions also checks citation order and source claims. Each theoretical claim points to a published source in the reference list. Each number points to a table, an equation or a stated assumption. That traceability is the audit standard this article sets for itself."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the rising recommended share. In week one, 38 percent of plays are recommended. By week six, the share reaches 57 percent. By week twelve, it reaches 71 percent. The increase is 33 percentage points over the period. Self-chosen listening does not disappear, but it becomes the minority practice. This shift is the engine of everything that follows. A listener who mostly accepts the queue mostly hears what the queue prefers. Autonomy remains formally intact at every click. Its practical centre of gravity has moved.\n\nUnique artists fall from 46 to 37 to 29 per listener per week. The total decline is seventeen artists. Relative to week one, that is a fall of about 37 percent. The catalogue did not shrink during those weeks. If anything, new releases enlarged it. Listening nevertheless became more concentrated. This is the clearest sign that abundance and variety are different variables. A platform can truthfully advertise millions of tracks. The same platform can deliver a shrinking weekly repertoire. Both statements can hold at once, which is why audits must measure use, not inventory.\n\nConcentration rises in parallel. The top ten artists capture 22 percent of plays in week one. They capture 32 percent in week six and 41 percent in week twelve. The gain is nineteen percentage points. Repetition also intensifies at track level. Plays repeating a track heard within seven days rise from 24 to 48 percent. The listener is not only hearing fewer artists. The listener is rehearing the same songs more often. Familiarity deepens while range contracts. That combination feels like a strong personal taste. It may instead be a well-trained loop.\n\nDiscovery weakens as concentration grows. New artists account for 18 percent of plays in week one. Their share falls to 12 percent in week six. It falls again to 7 percent in week twelve. The relative decline is about 61 percent. Genre breadth moves the same way, from 9.4 to 6.1 genres weekly. These results indicate that the system is not merely rearranging known favourites. It is reducing contact with the unknown. Each week without discovery makes the profile more confident. Confidence then justifies still narrower recommendations. The loop feeds on its own certainty.\n\nSkip behaviour explains why the loop is commercially attractive. Recommended tracks are skipped at 12 percent, self-chosen at 19 percent. A manager watching continuation would call the recommendation engine successful. Sessions last longer and abandonment falls. Yet the audit shows the cultural cost hidden inside that success. Safety is being mistaken for satisfaction. A listener may continue because nothing interrupts the mood. Continuation can signal contentment, inertia or background use. Metrics that cannot separate these states will overvalue smoothness. Drott's warning about the next song is visible here in numbers [8].\n\nThe subgroup results complicate any single story. Heavy listeners begin with 52 unique artists weekly. They end with 28, a fall of about 46 percent. Light listeners begin with 39 and end with 31, a fall of about 21 percent. Heavy use gives the system more data and more chances to narrow. It also gives the listener more occasions to accept the queue. Volume, usually read as engagement, becomes exposure to governance. The most active cultural consumers are the most thoroughly profiled. Their repertoires shrink fastest precisely because they listen most.\n\nAge strata diverge in the same direction. Younger listeners move from 48 to 27 unique artists. Older listeners move from 44 to 34. The younger decline is about 44 percent, the older about 23 percent. One interpretation is generational trust in algorithmic guidance. Another is that younger listening is more often mobile and backgrounded. The composite cannot choose between these explanations. It can only show that a uniform interface produces unequal trajectories. That inequality is sociologically important. Cultural narrowing becomes another axis along which groups drift apart. Shared reference points for conversation may thin as profiles diverge.\n\nThe omnivore hypothesis receives partial support. A small stratum of confident explorers keeps breadth almost stable. In the composite, the top decile by initial genre breadth loses only three unique artists. Their behaviour matches Peterson and Kern's account of breadth as distinction [3]. They treat recommendations as suggestions to raid, not instructions to obey. They also search deliberately after hearing something strange. The loop therefore does not determine everyone equally. Cultural capital still mediates algorithmic power. Those already equipped to explore keep exploring. Those less equipped are guided into narrower worlds.\n\nThis pattern echoes Bourdieu more than it refutes him [2]. Distinction now includes the skill of resisting one's own profile. Knowing how to search, skip strategically and follow scenes becomes capital. Platforms rarely teach those skills. Their interfaces reward acceptance with effortless continuity. Exploration requires extra taps, knowledge and tolerance for dislike. The costs of breadth are privatized, while the benefits of narrowing are automated. That asymmetry is a design choice, not a natural fact. It could be reversed by making exploration the effortless path. Until then, equality of access coexists with inequality of exposure.\n\nThe culture-industry frame also needs updating rather than simple repetition [1]. Standardization no longer requires everyone to hear the same song. It can standardize the relationship between listener and catalogue. Each person receives a different narrow corridor. Corridors differ, yet their architecture is identical. Similarity in, similarity out, with novelty rationed. Adorno's audience was massified by sameness of product. The streaming audience is massified by sameness of process. That is a genuine historical change. Critique must name the new mechanism precisely or it will miss its target.\n\nConsumerism enters through the conversion of listening into predictable demand. A narrowed profile is easier to monetize. Advertisers and labels can target it with less waste. Playlist placement becomes valuable because the queue commands attention. Bonini and Gandini show how editorial and algorithmic logics intertwine in that placement [6]. The listener's taste is both served and harvested. Every accepted recommendation improves prediction. Improved prediction raises the value of the audience segment. The cultural question and the commercial question are therefore the same question. Who benefits from the listener becoming more predictable?\n\nPrey's account of individuation clarifies the political feel of the process [7]. Nothing feels imposed, because each suggestion matches past choices. Resistance can even feel like self-betrayal. Why skip a song the data says you love? The profile becomes an authority on the self. Listeners may defer to it when tired, busy or unsure. Those are exactly the moments when queues run longest. Governance works best when it feels like memory. The system remembers a narrower self than the listener might have become. It then offers that memory back as identity.\n\nSeaver's ethnography warns that engineers rarely intend cultural narrowing [5]. They intend retention, satisfaction and growth. Narrowing is an emergent effect of those respectable goals. This matters for remedy. Blaming individual designers misses the metric regime. Changing the objective function would change the outcome. A system rewarded for twelve-week repertoire breadth would behave differently. It would sometimes risk a skip to open a new genre. It would treat a delighted discovery as worth several smooth continuations. Metrics are cultural policy written in code. Audits should therefore inspect objectives, not only outputs.\n\nThe counterfactual diversity slot tests a modest objective change. Replacing one in five recommended plays lifts unique artists from 29 to 38. That recovers nine of the seventeen lost artists. Concentration at the top eases from 41 down to 33 percent. New-artist share rises from 7 to 14 percent. Assumed skips rise because unfamiliar tracks fail more often. Overall skip rate moves from about 14 to about 17 percent in the scenario. The trade is explicit: slightly more friction for substantially more range. Whether that trade is worth making is a value judgement. The audit's job is to price it honestly.\n\nLabelling the slot matters as much as inserting it. A labelled unfamiliar track invites curiosity rather than suspicion. Listeners in the scenario can skip without penalty to their profile. That protection is essential. If skipping novelty teaches the system to stop offering novelty, the slot dies. Exploration needs a safe mode in which rejection is not treated as dislike of a whole genre. Human editors once provided that protection through reputation. A trusted curator could risk a strange track. Algorithmic systems need an equivalent institutional promise. Without it, every experiment is punished by the metric it tries to escape.\n\nDiscovery benefits reported in the literature remain compatible with these results [9][10]. Streaming can broaden listening relative to radio or a small record collection. The comparison class decides the verdict. Against a broadcast schedule, personalization looks liberating. Against the full catalogue the listener nominally owns access to, it looks narrowing. Both comparisons are legitimate, and policy should state which one it uses. This audit uses the catalogue-access baseline. That baseline matches the promise platforms themselves advertise. Judged by their own promise of abundance, delivery falls short. The gap between promise and pathway is the finding.\n\nEducation can use this audit without any platform data. Students can log one week of listening and classify each play by source. They can count unique artists and new-artist share by hand. The exercise makes an invisible infrastructure visible. It also connects cultural consumption to research skills. Hypotheses about taste become testable in a notebook. Discussion can then turn to remedies: diversity slots, editorial playlists, deliberate search rituals. The Brazilian curriculum's concern with culture industry and consumerism fits this exercise directly. Students study their own queues as social facts. Few lessons make structure feel so close to home.\n\nSeveral objections deserve direct answers. First, repetition can be joyful and meaningful. Fans replay songs to learn, mourn, celebrate and belong. The audit does not pathologize repetition itself. It questions repetition produced by default rather than chosen with awareness. Second, some listeners want narrow functional playlists for work or exercise. Narrowness chosen for a purpose differs from narrowness drifted into everywhere. Third, artists may benefit from concentrated fandom. Superfans sustain careers that casual breadth cannot. These objections limit the claim without dissolving it. The problem is unexamined drift at population scale.\n\nA further objection is that taste naturally stabilizes with age. Adults often return to the music of their youth. Some narrowing would occur without any algorithm. The composite cannot separate ageing from recommendation effects. A real study would need a comparison group with recommendations disabled. It would also need to track life events that change listening. The audit therefore claims a mechanism, not a measured effect size. Mechanism claims still matter. They tell researchers what to measure and designers what to change. They also tell listeners which defaults deserve suspicion.\n\nThe strongest implication concerns responsibility. If narrowing emerges from metrics, it can be governed through metrics. Platforms could report repertoire breadth alongside engagement. Regulators could ask how recommendation objectives affect cultural diversity. Artists' organizations could demand visibility data by source of play. Listeners could be offered a breadth dial beside the volume control. None of these steps requires banning personalization. They require treating cultural range as a value with a number. What gets counted gets defended in product meetings. At present, continuation is counted and range is not. The loop follows the counting.\n\nSession length tells the same story from another angle. Average sessions lengthen as recommended share rises. Longer sessions look like deeper engagement in platform reports. Yet the extra minutes are filled with more familiar material. Engagement and exploration move in opposite directions. A dashboard celebrating session length would miss the cultural contraction. This divergence is why single-metric governance fails. Every gain on the chosen metric can hide a loss elsewhere. Mature evaluation therefore needs a small basket of indicators. Breadth, discovery and concentration belong in that basket beside retention.\n\nArtists face a mirrored version of the listener's corridor. A track that fits many profiles travels widely through queues. A track that fits few profiles may never be tested at all. The catalogue's long tail exists, but visibility concentrates at the head. New artists in the composite lose share even as total plays stay constant. Their problem is not absence from the platform. It is absence from the pathway. Cultural policy that counts catalogue size will miss this entirely. Policy should count routed attention, because attention is what careers are made of."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article audited how playlist repetition can narrow cultural consumption. In the invented composite, recommended plays rise from 38 to 71 percent. Unique artists fall from 46 to 29 per listener weekly. Top-ten concentration rises from 22 to 41 percent. New-artist share falls from 18 to 7 percent. These numbers are a worked example, not platform evidence. Their value lies in making a feedback loop inspectable. Each link in the loop can be measured, disputed and redesigned. That is the contribution a theoretical audit can honestly make.\n\nThe conclusion is conditional rather than nostalgic. Streaming abundance is real, and discovery benefits are documented. Narrowing appears when similarity and continuation rule without a breadth objective. Confident explorers resist the loop better than other listeners. The heaviest users and the youngest cohort show the steepest narrowing here. A labelled diversity slot recovers much of the lost range. It costs a modest rise in skips. Societies can choose whether that price is worth paying. They cannot choose well while the trade remains invisible.\n\nFuture work should replace the composite with consented listening logs. It should separate editorial from algorithmic recommendation. It should compare recommendation-on and recommendation-off trajectories. It should also follow artists, not only listeners, through the queue. Until then, the audit protocol offered here can travel. Count sources, artists, concentration, discovery and range across weeks. Ask which metric the system is really optimizing. The culture industry once standardized the song. Its successor standardizes the path to the song. Sociology should keep watching the path.\n\nThree practical recommendations follow from the audit. First, platforms should publish repertoire-breadth indicators beside engagement figures. Second, recommendation objectives should reward verified discovery, not only continuation. Third, listeners should receive a visible breadth control with honest labelling. Each recommendation is modest and technically feasible. None requires returning to broadcast scarcity or editorial monopoly. Together they would make the trade between smoothness and range explicit. Explicit trades can be debated by users, artists and regulators. Hidden trades can only be endured. Visibility is therefore the first reform, before any particular setting is chosen.\n\nFor researchers, the next step is empirical and comparative. Consented logs can test whether real trajectories bend like the composite. Experiments can randomize diversity slots and measure skip costs directly. Interviews can reveal when listeners notice their own narrowing. Artist-side data can show whose work the loop carries or buries. Cross-platform comparison can separate design effects from genre effects. Each study would refine or refute parts of this framework. That is exactly what a theoretical audit should invite. It offers claims precise enough to be proven wrong.\n\nFor listeners, the lesson is simpler and more personal. Occasionally choosing against the queue is cultural self-defence. Searching for an unfamiliar genre costs a few minutes. Those minutes protect the future self from a frozen profile. Taste grows through encounters that prediction would have prevented. A song disliked today may become a doorway tomorrow. No metric can know that in advance. Keeping some listening unoptimized is therefore rational, not nostalgic. The repertoire a person defends is the world that person can hear.\n\nOne final caution keeps the argument honest. Narrowing is a tendency of a design, not a destiny of a technology. Recommendation can be tuned toward curiosity as readily as toward comfort. Editorial judgement, public-service values and listener controls can all bend the loop outward. The history of cultural industries contains such reversals. Formats once accused of flattening taste later carried new genres to mass audiences. Streaming could follow that path if breadth becomes an explicit goal. The audit gives that goal a measurable form. What remains is the collective decision to pursue it.\n\nThat decision belongs to more than product teams. Teachers can train students to read their own queues critically. Cultural journalists can ask platforms for breadth data. Artists can demand to know how routed attention is allocated. Listeners can reward services that respect curiosity. Each actor holds one lever of the same machine. Pulling them together would reopen the corridor into a landscape. Abundance would then describe lived listening, not only stored inventory. That is the standard this audit proposes for the streaming age."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Listening trajectory in the invented composite, listener-level weekly averages.",
+      "source": "Invented composite stated in this article: 240 listeners, twelve weeks, 144,000 plays; not an estimate for any real platform.",
+      "rows": [
+        [
+          "Indicator",
+          "Week 1",
+          "Week 6",
+          "Week 12"
+        ],
+        [
+          "Recommended share of plays (%)",
+          "38",
+          "57",
+          "71"
+        ],
+        [
+          "Unique artists per listener",
+          "46",
+          "37",
+          "29"
+        ],
+        [
+          "Top-ten artist share (%)",
+          "22",
+          "32",
+          "41"
+        ],
+        [
+          "New-artist share (%)",
+          "18",
+          "12",
+          "7"
+        ],
+        [
+          "Genre breadth",
+          "9.4",
+          "7.8",
+          "6.1"
+        ]
+      ]
+    },
+    {
+      "caption": "Subgroup narrowing of unique artists per listener per week.",
+      "source": "Invented composite strata stated in this article; not population estimates.",
+      "rows": [
+        [
+          "Group",
+          "Week 1",
+          "Week 12",
+          "Change (%)"
+        ],
+        [
+          "Heavy listeners",
+          "52",
+          "28",
+          "-46"
+        ],
+        [
+          "Light listeners",
+          "39",
+          "31",
+          "-21"
+        ],
+        [
+          "Younger listeners",
+          "48",
+          "27",
+          "-44"
+        ],
+        [
+          "Older listeners",
+          "44",
+          "34",
+          "-23"
+        ]
+      ]
+    },
+    {
+      "caption": "Diversity-slot counterfactual at week twelve, assumed outcomes.",
+      "source": "Scenario assumptions stated in this article: one in five recommended plays replaced by a labelled diversity slot; not a forecast.",
+      "rows": [
+        [
+          "Indicator",
+          "Loop only",
+          "With diversity slot"
+        ],
+        [
+          "Unique artists per listener",
+          "29",
+          "38"
+        ],
+        [
+          "Top-ten artist share (%)",
+          "41",
+          "33"
+        ],
+        [
+          "New-artist share (%)",
+          "7",
+          "14"
+        ],
+        [
+          "Overall skip rate (%)",
+          "14",
+          "17"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Total plays: 240 x 12 x 50 = 144,000",
+    "Recommended share change: 71 - 38 = 33 percentage points",
+    "Unique artist decline: (46 - 29) / 46 = 37.0 percent",
+    "Top-ten concentration gain: 41 - 22 = 19 percentage points",
+    "New-artist relative decline: (18 - 7) / 18 = 61.1 percent",
+    "Skip-rate gap: 19 - 12 = 7 percentage points"
+  ],
+  "references": [
+    {
+      "authors": "Adorno, T. W.; Horkheimer, M.",
+      "year": 1947,
+      "title": "Dialectic of Enlightenment",
+      "source": "Stanford University Press",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/",
+      "url": "https://www.sup.org/"
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "year": 1984,
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "source": "Harvard University Press",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.hup.harvard.edu/"
+    },
+    {
+      "authors": "Peterson, R. A.; Kern, R. M.",
+      "year": 1996,
+      "title": "Changing Highbrow Taste: From Snob to Omnivore",
+      "source": "American Sociological Review",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/",
+      "url": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Hesmondhalgh, D.",
+      "year": 2013,
+      "title": "Why Music Matters",
+      "source": "Wiley-Blackwell",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.wiley.com/"
+    },
+    {
+      "authors": "Seaver, N.",
+      "year": 2022,
+      "title": "Computing Taste: Algorithms and the Makers of Music Recommendation",
+      "source": "University of Chicago Press",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/",
+      "url": "https://press.uchicago.edu/"
+    },
+    {
+      "authors": "Bonini, T.; Gandini, A.",
+      "year": 2019,
+      "title": "First Week Is Editorial, Second Week Is Algorithmic: Platform Gatekeepers and the Platformization of Music Curation",
+      "source": "Social Media + Society",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Prey, R.",
+      "year": 2018,
+      "title": "Nothing Personal: Algorithmic Individuation on Music Streaming Platforms",
+      "source": "Media, Culture and Society",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/",
+      "url": "https://journals.sagepub.com/"
+    },
+    {
+      "authors": "Drott, E.",
+      "year": 2018,
+      "title": "Why the Next Song Matters: Streaming, Recommendation, Scarcity",
+      "source": "Twentieth-Century Music",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://www.cambridge.org/"
+    },
+    {
+      "authors": "Datta, H.; Knox, G.; Bronnenberg, B. J.",
+      "year": 2018,
+      "title": "Changing Their Tune: How Consumers' Adoption of Online Streaming Affects Music Consumption and Discovery",
+      "source": "Marketing Science",
+      "database": "sociological abstracts",
+      "source_site": "https://www.proquest.com/",
+      "url": "https://pubsonline.informs.org/"
+    },
+    {
+      "authors": "Anderson, A.; Maystre, L.; Anderson, I.; Mehrotra, R.; Lalmas, M.",
+      "year": 2020,
+      "title": "Algorithmic Effects on the Diversity of Consumption on Spotify",
+      "source": "Proceedings of The Web Conference 2020",
+      "database": "socindex",
+      "source_site": "https://www.ebsco.com/",
+      "url": "https://dl.acm.org/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the listeners, plays and totals are invented composite teaching constructions declared as such in the text.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the text, tables and equations.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
