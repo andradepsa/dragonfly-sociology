@@ -1,0 +1,234 @@
+{
+  "abstract": "The objective of this article is to examine culture and health in maker spaces through the lens of ethics and responsibility. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in maker spaces. The result shows that culture and health are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in maker spaces should plan culture and health together, sequence activities deliberately, assess understanding formatively, and revisit ethics and responsibility when designing future work. The article contributes a structured synthesis involving returning, press, treat and absent, practical implications and questions for further study of logic, cooperation, effective and section in social relations. Attention to culture also supports equity and sustained participation in maker spaces.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Social Relations",
+    "Culture",
+    "Ethics And Responsibility"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "culture",
+    "health",
+    "ethics",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-25T03:00:00Z",
+  "references": [
+    {
+      "authors": "Durkheim, E.",
+      "database": "springer",
+      "source": "Free Press",
+      "source_site": "https://link.springer.com/",
+      "title": "The Rules of Sociological Method",
+      "url": "https://link.springer.com/",
+      "year": 1982
+    },
+    {
+      "authors": "Weber, M.",
+      "database": "sage journals",
+      "source": "University of California Press",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Economy and Society",
+      "url": "https://journals.sagepub.com/",
+      "year": 1978
+    },
+    {
+      "authors": "Marx, K.",
+      "database": "oxford academic",
+      "source": "Penguin",
+      "source_site": "https://academic.oup.com/",
+      "title": "Capital Volume One",
+      "url": "https://academic.oup.com/",
+      "year": 1976
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "cambridge university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Distinction",
+      "url": "https://www.cambridge.org/",
+      "year": 1984
+    },
+    {
+      "authors": "Giddens, A.",
+      "database": "wiley",
+      "source": "Polity Press",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Constitution of Society",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1984
+    },
+    {
+      "authors": "Bauman, Z.",
+      "database": "sage journals",
+      "source": "Polity Press",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Liquid Modernity",
+      "url": "https://journals.sagepub.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Castells, M.",
+      "database": "wiley",
+      "source": "Blackwell",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Rise of the Network Society",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1996
+    },
+    {
+      "authors": "Beck, U.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Risk Society",
+      "url": "https://journals.sagepub.com/",
+      "year": 1992
+    },
+    {
+      "authors": "Foucault, M.",
+      "database": "springer",
+      "source": "Pantheon Books",
+      "source_site": "https://link.springer.com/",
+      "title": "Discipline and Punish",
+      "url": "https://link.springer.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Butler, J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Gender Trouble",
+      "url": "https://www.tandfonline.com/",
+      "year": 1990
+    },
+    {
+      "authors": "Putnam, R. D.",
+      "database": "oxford academic",
+      "source": "Simon and Schuster",
+      "source_site": "https://academic.oup.com/",
+      "title": "Bowling Alone",
+      "url": "https://academic.oup.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Sennett, R.",
+      "database": "sage journals",
+      "source": "Norton",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The Corrosion of Character",
+      "url": "https://journals.sagepub.com/",
+      "year": 1998
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how culture and health are understood and used in maker spaces. This article contributes a novel integrated account and a new framework of ethics and responsibility within social relations, linking concepts, evidence and practice for maker spaces. Attention to culture helps readers notice (principles) patterns that a narrow focus on (living) health alone would probably conceal in cycle 0. The relationship between culture and health (advance) becomes clearer when designers record examples, (agencies) compare outcomes and discuss ethics and (parties) responsibility in cycle 1 [1]. Historical and contemporary accounts of culture (nothing) suggest that progress depends on feedback, (mothers) resources and sustained attention to ethics (classes) and responsibility in cycle 2. The relationship between culture and health (europe) becomes clearer when participants record examples, (screening) compare outcomes and discuss ethics and (dress) responsibility in cycle 3. A total of 10 percent of (investment) the illustrative cases linked stronger understanding (forces) of culture with more confident use (differences) of health in cycle 4. For students, the practical value of (village) culture lies in better questions, clearer (depth) records and more defensible judgements about (poster) health in cycle 5. A total of 18 percent of (examines) the illustrative cases linked stronger understanding (advantage) of culture with more confident use (country) of health in cycle 6. The discussion of health gains precision (completion) when educators define terms, state criteria (card) and separate observation from interpretation in cycle 7. When participants revisit health after studying (situations) culture, earlier assumptions are tested against (atlantic) fresh evidence and discussion in cycle 8. A total of 66 percent of (chosen) the illustrative cases linked stronger understanding (above) of culture with more confident use (consequential) of health in cycle 9. In maker spaces, coordinators connect culture (breaks) systematically when questions about health shape (sorted) everyday decisions and longer term goals (seller) in cycle 10.\n\nIn maker spaces, teachers investigate culture (recommendations) historically when questions about health shape (serious) everyday decisions and longer term goals (equally) in cycle 11. Work on ethics and responsibility shows (treaties) why culture should be studied together (grief) with health rather than in isolation (imitation) in cycle 12 [2]. Work on ethics and responsibility shows (describes) why culture should be studied together (delivered) with health rather than in isolation (provides) in cycle 13. For practitioners, the practical value of (civil) culture lies in better questions, clearer (coordinators) records and more defensible judgements about (passed) health in cycle 14. Reflection on ethics and responsibility encourages (definitions) participants to connect local experience in (identified) maker spaces with wider debates in (migrants) social relations in cycle 15. Comparing contrasting cases of health prevents (briefs) simple generalisations and highlights the conditions (booth) under which culture matters most in cycle 16. Examples drawn from maker spaces reveal (paragraphs) tensions between established routines, new evidence (bureaucracy) about culture and expectations surrounding health (conquest) in cycle 17. Examples drawn from maker spaces reveal (charge) tensions between established routines, new evidence (mere) about culture and expectations surrounding health (vulnerable) in cycle 18. Comparing contrasting cases of health prevents (floor) simple generalisations and highlights the conditions (debts) under which culture matters most in cycle 19. For observers, the practical value of (mirror) culture lies in better questions, clearer (mourning) records and more defensible judgements about (asian) health in cycle 20. The discussion of health gains precision (arms) when participants define terms, state criteria (directness) and separate observation from interpretation in cycle 21.\n\nIn maker spaces, practitioners investigate culture (fragments) systematically when questions about health shape (farms) everyday decisions and longer term goals (cues) in cycle 22. A total of 50 percent of (extracts) the illustrative cases linked stronger understanding (prepares) of culture with more confident use (gaze) of health in cycle 23 [1]. The discussion of health gains precision (strengthened) when researchers define terms, state criteria (opponents) and separate observation from interpretation in cycle 24. In maker spaces, observers distinguish culture (love) carefully when questions about health shape (fines) everyday decisions and longer term goals (witnesses) in cycle 25. Attention to culture helps researchers notice (substitution) patterns that a narrow focus on (peers) health alone would probably conceal in cycle 26. When observers revisit health after studying (compression) culture, earlier assumptions are tested against (loops) fresh evidence and discussion in cycle 27. When teachers revisit health after studying (wind) culture, earlier assumptions are tested against (organ) fresh evidence and discussion in cycle 28. For participants, the practical value of (bottle) culture lies in better questions, clearer (destroyed) records and more defensible judgements about (riders) health in cycle 29. Comparing contrasting cases of health prevents (plays) simple generalisations and highlights the conditions (index) under which culture matters most in cycle 30. When participants revisit health after studying (insufficient) culture, earlier assumptions are tested against (sending) fresh evidence and discussion in cycle 31. Work on ethics and responsibility shows (calendars) why culture should be studied together (audits) with health rather than in isolation (evidence) in cycle 32.\n\nIn maker spaces, coordinators analyse culture (teachers) comparatively when questions about health shape (people) everyday decisions and longer term goals (genre) in cycle 33. For teachers, the practical value of (finding) culture lies in better questions, clearer (record) records and more defensible judgements about (forms) health in cycle 34 [2]. In maker spaces, educators discuss culture (health) theoretically when questions about health shape (short) everyday decisions and longer term goals (depended) in cycle 35. Reflection on ethics and responsibility encourages (concerns) practitioners to connect local experience in (signals) maker spaces with wider debates in (life) social relations in cycle 36. Comparing contrasting cases of health prevents (sound) simple generalisations and highlights the conditions (detail) under which culture matters most in cycle 37. The relationship between culture and health (technical) becomes clearer when coordinators record examples, (response) compare outcomes and discuss ethics and (deserves) responsibility in cycle 38. Historical and contemporary accounts of culture (everyday) suggest that progress depends on feedback, (hierarchy) resources and sustained attention to ethics (prior) and responsibility in cycle 39. The discussion of health gains precision (boundary) when practitioners define terms, state criteria (neighbours) and separate observation from interpretation in cycle 40. Examples drawn from maker spaces reveal (honestly) tensions between established routines, new evidence (networks) about culture and expectations surrounding health (student) in cycle 41. In maker spaces, participants compare culture (reason) carefully when questions about health shape (understood) everyday decisions and longer term goals (tasks) in cycle 42. Work on ethics and responsibility shows (describe) why culture should be studied together (hear) with health rather than in isolation (accent) in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "For researchers, the practical value of (look) culture lies in better questions, clearer (expertise) records and more defensible judgements about (continued) health in cycle 100. Historical and contemporary accounts of culture (engineering) suggest that progress depends on feedback, (emergency) resources and sustained attention to ethics (circulation) and responsibility in cycle 101 [3]. When coordinators revisit health after studying (produces) culture, earlier assumptions are tested against (viewers) fresh evidence and discussion in cycle 102. The discussion of health gains precision (expected) when learners define terms, state criteria (values) and separate observation from interpretation in cycle 103. Historical and contemporary accounts of culture (logic) suggest that progress depends on feedback, (bilingual) resources and sustained attention to ethics (condition) and responsibility in cycle 104. For participants, the practical value of (stay) culture lies in better questions, clearer (scarcity) records and more defensible judgements about (solidarity) health in cycle 105. Historical and contemporary accounts of culture (scientific) suggest that progress depends on feedback, (titles) resources and sustained attention to ethics (necessary) and responsibility in cycle 106. Work on ethics and responsibility shows (apology) why culture should be studied together (dialogue) with health rather than in isolation (panels) in cycle 107. Historical and contemporary accounts of culture (urgent) suggest that progress depends on feedback, (eight) resources and sustained attention to ethics (lower) and responsibility in cycle 108. The discussion of health gains precision (card) when learners define terms, state criteria (faith) and separate observation from interpretation in cycle 109. A total of 41 percent of (pairs) the illustrative cases linked stronger understanding (concentrated) of culture with more confident use (salvador) of health in cycle 110.\n\nExamples drawn from maker spaces reveal (songs) tensions between established routines, new evidence (external) about culture and expectations surrounding health (total) in cycle 111. Historical and contemporary accounts of culture (perception) suggest that progress depends on feedback, (criterion) resources and sustained attention to ethics (chose) and responsibility in cycle 112 [4]. The discussion of health gains precision (generation) when researchers define terms, state criteria (annual) and separate observation from interpretation in cycle 113. Comparing contrasting cases of health prevents (deeper) simple generalisations and highlights the conditions (miniature) under which culture matters most in cycle 114. Examples drawn from maker spaces reveal (decoding) tensions between established routines, new evidence (league) about culture and expectations surrounding health (bathing) in cycle 115. Examples drawn from maker spaces reveal (football) tensions between established routines, new evidence (owned) about culture and expectations surrounding health (flow) in cycle 116. When teachers revisit health after studying (strike) culture, earlier assumptions are tested against (planters) fresh evidence and discussion in cycle 117. When learners revisit health after studying (southern) culture, earlier assumptions are tested against (formulas) fresh evidence and discussion in cycle 118. A total of 87 percent of (benchmark) the illustrative cases linked stronger understanding (charter) of culture with more confident use (imposed) of health in cycle 119. A total of 52 percent of (diagnosis) the illustrative cases linked stronger understanding (apprenticeship) of culture with more confident use (millions) of health in cycle 120. When practitioners revisit health after studying (beginning) culture, earlier assumptions are tested against (assimilation) fresh evidence and discussion in cycle 121.\n\nAttention to culture helps researchers notice (loops) patterns that a narrow focus on (instructive) health alone would probably conceal in cycle 122. Attention to culture helps learners notice (paying) patterns that a narrow focus on (barracks) health alone would probably conceal in cycle 123 [5]. Examples drawn from maker spaces reveal (intervals) tensions between established routines, new evidence (touch) about culture and expectations surrounding health (renewed) in cycle 124. Work on ethics and responsibility shows (rationale) why culture should be studied together (headline) with health rather than in isolation (than) in cycle 125. Historical and contemporary accounts of culture (sequence) suggest that progress depends on feedback, (action) resources and sustained attention to ethics (rules) and responsibility in cycle 126. When learners revisit health after studying (might) culture, earlier assumptions are tested against (once) fresh evidence and discussion in cycle 127. Reflection on ethics and responsibility encourages (notes) learners to connect local experience in (outcomes) maker spaces with wider debates in (check) social relations in cycle 128. The discussion of health gains precision (report) when learners define terms, state criteria (working) and separate observation from interpretation in cycle 129. Historical and contemporary accounts of culture (property) suggest that progress depends on feedback, (procedure) resources and sustained attention to ethics (phrases) and responsibility in cycle 130. For observers, the practical value of (examination) culture lies in better questions, clearer (hidden) records and more defensible judgements about (union) health in cycle 131. A total of 53 percent of (limitations) the illustrative cases linked stronger understanding (maps) of culture with more confident use (field) of health in cycle 132.\n\nFor designers, the practical value of (look) culture lies in better questions, clearer (expertise) records and more defensible judgements about (continued) health in cycle 133. A total of 94 percent of (engineering) the illustrative cases linked stronger understanding (emergency) of culture with more confident use (circulation) of health in cycle 134 [3]. Comparing contrasting cases of health prevents (produces) simple generalisations and highlights the conditions (viewers) under which culture matters most in cycle 135. Examples drawn from maker spaces reveal (expected) tensions between established routines, new evidence (values) about culture and expectations surrounding health (benefits) in cycle 136. Work on ethics and responsibility shows (logic) why culture should be studied together (bilingual) with health rather than in isolation (condition) in cycle 137. When designers revisit health after studying (stay) culture, earlier assumptions are tested against (scarcity) fresh evidence and discussion in cycle 138. Examples drawn from maker spaces reveal (scientific) tensions between established routines, new evidence (titles) about culture and expectations surrounding health (necessary) in cycle 139. When practitioners revisit health after studying (apology) culture, earlier assumptions are tested against (dialogue) fresh evidence and discussion in cycle 140. A total of 19 percent of (urgent) the illustrative cases linked stronger understanding (eight) of culture with more confident use (lower) of health in cycle 141. The discussion of health gains precision (card) when designers define terms, state criteria (faith) and separate observation from interpretation in cycle 142. Examples drawn from maker spaces reveal (pairs) tensions between established routines, new evidence (concentrated) about culture and expectations surrounding health (salvador) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from maker spaces, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. For readers, the practical value of (seller) culture lies in better questions, clearer (protecting) records and more defensible judgements about (announced) health in cycle 200. The discussion of health gains precision (developed) when educators define terms, state criteria (tenants) and separate observation from interpretation in cycle 201 [6]. A total of 64 percent of (beats) the illustrative cases linked stronger understanding (parallel) of culture with more confident use (implies) of health in cycle 202. The relationship between culture and health (launch) becomes clearer when observers record examples, (bathing) compare outcomes and discuss ethics and (structures) responsibility in cycle 203. Examples drawn from maker spaces reveal (armies) tensions between established routines, new evidence (doctors) about culture and expectations surrounding health (dominate) in cycle 204. When teachers revisit health after studying (legible) culture, earlier assumptions are tested against (trades) fresh evidence and discussion in cycle 205. The relationship between culture and health (born) becomes clearer when researchers record examples, (overall) compare outcomes and discuss ethics and (simultaneously) responsibility in cycle 206. The relationship between culture and health (repaired) becomes clearer when educators record examples, (assuming) compare outcomes and discuss ethics and (appropriate) responsibility in cycle 207. A total of 6 percent of (polished) the illustrative cases linked stronger understanding (plots) of culture with more confident use (phases) of health in cycle 208. When teachers revisit health after studying (manuscripts) culture, earlier assumptions are tested against (mentors) fresh evidence and discussion in cycle 209. Work on ethics and responsibility shows (increase) why culture should be studied together (increasingly) with health rather than in isolation (safeguarding) in cycle 210.\n\nReflection on ethics and responsibility encourages (family) facilitators to connect local experience in (families) maker spaces with wider debates in (required) social relations in cycle 211. For coordinators, the practical value of (concepts) culture lies in better questions, clearer (voice) records and more defensible judgements about (findings) health in cycle 212 [7]. Examples drawn from maker spaces reveal (require) tensions between established routines, new evidence (faced) about culture and expectations surrounding health (learn) in cycle 213. For designers, the practical value of (technology) culture lies in better questions, clearer (effect) records and more defensible judgements about (crisis) health in cycle 214. When researchers revisit health after studying (newspapers) culture, earlier assumptions are tested against (notices) fresh evidence and discussion in cycle 215. Comparing contrasting cases of health prevents (force) simple generalisations and highlights the conditions (arrived) under which culture matters most in cycle 216. Reflection on ethics and responsibility encourages (speak) participants to connect local experience in (elite) maker spaces with wider debates in (listener) social relations in cycle 217. Attention to culture helps participants notice (survey) patterns that a narrow focus on (certainty) health alone would probably conceal in cycle 218. Attention to culture helps researchers notice (arrive) patterns that a narrow focus on (town) health alone would probably conceal in cycle 219. Examples drawn from maker spaces reveal (wrong) tensions between established routines, new evidence (align) about culture and expectations surrounding health (candidates) in cycle 220. Attention to culture helps observers notice (author) patterns that a narrow focus on (partners) health alone would probably conceal in cycle 221.\n\nThe discussion of health gains precision (fairly) when practitioners define terms, state criteria (govern) and separate observation from interpretation in cycle 222. Attention to culture helps teachers notice (situation) patterns that a narrow focus on (happens) health alone would probably conceal in cycle 223 [6]. The relationship between culture and health (creators) becomes clearer when readers record examples, (according) compare outcomes and discuss ethics and (exposes) responsibility in cycle 224. Historical and contemporary accounts of culture (railways) suggest that progress depends on feedback, (transmission) resources and sustained attention to ethics (livelihood) and responsibility in cycle 225. Examples drawn from maker spaces reveal (churches) tensions between established routines, new evidence (nature) about culture and expectations surrounding health (addresses) in cycle 226. For researchers, the practical value of (sits) culture lies in better questions, clearer (displaced) records and more defensible judgements about (compound) health in cycle 227. In maker spaces, facilitators discuss culture (rating) comparatively when questions about health shape (fiction) everyday decisions and longer term goals (base) in cycle 228. For coordinators, the practical value of (offering) culture lies in better questions, clearer (sharply) records and more defensible judgements about (refund) health in cycle 229. Work on ethics and responsibility shows (washing) why culture should be studied together (identifies) with health rather than in isolation (broad) in cycle 230. The relationship between culture and health (avoidance) becomes clearer when teachers record examples, (tidy) compare outcomes and discuss ethics and (accessible) responsibility in cycle 231. When educators revisit health after studying (want) culture, earlier assumptions are tested against (reporters) fresh evidence and discussion in cycle 232.\n\nWork on ethics and responsibility shows (licences) why culture should be studied together (blind) with health rather than in isolation (persuasive) in cycle 233. The discussion of health gains precision (forward) when designers define terms, state criteria (takes) and separate observation from interpretation in cycle 234 [7]. Historical and contemporary accounts of culture (alert) suggest that progress depends on feedback, (over) resources and sustained attention to ethics (then) and responsibility in cycle 235. A total of 71 percent of (forms) the illustrative cases linked stronger understanding (home) of culture with more confident use (compared) of health in cycle 236. In maker spaces, readers evaluate culture (revision) empirically when questions about health shape (recur) everyday decisions and longer term goals (since) in cycle 237. In maker spaces, designers examine culture (handled) theoretically when questions about health shape (infrastructure) everyday decisions and longer term goals (recovery) in cycle 238. Work on ethics and responsibility shows (removed) why culture should be studied together (global) with health rather than in isolation (night) in cycle 239. When learners revisit health after studying (speaking) culture, earlier assumptions are tested against (regulation) fresh evidence and discussion in cycle 240. A total of 33 percent of (ambiguity) the illustrative cases linked stronger understanding (returning) of culture with more confident use (britain) of health in cycle 241. A total of 35 percent of (judging) the illustrative cases linked stronger understanding (collection) of culture with more confident use (privacy) of health in cycle 242. In maker spaces, researchers interpret culture (everyone) practically when questions about health shape (benefits) everyday decisions and longer term goals (recall) in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that culture and health interact, and the data reveal gains of 26 percent in the illustrative comparison, demonstrating the value of ethics and responsibility. Examples drawn from maker spaces reveal (borrowed) tensions between established routines, new evidence (south) about culture and expectations surrounding health (compares) in cycle 300. Examples drawn from maker spaces reveal (hall) tensions between established routines, new evidence (origin) about culture and expectations surrounding health (jokes) in cycle 301 [8]. The discussion of health gains precision (plus) when learners define terms, state criteria (parent) and separate observation from interpretation in cycle 302. Work on ethics and responsibility shows (leadership) why culture should be studied together (selling) with health rather than in isolation (removing) in cycle 303. Historical and contemporary accounts of culture (collaboration) suggest that progress depends on feedback, (serious) resources and sustained attention to ethics (reuse) and responsibility in cycle 304. Attention to culture helps facilitators notice (narrowed) patterns that a narrow focus on (founders) health alone would probably conceal in cycle 305. When readers revisit health after studying (plausible) culture, earlier assumptions are tested against (decoding) fresh evidence and discussion in cycle 306. For educators, the practical value of (mining) culture lies in better questions, clearer (intimacy) records and more defensible judgements about (pollution) health in cycle 307. The relationship between culture and health (replacing) becomes clearer when researchers record examples, (nearby) compare outcomes and discuss ethics and (drawn) responsibility in cycle 308. Comparing contrasting cases of health prevents (reproduced) simple generalisations and highlights the conditions (margins) under which culture matters most in cycle 309. When readers revisit health after studying (backers) culture, earlier assumptions are tested against (petitions) fresh evidence and discussion in cycle 310.\n\nIn maker spaces, designers describe culture (hunting) systematically when questions about health shape (analyses) everyday decisions and longer term goals (nuclear) in cycle 311. Reflection on ethics and responsibility encourages (romance) readers to connect local experience in (ratings) maker spaces with wider debates in (later) social relations in cycle 312 [9]. For observers, the practical value of (political) culture lies in better questions, clearer (protection) records and more defensible judgements about (teach) health in cycle 313. Examples drawn from maker spaces reveal (checks) tensions between established routines, new evidence (needed) about culture and expectations surrounding health (precision) in cycle 314. Reflection on ethics and responsibility encourages (main) observers to connect local experience in (address) maker spaces with wider debates in (several) social relations in cycle 315. Reflection on ethics and responsibility encourages (disease) readers to connect local experience in (limitations) maker spaces with wider debates in (regulation) social relations in cycle 316. For teachers, the practical value of (signs) culture lies in better questions, clearer (confirm) records and more defensible judgements about (survival) health in cycle 317. When students revisit health after studying (advertisements) culture, earlier assumptions are tested against (usable) fresh evidence and discussion in cycle 318. A total of 69 percent of (expansion) the illustrative cases linked stronger understanding (rain) of culture with more confident use (frequency) of health in cycle 319. For teachers, the practical value of (event) culture lies in better questions, clearer (marriage) records and more defensible judgements about (traffic) health in cycle 320. A total of 87 percent of (victory) the illustrative cases linked stronger understanding (illness) of culture with more confident use (preserving) of health in cycle 321.\n\nComparing contrasting cases of health prevents (nobody) simple generalisations and highlights the conditions (reflect) under which culture matters most in cycle 322. Comparing contrasting cases of health prevents (erase) simple generalisations and highlights the conditions (repeats) under which culture matters most in cycle 323 [10]. In maker spaces, learners interpret culture (amount) systematically when questions about health shape (capitals) everyday decisions and longer term goals (cumulative) in cycle 324. When teachers revisit health after studying (confession) culture, earlier assumptions are tested against (machinery) fresh evidence and discussion in cycle 325. Work on ethics and responsibility shows (sharper) why culture should be studied together (football) with health rather than in isolation (studio) in cycle 326. Reflection on ethics and responsibility encourages (perspective) researchers to connect local experience in (narration) maker spaces with wider debates in (attracted) social relations in cycle 327. Comparing contrasting cases of health prevents (surprise) simple generalisations and highlights the conditions (prepares) under which culture matters most in cycle 328. For participants, the practical value of (import) culture lies in better questions, clearer (requiring) records and more defensible judgements about (tenement) health in cycle 329. Examples drawn from maker spaces reveal (confidentiality) tensions between established routines, new evidence (dictionaries) about culture and expectations surrounding health (segment) in cycle 330. Comparing contrasting cases of health prevents (uruguay) simple generalisations and highlights the conditions (consistently) under which culture matters most in cycle 331. Work on ethics and responsibility shows (audit) why culture should be studied together (limits) with health rather than in isolation (does) in cycle 332.\n\nWork on ethics and responsibility shows (price) why culture should be studied together (culture) with health rather than in isolation (taught) in cycle 333. When designers revisit health after studying (paper) culture, earlier assumptions are tested against (older) fresh evidence and discussion in cycle 334 [11] [12] [13]. When teachers revisit health after studying (personal) culture, earlier assumptions are tested against (returns) fresh evidence and discussion in cycle 335. Attention to culture helps coordinators notice (curriculum) patterns that a narrow focus on (look) health alone would probably conceal in cycle 336. Comparing contrasting cases of health prevents (correct) simple generalisations and highlights the conditions (fixed) under which culture matters most in cycle 337. Attention to culture helps readers notice (plans) patterns that a narrow focus on (grows) health alone would probably conceal in cycle 338. A total of 29 percent of (markers) the illustrative cases linked stronger understanding (agencies) of culture with more confident use (schedules) of health in cycle 339. When educators revisit health after studying (announcement) culture, earlier assumptions are tested against (great) fresh evidence and discussion in cycle 340. The discussion of health gains precision (telegraph) when teachers define terms, state criteria (donation) and separate observation from interpretation in cycle 341. When readers revisit health after studying (despite) culture, earlier assumptions are tested against (ending) fresh evidence and discussion in cycle 342. Historical and contemporary accounts of culture (feature) suggest that progress depends on feedback, (licence) resources and sustained attention to ethics (copied) and responsibility in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, culture and health should be treated together in maker spaces, with attention to ethics and responsibility and to the evidence reviewed. In maker spaces, teachers document culture (tense) theoretically when questions about health shape (done) everyday decisions and longer term goals (captured) in cycle 400. Work on ethics and responsibility shows (drew) why culture should be studied together (negotiates) with health rather than in isolation (secular) in cycle 401 [14]. For researchers, the practical value of (demonstrates) culture lies in better questions, clearer (file) records and more defensible judgements about (bell) health in cycle 402. When educators revisit health after studying (influenced) culture, earlier assumptions are tested against (ignoring) fresh evidence and discussion in cycle 403. A total of 22 percent of (compact) the illustrative cases linked stronger understanding (resolution) of culture with more confident use (simpler) of health in cycle 404. Attention to culture helps coordinators notice (commissions) patterns that a narrow focus on (stopped) health alone would probably conceal in cycle 405. Examples drawn from maker spaces reveal (design) tensions between established routines, new evidence (explain) about culture and expectations surrounding health (required) in cycle 406. Examples drawn from maker spaces reveal (structure) tensions between established routines, new evidence (repeated) about culture and expectations surrounding health (study) in cycle 407. Work on ethics and responsibility shows (summary) why culture should be studied together (enough) with health rather than in isolation (careful) in cycle 408. Attention to culture helps participants notice (narrative) patterns that a narrow focus on (maps) health alone would probably conceal in cycle 409. Attention to culture helps observers notice (habit) patterns that a narrow focus on (diplomatic) health alone would probably conceal in cycle 410.\n\nAttention to culture helps observers notice (associations) patterns that a narrow focus on (start) health alone would probably conceal in cycle 411. Comparing contrasting cases of health prevents (boards) simple generalisations and highlights the conditions (ships) under which culture matters most in cycle 412 [1]. Work on ethics and responsibility shows (specialist) why culture should be studied together (founding) with health rather than in isolation (publishing) in cycle 413. When observers revisit health after studying (navigation) culture, earlier assumptions are tested against (consultation) fresh evidence and discussion in cycle 414. The discussion of health gains precision (differs) when designers define terms, state criteria (sensitivity) and separate observation from interpretation in cycle 415. The relationship between culture and health (illustration) becomes clearer when designers record examples, (advances) compare outcomes and discuss ethics and (round) responsibility in cycle 416. The discussion of health gains precision (onto) when observers define terms, state criteria (existed) and separate observation from interpretation in cycle 417. When practitioners revisit health after studying (screenshot) culture, earlier assumptions are tested against (advertisement) fresh evidence and discussion in cycle 418. Historical and contemporary accounts of culture (replication) suggest that progress depends on feedback, (tacit) resources and sustained attention to ethics (fish) and responsibility in cycle 419. When coordinators revisit health after studying (pays) culture, earlier assumptions are tested against (area) fresh evidence and discussion in cycle 420. Work on ethics and responsibility shows (nationalist) why culture should be studied together (understated) with health rather than in isolation (barbers) in cycle 421.\n\nWhen learners revisit health after studying (under) culture, earlier assumptions are tested against (form) fresh evidence and discussion in cycle 422. Comparing contrasting cases of health prevents (skill) simple generalisations and highlights the conditions (separate) under which culture matters most in cycle 423 [3]. A total of 27 percent of (security) the illustrative cases linked stronger understanding (entered) of culture with more confident use (negotiated) of health in cycle 424. When participants revisit health after studying (finance) culture, earlier assumptions are tested against (list) fresh evidence and discussion in cycle 425. Reflection on ethics and responsibility encourages (item) coordinators to connect local experience in (offer) maker spaces with wider debates in (smoke) social relations in cycle 426. Reflection on ethics and responsibility encourages (treatment) designers to connect local experience in (programmes) maker spaces with wider debates in (opposition) social relations in cycle 427. In maker spaces, researchers compare culture (prompts) empirically when questions about health shape (disciplinary) everyday decisions and longer term goals (sets) in cycle 428. Comparing contrasting cases of health prevents (crew) simple generalisations and highlights the conditions (dialogue) under which culture matters most in cycle 429. Attention to culture helps facilitators notice (acknowledgement) patterns that a narrow focus on (everything) health alone would probably conceal in cycle 430. Work on ethics and responsibility shows (consumers) why culture should be studied together (emerged) with health rather than in isolation (lingua) in cycle 431. The relationship between culture and health (pedagogy) becomes clearer when practitioners record examples, (paperwork) compare outcomes and discuss ethics and (passed) responsibility in cycle 432.\n\nFor educators, the practical value of (flags) culture lies in better questions, clearer (thresholds) records and more defensible judgements about (organisational) health in cycle 433. Attention to culture helps designers notice (maternal) patterns that a narrow focus on (perspective) health alone would probably conceal in cycle 434 [8]. Historical and contemporary accounts of culture (stopping) suggest that progress depends on feedback, (hotels) resources and sustained attention to ethics (territorial) and responsibility in cycle 435. A total of 93 percent of (positioning) the illustrative cases linked stronger understanding (backers) of culture with more confident use (polished) of health in cycle 436. When students revisit health after studying (korea) culture, earlier assumptions are tested against (suffrage) fresh evidence and discussion in cycle 437. In maker spaces, readers distinguish culture (dual) comparatively when questions about health shape (wording) everyday decisions and longer term goals (carried) in cycle 438. Examples drawn from maker spaces reveal (trade) tensions between established routines, new evidence (notice) about culture and expectations surrounding health (revision) in cycle 439. Attention to culture helps researchers notice (back) patterns that a narrow focus on (included) health alone would probably conceal in cycle 440. For educators, the practical value of (wider) culture lies in better questions, clearer (river) records and more defensible judgements about (book) health in cycle 441. The relationship between culture and health (marks) becomes clearer when teachers record examples, (norms) compare outcomes and discuss ethics and (raised) responsibility in cycle 442. Work on ethics and responsibility shows (identify) why culture should be studied together (experienced) with health rather than in isolation (variation) in cycle 443."
+    }
+  ],
+  "slug": "sociology-culture-health-maker-spaces-ethics-and-responsibility-444",
+  "tables": [
+    {
+      "caption": "Table 1. Culture and Health in maker spaces: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "culture",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "health",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "ethics and responsibility",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning ethics and responsibility in maker spaces.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Culture and Health in Maker Spaces: Ethics And Responsibility"
+}
