@@ -1,0 +1,230 @@
+{
+  "title": "Cutting Out the Middleman or Moving His Costs? An Audit of Waste Pickers Selling Recyclables Directly to Industry Through an Application",
+  "slug": "waste-picker-app-direct-industry-price-rejection-transport-audit-sociology",
+  "discipline": "Sociology",
+  "bncc": "EM13CHS403",
+  "journal": "Dragonfly Journal of Sociology",
+  "author": "Paulo Sérgio de Andrade",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-27T03:00:43Z",
+  "language": "en",
+  "article_type": "theoretical",
+  "abstract": "The objective of this article is to examine when selling recyclable material directly to industry through an application actually raises the income of waste pickers. The approach builds one invented composite teaching scenario and audits it step by step. A pooled lot of one thousand kilograms is sold first through a middleman and then through an application. The analysis counts the headline price, rejected material, the application fee, transport and extra sorting time. The result shows a clear gain in the base case, from 370 to 483.40 monetary units. The same audit also shows how quickly that gain can disappear. High rejection at the factory gate, a small price fall or unshared transport can erase the advantage. The conclusion is that removing the middleman does not remove the middleman's functions. Sorting, storage, transport, credit and risk absorption still have to be paid by someone. Direct sale helps pickers when cooperatives pool volume, share trucks and negotiate rejection rules before the first load leaves. It harms them when the application only moves costs and risks onto the weakest workers. The article therefore offers a simple audit that any cooperative can repeat with its own local numbers before signing.",
+  "keywords": [
+    "waste pickers",
+    "recycling cooperatives",
+    "platform labour",
+    "middleman",
+    "rejection rate",
+    "transport sharing"
+  ],
+  "classification": [
+    "Sociology"
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A waste picker pushes a cart through the early morning streets. The cart holds cardboard, plastic bottles, cans and scrap metal. At the end of the route, the material must become money. For decades, that conversion usually passed through a middleman. The middleman bought small quantities from many pickers. He stored the material, sorted it again and sold larger lots to industry. He also paid cash on the spot. His price was low, and pickers knew it was low. Yet his warehouse, truck and cash solved real problems for them.\n\nA phone application now promises to cut out that middleman. The picker photographs the material and registers the quantity. The application shows a price offered by a recycling factory. A truck collects the pooled material on a scheduled day. Payment arrives by bank transfer after the factory weighs and checks the load. The promise sounds simple and attractive. The factory price is higher than the middleman price. Therefore, the picker should earn more. This article asks whether that therefore is always true.\n\nThe question matters because waste picking is real work with real risks. Research on cities in the global South describes pickers as central actors in recycling systems [1]. They recover material that formal collection often misses. They do so with low income, physical strain and little social protection [1]. A tool that raises their income would be valuable. A tool that only looks generous while shifting costs onto them would not. The difference lies in details that a headline price hides.\n\nThree hidden details decide most cases. The first is rejection at the factory gate. Industry buys material to a specification, not any mixed pile. Wet cardboard, dirty plastic or mixed metal can be refused or discounted. The second detail is transport. A factory may be far from the neighbourhood where pickers work. Someone must pay for the truck, fuel and loading time. The third detail is volume. Industry often requires a minimum lot size. A single picker rarely collects that much in one day. Pooling material requires storage, coordination and trust.\n\nThis article audits those details with one transparent numerical scenario. All numbers in the scenario are invented composites created for teaching. They do not describe any real cooperative, city, application or factory. The purpose is to show the arithmetic clearly. Readers can replace every invented value with local values. The structure of the audit remains useful even when the numbers change. That structure is the contribution of this article.\n\nThe argument can be stated in advance. Direct sale through an application can raise picker income substantially. In the base case built here, net income rises by about thirty percent. That gain is real within the stated assumptions. However, the gain depends on rejection rates, transport sharing and price stability. When those conditions fail, direct sale can pay less than the middleman. The middleman disappears as a person, but his functions remain as costs. Whoever performs those functions must be paid, in money or in time.\n\nThis distinction between persons and functions is sociologically important. Public debate often treats intermediaries as pure parasites. Sometimes they do extract unfair margins through local monopoly power. Sometimes they also provide storage, credit, transport and risk absorption. Removing the person without replacing the functions leaves a gap. The weakest actor usually fills that gap with unpaid labour. An honest evaluation of platform work must count that labour. Otherwise, digital innovation becomes a new name for old exploitation.\n\nThe article proceeds in four steps. The theoretical background reviews research on waste pickers and platform labour. The approach section states the invented scenario and its assumptions. The development section performs the audit and tests its weak points. The conclusion turns the audit into practical questions for cooperatives. Throughout, the focus stays on income, time and risk. Those three measures decide whether the application truly helps.\n\nConsider the scene from the factory side as well. A recycling plant needs steady, clean and predictable input. Mixed street material threatens machines and product quality. Plant managers therefore prefer large suppliers with sorting warehouses. Small sellers look risky and expensive to manage. An application can change that perception. It aggregates many small sellers into one digital channel. It standardises photographs, quantities and collection schedules. For the factory, that standardisation lowers transaction costs. For pickers, it opens a door that was previously closed. The question is on what terms that door opens.\n\nMunicipal governments also watch this change with interest. Cities must reduce landfill use and raise recycling rates. Formal collection trucks rarely separate recyclables well. Pickers already perform that separation every day. A city could contract cooperatives and pay for the service. Or it could leave pickers to negotiate alone with factories. The application fits the second path more easily. It requires no municipal budget and no public contract. That convenience explains part of its appeal to policymakers. Convenience for the city, however, is not income for the picker. The audit keeps those two ledgers separate.\n\nThere is also a generational dimension to the change. Younger pickers often handle phones with ease. Older pickers may depend on children or colleagues for the application. Digital skill then becomes a new internal hierarchy. The member who controls the phone may control information. Prices, messages and payment notices pass through that member. Trust inside the group must absorb this new asymmetry. Cooperatives that rotate the phone role reduce that risk. Cooperatives that ignore it may reproduce old dependencies. Technology enters a social group, never an empty space."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Waste picking has a long research tradition in urban sociology and development studies. Dias shows that waste pickers are not a residual category of the informal economy [1]. They are workers who sustain recycling chains in many cities. Their labour reduces landfill volumes and supplies raw material to industry. Yet public policy often treats them as a problem to be removed. Recognition as workers remains incomplete in many places. That incomplete recognition shapes every negotiation they enter.\n\nMedina studied scavengers across several countries and reached a similar conclusion [2]. Pickers recover value that formal systems discard. Their work has economic and environmental benefits for whole cities. At the same time, they face stigma, low prices and dangerous conditions. Medina also notes the role of intermediaries in these chains. Buyers with warehouses and trucks hold power over sellers without them. The price gap between picker and factory reflects that power difference. It also reflects real costs of aggregation and transport. Both explanations can be true at once.\n\nGutberlet examined recycling cooperatives in Brazil in depth [3]. Cooperatives can improve income, safety and political voice for pickers. Collective organisation helps members negotiate with municipalities and industry. It also allows shared equipment, storage space and transport. However, cooperatives face constant pressure from market prices. A fall in the price of cardboard or plastic hits members immediately. Formal contracts help, but they rarely remove market risk. Organisation changes who bears risk and how it is shared.\n\nThe global waste literature adds a wider frame. Kaza and colleagues estimate that cities generate billions of tonnes of waste each year [4]. Recycling rates remain low in most low and middle income countries. Informal pickers recover a large share of what is recycled there. Formal systems that ignore pickers often recycle less, not more. Integrating pickers into municipal collection is therefore a practical issue. It is not only a question of social justice. Both dimensions point in the same direction.\n\nPlatform labour research supplies the second theoretical pillar. Rosenblat and Stark studied how applications manage drivers through information asymmetries [5]. The platform sees the whole market while each worker sees only fragments. Prices, rules and penalties can change without negotiation. Workers then adapt their behaviour to rules they did not help design. The same asymmetry can appear in a recycling application. The factory and the platform know rejection rates and final prices. The picker may see only a promised price on a screen.\n\nWood and colleagues studied online gig work across several countries [6]. They found that platform work can offer income and flexibility. They also found low pay, insecurity and weak bargaining power. Outcomes varied with worker organisation and local labour markets. The technology alone did not determine the result. Institutions and collective capacity mattered just as much. That finding guides the present article. An application is a tool inside a power relationship. Its effects depend on the rules around it.\n\nVan Doorn analysed how platforms govern labour through data and design [7]. Ratings, rankings and automated decisions discipline workers quietly. Refusal of a task can lower future access to work. In recycling, a rejected load can function like a bad rating. The picker may be blamed for quality problems beyond personal control. Rain, contaminated street waste and mixed collection all affect quality. If the application records rejection without recording its causes, blame becomes automatic. Data design is therefore a labour issue, not a technical detail.\n\nA systematic review by Schenck and colleagues examined why waste picking persists [8]. Poverty, unemployment and demand for recyclables all play roles. Pickers often enter the work because other doors are closed. They stay because the work provides daily cash and some autonomy. Any reform that delays payment threatens that daily cash function. A higher price paid after thirty days may be worth less in practice. A family that buys food daily cannot eat a future transfer. Liquidity is part of income, not a separate luxury.\n\nThese literatures converge on one analytical rule. Evaluate the whole chain, not only the visible price. Count transport, storage, sorting time, rejection and payment delay. Ask who absorbs each cost and each risk. Ask who sets the rules and who can contest them. The audit in this article follows exactly that rule. It treats the application as a rearrangement of functions. The question is whether the rearrangement favours the pickers.\n\nClassical sociology helps name what is happening here. Intermediaries occupy structural holes between disconnected groups. Pickers know streets and materials but not factory buyers. Factories know prices and specifications but not street collection. Whoever bridges that gap can charge for the bridge. The middleman charged through a low purchase price. The application charges through a visible fee. Visibility is progress, because a fee can be debated. A hidden price margin is harder to contest. Yet a visible fee plus hidden costs can still exceed the old margin. The audit compares total costs, not their visibility alone.\n\nThe concept of informal work also needs care. Informality is often described as absence of rules. Picker work actually follows many unwritten rules. Routes, territories, buyer relationships and credit arrangements all have norms. Breaking those norms carries sanctions inside the community. An application introduces written and automated rules on top. The two rule systems may conflict in daily practice. For example, a picker may owe material to a middleman who advanced cash. Selling that material through the application breaks the old obligation. Debt then becomes a barrier to digital inclusion. Any serious transition plan must address existing debts.\n\nGender shapes picker work in many cities as well. Women often sort material while men drive carts or negotiate. Sorting is essential for factory quality standards. Yet negotiation roles capture more status and information. If the application rewards only the registered seller, sorters stay invisible. Payment may go to one account controlled by one member. Internal distribution then decides who truly benefits. A cooperative with transparent sharing rules protects sorters. Without such rules, direct sale can widen internal inequality. The audit therefore asks not only how much, but to whom.\n\nEnvironmental value adds one more layer. Each tonne recycled avoids extraction and landfill emissions. Pickers produce that public benefit without public payment. Factories capture part of the value as cheap raw material. The application captures part as fees. Pickers capture only the sale price minus costs. A fair system might pay pickers for the environmental service too. Some cities experiment with such service payments. Until then, price negotiations carry the whole burden. That burden explains why small price changes matter so much."
+    },
+    {
+      "title": "Approach",
+      "text": "This article uses a constructed scenario audit as its method. The method is theoretical and educational, not empirical. No fieldwork was conducted for this article. No real cooperative, application or factory was observed. Every number below is an invented composite created for teaching. The values are round and simple on purpose. Round values let readers check each calculation by hand. They also make clear that no real place is being described.\n\nThe scenario follows one pooled lot of recyclable material. The lot contains exactly one thousand kilograms of mixed cardboard and plastic. A group of pickers collected it over several days. The group can sell the lot in two ways. In the first way, a local middleman buys the whole lot. In the second way, the group sells directly to a factory through an application. Both options are applied to the same physical material. That sameness makes the comparison fair.\n\nIn the middleman option, the price is 0.40 monetary units per kilogram. The middleman accepts the entire lot without rejection. He pays cash on the same day. The group spends 30 units moving the material to his warehouse. Sorting for his standards takes the group two hours in total. These values are assumptions, not measurements. They represent a simple and familiar arrangement. The middleman handles storage, onward transport and factory negotiation. His low price pays for those services and for his margin.\n\nIn the application option, the factory price is 0.65 units per kilogram. That price is more than sixty percent higher. The factory, however, inspects the load at its gate. In the base case, it rejects twelve percent of the material. Rejected material returns to the group. The group then sells that remainder to the middleman at a lower price. The assumed remainder price is 0.25 units per kilogram. The application charges a fee of five percent. The fee applies only to the factory sale, not to the remainder sale.\n\nTransport differs sharply between the two options. The factory sits far from the collection neighbourhood. A shared truck for the pooled lot costs 90 units. The group pays that cost in the application option. Sorting also takes longer for factory standards. The group spends six hours sorting, photographing and loading. That is four extra hours compared with the middleman option. Payment from the factory arrives after some days, not in cash. The base calculation first ignores that delay. A later test discusses why delay still matters.\n\nThe audit then performs three sensitivity tests. The first test raises the rejection rate step by step. It finds the rejection rate where the application advantage disappears. The second test lowers the factory price. It shows how a modest price fall changes the result. The third test removes transport sharing. It asks what happens when one small group pays the full truck alone. Each test changes one assumption at a time. That discipline shows which assumptions carry the conclusion.\n\nA final part of the approach concerns minimum lot size. Factories often refuse loads below a threshold weight. The scenario assumes a minimum lot of five hundred kilograms. One picker collecting sixty kilograms per day needs more than eight days. Storage for eight days requires space and protection from rain. Pooling among nine pickers reaches the threshold in about one day. Pooling therefore is not an optional extra. It is a condition for direct sale to exist at all. The audit treats coordination time as part of that condition.\n\nThis method has clear limits. Invented numbers cannot prove what happens in any real city. Real prices vary by material, season and region. Real rejection rules vary by factory and by inspector. The audit instead proves a conditional statement. If the numbers resemble these assumptions, then the conclusion follows. Readers must supply their own local numbers before deciding. That honesty is preferable to false precision about places never studied. The protocol follows the global waste data and criteria reviewed by Kaza and colleagues [4]. Each step of the analysis compares the same lot under both arrangements. The selection of assumptions is stated openly so readers can replace the data with local values.\n\nThe audit also records who performs each function in both options. In the middleman option, he stores, transports and negotiates. He also absorbs rejection risk at the factory. If the factory refuses his load, the picker already has cash. In the application option, the group stores and sorts. The group pays transport and absorbs rejection. The platform provides matching, records and payment processing. The factory sets specifications and inspects the load. Writing functions in a table prevents magical thinking. Every function has a named performer and a cost bearer.\n\nA second methodological choice concerns the unit of analysis. The audit follows a pooled lot, not an individual picker. That choice reflects how direct sale actually works. Factories buy lots, and applications aggregate sellers. Individual income then depends on internal sharing rules. The article states the group result first. It then discusses distribution inside the group qualitatively. Readers should not divide group income naively by members. Members contribute different hours, materials and tasks. Fair division requires records that the application could help keep. Whether it does so is a design choice, not a given.\n\nUncertainty is handled through ranges rather than false precision. The base case is one point inside a wide space. Sensitivity tests explore the edges of that space. Break-even values summarise the exploration in usable form. A cooperative can compare its expected rejection with the break-even rate. It can compare its truck cost with the shared assumption. It can ask what price fall would erase the gain. Those comparisons turn theory into a decision tool. That practical turn is deliberate in this article."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Begin with the middleman option, because it is the baseline. One thousand kilograms at 0.40 units gives 400 units. Transport to the warehouse costs 30 units. Net income for the group is therefore 370 units. The group also spends two hours sorting. Cash arrives the same day. There is no rejection risk and no waiting. This baseline is modest but certain. Certainty itself has value for poor households. Research on picker livelihoods stresses daily cash as a survival feature [8].\n\nNow consider the application option in its base case. The factory accepts eighty-eight percent of the lot. That means 880 kilograms are sold at 0.65 units. The factory sale yields 572 units. The rejected 120 kilograms go to the middleman at 0.25 units. That remainder sale yields 30 units. Gross income reaches 602 units. From this, subtract the application fee. Five percent of 572 is 28.60 units. Then subtract the shared truck cost of 90 units. Net income equals 483.40 units.\n\nThe comparison is striking at first sight. Net income rises from 370 to 483.40 units. The gain is 113.40 units, or about thirty-one percent. That gain survives rejection, fees and transport in the base case. It would be wrong to dismiss the application as a trick. Direct sale can genuinely transfer part of the middleman margin to pickers. Cooperatives that achieve these conditions should take the option seriously. The audit supports enthusiasm, but only conditional enthusiasm.\n\nTime must enter the calculation next. The application option required four extra hours of group labour. Sorting to factory standards is slower than rough sorting. Photographing bales and loading a truck also take time. Dividing the gain by the extra hours gives 28.35 units per hour. That is the implicit payment for the additional work. Whether that rate is attractive depends on local alternatives. If members could earn more in those hours elsewhere, the gain shrinks. If the hours would otherwise be idle, the gain stands. Unpaid time is the easiest cost to hide in platform promises [7].\n\nThe first sensitivity test concerns rejection. Suppose the factory rejects thirty percent instead of twelve. Accepted material falls to 700 kilograms. The factory sale yields 455 units. The rejected 300 kilograms yield 75 units at the remainder price. Gross income becomes 530 units. The fee falls to 22.75 units, and transport stays at 90. Net income equals 417.25 units. The application still beats the baseline of 370. The margin, however, has narrowed from 113 to 47 units. Extra sorting time is still unpaid in that margin.\n\nPush rejection further and the advantage ends. The break-even rejection rate can be computed directly. Each rejected kilogram loses the factory price and the fee saving. It gains only the low remainder price. Solving the equation gives a break-even near forty-three percent. Above that rate, direct sale pays less than the middleman. Forty-three percent sounds high, but quality shocks happen. A week of rain can soak cardboard stored outdoors. Contaminated loads can fail inspection through no fault of one picker. Rejection rules therefore deserve negotiation before any contract.\n\nThe second test lowers the factory price. Suppose the price falls from 0.65 to 0.50 units. That is a fall of about twenty-three percent. Accepted material still totals 880 kilograms. The factory sale now yields 440 units. Adding the 30 unit remainder gives 470 units. The fee is 22 units and transport is 90 units. Net income equals 358 units. That is below the middleman baseline of 370. A price fall that factories call normal can erase the whole gain. Commodity prices for recyclables are famously unstable [3]. Pickers cannot hedge that instability alone.\n\nThe third test removes transport sharing. Suppose one small group pays 180 units for a truck alone. Every other base assumption stays the same. Net income falls from 483.40 to 393.40 units. The application still wins, but only by 23.40 units. Four extra hours of labour buy a very small gain. The break-even rejection rate also collapses. With unshared transport, rejection above roughly eighteen percent erases the advantage. Transport sharing is thus a decisive institutional condition. It is not a logistical footnote.\n\nMinimum lot size reinforces the same point. A factory threshold of five hundred kilograms excludes lone pickers. Pooling solves the volume problem but creates coordination work. Someone must schedule collection days and guard stored material. Someone must record each member contribution fairly. Disputes over weights can destroy trust inside a cooperative. Gutberlet shows that cooperative governance is real work [3]. Applications rarely pay for that governance work. They benefit from it while treating it as free. Honest accounting must name it as a cost.\n\nPayment delay adds a further hidden cost. The middleman pays cash immediately. The factory may pay after fifteen or thirty days. A picker who needs cash today may borrow against the future payment. Interest on that borrowing eats part of the price gain. Alternatively, the picker may sell part of the material to the middleman anyway. That hybrid strategy is rational, not backward. It balances a higher future price against present hunger. Platform design that ignores liquidity misunderstands poverty [6].\n\nInformation asymmetry completes the picture. The application displays the factory price prominently. It may display rejection rules in small text or not at all. It may not show how inspectors actually apply those rules. Rosenblat and Stark warn that platforms govern through such asymmetries [5]. A picker who cannot predict rejection cannot plan income. Predictability matters almost as much as the average price. A slightly lower price with clear rules may beat a higher gamble. Cooperatives should demand published rejection criteria and appeal procedures.\n\nNone of this implies that middlemen are benevolent. Local buyers can hold monopoly power over isolated pickers. They can manipulate scales, delay payment or cut prices arbitrarily. Medina documented such abuses in several settings [2]. The point is comparative, not nostalgic. Direct sale must be compared with the real alternative. It must also be compared with reformed alternatives. A cooperative warehouse with its own truck is one such alternative. Municipal contracts that pay for collection services are another. The application is one option among several, not a destiny.\n\nThe sociological lesson generalises beyond recycling. Digital platforms often promise to remove intermediaries. Removal sounds like pure efficiency. In practice, intermediary functions migrate to workers or to the platform. Sorting, transport, credit and risk do not vanish. They reappear as unpaid time, fees or rejection losses. The audit method used here can expose that migration anywhere. Count every function and ask who now performs it. That question separates genuine innovation from cost shifting.\n\nThe results show a consistent pattern across every test. The evidence indicates that organisation, not software alone, protects income. For cooperatives, the audit yields a short checklist. Confirm the factory price and how often it can change. Confirm rejection criteria, typical rates and appeal rights. Confirm who pays transport and at what shared cost. Confirm the minimum lot and the storage it requires. Confirm payment delay and any fee in writing. Then run the numbers with pessimistic assumptions, not hopeful ones. If the gain survives pessimism, sign with confidence. If it survives only in the brochure, negotiate or walk away.\n\nA worked example with two materials shows another subtlety. Cardboard is bulky and loses value when wet. Aluminium cans are compact and valuable per kilogram. A pooled lot mixing both hides cross-subsidies. Transport cost per kilogram hurts cardboard far more. Rejection risk also concentrates in the cardboard fraction. An application price averaged across materials can mislead. Pickers might do better selling cans directly and cardboard locally. Or the reverse might hold in a given city. The audit should therefore be run material by material. One blended lot is a teaching simplification, not advice.\n\nStorage deserves its own paragraph in any real decision. Material waiting for a pooled lot occupies space. Space in poor neighbourhoods is scarce and contested. Wet or dirty storage attracts pests and complaints. Neighbours may oppose a growing pile of recyclables. A cooperative warehouse solves these problems but costs rent. The middleman warehouse already exists and charges through price. Direct sale must find equivalent space somewhere. If members store material at home, families absorb the nuisance. That absorption is a real cost with no invoice. Counting only invoiced costs understates the true price.\n\nTrust and measurement form another decisive area. Scales decide income in every option. A middleman scale may be distrusted for good reason. A factory scale may be accurate but distant and unseen. The picker cannot watch the weighing from the neighbourhood. Photographs of scale tickets can help if the application provides them. Without such proof, disputes become word against word. Platform records could increase transparency here. They could also become a black box controlled by the factory. Design choices decide which outcome occurs. Cooperatives should ask for ticket images as a contract term.\n\nConsider also what happens after a failed load. Rejected material returns to the group, but return transport may cost extra. The scenario assumed the remainder sells locally without extra cost. In practice, reloading and returning material takes time and fuel. Wet rejected cardboard may be worth almost nothing. The remainder price of 0.25 units may prove optimistic. If the remainder price falls to zero, the base case changes. Net income becomes 572 minus 28.60 minus 90, or 453.40 units. The gain survives, but break-even rejection falls sharply. Small print about returns therefore matters greatly.\n\nCompetition among buyers changes the bargaining picture too. One factory on one application is a digital monopsony. Several factories bidding on the same lot would help pickers. The application could enable such bidding easily. Whether it does so depends on its business model. A platform paid by factories may favour factory interests. A platform owned by cooperatives would favour members. Ownership of the platform is thus a sociological variable. The same software can serve opposite interests. Asking who owns the application is never a rude question.\n\nFinally, consider the effect on those who stay outside. If cooperatives sell directly, middlemen lose volume. They may lower prices for remaining individual pickers. Or they may raise prices to compete for material. Either response affects non-members, often the poorest. A reform that helps organised pickers while harming isolated ones is incomplete. Policy should widen organisation rather than punish isolation. The application could recruit new members into cooperatives. It could also cream off the easiest material and sellers. Which path occurs depends on deliberate design and public support."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article asked when direct sale through an application helps waste pickers. The invented composite audit gives a conditional answer. In the base case, net income rose by about thirty-one percent. That gain already counted rejection, fees and shared transport. Direct sale can therefore be a genuine improvement. It can transfer part of the intermediary margin to the workers who collect material.\n\nThe same audit shows how fragile that gain can be. Rejection above roughly forty-three percent erases it entirely. A factory price fall to 0.50 units also erases it. Unshared transport leaves only a thin margin for extra hours. Payment delay and coordination work reduce the gain further. None of these risks appears in a headline price. All of them appear in a picker's actual week.\n\nThe central conclusion concerns functions, not persons. Removing the middleman does not remove his functions. Sorting, storage, transport, credit and risk absorption remain necessary. Someone must perform and finance each function. If the application silently assigns them to pickers, income gains shrink. If a cooperative organises them collectively, gains can endure. Technology helps most when organisation is already strong.\n\nFor policy and practice, three implications follow. First, support cooperative infrastructure such as storage and shared trucks. Second, require transparent prices, rejection rules and payment terms. Third, evaluate every platform promise with a full audit. Count time and risk alongside money. A cooperative that runs these numbers protects its members. It also negotiates from knowledge rather than hope. That is the practical contribution this article intends to make.\n\nOne final caution concerns timing and scale. A cooperative should not abandon a reliable buyer overnight. It should test direct sale with one lot while keeping old relationships alive. It should record rejection, waiting time and every extra hour. It should compare that record with the middleman baseline. Only repeated loads reveal the true average result. A single lucky load can mislead as much as a brochure. Patient measurement protects members from expensive enthusiasm. It also gives negotiators evidence when rules need changing. Data collected by pickers themselves carries special authority. It shows factories that the cooperative understands its own costs. That understanding is the beginning of bargaining power. It also protects the next cooperative that faces the same offer. Shared records turn one group's lesson into common knowledge. Common knowledge is how weak sellers become a sector. A sector can demand fair prices, safe conditions and public recognition. The application may help build that sector or fragment it. The choice depends on rules that people still control. Keeping that control is the real prize behind the price.\n\nA short decision rule summarises the whole argument. Do not compare prices; compare complete arrangements. Write down every function and its new performer. Price the extra hours honestly. Test rejection, price falls and unshared transport. Check payment delay against daily cash needs. Confirm scale proof, return costs and appeal rights. Only then decide whether direct sale deserves a trial. A small trial lot can test the arrangement safely. Results from that trial should be recorded and shared. Evidence from one real load beats a hundred brochure promises.\n\nThe broader lesson reaches beyond waste picking. Platforms promise liberation from intermediaries in many sectors. Sometimes they deliver higher income and wider access. Sometimes they relocate costs onto workers with less power. Sociology contributes by following functions, risks and rules. That following turns slogans into testable claims. Waste pickers deserve that rigour as much as any workers. Their labour already sustains cities and recycling industries. The least an innovation can do is pay them fairly. An audit like this one helps ensure that it does."
+    }
+  ],
+  "tables": [
+    {
+      "caption": "Invented composite audit of one 1,000 kg lot sold through a middleman or directly to industry through an application.",
+      "source": "Invented composite stated in this article; not an estimate for any real cooperative, application or factory.",
+      "rows": [
+        [
+          "Item",
+          "Middleman option",
+          "Application base case"
+        ],
+        [
+          "Material sold (kg)",
+          "1,000",
+          "880 accepted + 120 rejected"
+        ],
+        [
+          "Price per kg",
+          "0.40",
+          "0.65 factory; 0.25 remainder"
+        ],
+        [
+          "Gross income",
+          "400",
+          "602"
+        ],
+        [
+          "Application fee (5%)",
+          "0",
+          "28.60"
+        ],
+        [
+          "Transport",
+          "30",
+          "90 shared truck"
+        ],
+        [
+          "Net income",
+          "370",
+          "483.40"
+        ],
+        [
+          "Sorting and loading time",
+          "2 hours",
+          "6 hours"
+        ]
+      ]
+    },
+    {
+      "caption": "Sensitivity tests on the invented composite lot; one assumption changes at a time.",
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text.",
+      "rows": [
+        [
+          "Scenario",
+          "Net income",
+          "Versus middleman 370"
+        ],
+        [
+          "Base case, 12% rejection",
+          "483.40",
+          "+113.40"
+        ],
+        [
+          "30% rejection",
+          "417.25",
+          "+47.25"
+        ],
+        [
+          "Factory price falls to 0.50",
+          "358.00",
+          "-12.00"
+        ],
+        [
+          "Unshared transport 180",
+          "393.40",
+          "+23.40"
+        ],
+        [
+          "Break-even rejection, shared transport",
+          "370 at about 43%",
+          "0"
+        ],
+        [
+          "Break-even rejection, unshared transport",
+          "370 at about 18%",
+          "0"
+        ]
+      ]
+    }
+  ],
+  "equations": [
+    "Middleman net income: 1000 x 0.40 - 30 = 370 units",
+    "Factory sale in base case: 880 x 0.65 = 572 units",
+    "Rejected remainder sale: 120 x 0.25 = 30 units",
+    "Application fee: 0.05 x 572 = 28.60 units",
+    "Application net income: 572 + 30 - 28.60 - 90 = 483.40 units",
+    "Gain over middleman: 483.40 - 370 = 113.40 units, about 30.6 percent",
+    "Gain per extra hour: 113.40 / 4 = 28.35 units per hour",
+    "Net income at 30 percent rejection: 455 + 75 - 22.75 - 90 = 417.25 units",
+    "Net income if factory price falls to 0.50: 440 + 30 - 22 - 90 = 358 units",
+    "Net income with unshared transport: 483.40 - 90 = 393.40 units"
+  ],
+  "references": [
+    {
+      "authors": "Dias, S. M.",
+      "year": 2016,
+      "title": "Waste pickers and cities",
+      "source": "Environment and Urbanization",
+      "database": "sage",
+      "source_site": "https://journals.sagepub.com/",
+      "url": "https://doi.org/10.1177/0956247816657302"
+    },
+    {
+      "authors": "Medina, M.",
+      "year": 2007,
+      "title": "The World's Scavengers: Salvaging for Sustainable Consumption and Production",
+      "source": "AltaMira Press",
+      "database": "worldcat",
+      "source_site": "https://search.worldcat.org/",
+      "url": "https://search.worldcat.org/"
+    },
+    {
+      "authors": "Gutberlet, J.",
+      "year": 2008,
+      "title": "Recovering Resources Recycling Citizenship: Urban Poverty Reduction in Latin America",
+      "source": "Ashgate",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://www.tandfonline.com/"
+    },
+    {
+      "authors": "Kaza, S.; Yao, L.; Bhada-Tata, P.; Van Woerden, F.",
+      "year": 2018,
+      "title": "What a Waste 2.0: A Global Snapshot of Solid Waste Management to 2050",
+      "source": "World Bank",
+      "database": "world bank",
+      "source_site": "https://www.worldbank.org/",
+      "url": "https://www.worldbank.org/"
+    },
+    {
+      "authors": "Rosenblat, A.; Stark, L.",
+      "year": 2016,
+      "title": "Algorithmic Labor and Information Asymmetries: A Case Study of Uber's Drivers",
+      "source": "International Journal of Communication",
+      "database": "ijoc",
+      "source_site": "https://ijoc.org/",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/4892"
+    },
+    {
+      "authors": "Wood, A. J.; Graham, M.; Lehdonvirta, V.; Hjorth, I.",
+      "year": 2019,
+      "title": "Good Gig, Bad Gig: Autonomy and Algorithmic Control in the Global Gig Economy",
+      "source": "Work, Employment and Society",
+      "database": "sage",
+      "source_site": "https://journals.sagepub.com/",
+      "url": "https://doi.org/10.1177/0950017018785616"
+    },
+    {
+      "authors": "Van Doorn, N.",
+      "year": 2017,
+      "title": "Platform Labor: On the Gendered and Racialized Exploitation of Low-Income Service Work in the On-Demand Economy",
+      "source": "Information, Communication and Society",
+      "database": "taylor and francis",
+      "source_site": "https://www.tandfonline.com/",
+      "url": "https://doi.org/10.1080/1369118X.2017.1294194"
+    },
+    {
+      "authors": "Schenck, C. J.; Blaauw, P. F.; Viljoen, J. M. M.",
+      "year": 2016,
+      "title": "Enabling Factors for the Existence of Waste Pickers: A Systematic Review",
+      "source": "Social Work",
+      "database": "scielo",
+      "source_site": "https://www.scielo.org.za/",
+      "url": "https://www.scielo.org.za/"
+    }
+  ],
+  "declarations": {
+    "ethics": "No human participants, animals or personal data were involved; the lot, prices, rejection rates, fees and transport costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "license": "CC BY 4.0"
+  }
+}
