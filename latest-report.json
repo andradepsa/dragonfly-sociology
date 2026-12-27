@@ -1,12 +1,88 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "left-handedness-school-correction-tool-design-recognition-sociology",
+      "title": "Left-Handedness, School Correction and the Design of Ordinary Difference",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:50:06Z",
+      "published_long": "26 December 2026, 23:50 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how left-handedness moves between stigma, correction and ordinary difference. The method is a comparative synthesis of research on handedness prevalence, school correction, tool design and the sociology of stigma. The results show that roughly one person in ten is left-handed, yet classrooms, scissors, desks and can openers still presume a right-handed body. Forced switching has declined in many countries, but subtle penalties remain in handwriting instruction, sports coaching and product design. The findings show that accommodation works best when it is built into shared objects rather than granted as a special favour. The conclusion is that left-handedness is a useful test of how institutions treat a stable minority trait. This contribution connects body, design and recognition. It offers a novel account of correction as a social practice, not merely a teaching technique. Schools, employers and designers can apply its lessons at low cost.",
+      "keywords": [
+        "left-handedness",
+        "school correction",
+        "tool design",
+        "stigma",
+        "recognition",
+        "minority trait"
+      ],
+      "code": "0phJLrK843Ph"
+    },
+    {
+      "slug": "volunteer-firefighter-recruitment-retention-belonging-risk-sociology",
+      "title": "Volunteer Firefighters, Recruitment, Retention and Belonging under Risk",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:14:37Z",
+      "published_long": "26 December 2026, 23:14 UTC (GMT)",
+      "abstract": "The objective of this study is to explain recruitment, retention and exit among volunteer firefighters as one social process. The method is a comparative synthesis of volunteering theory, crew ethnography and emergency-service research. Results show that recruits arrive mainly through networks, family tradition and witnessed local need, while availability, employer tolerance and household support filter who can serve. Evidence indicates that retention is decided early, as training, first calls and station culture convert enthusiasm into competence and belonging or into resentment. Members stay where competence, belonging and meaning are renewed through efficient training, fair rotas, recognition reaching families and employers, and honest feedback about calls. Avoidable exit follows cliques, wasteful training, unsupported trauma and the reliable-member trap. The conclusion is that durable membership is belonging renewed under risk. Therefore services should invest in retention before advertising, because retained volunteers become the recruiters and mentors who crew the next appliance. That maintenance, repeated weekly, is what keeps rural and small-town response alive.",
+      "keywords": [
+        "volunteer firefighters",
+        "recruitment",
+        "retention",
+        "belonging",
+        "risk",
+        "readiness"
+      ],
+      "code": "srPZzo4AkdQG"
+    },
+    {
+      "slug": "workplace-lottery-syndicate-list-organiser-regret-insurance-sociology",
+      "title": "Workplace Lottery Syndicates, the List and Insurance against Exclusion",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T23:50:06Z",
+      "published_long": "26 December 2026, 23:50 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how workplace lottery syndicates turn a solitary, long-odds gamble into a durable social arrangement. The method is a comparative synthesis of sociological research on lottery play, gambling regulation, trust and small-group governance. The results show that the syndicate sells less a chance of winning than protection against a specific regret: watching colleagues win with a ticket one refused to join. Written lists, a named organiser, fixed contributions and rules for leavers convert that fear into routine cooperation. The findings also show where the arrangement breaks, namely informal cash handling, disputed membership after a large prize and unequal voice between permanent staff and temporary workers. The conclusion is that syndicates persist because they bundle hope, belonging and insurance against exclusion at a small weekly price. This contribution extends lottery research beyond individual motives. It offers a novel account of collective gambling as governed membership.",
+      "keywords": [
+        "lottery syndicate",
+        "workplace belonging",
+        "regret insurance",
+        "trust",
+        "commons governance",
+        "gambling"
+      ],
+      "code": "6Oz8Mvyo5Pfn"
+    }
+  ],
+  "rejected": [
+    {
+      "file": "rural-connected-household-shared-phone-student-evening-access-audit-sociology.json",
+      "reasons": [
+        "PDF missing title: expected text \"Connected on Paper, Offline at Homework Time: Shared Phones and Rural Students' \" not found in extracted PDF text"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: rural-connected-household-shared-phone-student-evening-access-audit-sociology | discipline: Sociology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. PDF missing title: expected text \"Connected on Paper, Offline at Homework Time: Shared Phones and Rural Students' \" not found in extracted PDF text\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 181111,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-0phJLrK843Ph",
+    "Dragonfly-srPZzo4AkdQG",
+    "Dragonfly-6Oz8Mvyo5Pfn"
+  ]
 }
