@@ -1,0 +1,214 @@
+{
+  "abstract": "This article examines the library study room as a temporary commons where a laptop, coat or notebook can claim a seat that formally belongs to everyone. Its objective is to explain how seat claiming, silence and shared attention organise belonging under scarcity. The method is a comparative analysis of research on public territory, third places, social capital, library space and social infrastructure, applied to scenarios involving brief breaks, examination demand, group whispering, regulars, newcomers and staff clearing. The findings show that possessions speak in a grammar of return, absence is judged against demand, and regulars enjoy advantages that formal equality hides. Evidence from noise, power sockets, caring breaks and clearing rules shows that fairness depends on design and enforcement as well as manners. The article contributes a model based on intention, proportion and repair. In conclusion, a legitimate seat claim is temporary, visible and answerable to the person still standing, so that silence protects concentration without turning a shared room into private property.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology of education",
+    "Urban sociology",
+    "Sociology of everyday life"
+  ],
+  "declarations": {
+    "acknowledgements": "The author thanks the maintainers of the public scholarly literature for keeping prior research accessible.",
+    "author_contributions": "The author conceived, researched and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources are published and cited in the reference list.",
+    "ethics": "No new human-subject data were collected; this study analyses published research and recurrent public situations.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "J = \\frac{I + R}{1 + A \\times S}"
+  ],
+  "keywords": [
+    "library study room",
+    "seat claiming",
+    "silence",
+    "temporary commons",
+    "social infrastructure",
+    "belonging"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T21:14:00Z",
+  "references": [
+    {
+      "authors": "Goffman, Erving",
+      "database": "socindex",
+      "source": "Free Press",
+      "title": "Behavior in Public Places: Notes on the Social Organization of Gatherings",
+      "url": "https://www.simonandschuster.com",
+      "year": 1963
+    },
+    {
+      "authors": "Oldenburg, Ray",
+      "database": "socindex",
+      "source": "Paragon House",
+      "title": "The Great Good Place",
+      "url": "https://www.penguinrandomhouse.com",
+      "year": 1989
+    },
+    {
+      "authors": "Putnam, Robert D.",
+      "database": "sociological abstracts",
+      "source": "Simon and Schuster",
+      "title": "Bowling Alone: The Collapse and Revival of American Community",
+      "url": "https://www.simonandschuster.com",
+      "year": 2000
+    },
+    {
+      "authors": "Leckie, Gloria J.; Hopkins, Jeffrey",
+      "database": "socindex",
+      "source": "Library Quarterly",
+      "title": "The public place of central libraries: Findings from Toronto and Vancouver",
+      "url": "https://www.journals.uchicago.edu",
+      "year": 2002
+    },
+    {
+      "authors": "Given, Lisa M.; Leckie, Gloria J.",
+      "database": "elsevier",
+      "source": "Library and Information Science Research, Elsevier",
+      "title": "Sweeping the library: Mapping the social activity space of the public library",
+      "url": "https://www.sciencedirect.com",
+      "year": 2003
+    },
+    {
+      "authors": "Aabø, Svanhild; Audunson, Ragnar",
+      "database": "elsevier",
+      "source": "Library and Information Science Research, Elsevier",
+      "title": "Use of library space and the library as place",
+      "url": "https://www.sciencedirect.com",
+      "year": 2012
+    },
+    {
+      "authors": "Foster, Nancy Fried; Gibbons, Susan",
+      "database": "socindex",
+      "source": "Association of College and Research Libraries",
+      "title": "Studying Students: The Undergraduate Research Project at the University of Rochester",
+      "url": "https://www.ala.org",
+      "year": 2007
+    },
+    {
+      "authors": "Montgomery, Susan E.",
+      "database": "taylor francis",
+      "source": "Journal of Library Administration, Taylor and Francis",
+      "title": "The role of the library space in the digital age",
+      "url": "https://www.tandfonline.com",
+      "year": 2014
+    },
+    {
+      "authors": "Audunson, Ragnar; Aabø, Svanhild; Blomgren, Roger; Evjen, Sunniva; Jochumsen, Henrik; Larsen, Håkon; Rasmussen, Casper; Vårheim, Andreas; Johnston, Jamie; Koizumi, Masanori",
+      "database": "socindex",
+      "source": "Journal of Documentation, Emerald",
+      "title": "Public libraries as an infrastructure for sharing",
+      "url": "https://www.emerald.com",
+      "year": 2019
+    },
+    {
+      "authors": "Klinenberg, Eric",
+      "database": "sociological abstracts",
+      "source": "Crown",
+      "title": "Palaces for the People: How Social Infrastructure Can Help Fight Inequality, Polarization, and the Decline of Civic Life",
+      "url": "https://www.penguinrandomhouse.com",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A laptop left on a library desk can hold a seat more effectively than a person sitting in it. A coat over a chair, a notebook opened to a highlighted page, a water bottle placed beside a power socket and a bag tucked under the desk all announce that someone will return. New arrivals read these signs at a glance. They hover, scan the room, calculate how long the owner has been gone and decide whether the claim is legitimate or an abuse. The problem addressed here is how such informal property rights arise in a room that formally belongs to everyone. No ticket assigns the seat, no contract protects it, yet moving another person's laptop would feel like a serious violation.\n\nThe objective of this article is to explain how seat claiming, silence and shared attention organise belonging in the library study room. The room promises equal access to quiet, light, power and collections. In practice, access is rationed by arrival time, confidence, bodily needs, examination calendars and knowledge of unwritten rules. A student who arrives at opening can choose a window seat near a socket. A carer who arrives after a school run may find only a chair beside the door, with coats, cables and whispered conversations passing behind. Both have entered the same public room, but they have not received the same library.\n\nSilence is the room's most famous rule and its least simple one. Absolute silence would prevent a whispered question about a catalogue, a cough, a chair scraping, or a librarian helping a reader find a shelf. What users defend is usually a managed soundscape: no phone calls, no group debate, no music leaking from headphones, and no conversation that forces others to listen. A whisper can be acceptable if it is brief and apologetic. The same whisper becomes an offence when it continues, because it claims attention from people who came to protect their own. Silence is therefore not the absence of sound. It is an agreement about whose sound may enter shared awareness.\n\nSeat claiming raises a parallel agreement about absence. A reader who leaves for five minutes to fetch a book, use the toilet or take a call outside expects the seat to remain theirs. A reader who leaves for lunch, a lecture and a nap has converted a shared desk into private storage. Between those extremes lies a grey zone measured by objects, time and need. During examination weeks, the grey zone becomes a moral battlefield. Notes appear on desks, staff are asked to clear abandoned places, and returning owners accuse strangers of theft. The dispute is never only about furniture. It is about fairness under scarcity and whether presence can be delegated to possessions.\n\nThis article contributes a novel framework of temporary commons for the study room. It argues that legitimacy depends on three tests: visible intention to return, proportionate duration of absence, and repair when a claim inconveniences others. The framework extends research on public places, third places and libraries as social infrastructure. It also offers practical guidance. Libraries that understand seat claiming can design booking, break and clearing rules that protect fairness without turning staff into police. The aim is not to abolish informal claims, which help readers work in long stretches, but to keep those claims answerable to the people still standing with books in their arms.\n\nThe room also has a daily rhythm that regular users read like weather. Early morning brings a small company of determined readers who choose seats without negotiation. Mid-morning adds classes ending, appointments beginning and the first disputes over sockets. Afternoon can loosen the room or fill it with school pupils seeking warmth, Wi-Fi and a place to be together without spending money. Evening brings workers, parents after bedtime routines and students facing deadlines. Each shift changes what silence means and how much absence can be tolerated. A rule written for the calmest hour may fail at the busiest, while a rule written for examination week may make ordinary days feel policed. Fair governance must therefore be temporal as well as spatial, recognising that the commons changes character across the day.\n\nDigital devices complicate the old image of the reader alone with a book. A laptop can be a library, classroom, cinema, office and social lifeline at once. Headphones signal withdrawal, yet a video call in a corridor can carry private life back into the room. Online examinations, job applications, benefits forms and family messages all compete for the same desk. The study room is no longer only for study in a narrow sense. It is a place where people perform tasks that require concentration, connectivity and a respectable address for the self. Judging users by whether their screen shows a textbook would misunderstand the institution. The relevant question is whether their activity respects the shared conditions that make concentration possible for others [1]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Goffman's account of public places helps explain why a laptop can act as a territorial marker [1]. In shared settings, people use possessions, posture and gaze to claim a small territory without owning it. Others recognise the claim because challenging it would create a scene disproportionate to the gain. The study room intensifies this logic. Readers sit close for hours, exposed to one another's habits, while pretending not to notice. Civil inattention protects concentration, but it also makes enforcement difficult. A person who objects to noise must break the very silence they wish to restore. A person who moves an absent reader's belongings must touch private property in public. Informal order survives because most users prefer restraint to confrontation.\n\nOldenburg's idea of the third place, neither home nor work, captures part of the library's appeal [2]. A good third place is accessible, levelling and centred on conversation. The silent study room is accessible and potentially levelling, yet it suspends conversation in order to protect solitary work together. That paradox is central. Readers value being alone among others. The presence of fellow workers supplies discipline, safety and a sense of shared purpose without demanding interaction. A room that is too empty can feel exposed; a room that is too social destroys concentration. The library therefore offers co-presence as a resource, rationed by rules about sound, gaze and territory.\n\nPutnam's work on social capital warns that shared institutions do not automatically produce trust [3]. A study room can build weak ties through repeated recognition: the same faces at the same tables, a nod at opening time, help with a printer, or a warning that staff are clearing desks. It can also produce suspicion when scarce seats are hoarded and rules are enforced unevenly. Trust depends on whether users believe others will restrain themselves and whether staff apply limits fairly. Seat claiming is thus a small test of institutional legitimacy. If confident regulars can reserve desks all day while newcomers are cleared after twenty minutes, the room teaches inequality more effectively than any poster teaches welcome.\n\nLibrary research shows that place matters beyond collections and connectivity [4][5]. Leckie and Hopkins found that central libraries function as public places where diverse users negotiate presence, not merely as warehouses for books. Given and Leckie examined how users and staff understand library space through everyday practices. These studies challenge the idea that digital access makes physical rooms obsolete. Readers still need heat, light, power, safety, routine and a setting where study is socially recognised. For people in crowded housing, the study room may be the only quiet desk available. Its rules therefore distribute educational opportunity, not just comfort.\n\nAabø and Audunson similarly argue that library space supports several forms of use, from solitary study to social encounter [6]. Foster and Gibbons show that students' actual work practices often differ from institutional assumptions about desks, groups and technology [7]. Students spread materials, move between solitary and collaborative modes, charge devices, eat discreetly and take breaks that look like abandonment. A rule designed for an ideal reader with one book and a short visit will fail these real practices. Good policy must distinguish a working territory from a reserved monument. That distinction requires attention to time, objects and the pressure of demand at particular hours.\n\nMontgomery's discussion of library space in the digital age underlines that design communicates expectations before staff speak [8]. Long tables invite territorial spreading; individual carrels protect privacy but reduce flexibility; soft seating signals browsing rather than examination work; visible clocks make absence measurable; power sockets create prized micro-locations. Recent work on libraries as social infrastructure and sharing institutions extends the point [9][10]. Audunson and colleagues treat public libraries as infrastructure for sharing resources and encounters. Klinenberg argues that such shared places support social cohesion and resilience. The study room is therefore both a commons and a test of whether sharing can remain fair when demand exceeds supply.\n\nThe sociology of queues and waiting adds a further lens. A formal queue makes order visible and gives each person a defensible position. Seat claiming lacks that visibility because absence removes the claimant from view. Possessions must therefore do the work of a body in line. When they do it clearly, others can plan. When they do it ambiguously, waiting becomes moral speculation. Users invent stories about the absent owner: selfish, ill, in a lecture, or about to return. Those stories influence whether a seat is taken. Institutional design can reduce speculation through timers, booking displays and staff rounds at predictable times. Without such devices, fairness depends on imagination, and imagination under scarcity is rarely generous."
+    },
+    {
+      "title": "Method",
+      "text": "The method is a comparative analysis of published research and recurrent study-room situations in public and university libraries. The study design has three steps. First, literature on public territory, third places, social capital, library space and social infrastructure was reviewed for mechanisms explaining claims, silence and fairness. Second, those mechanisms were applied to contrasting scenarios: a brief absence to fetch a book, a lunch-hour reservation during examinations, a group whispering at a silent table, a reader with medical or caring needs taking repeated breaks, a newcomer searching for a seat, and staff clearing abandoned desks. Third, scenarios were compared for intention, duration, burden and repair.\n\nSelection criteria favoured sources that connect space, conduct and institutional legitimacy. Purely technical literature on furniture or lighting was excluded unless design features shaped territorial claims or sound. Student-satisfaction surveys were treated cautiously because reported preference for quiet does not reveal how rules are enforced. This protocol keeps the analysis sociological. It asks not simply whether users like silence, but who must produce silence, who may break it, whose absence is trusted and whose belongings are moved. Those questions expose power inside an apparently neutral room.\n\nThe sample is analytical rather than statistical. No new human-subject data were collected, and no claim is made about the frequency of disputes in any named library. Instead, the study reconstructs the competence required to enter a full room, read its claims and find a place without provoking conflict. Breaches reveal the rules. A newcomer who sits at a desk covered with notes, a group that treats a silent room as a seminar, or a regular who reserves three seats for friends makes visible expectations that smooth days conceal. Recurrent scenarios are useful because they show where informal order depends on goodwill and where it needs institutional support.\n\nComparison used a coding table with five columns: claim signal, absence duration, demand pressure, burden bearer and repair. A laptop and open notebook during a quiet morning signal active work, impose little burden and require no repair. The same objects at noon in examination week may block a scarce seat, burden standing readers and require a note, a time limit or staff clearing. Coding by context prevents a simplistic rule that belongings either always reserve a seat or never do. Legitimacy changes with scarcity. A claim that is harmless when twenty desks are empty can become selfish when twenty people are waiting.\n\nTwo limitations should be acknowledged. First, library cultures vary by country, institution and user group. A public library serving children, jobseekers and older readers cannot apply the same silence regime as a postgraduate reading room. Second, published research often studies libraries broadly rather than seat claiming specifically, so inference draws on adjacent settings such as trains, cafes and waiting rooms. Transfer is justified where the structure matches: scarce places, portable possessions, limited staff enforcement and users who must coordinate without formal assignment. The results are therefore a framework for observation and policy, not a universal code for every reading room.\n\nNegative cases were essential to the comparison. Scenarios involving a bag reserving three seats, a group refusing to lower voices, belongings cleared without note, a newcomer challenged for sitting in a regular's place and a reader filming a dispute for social media were coded as failures of intention, proportion or repair. These cases prevent the framework from celebrating informal order uncritically. Informality can protect flexibility, but it can also hide privilege. A rule that exists only in regulars' heads is not a commons rule; it is a password. Negative cases show where libraries must make expectations explicit, especially for newcomers, children, disabled users and people whose first language is not the language of the posters on the wall [1]."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "The first finding is that possessions speak in a grammar of return. A laptop open beside a notebook says active work interrupted. A coat alone may say only that someone forgot it. A bag under a desk with no materials on top creates uncertainty. A printed note stating a return time transforms a private hope into a public claim that others can judge. Goffman's territorial markers are effective because they reduce ambiguity [1]. The clearer the signal, the less a newcomer must gamble on confrontation. Ambiguous claims produce hovering, whispered questions and resentment. Readers would rather know that a seat is taken for ten minutes than wonder whether it has been abandoned for two hours.\n\nDuration is judged proportionately, not by the clock alone. Five minutes to fetch a book is widely accepted. Twenty minutes for coffee may pass on a quiet day and fail during examinations. An hour for lunch is often treated as surrender, even if belongings remain. Users apply a moral arithmetic that weighs absence against demand. When seats are plentiful, generosity costs little. When every desk is claimed, each absent owner is imagined as taking a place from a visible person standing nearby. Fairness becomes concrete because the burden bearer has a face. Rules that ignore demand pressure therefore feel either lax or punitive depending on the hour.\n\nSecond, regulars possess an advantage that formal equality hides. They know which tables have working sockets, which corner escapes the door draught, when staff clear desks and how long a break can last. They may greet staff, recognise fellow regulars and receive warnings before belongings are moved. Newcomers lack this map. They choose a seat beside a noisy printer, leave belongings in a way that looks like abandonment, or hesitate to claim a desk that is actually free. Putnam's social capital appears here as practical knowledge and weak ties [3]. The room is open to all, but competence in using it is unevenly distributed.\n\nThis advantage can harden into territorial ownership. A regular who always takes the same window desk may begin to treat it as theirs, arriving early, spreading materials and reacting coldly when someone else sits there. Other users learn to avoid the seat even when it is empty. The library then contains invisible reservations created by reputation. Such ownership is efficient for the regular and corrosive for the commons. It tells newcomers that formal access matters less than seniority. Staff intervention is delicate because the regular may be a loyal, quiet user. Yet protecting one person's routine by surrendering a public desk converts loyalty into privilege.\n\nThird, silence is enforced through embarrassment more than authority. A look over glasses, a cleared throat, a pointed glance at a phone or a whispered please can restore quiet. These sanctions work because most users want to be seen as considerate. They fail when a group is absorbed, intoxicated by deadline panic, or convinced that its work is more urgent than others' concentration. Staff then become necessary, but calling staff itself breaks the room's spell. Leckie and Hopkins show that libraries contain multiple publics with different needs [4]. The silent room must protect one public without treating every sound from another as contamination.\n\nSound burdens are also unequal. A reader with a cough, a child who cannot yet whisper, a person using assistive technology, or a student discussing a group project under deadline may produce noise without disrespect. Headphones leak music; keyboards clatter; chairs scrape; a stomach rumbles in a quiet room. A rigid silence rule can punish bodies rather than behaviour. Given and Leckie's attention to everyday practice suggests that staff need discretion [5]. The relevant question is whether sound is brief, necessary and repaired by apology, or sustained, avoidable and indifferent to others. Civility lies in that distinction.\n\nFourth, power sockets and Wi-Fi have redrawn the geography of desire. A desk without a socket may be free while readers queue for a worse chair near power. Cables across walkways create trip hazards and territorial lines. A reader who unplugs another person's charger commits a small act of war. Foster and Gibbons' account of student work helps explain why devices, materials and collaboration spread beyond the single desk imagined by planners [7]. The modern claim includes electrical territory. Libraries that provide few sockets manufacture conflict and then blame users for competing. Design is therefore a fairness policy, whether managers recognise it or not.\n\nFifth, breaks reveal the difference between presence and productivity. Readers leave to pray, take medication, express milk, calm anxiety, collect a child, eat, or simply rest their eyes. A strict clearing rule may penalise those whose bodies or caring duties require interruption. A lax rule may let confident users reserve desks through lectures and lunches. The ethical task is to distinguish need from hoarding without forcing disclosure of private reasons. Time-stamped break cards, lockers, bookable short-stay desks and clear peak-hour limits can help. They make absence legible without demanding confession. Legibility protects both the absent reader and the person waiting.\n\nSixth, staff clearing is the moment when informal order becomes institutional judgement. Moving belongings to a shelf, leaving a note and recording the time can restore fairness. Clearing too early creates fury and accusations of theft. Clearing selectively creates suspicion of favouritism. Aabø and Audunson's account of library space as multi-use implies that staff must balance incompatible goods [6]. They protect quiet, access, safety and collections while absorbing anger from all sides. Their emotional labour is rarely counted in policy. A rule that requires constant patrol without staffing is not a rule but a hope. Managers must fund the enforcement they announce or design systems that need less of it.\n\nSeventh, the study room produces belonging through repeated co-presence. Readers recognise one another's coats, mugs, timetables and examination stress. A nod can become encouragement. Someone may watch belongings during a toilet break, share a charger, or warn that a desk is about to be cleared. Oldenburg's third place is transformed rather than contradicted [2]. Conversation is limited, but familiarity still grows. Klinenberg's social infrastructure argument captures why this matters beyond individual grades [10]. The room teaches strangers that they can share scarce quiet without constant supervision. That lesson is a civic achievement, fragile under overcrowding and neglect.\n\nThe same co-presence can exclude. Groups may save adjacent seats, spread bags and create a social wall that newcomers hesitate to cross. Language, dress, age or university affiliation can mark who looks like a proper reader. Audunson and colleagues' sharing infrastructure is not automatically inclusive [9]. Sharing must be organised so that the confident do not convert openness into capture. Visible rules, mixed seating types, staff presence at peak times and a range of noise zones help. A library with only silent desks forces group workers, children and people needing help into conflict with readers seeking quiet. Zoning is not segregation when it multiplies legitimate ways to belong.\n\nEighth, examination periods change the moral weather. Demand rises, sleep falls, and every seat acquires a story about future success or failure. A reserved desk can feel like stolen opportunity. Notes become sharper, staff are challenged, and users photograph abandoned places as evidence. Montgomery's design perspective shows why preparation matters before the crisis [8]. Extra rooms, extended hours, temporary desks, transparent clearing times and real-time seat information reduce the need for moral accusation. Without such measures, the library asks exhausted students to govern scarcity through politeness alone. Politeness is a resource, but it depletes under pressure.\n\nThe findings support a model of the temporary commons with three tests. Intention asks whether belongings and notes make return legible. Proportion asks whether absence duration is fair under current demand. Repair asks whether the claimant, the newcomer or staff can resolve inconvenience without humiliation. A claim passes when intention is clear, duration is proportionate and repair is available. It fails when possessions become a fence, absence stretches through peak demand, or enforcement falls on the least confident user. Table 1 summarises failure modes, Table 2 proposes design and policy responses, and the equation expresses legitimacy as rising with legibility and repair while falling as absence and scarcity multiply.\n\nPractice follows from the model. Libraries should publish peak and off-peak expectations, provide break cards or timers, add lockers so desks are not used as storage, multiply sockets, and separate silent, quiet and group zones. Staff should clear by transparent time rules, leave notes, and record where belongings were taken. Users should signal return, keep absences proportionate and release seats when plans change. Newcomers should be taught the grammar of claims rather than left to learn by embarrassment. The goal is a room where a laptop can hold a seat briefly without owning it, and where silence protects concentration without silencing need.\n\nNinth, food and drink reveal another boundary of the temporary commons. Water bottles are usually accepted because they support long work and rarely smell. Coffee may be tolerated in a lidded cup or banned to protect collections and keyboards. Hot food announces itself through smell and converts a desk into a dining table. The issue is not prudery about eating. It is whether one person's break becomes another person's distraction, allergy risk or damaged book. Readers who cannot afford cafes may need to eat somewhere warm. A library that bans all food without providing an eating area exports hunger to the street. A library that permits everything sacrifices quiet and cleanliness. Zoning again offers a humane compromise: protect silent desks, provide a place to eat, and enforce the boundary without shaming poverty.\n\nTenth, sleeping in the study room tests the difference between rest and occupation. A student who dozes over notes for ten minutes may be recovering enough to continue. A person who sleeps for hours across several chairs may be exhausted, unwell or without safe housing. Staff must respond with care rather than mere rule enforcement. Waking someone can be humiliating; ignoring them can block seats and create safeguarding concerns. The library's role as social infrastructure becomes visible here. It is one of the few indoor places where a person may sit without buying anything. That openness is precious and demanding. Policies should distinguish brief rest, medical concern and long occupation, and should connect staff to support services rather than forcing librarians to act as security alone.\n\nEleventh, children and teenagers change the soundscape and the moral imagination of the room. Younger users may whisper too loudly, move chairs, share chargers and treat the library as a social refuge after school. Adult readers may experience this as invasion, especially if they remember libraries as silent temples. Yet the public library that excludes youth noise also excludes youth. Separate spaces, homework clubs and staff who can redirect rather than expel help reconcile needs. The study room should not become an adults-only enclave by custom. Its silence is a tool for concentration, not a badge of maturity. A fair institution teaches younger users the grammar of claims and quiet while recognising that belonging must be learned somewhere.\n\nTwelfth, the view from a seat matters more than planners sometimes admit. Window desks offer daylight, a sense of time and relief from enclosed concentration. Interior desks may feel safer, warmer or less distracting. A seat facing a wall protects privacy; a seat facing the room allows people-watching and vigilance over belongings. These preferences are not trivial when work lasts for hours. They affect mood, posture and the willingness to remain. Regulars compete for views as well as sockets. Newcomers may not know which seats suffer glare at noon or cold air from a vent. Design that spreads daylight, power and privacy more evenly reduces the hierarchy of desks. Where hierarchy remains, transparent allocation becomes more important because the prize is real.\n\nThirteenth, leaving at closing time reveals whether the commons can end gracefully. Staff announce the final minutes, readers save work, return books, pack chargers and negotiate the last use of printers. A person in the middle of an application may plead for more time. Another may have nowhere warm to go. The closing ritual reminds everyone that the room's equality is scheduled. Opening hours are therefore part of fairness. Short hours favour those with quiet homes and flexible work. Longer hours, especially during examinations and winter, support people whose homes cannot provide study conditions. Debates about seat claiming should not distract from this larger allocation. The scarcest resource may not be a particular desk but the number of hours in which any desk is available at all.\n\nFourteenth, reservations and booking systems promise fairness but introduce new exclusions. A reader with a smartphone, institutional login and predictable timetable can book a desk days ahead. A reader with caring duties, shift work or no digital access may arrive spontaneously and find every seat reserved by absent planners. No-show bookings recreate hoarding in digital form. Libraries that adopt booking should release unclaimed seats quickly, keep some desks unbookable and provide help for users excluded by the system. Technology can make claims legible, but legibility is not the same as justice. The question remains who can plan, who must improvise and whose improvisation the institution treats as legitimate need rather than disorder.\n\nFifteenth, the presence of security staff or bag checks changes the meaning of entry. Some users feel safer when staff are visible, especially in the evening or after incidents. Others experience surveillance as suspicion, particularly teenagers, homeless readers and people whose belongings mark poverty. A library must protect users and collections without turning welcome into interrogation. Clear conduct rules, trained staff and restorative responses help. So does distinguishing dangerous behaviour from mere presence that makes comfortable users uneasy. The temporary commons depends on that distinction. If every unfamiliar person is treated as a risk, sharing becomes a privilege of those who already look like readers.\n\nSixteenth, gratitude and small reciprocities sustain the room in ways policy rarely records. A reader who returns a charger, warns a newcomer about clearing time, shares a socket or watches belongings during a break creates a micro-credit of trust. These acts are not evenly distributed; confident regulars may give help and receive deference in return. Still, they show that users are not only competitors for scarce desks. They can become co-guardians of the commons when norms make helping easy and safe. Libraries should recognise this labour without formalising it into obligation. A poster thanking users for releasing seats, a visible lost-property process and staff who model courtesy all strengthen the expectation that fairness is normal here.\n\nSeventeenth, the study room should be judged by who is missing as well as by who is present. If parents cannot bring children, if disabled readers cannot reach desks, if workers cannot arrive before closing, if teenagers feel watched or if people in poverty are moved on for sleeping, then calm inside may rest on exclusion outside. Counting occupied seats cannot reveal those absences. Outreach, accessible design, varied hours and partnerships with community groups can. The temporary commons is strongest when its rules are tested against the needs of people not yet in the room. That test prevents regulars' comfort from becoming the definition of public good and reminds the institution that sharing begins at the door."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article examined how a laptop, coat or notebook can claim a library seat in a room formally open to everyone. Its objective was to explain how seat claiming, silence and shared attention organise belonging under scarcity. The comparative analysis found that possessions speak in a grammar of return, duration is judged against demand, and regulars enjoy advantages that formal equality hides. Evidence from noise, sockets, breaks, staff clearing and examination pressure shows that fairness depends on design and enforcement as well as manners. The temporary commons model names three tests: intention, proportion and repair.\n\nThe conclusion contributes to sociology by treating the study room as social infrastructure rather than a silent container for individual work. It connects Goffman on territory, Oldenburg on third places and Putnam on trust to library research on place, sharing and design. A good study room lets readers be alone among others. It protects concentration without punishing bodies, caring duties or newcomers who have not yet learned the rules. Legitimacy rises when claims are legible, absences are proportionate and repair is available without humiliation.\n\nFuture research should observe peak and off-peak periods across public and university libraries, with attention to disability, age, caring responsibilities and examination calendars. Libraries can act now with break cards, lockers, more sockets, noise zones and transparent clearing rules. Therefore the fairest seat claim is temporary, visible and answerable to the person still standing. A library that achieves that balance has done more than allocate desks. It has shown strangers how to share quiet, power and time without turning a commons into private property.\n\nA study room can look uneventful to a visitor who sees only heads bent over screens and books. That calm is an achievement. It depends on readers signalling return, limiting absence, moderating sound and repairing friction before staff must intervene. It also depends on institutions providing enough seats, sockets, hours and zones for goodwill to remain plausible. When those conditions hold, strangers lend one another concentration by their presence. When they fail, a coat on a chair becomes a provocation and silence becomes a weapon. The difference lies not in human nature but in whether the temporary commons is designed and governed as a shared good.\n\nThat is why the quiet room deserves serious attention beyond examination results. It is a place where strangers lend one another concentration, where absence must be trusted and where fairness is practised in miniature. Enough seats, clear break rules, accessible design and humane enforcement will not solve educational inequality. They will, however, make one shared institution more worthy of the people who depend on it, including those whose homes offer no desk, no quiet and no reliable connection to the wider world of learning."
+    }
+  ],
+  "slug": "library-study-room-laptop-seat-claiming-silence-sociology",
+  "tables": [
+    {
+      "caption": "Failure modes in library seat claiming",
+      "rows": [
+        [
+          "Failure",
+          "Claim signal",
+          "Demand condition",
+          "Burden bearer"
+        ],
+        [
+          "Ambiguous absence",
+          "Coat alone, no note",
+          "Peak examination period",
+          "Newcomer hovering"
+        ],
+        [
+          "Hoarding",
+          "Laptop left through lunch",
+          "Every desk claimed",
+          "Standing reader"
+        ],
+        [
+          "Territorial capture",
+          "Regular spreads across desks",
+          "Repeated daily routine",
+          "Newcomer avoiding seat"
+        ],
+        [
+          "Punitive silence",
+          "Complaint about necessary sound",
+          "Rigid silent zone",
+          "Disabled or caring user"
+        ]
+      ],
+      "source": "Author synthesis of the reviewed public place and library space literature"
+    },
+    {
+      "caption": "Design and policy responses for study rooms",
+      "rows": [
+        [
+          "Problem",
+          "Response",
+          "Mechanism",
+          "Benefit"
+        ],
+        [
+          "Unclear absence",
+          "Break cards with return time",
+          "Makes intention legible",
+          "Fewer disputes"
+        ],
+        [
+          "Desk as storage",
+          "Lockers near study room",
+          "Separates storage from seat",
+          "More desks available"
+        ],
+        [
+          "Socket scarcity",
+          "Power at every table",
+          "Removes electrical territory",
+          "Fairer seat choice"
+        ],
+        [
+          "Noise conflict",
+          "Silent, quiet and group zones",
+          "Multiplies legitimate uses",
+          "Less punitive enforcement"
+        ]
+      ],
+      "source": "Author synthesis of the reviewed library space and social infrastructure literature"
+    }
+  ],
+  "title": "The laptop holds the seat: silence, claiming and the library temporary commons"
+}
