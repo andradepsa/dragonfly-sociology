@@ -1,100 +1,88 @@
 {
   "approved": [
     {
-      "slug": "playlist-repetition-recommendation-loop-taste-narrowing-audit-sociology",
-      "title": "Playlist Repetition and the Recommendation Loop: How Streaming Narrows Cultural Taste",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS303",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:43:14Z",
-      "published_long": "27 December 2026, 00:43 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how playlist repetition inside the streaming recommendation loop narrows taste and cultural consumption over time. This novel audit offers a new framework for judging personalization. The method is a theoretical analysis of an invented composite of 240 listeners followed for twelve weeks. Each of 144,000 plays is classified as self-chosen or recommended. Unique artists, top-ten concentration, new-artist share, genre breadth and skip rates are tracked weekly. Results show the recommended share rising from 38 to 71 percent of plays. Unique artists fall from 46 to 29 per listener per week. Top-ten artists rise from 22 to 41 percent of plays. New artists fall from 18 to 7 percent of plays. Those who listen most, and those still forming their taste, lose range fastest. A labelled diversity slot recovers much of the lost range at a modest skip cost. The conclusion is that abundance of catalogue does not guarantee variety of listening. Recommendation objectives should therefore include repertoire breadth, not only continuation.",
-      "keywords": [
-        "culture industry",
-        "music streaming",
-        "recommendation algorithms",
-        "cultural consumption",
-        "taste",
-        "consumerism"
-      ],
-      "code": "n7css69MAWAC"
-    },
-    {
-      "slug": "time-bank-hour-credits-reciprocity-co-production-sociology",
-      "title": "An Hour for an Hour: Time Bank Credits, Reciprocity and Co-Production in Neighbourhood Exchange",
+      "slug": "midwife-continuity-caseload-known-carer-trust-disclosure-sociology",
+      "title": "Known by One Midwife: Caseload Continuity, Trust and Disclosure in Maternity Care",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T22:02:24Z",
-      "published_long": "26 December 2026, 22:02 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how time banking turns an hour of help into a credit that can be spent on another person's hour, and why that simple rule sometimes builds durable reciprocity while sometimes fading after initial enthusiasm. The method is a structured qualitative review and comparative analysis of published research on time banks, complementary currencies, co-production and social capital in Britain, the United States and comparable settings. The findings show that equality of the hour is the moral core of the model, because it values care, companionship and practical help that markets price cheaply or ignore. The evidence also shows that credits alone do not create exchange. A broker or coordinator who knows members, matches requests, protects safeguarding and nudges dormant balances is the hidden infrastructure of reciprocity. Where brokerage is funded and membership is diverse, time banks support co-production, confidence and neighbourly ties. Where brokerage is withdrawn or offers cluster among the already confident, balances accumulate unspent and the scheme becomes a ledger of good intentions. The conclusion is that time banking contributes a distinctive sociology of worth, in which reciprocity is generalised across a community rather than balanced between two people, and its success depends on governing trust as carefully as counting hours.",
+      "published_at": "2026-12-26T22:13:23Z",
+      "published_long": "26 December 2026, 22:13 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how midwife continuity of care, organised through a named caseload midwife and a small backup team, changes the social relationship between a pregnant woman and the maternity service that attends her. The method is a structured qualitative review and comparative analysis of randomised trials, systematic reviews and sociological studies of caseload practice in Australia, Britain, Canada and New Zealand. The findings show that continuity works less through clinical technique than through being known over time. A woman who does not have to repeat her history discloses fear, violence, poverty and doubt earlier, and a midwife who expects to be present at the birth reads hesitation differently from a stranger working a shift. The same arrangement concentrates emotional labour and on-call availability in one professional, so its benefits depend on caseload size, backup cover and protected rest. The conclusion is that continuity of carer should be judged as a relational institution, not a staffing label. Services that promise a known midwife but roster her beyond endurance reproduce the fragmentation they claim to cure, while modest caseloads with honest backup convert trust into safer, less interventionist care.",
       "keywords": [
-        "time banking",
-        "hour credits",
-        "reciprocity",
-        "co-production",
-        "social capital",
-        "complementary currency"
+        "midwife continuity of care",
+        "caseload midwifery",
+        "relational continuity",
+        "trust",
+        "emotional labour",
+        "maternity services"
       ],
-      "code": "gPgviFxW4213"
+      "code": "zDsw1auFdIy9"
+    },
+    {
+      "slug": "nightclub-door-staff-discretion-refusal-discrimination-licensing-sociology",
+      "title": "Not Tonight: Door Staff Discretion, Refusal and Discrimination at the Nightclub Threshold",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T22:13:23Z",
+      "published_long": "26 December 2026, 22:13 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how door staff at nightclubs decide, in seconds and under commercial pressure, who enters and who is turned away, and how that discretion distributes safety, status and exclusion across the night-time city. The method is a structured qualitative review and comparative analysis of ethnographies of bouncers, licensing research, audit studies of dress-code discrimination and legal analysis of velvet-rope exclusion in Britain and the United States. The findings show that the door is a governance institution in miniature. Staff read clothing, group composition, intoxication, familiarity and perceived risk through occupational lore that can prevent violence and can also encode racial, gender and class bias behind neutral language about dress and attitude. Licensing and training professionalise the trade without removing the commercial incentive to compose a crowd that spends, photographs well and does not frighten other customers. The conclusion is that door discretion should be governed as a public decision made by private actors: recorded refusals, auditable criteria, diverse door teams and licensing conditions that treat discriminatory selection as a safety issue, not a matter of taste. A city that licenses the night must also license the threshold.",
+      "keywords": [
+        "nightclub door staff",
+        "bouncers",
+        "velvet rope discrimination",
+        "night-time economy",
+        "licensing",
+        "dress codes"
+      ],
+      "code": "nvIYF2biWWiC"
+    },
+    {
+      "slug": "tool-library-borrowing-membership-maintenance-repair-sharing-sociology",
+      "title": "Borrow the Drill, Keep the Street: Tool Libraries, Trust and Maintenance",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T22:13:23Z",
+      "published_long": "26 December 2026, 22:13 UTC (GMT)",
+      "abstract": "The objective of this study is to explain how a tool library, where members borrow drills, ladders, sanders and garden equipment instead of owning them, reorganises the social relations of household maintenance. The method is a structured qualitative review and comparative analysis of case studies of libraries of things, sharing-economy research and studies of repair and collaborative consumption in Britain, Denmark and North America. The findings show that borrowing succeeds when the library solves three problems at once: trust that tools will return usable, competence that borrowers can use them safely, and maintenance that keeps a shared stock alive between loans. Membership fees, deposits, late rules and repair benches are therefore not administrative detail but the institution itself. Where those arrangements are weak, shelves fill with broken donations and confident hobbyists capture the stock. Where they are strong, occasional users gain access to equipment they could never justify buying, and skill circulates with the objects. The conclusion is that a tool library should be judged as a commons with a workbench, not a rental shop with nicer branding. Its environmental promise depends on displacing purchases, and its social promise depends on who feels entitled to borrow.",
+      "keywords": [
+        "tool library",
+        "library of things",
+        "sharing economy",
+        "repair",
+        "commons",
+        "access over ownership"
+      ],
+      "code": "5vsWTOtjH9uZ"
     }
   ],
   "rejected": [
     {
-      "file": "community-land-trust-resale-formula-stewardship-affordability-sociology.json",
+      "file": "warehouse-robot-wristband-pace-quota-rest-break-audit-sociology.json",
       "reasons": [
-        "content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)",
-        "theme already published or too similar to published 'community-land-trust-meetings-and-permanent-affordability' title 'Community land trust meetings and permanent affordability' (title word overlap 50%/21%, must be under 40%; shared words: ['community', 'land', 'trust']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "theme already published or too similar to published 'algorithmic-warehouse-work-wristband-monitoring-sociology-review' title 'Algorithmic warehouse work and wristband monitoring: who sets the pace when the robot arrives?' (title word overlap 56%/33%, must be under 40%; shared words: ['pace', 'robot', 'sets', 'warehouse', 'wristband']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: community-land-trust-resale-formula-stewardship-affordability-sociology | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 99/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n2. theme already published or too similar to published 'community-land-trust-meetings-and-permanent-affordability' title 'Community land trust meetings and permanent affordability' (title word overlap 50%/21%, must be under 40%; shared words: ['community', 'land', 'trust']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "metal-detecting-rally-finds-recording-permission-heritage-sociology.json",
-      "reasons": [
-        "theme already published or too similar to published 'metal-detectorists-recording-finds-with-a-museum-liaison-officer' title 'Metal detectorists recording finds with a museum liaison officer' (title word overlap 43%/21%, must be under 40%; shared words: ['finds', 'metal', 'recording']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: metal-detecting-rally-finds-recording-permission-heritage-sociology | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'metal-detectorists-recording-finds-with-a-museum-liaison-officer' title 'Metal detectorists recording finds with a museum liaison officer' (title word overlap 43%/21%, must be under 40%; shared words: ['finds', 'metal', 'recording']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-deviance-mobility-study-groups-equity-and-access-306.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' title 'Culture and Deviance in Study Groups: Methods And Evidence' (title word overlap 50%/33%, must be under 40%; shared words: ['deviance', 'groups', 'study']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-deviance-mobility-study-groups-equity-and-access-306 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'sociology-culture-deviance-study-groups-methods-and-evidence-66' title 'Culture and Deviance in Study Groups: Methods And Evidence' (title word overlap 50%/33%, must be under 40%; shared words: ['deviance', 'groups', 'study']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-religion-mobility-university-classrooms-equity-and-access-304.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-religion-mobility-university-classrooms-equity-and-access-304 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-urbanisation-mobility-teacher-training-equity-and-access-305.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' title 'Identity and Urbanisation in Workplace Training: Equity And Access' (title word overlap 67%/50%, must be under 40%; shared words: ['access', 'equity', 'training', 'urbanisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-urbanisation-mobility-teacher-training-equity-and-access-305 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/14 reference titles are about this theme (title/keywords); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' title 'Identity and Urbanisation in Workplace Training: Equity And Access' (title word overlap 67%/50%, must be under 40%; shared words: ['access', 'equity', 'training', 'urbanisation']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'sociology-identity-urbanisation-workplace-training-equity-and-access-40' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: warehouse-robot-wristband-pace-quota-rest-break-audit-sociology | discipline: Sociology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'algorithmic-warehouse-work-wristband-monitoring-sociology-review' title 'Algorithmic warehouse work and wristband monitoring: who sets the pace when the robot arrives?' (title word overlap 56%/33%, must be under 40%; shared words: ['pace', 'robot', 'sets', 'warehouse', 'wristband']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 318446,
+  "batch_inbox_bytes": 168886,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-n7css69MAWAC",
-    "Dragonfly-gPgviFxW4213"
+    "Dragonfly-zDsw1auFdIy9",
+    "Dragonfly-nvIYF2biWWiC",
+    "Dragonfly-5vsWTOtjH9uZ"
   ]
 }
