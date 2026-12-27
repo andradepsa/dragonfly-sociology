@@ -1,111 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "meals-on-wheels-doorstep-check-nutrition-loneliness-safeguarding-sociology",
-      "title": "More Than the Meal: Doorstep Checks, Nutrition and Loneliness in Meals on Wheels",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:59:54Z",
-      "published_long": "26 December 2026, 21:59 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how meals on wheels doorstep checks affect nutrition, loneliness and safeguarding among older adults living alone. The method is a structured synthesis of trials, programme evaluations and sociological theory on weak ties, social support and everyday ritual. The analysis compares delivery frequency, driver continuity, conversation length, referral routes and the handling of unanswered doors. Results show that the meal matters most when a familiar driver notices change, speaks briefly without intruding, and can trigger help quickly. Evidence also shows that rushed, rotating or purely logistical delivery weakens trust and misses early warning signs. The conclusion is that doorstep checks should be designed, staffed and measured as care work, not treated as a free extra attached to food transport. Therefore commissioners should fund continuity, training, escalation time and feedback to families alongside meals themselves. The framework also specifies audit indicators for continuity, timing, referral completion and dignity, so social value can be tested rather than merely asserted by providers or commissioners in annual reports.",
-      "keywords": [
-        "meals on wheels",
-        "doorstep check",
-        "older adults",
-        "loneliness",
-        "nutrition",
-        "safeguarding"
-      ],
-      "code": "BGMxXqTxx3qA"
-    },
-    {
-      "slug": "school-uniform-bank-exchange-stigma-growth-cost-sociology",
-      "title": "The Blazer Rail: School Uniform Banks, Stigma and the Cost of Growing Up",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "research",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-26T21:59:54Z",
-      "published_long": "26 December 2026, 21:59 UTC (GMT)",
-      "abstract": "The objective of this study is to explain how school uniform banks and uniform exchange schemes affect stigma, family budgets and belonging among children who grow out of clothes faster than incomes rise. The method is a structured synthesis of child poverty research, school-cost surveys, policy guidance and sociological theory on shame, distinction and recognition. The analysis compares referral rules, stock quality, sizing, privacy, location and whether exchange is open to every family. Results show that universal, well-stocked exchange protects dignity and belonging, while proof-of-poverty referral can reproduce the stigma it aims to relieve. Evidence also shows that blazers, shoes and branded items create the sharpest cost and visibility problems. The conclusion is that uniform banks should be designed as ordinary school infrastructure, not as charity for marked children. Therefore schools should normalise exchange, limit branded requirements and measure take-up without labelling users. The framework also gives schools audit indicators for successful matches, unmet size requests, stock quality and pupil belonging, so dignity can be monitored without publicly labelling the families who use exchange most.",
-      "keywords": [
-        "school uniform bank",
-        "child poverty",
-        "stigma",
-        "uniform exchange",
-        "school costs",
-        "dignity"
-      ],
-      "code": "5lzZToSCRwYL"
-    },
-    {
-      "slug": "unpaid-care-time-diary-recall-gap-household-labour-audit-sociology",
-      "title": "Unpaid Care Time by Diary and Recall: How Fragmented Household Labour Disappears",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS401",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-27T00:28:01Z",
-      "published_long": "27 December 2026, 00:28 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how unpaid care time changes when household labour is measured by a time diary rather than by weekly recall. The method is a theoretical analysis of an invented composite of two hundred households. Each adult reports care in two ways for the same week. The diary records ten minute episodes, main activities, secondary activities and fragmentation. Recall asks for one remembered weekly total. The results show a diary total of 4.2 hours per day for women and 1.6 hours for men. Recall gives 2.9 hours for women and 1.4 hours for men. The measured gender gap therefore falls from 2.6 hours to 1.5 hours under recall. Secondary care and short episodes explain most of the missing time. The conclusion is that recall does not merely add random error. It systematically hides fragmented, simultaneous and routine care. A diary audit, with secondary activity and episode counts, gives a fairer account of household labour, gender inequality, rest and the real cost of care.",
-      "keywords": [
-        "unpaid care",
-        "time diary",
-        "household labour",
-        "gender inequality",
-        "recall bias",
-        "fragmentation"
-      ],
-      "code": "jusnLUhDhwGI"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "informal-economy-sheep-stations-in-new-zealand-through-friendship-networks.json",
-      "reasons": [
-        "Theoretical Background must cite at least 2 distinct recognized scientific sources beyond BNCC (it cites [3, 4, 5, 6, 3, 4]; recognized among them: ['OpenAlex']); cite recognized reference(s) [1]=Annual Reviews, [2]=OpenAlex, [3]=OpenAlex, [4]=OpenAlex, [5]=OpenAlex, [6]=OpenAlex, [7]=SAGE Journals, [8]=OpenAlex, [9]=OpenAlex, [10]=OpenAlex inside Theoretical Background itself, from at least 2 different sources",
-        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: informal-economy-sheep-stations-in-new-zealand-through-friendship-networks | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. Theoretical Background must cite at least 2 distinct recognized scientific sources beyond BNCC (it cites [3, 4, 5, 6, 3, 4]; recognized among them: ['OpenAlex']); cite recognized reference(s) [1]=Annual Reviews, [2]=OpenAlex, [3]=OpenAlex, [4]=OpenAlex, [5]=OpenAlex, [6]=OpenAlex, [7]=SAGE Journals, [8]=OpenAlex, [9]=OpenAlex, [10]=OpenAlex inside Theoretical Background itself, from at least 2 different sources\n2. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "library-of-things-borrowing-drill-trust-repair-sociology.json",
-      "reasons": [
-        "theme already published or too similar to published 'library-fine-abolition-and-trust-in-borrowers' title 'Library fine abolition and trust in borrowers' (title word overlap 40%/20%, must be under 40%; shared words: ['library', 'trust']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: library-of-things-borrowing-drill-trust-repair-sociology | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'library-fine-abolition-and-trust-in-borrowers' title 'Library fine abolition and trust in borrowers' (title word overlap 40%/20%, must be under 40%; shared words: ['library', 'trust']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "meritocracy-kindergartens-in-denmark-through-care-relationships.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: meritocracy-kindergartens-in-denmark-through-care-relationships | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "second-generation-integration-call-centre-workers-in-bangalore-through-work-and-labour.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'wedding-photographers-and-the-labour-of-happy-evidence' title 'Wedding photographers and the labour of happy evidence' (title word overlap 40%/12%, must be under 40%; shared words: ['evidence', 'labour']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: second-generation-integration-call-centre-workers-in-bangalore-through-work-and-labour | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 reference titles are about this theme (title/keywords); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'wedding-photographers-and-the-labour-of-happy-evidence' title 'Wedding photographers and the labour of happy evidence' (title word overlap 40%/12%, must be under 40%; shared words: ['evidence', 'labour']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 327059,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-BGMxXqTxx3qA",
-    "Dragonfly-5lzZToSCRwYL",
-    "Dragonfly-jusnLUhDhwGI"
-  ]
+  "code_check": []
 }
