@@ -1,20 +1,36 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "migrant-construction-workers-remittances-and-village-house-building.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      "slug": "conscientious-objector-tribunal-sincerity-test-conscience-state-sociology",
+      "title": "Conscientious Objector Tribunals and the Social Judgement of Sincerity",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-27T03:06:44Z",
+      "published_long": "27 December 2026, 03:06 UTC (GMT)",
+      "abstract": "Conscientious objector tribunals ask citizens to prove an inner conviction before officials who must decide whether refusal of military service is sincere, religious, political or merely convenient. The objective of this study is to explain how sincerity tests distribute recognition unevenly among applicants with different vocabularies, communities and life histories. The method combines a synthesis of legal and sociological research with scenario calculations comparing tribunal designs. The results show that hearings reward applicants who can narrate conscience in familiar theological or philosophical language, while equally committed objectors with inarticulate, newly formed or minority beliefs face higher burdens of proof. Findings indicate that written evidence, community attestation, alternative service and appeal rights reduce the penalty for unfamiliar expression. The conclusion is that a fair tribunal should test consistency of conduct over time rather than fluency in an approved script, because conscience is a social biography before it is a courtroom performance. This contribution extends sociology of religion and citizenship by treating sincerity as an institutional judgement shaped by cultural capital, boundary work and state suspicion.",
+      "keywords": [
+        "conscientious objection",
+        "sincerity",
+        "military service",
+        "conscience",
+        "citizenship",
+        "tribunals"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: migrant-construction-workers-remittances-and-village-house-building | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+      "code": "BnGCGyoCOyoj"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 47886,
+  "batch_inbox_bytes": 45730,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-BnGCGyoCOyoj"
+  ]
 }
