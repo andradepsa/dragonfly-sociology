@@ -1,0 +1,293 @@
+{
+  "abstract": "The objective of this article is to audit how the measured income disadvantage of households whose reference person is a Black woman changes with three table-design choices. The method is a theoretical audit of a declared invented composite with 4,000 households, divided equally among four reference-person groups defined by sex and colour or race. The audit compares household income totals, per capita income and equivalised income, and then reclassifies the same Black-woman-reference households under three definitions of headship. The results show a mean income ratio against white-man-reference households of 0.50 in household totals, 0.39 per capita and 0.47 after modified OECD equivalisation. Restricting the group to households with no resident adult man lowers its mean income from 2,400 to 2,000 invented units, while a main-earner definition gives 2,207.69 units. The conclusion is that denominator and headship choices move the size of the gap without removing it, so published tables should report composition, definitions and more than one income concept together.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; every household, count, income, rent, care hour and subgroup in the composite is an invented teaching construction declared as such in the abstract, text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Per capita ratio: (2,400 / 3.2) / (4,800 / 2.5) = 750 / 1,920 = 0.39",
+    "Decomposition: 0.50 x (2.5 / 3.2) = 0.50 x 0.78125 = 0.390625",
+    "Modified OECD factor, Black-woman group: 1 + 0.5 x 0.4 + 0.3 x 1.8 = 1.74",
+    "Equivalised ratio: (2,400 / 1.74) / (4,800 / 1.63) = 1,379.31 / 2,944.79 = 0.47",
+    "Square-root ratio: (2,400 / 1.7889) / (4,800 / 1.5811) = 1,341.64 / 3,035.79 = 0.44",
+    "Headship split check: (600 x 2,000 + 400 x 3,000) / 1,000 = 2,400 units",
+    "Main-earner mean: (540 x 1,900 + 240 x 2,900) / 780 = 2,207.69 units",
+    "Income per earner: 2,400 / 1.3 = 1,846.15 units versus 4,800 / 1.8 = 2,666.67 units, ratio 0.69",
+    "Child benefit cost: 1,000 x 1.8 x 200 = 360,000 units per month; targeted cost 540 x 2 x 200 = 216,000 units",
+    "After-rent per capita income: (2,400 - 720) / 3.2 = 525 units versus (4,800 - 960) / 2.5 = 1,536 units"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "female-headed households",
+    "Black women",
+    "reference person",
+    "per capita income",
+    "equivalence scale",
+    "Brazil"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T07:33:00Z",
+  "references": [
+    {
+      "authors": "Instituto Brasileiro de Geografia e Estatística",
+      "database": "ibge",
+      "source": "Instituto Brasileiro de Geografia e Estatística",
+      "source_site": "https://www.ibge.gov.br/",
+      "title": "Desigualdades sociais por cor ou raça no Brasil",
+      "url": "https://www.ibge.gov.br/",
+      "year": 2022
+    },
+    {
+      "authors": "Santos, L. A.; Pérez-Escamilla, R.; Cherol, C. C. S.; Ferreira, A. A.; Salles-Costa, R.",
+      "database": "plos",
+      "source": "PLOS Global Public Health",
+      "source_site": "https://journals.plos.org/",
+      "title": "Gender, skin color, and household composition explain inequities in household food insecurity in Brazil",
+      "url": "https://doi.org/10.1371/journal.pgph.0002324",
+      "year": 2023
+    },
+    {
+      "authors": "Collins, P. H.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.routledge.com/",
+      "title": "Black Feminist Thought: Knowledge, Consciousness, and the Politics of Empowerment",
+      "url": "https://www.routledge.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Trias-Prats, R.; Esteve, A.",
+      "database": "wiley",
+      "source": "Population and Development Review",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Rising Female-Headed Households: Shifts in Living Arrangements or Heightened Gender Symmetry?",
+      "url": "https://doi.org/10.1111/padr.12692",
+      "year": 2025
+    },
+    {
+      "authors": "Chant, S.",
+      "database": "emerald",
+      "source": "International Journal of Gender and Entrepreneurship",
+      "source_site": "https://www.emerald.com/",
+      "title": "Exploring the feminisation of poverty in relation to women's work and home-based enterprise in slums of the Global South",
+      "url": "https://doi.org/10.1108/IJGE-09-2012-0035",
+      "year": 2014
+    },
+    {
+      "authors": "Buhmann, B.; Rainwater, L.; Schmaus, G.; Smeeding, T. M.",
+      "database": "wiley",
+      "source": "Review of Income and Wealth",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Equivalence Scales, Well-Being, Inequality, and Poverty: Sensitivity Estimates Across Ten Countries Using the Luxembourg Income Study Database",
+      "url": "https://doi.org/10.1111/j.1475-4991.1988.tb00564.x",
+      "year": 1988
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "What are equivalence scales? OECD Project on Income Distribution and Poverty",
+      "url": "https://www.oecd.org/",
+      "year": 2009
+    },
+    {
+      "authors": "Sen, A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Inequality Reexamined",
+      "url": "https://academic.oup.com/",
+      "year": 1992
+    },
+    {
+      "authors": "Marteleto, L. J.",
+      "database": "springer",
+      "source": "Demography",
+      "source_site": "https://link.springer.com/",
+      "title": "Educational inequality by race in Brazil, 1982-2007: structural changes and shifts in racial classification",
+      "url": "https://doi.org/10.1007/s13524-011-0084-6",
+      "year": 2012
+    },
+    {
+      "authors": "Neves, M. C. R.",
+      "database": "scielo",
+      "source": "Nova Economia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Unpacking multidimensional poverty in Brazil through a gendered perspective",
+      "url": "https://doi.org/10.1590/0103-6351/9046",
+      "year": 2026
+    },
+    {
+      "authors": "Medeiros, M.; Costa, J.",
+      "database": "elsevier",
+      "source": "World Development",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Is there a feminization of poverty in Latin America?",
+      "url": "https://doi.org/10.1016/j.worlddev.2007.02.011",
+      "year": 2008
+    },
+    {
+      "authors": "Atkinson, A. B.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/",
+      "title": "Inequality: What Can Be Done?",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A census table can place one group at the bottom of an income ranking in a single line. In Brazil, households whose reference person is a Black woman repeatedly occupy that position in official social indicators [1]. The line looks simple. It hides at least three decisions made before any number reached the page. Someone decided who counts as the reference person. Someone decided whether income would be divided by residents, by equivalent adults, or not divided at all. Someone also decided which households belong inside each compared group. This article audits those decisions rather than treating the final ranking as a transparent photograph of inequality.\n\nThe catalogue variant behind this study describes census households headed by Black women with the lowest mean income in the country. That statement is a starting point, not the whole analysis. A household total rewards units with more earners. Per capita income penalises units with more children, because each child counts as a full consumer. Equivalised income sits between those poles, since it assumes that housing, energy and durable goods are partly shared. None of the three concepts is neutral. Each one encodes a view about needs, sharing and the cost of raising children [2].\n\nBrazilian research gives strong reasons to keep the group visible. Studies of food insecurity find the highest risk among households referenced by Black or brown single mothers with young children [2]. Official statistics likewise show racial and gender disadvantages reinforcing each other across earnings, informality and poverty [1]. An audit of measurement must therefore avoid a familiar trap. Showing that a gap changes size under another denominator does not show that the gap was invented by arithmetic. It shows which part of the disadvantage comes from low earnings, which part from household composition, and which part from the label attached to the household.\n\nAll numerical examples in this article come from an invented composite declared here at the outset. The composite contains 4,000 households, with exactly 1,000 in each of four groups. The groups are defined by the sex and colour or race of the reference person: Black women, white women, Black men and white men. Equal group sizes are an audit device, not a claim about population shares. Incomes are stated in invented monthly units, not in reais. No real family, municipality or survey respondent stands behind any count, mean or percentage used below.\n\nThe central question is deliberately narrow. How much of the distance between Black-woman-reference households and white-man-reference households survives when the denominator changes? A second question follows from the first. How much does the group itself change when headship means absence of an adult man, or being the main earner, instead of being named as reference person? The answers matter for policy design. Eligibility rules usually divide income by household size. Public debate usually quotes a single mean. If the two operations point to different populations, a programme can miss the very households that the headline table made visible.\n\nThree findings organise the argument. First, the ordering of the four groups never changes in the composite, under any income concept tested. Second, the measured ratio moves a great deal, from 0.39 per capita to 0.50 for undivided household totals. Third, redefining headship changes both the size and the mean income of the Black-woman group, even though nobody earns a unit more or less. Measurement choices therefore govern magnitude and membership, while the underlying disadvantage remains visible through every lens applied here.\n\nConsider what a reader actually learns from the headline mean alone. The reader learns that one group receives less money per household than another. The reader does not learn how many people that money must feed. Nor does the reader learn how many earners produced it, or whether a pension, a wage or a cash transfer supplied it. Each missing detail suggests a different remedy. Low pay points towards labour-market policy. Many children per earner points towards child benefits and care services. Dependence on transfers points towards benefit levels and coverage. A table that hides composition also hides the choice among remedies.\n\nThe composite is built to make those hidden details visible one at a time. Its Black-woman-reference households average 3.2 residents, against 2.5 in white-man-reference households. They average 1.8 children and 1.4 adults, against 0.6 children and 1.9 adults in the comparison group. Mean monthly income is 2,400 units in the first group and 4,800 in the second. Those four numbers already contain the whole denominator dispute. Dividing by residents widens the gap, because the poorer group is larger. Dividing by equivalent adults narrows it again, because children receive a weight below one.\n\nA fair objection should be stated early. An invented composite cannot estimate any real Brazilian quantity. Its group sizes are equal by construction, and its means were chosen for transparent arithmetic. The value of the exercise is diagnostic, not descriptive. It shows exactly how a published ratio would move if composition differed in the stated way. Real tables can then be checked for the same sensitivities using real microdata. The audit protocol, rather than any single invented number, is the contribution offered here. It provides a new framework for reading headship tables before they guide eligibility rules.\n\nThe argument proceeds from the table outward. It first examines the concepts that define headship and equivalence. It then states the composite inputs and audit rules in full. Next it applies each rule and records how ratios, headcounts and group means respond. A short reporting standard closes the analysis. Readers pressed for time can take the three headline ratios from the abstract. Readers designing programmes should stay for the eligibility counts, where measurement choices become inclusion and exclusion decisions."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Intersectionality explains why the four-group table is not a decorative cross-tabulation. Race and gender do not operate as separate penalties that can simply be added together. Black women face labour markets, care obligations and housing conditions shaped by both hierarchies at once [3]. A table that reported only women, or only Black Brazilians, would average away the position this article examines. The reference-person format at least keeps that position named. Its weakness lies elsewhere, in what the label silently assumes about authority, earnings and dependence inside the home.\n\nHeadship is a relational label before it is an economic one. Censuses need one person from whom kinship ties to other residents can be described. Respondents often name an older man when one is present, even where a woman manages money and care. Recent global evidence shows female headship rising both because living arrangements changed and because women are increasingly named even with a male partner present [4]. The label therefore mixes demography, custom and recognition. Treating every female-reference household as a woman alone with children misreads a large share of cases [4].\n\nChant warned that equating women-headed households with the poorest of the poor can become a misleading stereotype [5]. Some such households receive pensions, remittances or support from adult children. Others are headed by women precisely because a partner migrated for work and sends money home. The opposite error is equally possible. A woman may carry nearly all care and expenses inside a household officially referenced by a man. Headship categories thus contain both concealed hardship and concealed resources. Any audit has to open the category instead of merely ranking it.\n\nThe denominator problem has a long technical literature. Buhmann and co-authors showed that poverty and inequality rankings can shift systematically with the equivalence scale chosen [6]. Per capita division assumes no economies of scale at all. A second resident is treated as costing exactly as much as the first. The modified OECD scale instead weights the first adult as 1, each additional adult as 0.5 and each child under fourteen as 0.3 [7]. The square-root scale divides by the square root of household size. Each scale is a compromise between simplicity and a theory of shared consumption.\n\nChildren sit at the centre of this compromise. A child needs food, clothing, transport and school materials that cannot be shared like a roof. Yet a child also uses the same refrigerator, lighting and dwelling space as everyone else. Weighting a child at 0.3 may understate food costs in poor households, where food absorbs a large budget share. Weighting a child at 1.0 may overstate the marginal cost of housing. Because Black-woman-reference households contain more children in the composite, this single parameter moves their measured position more than it moves smaller households.\n\nIncome itself is also an incomplete measure of living standards. Sen argued that resources matter through what people can actually do and be with them [8]. Two households with equal equivalised income may differ in rent, debt, disability costs, travel time and exposure to violence. Unpaid care time is especially relevant here. A reference woman providing twenty-eight hours of weekly care cannot convert income into rest, study or extra earnings as freely as someone providing twelve hours. The audit keeps income central because tables and eligibility rules do, but it records time and housing costs as checks on what income misses.\n\nBrazilian racial classification adds another layer. Official statistics distinguish branca, preta and parda, and often combine preta and parda as negra for analysis [1]. This article follows that combined usage in English as Black, while noting that preta and parda households are not identical. Research on schooling shows that racial disadvantage persists across cohorts even as levels improve [9]. Similar persistence in income should not be read as individual failure. It reflects accumulated differences in schooling, occupation, neighbourhood, inheritance and exposure to discrimination over generations.\n\nMultidimensional approaches reinforce the point from another direction. A gendered poverty index for Brazil finds Black women among the most deprived groups across education, employment, income and living standards [10]. Income tables capture only one of those dimensions. When several dimensions point the same way, disputes about a denominator should not be mistaken for disputes about whether disadvantage exists. The proper use of an audit is narrower and more useful. It identifies which policy lever each number can actually guide, and which households each rule would include or exclude.\n\nReference-person status also interacts with age. An elderly widow living with adult children may be named as reference because the dwelling is hers. Her pension may support the whole household, or her children may support her. A young mother in a rented room may be named because no other adult is present. Both cases enter the same statistical group. Their needs, assets and policy options differ sharply. Age and household extension therefore belong beside any headship table, not in a technical annex that few readers reach.\n\nLatin American evidence cautions against assuming a simple feminisation of poverty. Medeiros and Costa found that female headship and poverty trends do not move in lockstep across countries and periods [11]. Rising female headship can reflect widowhood, separation, migration, later marriage or greater recognition of women as reference persons. Some of those paths raise measured poverty, while others do not. The composition of the category changes even when its name stays fixed. Comparisons over time need the same audit as comparisons across groups at one moment.\n\nFinally, inequality measures answer different moral questions. Atkinson argued that policy should state explicitly whose position it aims to improve and by how much [12]. A ratio between group means speaks about relative distance. A poverty headcount speaks about falling below a floor. A count of children in low-income households speaks about exposure during childhood. These measures can move in different directions after the same reform. Choosing among them is a public decision, not a clerical detail left to whoever formats the table.\n\nThese literatures converge on one caution. A category built for describing kinship should not be asked, without adjustment, to identify economic responsibility, poverty risk and programme eligibility at once [5]. Each task needs its own definition, stated plainly. When one label performs all three tasks silently, disagreements about numbers become disagreements about people. The audit below separates the tasks so that each definition can be judged against the job it is actually doing."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses one invented composite population and applies several measurement rules to it without changing any household. Each of the four reference-person groups contains 1,000 households. Mean monthly household income is 2,400 units for Black-woman-reference households, 3,600 for white-woman-reference households, 3,300 for Black-man-reference households and 4,800 for white-man-reference households. Mean household size is 3.2, 2.4, 3.0 and 2.5 residents in the same order. These inputs are assumptions declared for inspection. They are not estimates, forecasts or disguised survey results.\n\nComposition inputs separate adults from children under fourteen. Black-woman-reference households average 1.4 adults and 1.8 children. White-woman-reference households average 1.6 adults and 0.8 children. Black-man-reference households average 1.8 adults and 1.2 children. White-man-reference households average 1.9 adults and 0.6 children. Each pair sums to the stated household size. The pattern is intentionally clear rather than realistic in every detail. It lets the reader trace each later ratio back to a small set of visible assumptions.\n\nThree income concepts are calculated for every group. Household income is the undivided monthly total. Per capita income divides that total by mean household size. Equivalised income divides it by the modified OECD factor, defined as 1 plus 0.5 for each additional adult plus 0.3 for each child [7]. A square-root variant is also reported as a sensitivity check. Because group means are used, the calculations describe a representative household in each group. They do not reproduce the distribution of individual households around those means.\n\nTwo poverty-style headcounts complement the means. A per capita line of 800 units classifies 54 percent of Black-woman-reference households as below the line. The corresponding shares are 22 percent for white-woman-reference, 34 percent for Black-man-reference and 12 percent for white-man-reference households. An equivalised line of 1,400 units gives shares of 41, 18, 27 and 10 percent in the same order. The two lines are separate published-style indicators with their own thresholds. Their rates should not be read as the same welfare standard measured twice.\n\nThe headship audit then reclassifies only the 1,000 Black-woman-reference households. Under the reference-person definition, all 1,000 remain in the group, with mean income of 2,400 units. Of these, 600 have no resident adult man and average 2,000 units. The other 400 contain a resident adult man and average 3,000 units. The weighted mean returns exactly to 2,400 units. This internal consistency check matters, because reclassification exercises often change group means without showing where the excluded households went.\n\nA main-earner definition keeps households where the woman earns more than any other resident. Among the 600 households with no adult man, she is the main earner in 540 cases, averaging 1,900 units. In the remaining 60, a pension or another relative provides the largest income, and the mean is 2,900 units. Among the 400 households with a resident adult man, the woman is the main earner in 240 cases, averaging 2,900 units. The main-earner group therefore contains 780 households. Its mean income is 2,207.69 units, calculated from the stated subgroup totals.\n\nAdditional composite descriptors test interpretations that income alone cannot settle. Mean earners per household are 1.3 in the Black-woman group and 1.8 in the white-man group. Children under fourteen are present in 68 percent of the first group and 34 percent of the second. Unpaid care and domestic work by the reference person averages 28 hours a week against 12 hours. Rent averages 720 units in the first group and 960 in the second. Income sources also differ, with work supplying 62 percent of income in one group and 86 percent in the other.\n\nThree checks guard the arithmetic. First, every subgroup split must reproduce the group total from which it came. Second, every ratio must be recoverable from the published inputs without hidden rounding. Third, sensitivity tests must vary one parameter at a time, so the reader can see which assumption drives each movement. The child weight is varied from 0 to 0.5, household size is equalised counterfactually, and a child benefit is priced. What cannot be proved from the composite is stated as a limitation rather than filled with plausible decoration.\n\nThe order of presentation follows the order in which a reader meets a published table. First comes the headline mean, then the denominator, then the membership rule. Reversing that order would bury the audit under definitions before showing why they matter. Each step changes exactly one element while holding the households fixed. When the ratio moves, the cause is therefore visible. When it refuses to move, that stability is also informative, because it separates robust findings from artefacts of presentation.\n\nColour or race is treated throughout as a social classification recorded in statistics, not as a biological explanation [1]. The combined Black category follows the Brazilian practice of joining preta and parda responses [9]. That convention has analytical and political reasons, since both groups face similar disadvantages on many indicators. It can still hide differences between them. A fuller audit with real microdata should report preta and parda households separately beside the combined figure. The composite keeps four groups only to preserve transparent arithmetic.\n\nNo sampling uncertainty attaches to these calculations, because nothing was sampled. The relevant uncertainty is conceptual. Would another denominator, another headship rule or another child weight change the conclusion? Sensitivity ranges answer that question more honestly than invented confidence intervals would. Readers who dislike a particular assumption can substitute their own value and repeat the division. That reproducibility is the standard this audit sets for published tables as well.\n\nRounding follows a fixed rule throughout. Ratios are shown to two decimal places, means to two places where division produces fractions, and percentages as whole numbers. Underlying subgroup totals are exact integers, so any reader can reproduce the means before rounding. Where a rounded figure appears in a table, the text gives the inputs needed to recover it. This matters because small rounding differences can look like substantive disagreements when tables from different agencies are compared side by side.\n\nOne further boundary deserves emphasis. The composite treats income as received by the household and shared according to the denominator being tested. Real sharing is negotiated, unequal and sometimes contested [5]. A woman may control food money but not rent money. An adult child may keep most earnings while contributing to utilities. Denominator choices approximate that hidden bargaining with a single weight. The approximation is useful, provided nobody mistakes it for observation of life inside the home."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline comparison is stark before any adjustment. Mean household income of 2,400 units in Black-woman-reference households is exactly half the 4,800 units in white-man-reference households. White-woman-reference households average 3,600 units, or three quarters of the top group. Black-man-reference households average 3,300 units, slightly below white women. The ordering already shows race and gender operating together rather than as interchangeable labels [3]. A reader who stopped here would know the ranking, but not how many people each income must support.\n\nPer capita division widens every gap that involves larger households. Black-woman-reference households fall to 750 units per resident, against 1,920 in the white-man group. The ratio drops from 0.50 to 0.39. White women reach 1,500 units per resident and Black men 1,100, preserving the original ordering. The arithmetic decomposition is exact. The per capita ratio equals the income ratio of 0.50 multiplied by the inverse size ratio, 2.5 divided by 3.2. Household composition therefore accounts for the whole movement between the two ratios.\n\nEquivalisation pulls the ratio back towards the headline figure without reaching it. The modified OECD factor is 1.74 for the Black-woman group and 1.63 for the white-man group. Equivalised income is 1,379.31 units against 2,944.79, giving a ratio of 0.47. White women reach 2,337.66 units and Black men 1,875. The square-root scale gives 1,341.64 against 3,035.79, a ratio of 0.44. Three defensible denominators thus produce ratios of 0.39, 0.44 and 0.47 for the same households [6].\n\nThe child weight is the most sensitive single parameter. Raising it from 0.3 to 0.5 lowers the equivalised ratio from 0.47 to 0.42, because the poorer group contains more children. Setting the child weight to zero raises the ratio to 0.60, since children then cost nothing in the calculation. Nobody should defend a zero weight as realistic. Its purpose is to mark the boundary of the sensitivity range. Published tables rarely show that boundary, yet eligibility rules implicitly choose a point inside it whenever they divide by household size.\n\nCounterfactuals separate earnings from composition more directly. If Black-woman-reference households kept their income but shrank to 2.5 residents, per capita income would rise from 750 to 960 units. If they kept their size but received the comparison group's income, per capita income would reach 1,500 units. The second change is far larger than the first. Composition amplifies the disadvantage, but low household income remains its main source. This distinction protects the audit from a misreading in which larger families are blamed for a gap created primarily by earnings and transfers.\n\nEarners tell a similar story from inside the household. With 1.3 earners on average, income per earner is 1,846.15 units in the Black-woman group. With 1.8 earners, the white-man group reaches 2,666.67 units per earner. The ratio of 0.69 is narrower than any household-level ratio. Part of the headline gap therefore reflects fewer earners supporting more residents. The remaining gap reflects lower pay, shorter hours, informality and interrupted employment. Policies aimed only at household size would miss both mechanisms.\n\nIncome sources sharpen that interpretation. Work supplies 1,488 of the 2,400 units in Black-woman-reference households, while benefits and pensions supply 672 and other sources 240. In white-man-reference households, work supplies 4,128 of 4,800 units. The first group depends more on transfers because earnings are lower and less stable, not because transfers are generous. Cutting benefits in the name of work incentives would remove 28 percent of its income. Raising benefit levels, by contrast, reaches this group more reliably than a wage subsidy tied to formal employment [10].\n\nPoverty headcounts move with the denominator as well. Under the per capita line, 54 percent of Black-woman-reference households fall below 800 units per resident. Under the equivalised line, 41 percent fall below 1,400 equivalent units. The gap against white-man-reference households narrows from 42 to 31 percentage points. Ranking survives, magnitude does not. A ministry choosing between the two indicators would report different poverty levels for identical families. It would also enrol different numbers of households in any programme tied to the line [7].\n\nThat enrolment difference is concrete. A per capita rule reaches 540 of the 1,000 composite households in the Black-woman group. An equivalised rule reaches 410, which is 130 fewer households. Those 130 are not statistical noise. They are larger households whose shared housing costs make equivalised income look adequate while food and transport remain stretched. Whether they should qualify depends on what the programme intends to cover. A food benefit should probably weight children more heavily than a housing subsidy does. One denominator cannot serve every purpose honestly.\n\nHeadship redefinition changes the group before any income is divided. Removing the 400 households with a resident adult man leaves 600 households averaging 2,000 units. The mean falls by 16.7 percent, although no household became poorer. The excluded households were simply better off on average. A study restricted to women without a resident partner would therefore report deeper poverty than a census table using reference persons. Both numbers can be correct. They describe different populations that share a similar-sounding name [5].\n\nThe main-earner definition produces a third population. It keeps 780 households and excludes 220 where someone else earns more. Its mean of 2,207.69 units sits between the other two definitions. This group better matches the idea of a woman carrying the household economically. It still misses women who manage expenses without earning the largest income. It also includes women whose partners earn slightly less but contribute substantially. Economic headship is more precise for some questions and misleading for others, exactly as the headship literature warned in different contexts [5].\n\nInside the 600 households without an adult man, composition varies further. Lone mothers with children account for 360 cases. Multigenerational households led by a grandmother account for 140. Women living alone or with other adults account for the remaining 100. A single mean of 2,000 units averages a young mother paying rent, a pensioner sharing costs with adult children, and an older woman living alone. Their risks differ in kind, not only in degree. Childcare, pension adequacy and housing support cannot be allocated well from the combined figure alone.\n\nCare time adds a dimension that income ratios conceal. The reference woman averages 28 hours of unpaid care and domestic work each week, against 12 hours for the reference man in the comparison group. Valued illustratively at 15 units an hour, that work equals about 1,820 units a month against 780. The valuation is not added to income, because unpaid work cannot pay rent. It shows instead why equal income would still not mean equal freedom to earn, study or rest [8]. Time poverty and income poverty reinforce each other in the same households.\n\nHousing costs push in the opposite direction from equivalisation. Rent absorbs 720 of 2,400 units in Black-woman-reference households, a burden of 30 percent. In white-man-reference households, rent of 960 units absorbs 20 percent. After rent, income per resident falls to 525 units against 1,536, a ratio of 0.34. Shared housing was supposed to create economies of scale. For renters in expensive or overcrowded dwellings, that assumption weakens. Equivalisation can therefore flatter precisely those households whose housing is least adequate.\n\nA child benefit illustrates how policy can target the composition component directly. Paying 200 units per child would add an average of 360 units to Black-woman-reference households, given 1.8 children. Mean income would rise to 2,760 units and per capita income to 862.50, above the illustrative line on average. The cost would be 360,000 units a month per 1,000 such households. Restricting payment to the 540 households below the per capita line, assuming two children on average there, would cost 216,000 units. Targeting saves money but reintroduces the denominator dispute at the eligibility gate.\n\nNone of these movements overturns the central ranking. Black-woman-reference households remain last under household totals, per capita income, equivalised income, poverty headcounts and after-rent income. That robustness is the audit's most important result. It separates a durable structural finding from the fragile exact size attached to it [12]. Public argument often attacks the fragile part and implies the durable part fell with it. Reporting a sensitivity range in advance denies that manoeuvre its opening. The gap is 0.39, 0.44 or 0.47 depending on the denominator, and it is a gap under every denominator.\n\nLimitations remain substantial. Group means hide dispersion, so some households in the poorest group earn more than some in the richest. Region, urban or rural location, age, disability and school quality are absent from the composite. Preta and parda households are combined. Income is monthly and static, ignoring seasonality, debt and assets. Real microdata would allow each sensitivity test to be repeated with actual distributions. The protocol transfers directly, even though the invented numbers must not.\n\nFor published tables, the audit implies a short reporting standard. State the headship definition in the table title, not only in methodological notes. Show household size, adults, children and earners beside every mean. Report at least two income concepts, one of them per capita for comparability. Separate lone-parent, multigenerational and partner-present households within female-reference groups. Finally, show how many households an eligibility line includes under each denominator. Those five habits would cost little space and would prevent most misreadings documented here [11].\n\nA final comparison guards against reading the four groups as two separate stories. White-woman-reference households average 3,600 units with 2.4 residents, while Black-man-reference households average 3,300 units with 3.0 residents. Per capita income separates them further, at 1,500 against 1,100 units. Gender disadvantage among white households and racial disadvantage among male-reference households are both visible. Neither alone predicts the position of Black-woman-reference households, which is worse than a simple sum of the two gaps would suggest [3]. That non-additivity is precisely why the cross-classified table should be published rather than reconstructed from separate gender and race tables."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a familiar census finding rather than repeat it. Households referenced by Black women sit at the bottom of the income ranking in the composite, as they do in Brazilian official statistics [1]. The audit asked how much of that position depends on table design. The answer is that design governs the measured size of the disadvantage and the membership of the group, while the disadvantage itself survives every rule tested.\n\nThree numbers summarise the denominator result. The income ratio against white-man-reference households is 0.50 for household totals, 0.39 per capita and 0.47 after modified OECD equivalisation. The square-root scale gives 0.44. Composition explains the movement between these figures, because the poorer group contains more residents and more children per earner. Low earnings and transfer dependence explain why the ratio stays far below one under every denominator [6].\n\nHeadship definitions move the group mean just as clearly. Reference-person status gives 1,000 households averaging 2,400 units. Absence of a resident adult man gives 600 households averaging 2,000 units. Main-earner status gives 780 households averaging 2,207.69 units. Nobody's income changed across those definitions. Only the boundary of the category moved, carrying better-off households in or out of the average [4].\n\nThe policy lesson is practical. Eligibility rules should choose denominators that match what a programme intends to cover. Food and child costs argue for weighting children heavily. Housing support argues for measuring rent burden directly. Care services argue for counting time, not only money [8]. A single per capita line asked to do all three jobs will exclude some households in visible hardship and include others with lower needs.\n\nFor researchers and statistical agencies, the reporting standard proposed here is deliberately modest. Name the headship rule, show composition, publish two income concepts, split female-reference households by living arrangement, and state eligibility counts under each denominator. Those habits make sensitivity visible before critics or advocates select the figure that suits them. They also respect the households behind the table, whose lives are more varied than any single mean suggests [5].\n\nThe composite numbers in this article estimate nothing about Brazil. Their purpose was to make measurement choices auditable with arithmetic that any reader can repeat. Applied to real census or survey microdata, the same protocol would show which part of a published gap is earnings, which part is composition, and which part is labelling. That separation is where better tables, and better-targeted policy, begin.\n\nTwo objections deserve direct answers. The first says that sensitivity analysis weakens a clear injustice by surrounding it with technical doubt. The opposite is true here, because the ranking survived every test. Doubt attaches to the exact ratio, not to the existence of disadvantage. The second objection says that invented numbers cannot support conclusions. They support conclusions about measurement rules, which is the stated objective. Empirical magnitudes must come from real data, and the protocol shows exactly which magnitudes to request.\n\nFuture work should repeat this audit on Brazilian survey microdata with preta and parda households reported separately. It should add region, age of the reference person, disability, housing tenure and income volatility. It should also follow households over time, since headship changes after separation, widowhood, migration and children leaving home [11]. A longitudinal version would show whether households enter the bottom group through earnings losses, composition changes or relabelling. Each entry path implies a different point of intervention."
+    }
+  ],
+  "slug": "black-women-headed-households-reference-person-percapita-equivalence-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite income concepts by sex and colour or race of the reference person, 1,000 households per group.",
+      "rows": [
+        [
+          "Reference person",
+          "Mean household income",
+          "Residents",
+          "Adults / children",
+          "Per capita income",
+          "OECD factor",
+          "Equivalised income"
+        ],
+        [
+          "Black woman",
+          "2,400 units",
+          "3.2",
+          "1.4 / 1.8",
+          "750 units",
+          "1.74",
+          "1,379.31 units"
+        ],
+        [
+          "White woman",
+          "3,600 units",
+          "2.4",
+          "1.6 / 0.8",
+          "1,500 units",
+          "1.54",
+          "2,337.66 units"
+        ],
+        [
+          "Black man",
+          "3,300 units",
+          "3.0",
+          "1.8 / 1.2",
+          "1,100 units",
+          "1.76",
+          "1,875 units"
+        ],
+        [
+          "White man",
+          "4,800 units",
+          "2.5",
+          "1.9 / 0.6",
+          "1,920 units",
+          "1.63",
+          "2,944.79 units"
+        ],
+        [
+          "Ratio, Black woman to white man",
+          "0.50",
+          "1.28",
+          "not applicable",
+          "0.39",
+          "1.07",
+          "0.47"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real household, municipality or survey population."
+    },
+    {
+      "caption": "Headship definitions applied to the same 1,000 invented Black-woman-reference households.",
+      "rows": [
+        [
+          "Definition",
+          "Households kept",
+          "Mean income",
+          "Change from reference-person mean",
+          "Reading"
+        ],
+        [
+          "Named reference person",
+          "1,000",
+          "2,400 units",
+          "baseline",
+          "Census-style label"
+        ],
+        [
+          "No resident adult man",
+          "600",
+          "2,000 units",
+          "16.7 percent lower",
+          "Excludes better-off partner-present homes"
+        ],
+        [
+          "Woman is main earner",
+          "780",
+          "2,207.69 units",
+          "8.0 percent lower",
+          "Economic responsibility criterion"
+        ],
+        [
+          "Resident adult man present",
+          "400",
+          "3,000 units",
+          "25.0 percent higher",
+          "Excluded by the no-man definition"
+        ],
+        [
+          "Below per capita line of 800",
+          "540",
+          "not applicable",
+          "not applicable",
+          "Eligibility under per capita rule"
+        ],
+        [
+          "Below equivalised line of 1,400",
+          "410",
+          "not applicable",
+          "not applicable",
+          "130 fewer households reached"
+        ]
+      ],
+      "source": "Invented composite stated in this article; subgroup counts and means are assumptions declared in the Approach section."
+    }
+  ],
+  "title": "Whose Name, Which Denominator: Reference Persons, Per Capita Income and Equivalence Scales in Households Headed by Black Women"
+}
