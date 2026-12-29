@@ -1,0 +1,232 @@
+{
+  "abstract": "This study asks how an employer can advertise a diversity seal while women in one job title still trail men in pay. Its objective is to price the potential rating that many firms treat as a harmless forecast. The method builds a declared invented composite and follows its arithmetic without adding hidden differences. Two hundred women and two hundred men produce identical measured output from an identical monthly salary of five thousand units. Managers mark sixty women and one hundred ten men as high potential. That label carries an eight percent raise; everyone else receives two percent. Results therefore give women an average increase of one hundred ninety units, against two hundred sixty five for men. The monthly shortfall of seventy five units is twenty eight point three percent of the male average. Five repeated years widen the salary distance to roughly four hundred forty eight units each month. Evidence from evaluation research helps interpret why such labels drift and why accountability changes outcomes. The conclusion urges seals to inspect score distributions, raise pools and promotion eligibility as one connected system. A novel framework is contributed for that inspection, joining performance evaluation to pay equity. Equal output deserves an equal priced forecast, or a public explanation of the difference.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived the audit framework, constructed the declared invented composite, performed all calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the firm, diversity seal, managers, workers, salaries, scores and raise pools are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 license."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "High potential share, women: 60 / 200 = 30 percent",
+    "High potential share, men: 110 / 200 = 55 percent",
+    "Raise if high potential: 8 percent of 5000 = 400 units per month",
+    "Raise if not high potential: 2 percent of 5000 = 100 units per month",
+    "Female raise pool: 60 x 400 + 140 x 100 = 38000 units per month",
+    "Male raise pool: 110 x 400 + 90 x 100 = 53000 units per month",
+    "Average raise gap: 265 - 190 = 75 units per month, and 75 / 265 = 28.3 percent",
+    "Five year salary, women: 5000 x 1.038^5 = about 6025 units per month",
+    "Five year salary, men: 5000 x 1.053^5 = about 6473 units per month"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "gender pay gap",
+    "potential rating",
+    "performance evaluation",
+    "diversity seal",
+    "promotion",
+    "women workers"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:00:54Z",
+  "references": [
+    {
+      "authors": "Benson, A.; Li, D.; Shue, K.",
+      "database": "crossref",
+      "source": "American Economic Review",
+      "title": "Potential and the Gender Promotion Gap",
+      "url": "https://doi.org/10.1257/aer.20220831",
+      "year": 2026
+    },
+    {
+      "authors": "Castilla, E. J.",
+      "database": "pubmed",
+      "source": "American Journal of Sociology",
+      "title": "Gender, Race, and Meritocracy in Organizational Careers",
+      "url": "https://doi.org/10.1086/588738",
+      "year": 2008
+    },
+    {
+      "authors": "Joshi, A.; Son, J.; Roh, H.",
+      "database": "crossref",
+      "source": "Academy of Management Journal",
+      "title": "When Can Women Close the Gap? A Meta-Analytic Test of Sex Differences in Performance and Rewards",
+      "url": "https://doi.org/10.5465/amj.2013.0721",
+      "year": 2015
+    },
+    {
+      "authors": "Kalev, A.; Dobbin, F.; Kelly, E.",
+      "database": "sage journals",
+      "source": "American Sociological Review",
+      "title": "Best Practices or Best Guesses? Assessing the Efficacy of Corporate Affirmative Action and Diversity Policies",
+      "url": "https://doi.org/10.1177/000312240607100404",
+      "year": 2006
+    },
+    {
+      "authors": "Acker, J.",
+      "database": "sage journals",
+      "source": "Gender & Society",
+      "title": "Inequality Regimes: Gender, Class, and Race in Organizations",
+      "url": "https://doi.org/10.1177/0891243206289499",
+      "year": 2006
+    },
+    {
+      "authors": "Heilman, M. E.; Caleo, S.; Manzi, F.",
+      "database": "crossref",
+      "source": "Annual Review of Organizational Psychology and Organizational Behavior",
+      "title": "Women at Work: Pathways from Gender Stereotypes to Gender Bias and Discrimination",
+      "url": "https://doi.org/10.1146/annurev-orgpsych-110721-034105",
+      "year": 2024
+    },
+    {
+      "authors": "Correll, S. J.; Benard, S.; Paik, I.",
+      "database": "jstor",
+      "source": "American Journal of Sociology",
+      "title": "Getting a Job: Is There a Motherhood Penalty?",
+      "url": "https://doi.org/10.1086/511799",
+      "year": 2007
+    },
+    {
+      "authors": "Kordsmeyer, T. L.; Godehardt, S. K.; Roß, J.; Lanzoni, S. L. A.; Speer, A. B.",
+      "database": "wiley",
+      "source": "International Journal of Selection and Assessment",
+      "title": "Gender Differences in Performance and Development Potential and Resulting Impacts on Promotions",
+      "url": "https://doi.org/10.1111/ijsa.70073",
+      "year": 2026
+    },
+    {
+      "authors": "Fernandes, G. A. A. L.",
+      "database": "scielo",
+      "source": "Economia Aplicada",
+      "title": "Brazilian Female Labor Market: Racial-Skin Color Discrimination and Inefficiency",
+      "url": "https://doi.org/10.1590/1413-8050/ea85456",
+      "year": 2015
+    },
+    {
+      "authors": "Ben Yahmed, S.",
+      "database": "elsevier",
+      "source": "World Development",
+      "title": "Formal but Less Equal: Gender Wage Gaps in Formal and Informal Jobs in Urban Brazil",
+      "url": "https://doi.org/10.1016/j.worlddev.2017.08.012",
+      "year": 2018
+    },
+    {
+      "authors": "Blundell, J.; Duchini, E.; Simion, S.; Turrell, A.",
+      "database": "crossref",
+      "source": "American Economic Journal: Economic Policy",
+      "title": "Pay Transparency and Gender Equality",
+      "url": "https://doi.org/10.1257/pol.20220766",
+      "year": 2025
+    },
+    {
+      "authors": "Castilla, E. J.",
+      "database": "crossref",
+      "source": "Organization Science",
+      "title": "Accounting for the Gap: A Firm Study Manipulating Organizational Accountability and Transparency in Pay Decisions",
+      "url": "https://doi.org/10.1287/orsc.2014.0950",
+      "year": 2015
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A company can display a diversity seal in its lobby and still pay women less than men in the same job. The seal may certify a policy, a training programme, a committee or a public commitment. None of those objects, by itself, proves that money reaches workers through an equal rule. The problem examined here is narrower and more concrete than a general complaint about inequality. What happens when measured output is equal, the job title is equal and the starting salary is equal, yet a subjective potential score decides who enters the generous part of the raise pool? That question matters because potential sounds like a forecast about tomorrow, while its financial effect arrives in the next payslip. A forecast can therefore hide an allocation. Research on potential ratings shows that women may receive higher performance ratings and still receive lower potential ratings, with consequences for promotion and pay [1]. The objective of this article is to make that hidden allocation visible through a small, fully declared and checkable audit.\n\nThe invented composite used throughout this article is deliberately simple. Two hundred women and two hundred men hold the same title, work the same hours and deliver the same measured output. Each worker begins the year earning five thousand units per month. Managers then assign a potential score, and only the high category unlocks an eight percent raise. Everyone below that category receives two percent. Sixty women reach the high category, compared with one hundred ten men. No difference in output, seniority, education, occupation or starting pay can explain the result inside this construction, because those variables were fixed by design. The only moving part is the distribution of the potential label. This simplicity is not a claim about any real firm. It is a teaching device that isolates one mechanism which real personnel systems often mix with many others.\n\nThat mechanism has a name in the organisational literature: performance reward bias. Castilla showed that women and minorities can receive less compensation than white men with equal performance evaluation scores, even inside a formally merit based system [2]. A large meta-analysis reached a compatible conclusion from another direction. Sex differences in rewards were far larger than sex differences in performance evaluations, and evaluation differences did not explain reward differences [3]. These findings warn against a comforting sequence in which fair measurement is assumed to guarantee fair payment. Between measurement and money there is always a translation rule. Someone decides which score counts, how much it counts, who may appeal and which exceptions are allowed. The diversity seal usually photographs the entrance of that corridor, not the doors inside it.\n\nPotential is an especially powerful translation device because it points to the future. A performance rating at least claims to describe work already done, however imperfectly. A potential rating claims to describe capacity that has not yet been shown in the next role. That forward looking quality gives managers wide discretion while sounding prudent, developmental and even generous. The worker who is denied the high label is rarely told that she was judged unequal today. She is told that she is not ready yet, needs broader exposure or should show more executive presence. Each phrase may sometimes be true for a particular person. The sociological question begins when such phrases fall in a patterned way on one group and when the pattern carries a price. In the composite, the price is exact: seventy five units per month in the average raise, before compounding.\n\nThis article contributes a novel audit framework with three linked objects: the potential score, the raise pool and the promotion gate. Auditing only average salary can miss the moment at which inequality is manufactured. Auditing only representation can count women in the building while missing the rule that slows their pay growth. Auditing only the existence of a diversity programme can reward the firm for intentions. The framework proposed here asks instead who receives the label that releases money, how large the released amount is, how the gap compounds and what evidence would falsify the label later. It extends earlier work on performance reward bias by treating potential as a priced classification rather than as a private managerial opinion [1][2]. The contribution is theoretical and practical at once: a small set of counts that any worker council, auditor or regulator could request.\n\nThe argument proceeds in four moves. First, the theoretical background connects diversity policies, inequality regimes, stereotypes and evaluation bias. Second, the approach states every assumption of the invented composite and defines the audit steps. Third, the development calculates the raise gap, tests simple remedies and examines objections about prediction, retention and merit. Finally, the conclusion returns to the diversity seal and specifies what such a seal would need to inspect before it could honestly certify equality. The central claim is modest but sharp. When equal output receives unequal potential, and potential controls the raise pool, the resulting gender pay gap is produced by the classification rule itself. Calling that rule a forecast does not make its distributive effect disappear."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Diversity policies differ greatly in what they actually change inside an organisation. Kalev, Dobbin and Kelly compared corporate affirmative action and diversity policies across hundreds of establishments over three decades [4]. Their central lesson was that structures assigning responsibility for diversity produced broader increases in managerial diversity than training or evaluations aimed only at managerial bias. Mentoring and networking showed modest effects, while some familiar programmes did little. This finding matters for the present audit because a seal can easily certify the weakest kind of intervention. A poster, a workshop and an annual celebration may all be real activities. They still leave untouched the meeting in which potential scores are assigned and raise money is divided. Responsibility, in the strong sense, means that a named body must inspect outcomes and answer for them. Without that inspection, diversity language can decorate the same allocation rule that produced the gap.\n\nAcker gives a broader name to that allocation rule: an inequality regime [5]. Inequality regimes are the interlocked practices and processes that produce continuing inequalities of gender, class and race inside work organisations. The concept refuses to locate inequality only in prejudiced individuals or only in formal policy. It directs attention to job design, wage setting, supervision, informal interaction and the image of the ideal worker. A potential score sits exactly at the crossing of those elements. It is a formal box on a form, filled through informal impressions, justified by an image of future leadership and converted into wages. The seal and the score can therefore belong to the same regime without contradiction. One element displays inclusion to the outside world. Another element sorts insiders into faster and slower pay trajectories. Sociology should examine both elements together rather than treating the display as evidence about the sorting.\n\nStereotypes help explain why the sorting may be patterned. Heilman, Caleo and Manzi review how gender stereotypes generate bias and discrimination at work through perceived lack of fit and through penalties for counter stereotypical behaviour [6]. Women are commonly described as communal, warm and supportive, while leadership is described as agentic, decisive and forceful. When a manager imagines a future leader, that cultural template can quietly lower the potential assigned to a woman whose present output is undisputed. The penalty can also reverse direction: a woman who displays the agentic behaviour demanded by the template may be judged abrasive or unlikeable. Either way, the evaluation moves away from the work and toward conformity with a gendered script. Potential is more exposed to this drift than measured output because the future role is partly imaginary. Imagination is where stereotypes do some of their cheapest work.\n\nParenthood intensifies the same template through the figure of the ideal worker. Correll, Benard and Paik showed experimentally and through an audit of employers that mothers were penalised in perceived competence, recommended salary and hiring, while fathers were not penalised in the same way [7]. Their explanation joined status based discrimination to the cultural tension between motherhood and the ideal worker who is always available. A potential score can absorb that tension without ever mentioning children. Availability, mobility, travel readiness and uninterrupted commitment can become proxies that sound neutral in a calibration meeting. The composite in this article does not assign parental status to anyone, so motherhood is not needed to produce its gap. The literature nevertheless shows one realistic channel through which a future oriented label can import domestic inequality into organisational pay. An audit should therefore ask which behaviours count as evidence of potential and which workers can display them at equal cost.\n\nRecent personnel research speaks directly to the potential box. Benson, Li and Shue studied tens of thousands of management track employees and found that women received lower potential ratings despite higher performance ratings [1]. Differences in potential accounted for about half of the gender promotion gap in that setting. Crucially, the lower ratings did not prove to be accurate forecasts, because women later outperformed male colleagues with the same ratings. The authors also identified strategic retention and stereotyping as mechanisms: managers may inflate potential for workers they fear losing, and those workers were disproportionately men. Kordsmeyer and colleagues, in a different multinational sample, found small to negligible gender differences in performance and development potential ratings, moderated by department composition and manager gender [8]. The contrast is instructive rather than embarrassing. Potential bias is not a universal constant; it is an organisational outcome that varies with context, which is precisely why each firm must audit its own distribution instead of citing the literature as an alibi.\n\nThe Brazilian context adds a further warning against treating formal equality as achieved equality. Fernandes analysed the Brazilian female labour market with a stochastic wage frontier and decomposition methods, finding an unexplained wage differential consistent with discrimination [9]. Ben Yahmed showed that gender wage gaps in urban Brazil remained substantial after accounting for observable characteristics and selection into formal or informal work [10]. These studies operate at labour market scale, while the present article operates at the scale of one raise pool. The scales complement each other. National decompositions tell us that unexplained gaps persist; the composite shows one micro mechanism by which an unexplained gap can be manufactured inside a single personnel cycle. A diversity seal awarded to a Brazilian firm, or to any firm, should not be read against a background assumption that the surrounding market is already fair. The seal must prove something about the firm itself.\n\nPay transparency research shows that visibility can change behaviour, although not always and not by magic. Blundell and colleagues found that mandatory disclosure of gender equality indicators in the United Kingdom closed part of the gender pay gap, mainly by slowing men pay growth in treated firms [11]. Public scrutiny appeared to discipline employers that were more exposed to reputational pressure. Castilla likewise found that introducing accountability and transparency into pay decisions reduced gaps that had existed among workers with equal performance scores in the same job and unit [12]. These results support the audit proposed here, with one refinement. Transparency about the final average gap arrives late, after scores, raises and promotions have already compounded. Transparency about the potential distribution arrives earlier, at the moment when the classification can still be challenged. The earlier the light, the cheaper the correction.\n\nThree theoretical expectations follow. First, a diversity seal that inspects programmes rather than allocations will often coexist with a pay gap, because the two objects are different. Second, the more discretionary and future oriented the classification, the more room it offers for stereotypes, retention strategies and ideal worker assumptions to enter. Third, accountability works when it attaches to the specific decision that releases money, not only to general statements of value. These expectations do not prove that every potential gap is discriminatory. They establish where the burden of proof should sit. If a firm claims that unequal potential merely forecasts unequal future performance, it should validate that forecast against later outcomes by gender. Until such validation exists, the score should be treated as an allocation rule with distributive effects, and audited as one."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite, not an empirical study of a real company. Every number in the composite was chosen by the author for transparency and is stated before it is used. There are four hundred workers: two hundred women and two hundred men. All hold the same job title, work the same contracted hours, start at five thousand units per month and deliver identical measured output during the year. Managers assign each worker to one of two potential categories, high or not high. The high category receives an eight percent raise, equal to four hundred units per month. The other category receives two percent, equal to one hundred units per month. Sixty women and one hundred ten men receive the high category. The firm in the composite displays a diversity seal, which is treated as a public claim that its people practices are inclusive. No real firm, worker, seal or salary is described.\n\nThe audit has five steps, each defined before the results are discussed. Step one counts the distribution of the priced label by gender: how many women and men receive high potential, and what share of each group that represents. Step two converts the label into money by applying the raise rule to the common starting salary. Step three compares average raises, total raise pools and the relative shortfall between groups. Step four repeats the same percentage rule for five years to show compounding, holding the average raise rates constant for illustration. Step five tests remedies inside the same arithmetic: equalising the high potential share, calibrating part of the gap away and separating the raise from the potential label altogether. Because every input is declared, any reader can recompute each result with a pocket calculator. That reproducibility is the point of the design.\n\nSeveral exclusions keep the mechanism isolated. The composite has no differences in education, tenure, occupation, department, working time, negotiation, parental leave or prior salary. It also has no random noise, because noise would invite arguments about sampling that a theoretical construction cannot settle. These exclusions are strengths for identifying the classification effect and weaknesses for describing any actual workplace. Real firms contain all of the excluded factors, plus interactions among them. The correct use of the composite is therefore diagnostic rather than estimative. It answers the question: can unequal potential alone, under a plausible raise rule, manufacture a gender pay gap from equal output? It does not answer how large that effect is in any named organisation. Empirical studies such as those of Benson, Li and Shue supply the real world magnitudes in their settings [1]. The composite supplies the accounting identity that connects a label distribution to a payslip.\n\nThe selection of references followed the same discipline of stated criteria. Sources were chosen because they address evaluation, potential, diversity policy, wage gaps or pay transparency directly, and because their bibliographic records could be verified through recognised scientific sources. The theoretical background cites work on diversity policy efficacy [4], inequality regimes [5], gender stereotypes [6], the motherhood penalty [7], potential ratings [1][8] and Brazilian wage gaps [9][10]. The approach and discussion add evidence on transparency and accountability in pay decisions [11][12]. No reference is used as decoration: each one supports a specific step in the argument, from the weakness of programme based seals to the remedy of accountable allocation. Where studies disagree in magnitude, the disagreement is reported rather than hidden. That honesty matters because the audit framework must work in firms where bias is large, small or apparently absent.\n\nThree definitions prevent slippage during the analysis. Equal output means identical measured production in the composite, not identical talent, effort or future capacity in any metaphysical sense. Potential means the managerial category that controls the raise, not a validated psychological trait. A diversity seal means a public organisational claim of inclusive practice, not a guarantee that every internal rule is equal. With those definitions, the audit never needs to read managers minds. It does not ask whether a particular manager intended to discriminate. It asks whether a classification with financial consequences falls unevenly on women and men who produced the same output, and whether the firm can validate that classification against later performance. Intent may matter for law and for moral judgement. Distribution matters for pay, and distribution can be counted without waiting for a confession.\n\nThe analysis also states its falsification conditions in advance. The claim that potential manufactures the gap would fail inside the composite if the high category were distributed equally, if both categories received the same raise or if the label controlled no money and no promotion. In a real firm, the discrimination interpretation would weaken if lower potential ratings accurately predicted lower future performance at the same rate for women and men, after equal access to the assignments that build readiness. It would weaken further if calibration records showed that identical evidence received identical scores regardless of gender. Conversely, the interpretation strengthens when women with the same score later outperform men, as Benson, Li and Shue observed [1], or when accountability procedures shrink the gap without changing output, as Castilla observed [12]. An audit that cannot state what would change its mind is only a slogan. This one can."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the label distribution. Sixty of two hundred women receive high potential, which is thirty percent of the women. One hundred ten of two hundred men receive high potential, which is fifty five percent of the men. The gap in access to the priced label is therefore twenty five percentage points. Put differently, a man in this composite is about one point eight three times as likely as a woman to enter the generous raise category, although both produced the same output. That single ratio already contradicts the public meaning of the diversity seal if the seal is understood as certifying equal treatment. The firm may still run excellent training and sincere mentoring. The allocation at the centre of the pay system remains unequal. Kalev, Dobbin and Kelly warned that programmes aimed at bias in general are weaker than structures of responsibility for outcomes [4]. Here is the outcome that responsibility would have to inspect: thirty percent against fifty five percent, attached to money.\n\nConverting labels into money makes the consequence exact. A high potential worker gains four hundred units per month, and every other worker gains one hundred. Women therefore receive sixty times four hundred plus one hundred forty times one hundred, which totals thirty eight thousand units of monthly raise across the group. Men receive one hundred ten times four hundred plus ninety times one hundred, which totals fifty three thousand units. The total raise pool differs by fifteen thousand units per month between two groups of equal size and equal output. The average raise is one hundred ninety units for women and two hundred sixty five units for men. The average gap is seventy five units per month, or nine hundred units over a year. Relative to the male average raise, women receive twenty eight point three percent less. None of these numbers requires a statistical model. They are arithmetic consequences of the label distribution and the raise rule.\n\nCompounding turns a modest monthly difference into a durable salary structure. The average raise rate is three point eight percent for women and five point three percent for men in the first year. If those average rates repeat for five years, the common starting salary of five thousand units grows to about six thousand twenty five units for women and about six thousand four hundred seventy three units for men. The monthly gap after five years is about four hundred forty eight units, even though output was equal at the start and the rule never mentioned gender. This is how a classification becomes a biography. The woman who falls behind may later be told that her lower salary reflects her level, her market value or her negotiation history. Each explanation cites a consequence of the original sorting as if it were an independent cause. Acker inequality regimes operate through exactly such interlocking steps, where one practice supplies the justification for the next [5].\n\nThe promotion gate widens the same channel. In many firms, high potential is also the ticket to succession lists, stretch assignments, sponsors and interviews for larger roles. If only high potential workers may be promoted, then sixty women and one hundred ten men enter that competition from equal output. Even a perfectly fair promotion committee choosing among the eligible would reproduce the earlier inequality, because the eligible pool was already skewed. Benson, Li and Shue found that potential differences accounted for about half of the gender promotion gap in their retail setting [1]. The composite shows why such a finding should not surprise anyone. A gate placed before the competition determines who can win it. Auditing the final promotion decisions while ignoring the gate is like auditing the fairness of a race among runners who were allowed to start. The diversity seal that counts women promoted, without counting women labelled promotable, photographs the finish line and misses the starting list.\n\nA first objection says that potential may simply forecast real future differences. That is possible in principle, and the audit framework treats it as a testable claim rather than an insult. The firm would need to show that workers denied high potential later perform worse in the next role, at similar rates for women and men, and that both groups had equal access to the experiences that create readiness. Evidence from real personnel data cuts against assuming such validity. Women with the same potential ratings later outperformed men in the study by Benson, Li and Shue, which is the signature of a biased forecast [1]. Joshi, Son and Roh found that reward gaps greatly exceeded evaluation gaps across many settings, again suggesting that translation rules add inequality beyond measured performance [3]. Kordsmeyer and colleagues found only small rating differences in their multinational sample, which shows that a near equal distribution is organisationally possible [8]. The burden therefore belongs to the firm that prices the label: validate the forecast, by gender, or stop letting it allocate money.\n\nA second objection invokes retention. Managers may award high potential to workers they fear losing, and if men receive more outside offers, the label may follow market pressure rather than prejudice. Benson, Li and Shue identified strategic retention as one mechanism behind the potential gap [1]. Naming the mechanism does not neutralise its effect. If outside offers themselves reflect a labour market in which women are undervalued, then retention logic imports market inequality into the firm and stamps it as individual promise. Brazilian evidence on unexplained wage gaps shows why that import should not be treated as neutral information [9][10]. A firm may still decide to pay retention premiums, but honesty requires calling them retention premiums. Folding them into potential corrupts the meaning of the score and hides a distributive choice inside a developmental vocabulary. The audit separates the two: pay for flight risk if the firm chooses, but record it as such and count who receives it.\n\nRemedies can be tested inside the same arithmetic. Suppose calibration moves twenty women from the lower category to high potential, raising the female high share from thirty to forty percent. The female average raise rises from one hundred ninety to two hundred twenty units, and the gap against men falls from seventy five to forty five units. Suppose instead that the high share is equalised at fifty five percent for both groups. Fifty additional women enter the high category, each gaining three hundred extra units, which adds exactly the missing fifteen thousand units to the female raise pool. Suppose, finally, that raises are tied to measured output alone. Because output is equal in the composite, every worker receives the same raise and the manufactured gap disappears entirely, whatever managers privately believe about potential. Each remedy attacks a different joint in the mechanism: the distribution, the calibration or the pricing rule. A serious diversity programme should say which joint it intends to move and by how much.\n\nTransparency and accountability make those remedies more than wishes. Castilla showed that when a firm introduced accountability and transparency into performance reward decisions, the pay gap among equally rated workers shrank [12]. Blundell and colleagues showed that public disclosure of gender pay indicators changed employer behaviour under reputational scrutiny [11]. Applied to potential, transparency would mean publishing, at least internally, the high potential share by gender, job level and manager, together with the raise attached to each category. Accountability would mean that a calibration committee must explain distributions that diverge sharply from output distributions, and must revisit them against later performance. Heilman, Caleo and Manzi emphasise that bias grows where criteria are ambiguous and evaluators are unaccountable [6]. Potential is ambiguous by design, so its governance must be correspondingly strict. The seal could then certify something real: not that the firm cares, but that its priced classifications survive inspection.\n\nIntersectionality sets a limit on any audit that counts only women and men in aggregate. Acker insisted that gender, class and race inequalities are mutually reproduced inside organisations [5]. Correll, Benard and Paik showed how motherhood status changes evaluation even when qualifications are identical [7]. Fernandes found racial discrimination inside the Brazilian female labour market itself, so an average for all women can hide the position of Black women [9]. A potential audit should therefore disaggregate by race, parental status where lawfully recorded, disability, age and job family, while protecting privacy in small groups. The composite uses two groups only to keep the arithmetic transparent. A real audit that stopped at two groups could declare victory while the label continued to punish a subgroup. The framework generalises naturally: for every group the seal claims to include, count the priced label, the money it releases and the later validity of the forecast.\n\nThe findings also clarify what a diversity seal should not be allowed to mean. It should not mean that training occurred, that a committee met or that the website shows a balanced photograph. Those are inputs, and the literature on diversity programmes shows that inputs vary wildly in effect [4]. A seal worthy of public trust would certify audited allocations: potential distributions beside output distributions, raise pools by group, promotion eligibility by group and forecast validity by group. It would expire when the numbers drift. It would be withdrawn when a firm refuses to count. Such a seal would sometimes embarrass firms that currently display one, which is precisely why it would mean something. Equality that cannot survive counting was probably a display. The composite proves the narrower point with certainty: under the stated rule, unequal potential alone manufactures a gender pay gap from equal output. Real firms owe their workers the counts that show whether the same manufacture is happening behind their seal."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit how a diversity seal can coexist with a gender pay gap when equal output receives unequal potential scores. The method was a theoretical raise pool audit of a declared invented composite with two hundred women and two hundred men in the same job title. All four hundred workers started at five thousand units per month and delivered the same measured output. A high potential score brought an eight percent raise, while every other score brought two percent. Those definitions were fixed before any result was calculated, so the arithmetic could be checked by any reader. The framework therefore separates three questions that organisations often blur: what workers produced, what managers forecast and what money the forecast released. Keeping those questions apart is the first act of an honest audit [2][12].\n\nThe results show sixty women and one hundred ten men receiving the high potential score. The average monthly raise was therefore one hundred ninety units for women and two hundred sixty five units for men. This seventy five unit gap equals twenty eight point three percent of the male average raise. Repeated for five years, the same rule opened a monthly salary gap of about four hundred forty eight units. The total raise pool differed by fifteen thousand units per month between equal sized groups with equal output. Equalising the high potential share removed the gap exactly, and tying raises to output removed it completely. These findings confirm the central claim in its theoretical form. When potential controls the raise pool, an unequal potential distribution is not a neutral forecast; it is the mechanism that allocates money unequally [1][3].\n\nThe conclusion is that a diversity seal should audit potential scores, raise pools and promotion gates together. A seal that inspects programmes while ignoring allocations certifies the wrong object, as the diversity policy literature has long suggested [4]. A seal that counts representation while ignoring the priced label misses the gate before the competition [1][5]. A seal that trusts potential without validating the forecast against later performance repeats the error that personnel research has already exposed [1][8]. Transparency about the label distribution, accountability for calibration and disaggregation beyond a single average are the minimum conditions for credibility [6][11][12]. None of these conditions requires reading managers minds or accusing individuals. They require counting, publishing and answering for distributions that the firm itself created.\n\nThis article contributes a novel audit framework linking performance evaluation, potential rating, diversity policy and pay equity. Its limits are plain: the composite is invented, the groups are simplified and no real firm is estimated. Those limits are also its use, because the accounting identity travels. Any organisation can insert its own counts into the same five steps and discover whether its seal describes its allocation rule. If the high potential share matches the output share and the forecast validates equally for women and men, the audit will say so and the seal will gain meaning. If the shares diverge while money follows the label, the firm must either repair the classification or stop displaying the seal as evidence of equality. Equal output with unequal potential is a choice made by a rule, and rules can be changed. That is the practical hope inside the arithmetic: what a classification manufactured, a better governed classification can stop manufacturing."
+    }
+  ],
+  "slug": "diversity-seal-equal-output-potential-score-raise-pool-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite raise pool by gender under equal output and unequal potential scores.",
+      "rows": [
+        [
+          "Group",
+          "Workers",
+          "High potential",
+          "High share",
+          "Average monthly raise",
+          "Total monthly raise pool"
+        ],
+        [
+          "Women",
+          "200",
+          "60",
+          "30 percent",
+          "190 units",
+          "38000 units"
+        ],
+        [
+          "Men",
+          "200",
+          "110",
+          "55 percent",
+          "265 units",
+          "53000 units"
+        ],
+        [
+          "Gap",
+          "0",
+          "50 workers",
+          "25 percentage points",
+          "75 units",
+          "15000 units"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real firm, seal, manager or worker."
+    },
+    {
+      "caption": "Remedies tested inside the invented composite arithmetic.",
+      "rows": [
+        [
+          "Remedy",
+          "Change applied",
+          "Female average raise",
+          "Remaining gap"
+        ],
+        [
+          "Calibration",
+          "20 more women reach high potential",
+          "220 units",
+          "45 units"
+        ],
+        [
+          "Equal high share",
+          "50 more women reach high potential",
+          "265 units",
+          "0 units"
+        ],
+        [
+          "Output based raise",
+          "Raise detached from potential label",
+          "Equal by construction",
+          "0 units"
+        ]
+      ],
+      "source": "Invented composite stated in this article; remedies are accounting illustrations, not evaluations of real programmes."
+    }
+  ],
+  "title": "Equal Output, Unequal Potential: How a Diversity Seal Can Hide the Gender Pay Gap in the Raise Pool"
+}
