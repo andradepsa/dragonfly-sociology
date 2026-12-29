@@ -1,0 +1,296 @@
+{
+  "abstract": "The objective of this article is to audit what weekly shop window rotation does to the sizes left behind when last month's clothing is moved to a back rack. The method is a theoretical audit of a declared invented composite cohort of ten fashion styles and 1,200 garments, followed through four weekly windows and eight further weeks of delayed markdown. The results show that the window can succeed while the size curve fails: 840 garments sell at full price, yet 198 of the 360 remaining garments are extra-small or extra-large, and 144 garments remain unsold after three markdown steps. Extreme sizes clear from the back rack at 50 percent, against 72.2 percent for middle sizes. The conclusion is that perceived obsolescence is also a sizing event, because rotation dates a garment socially before its remaining sizes have had an equal chance to be found, tried, fitted and bought at a fair price.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the store, styles, garments, counts, prices and markdown dates are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Initial cohort: 10 styles x 120 garments = 1200 garments",
+    "Extreme initial share: (120 + 180) / 1200 = 25 percent",
+    "Window sales: 48 + 192 + 306 + 240 + 54 = 840 garments, or 70 percent",
+    "Leftovers: 72 + 48 + 54 + 60 + 126 = 360 garments",
+    "Leftover concentration: (72 + 126) / 360 = 198 / 360 = 55 percent",
+    "Back-rack clearance: (36 + 72 + 108) / 360 = 216 / 360 = 60 percent",
+    "Clearance gap: 117 / 162 = 72.2 percent for middle sizes versus 99 / 198 = 50 percent for extreme sizes",
+    "Final unsold composition: 99 / 144 = 68.8 percent extreme sizes",
+    "Revenue: 84000 + 3600 + 5760 + 6480 = 99840 units, and 99840 / 120000 = 83.2 percent"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "shop window",
+    "weekly rotation",
+    "orphan sizes",
+    "perceived obsolescence",
+    "fashion retail",
+    "size exclusion"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:21:20Z",
+  "references": [
+    {
+      "authors": "Simmel, G.",
+      "database": "jstor",
+      "source": "American Journal of Sociology",
+      "source_site": "https://www.jstor.org/",
+      "title": "Fashion",
+      "url": "https://doi.org/10.1086/222102",
+      "year": 1957
+    },
+    {
+      "authors": "Blumer, H.",
+      "database": "wiley",
+      "source": "The Sociological Quarterly",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Fashion: From class differentiation to collective selection",
+      "url": "https://doi.org/10.1111/j.1533-8525.1969.tb01292.x",
+      "year": 1969
+    },
+    {
+      "authors": "Oh, H.; Petrie, J.",
+      "database": "elsevier",
+      "source": "Journal of Retailing and Consumer Services",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "How do storefront window displays influence entering decisions of clothing stores?",
+      "url": "https://doi.org/10.1016/j.jretconser.2011.08.003",
+      "year": 2012
+    },
+    {
+      "authors": "Akchen, Y.-C.; Caro, F.",
+      "database": "informs",
+      "source": "Manufacturing & Service Operations Management",
+      "source_site": "https://pubsonline.informs.org/",
+      "title": "On size substitution and its role in assortment and inventory planning",
+      "url": "https://doi.org/10.1287/msom.2023.0674",
+      "year": 2025
+    },
+    {
+      "authors": "Kalantari, S.; Xu, T. B.; Govani, V.; Mostafavi, A.",
+      "database": "elsevier",
+      "source": "Journal of Retailing and Consumer Services",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Analyzing the effects of storefront window display transparency on perceived store attractiveness and approach behavior",
+      "url": "https://doi.org/10.1016/j.jretconser.2022.103080",
+      "year": 2022
+    },
+    {
+      "authors": "Choi, A.; Jang, J. Y.; Choo, H. J.",
+      "database": "koreascience",
+      "source": "Journal of the Korean Society of Clothing and Textiles",
+      "source_site": "https://www.koreascience.or.kr/",
+      "title": "Window creativity of a fashion store: Its effects on consumer emotions and behavioral intentions",
+      "url": "https://doi.org/10.5850/JKSCT.2020.44.1.13",
+      "year": 2020
+    },
+    {
+      "authors": "Baša, K.; Szabó Farkas, E.",
+      "database": "sekarl",
+      "source": "Sociálno-ekonomická revue",
+      "source_site": "https://sekarl.euba.sk/",
+      "title": "Buying behavior and planned obsolescence in the fashion industry",
+      "url": "https://doi.org/10.52665/ser20220202",
+      "year": 2022
+    },
+    {
+      "authors": "Schreiber, D.; Hupffer, H. M.",
+      "database": "open access publications",
+      "source": "Revista de Gestão Social e Ambiental",
+      "source_site": "https://rgsa.openaccesspublications.org/",
+      "title": "Reflective analysis on the role of advertising to consolidate the programmed obsolescence model",
+      "url": "https://doi.org/10.24857/rgsa.v16n2-023",
+      "year": 2022
+    },
+    {
+      "authors": "Casagrande Dal Bello, L.; Scoz, M.; da Rosa, L.; Silveira, I.; Rech, S. R.",
+      "database": "redalyc",
+      "source": "ModaPalavra e-periódico",
+      "source_site": "https://www.redalyc.org/",
+      "title": "Fashion, image, and consumerism: Fashion editorials as a communication strategy for brands",
+      "url": "https://doi.org/10.5965/1982615x13302020094",
+      "year": 2020
+    },
+    {
+      "authors": "Niinimäki, K.; Peters, G.; Dahlbo, H.; Perry, P.; Rissanen, T.; Gwilt, A.",
+      "database": "nature",
+      "source": "Nature Reviews Earth & Environment",
+      "source_site": "https://www.nature.com/",
+      "title": "The environmental price of fast fashion",
+      "url": "https://doi.org/10.1038/s43017-020-0039-9",
+      "year": 2020
+    },
+    {
+      "authors": "McNeill, L.; Moore, R.",
+      "database": "wiley",
+      "source": "International Journal of Consumer Studies",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Sustainable fashion consumption and the fast fashion conundrum: Fashionable consumers and attitudes to sustainability in clothing choice",
+      "url": "https://doi.org/10.1111/ijcs.12169",
+      "year": 2015
+    },
+    {
+      "authors": "Fletcher, K.",
+      "database": "taylor and francis",
+      "source": "Fashion Practice",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Slow fashion: An invitation for systems change",
+      "url": "https://doi.org/10.2752/175693810X12774625387594",
+      "year": 2010
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.hup.harvard.edu/",
+      "title": "Distinction: A social critique of the judgement of taste",
+      "url": "https://www.hup.harvard.edu/",
+      "year": 1984
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A shop window changes on Monday morning. New mannequins wear new colours under brighter light. The clothes that filled the glass last month have not worn out. Their seams are intact and their fabric is clean. Yet their social date has moved. They now belong to an earlier week, and the store treats that date as a fact about the garment itself [1][2].\n\nThis article follows those clothes inside the store. It asks where they go after the window turns. It also asks which sizes survive the move, which sizes wait on a crowded back rack, and which sizes never find a wearer. The problem is therefore narrower than a general complaint about fashion speed. The problem is the unequal afterlife of sizes inside one style [3][4].\n\nA style is not one interchangeable pile of cloth. A medium shirt cannot serve a body that needs extra-large. An extra-small dress does not become available to everyone because it remains in stock. Retail records often count units, revenue and sell-through for the whole style. Those totals can hide a broken size curve behind a healthy average [4]. Sociology should notice that hiding, because bodies are where fashion becomes unequal.\n\nThe catalogue scene behind this study is simple. A store changes its window every week. The change makes last month's clothing look old. That scene is usually read as a story about desire, novelty and imitation. Simmel described fashion as imitation joined to differentiation [1]. Blumer later stressed collective selection rather than simple downward copying [2]. Both accounts explain why a new window can date an old garment without touching its material condition.\n\nWindow research adds a second mechanism. Displays influence whether shoppers enter, what they expect and which products they notice first [3]. Transparency, lighting and composition also shape approach and perceived attractiveness [5]. Creativity in a fashion window can raise arousal and entering intention [6]. A weekly rotation therefore does more than announce new stock. It repeatedly withdraws attention from stock that is still present.\n\nPerceived obsolescence names that withdrawal. A garment feels obsolete when its social signal ages faster than its use value. Studies of fashion buying show that wanting something new can compete with wear, comfort and durability [7]. Advertising and display can also consolidate the feeling that a still usable object belongs to the past [8]. Fashion editorials and brand communication extend the same dating process beyond the shop front [9].\n\nThe contribution of this article is to join that cultural account to a size audit. It treats the back rack as a sociological location, not as a warehouse detail. It distinguishes three different failures that a single sell-through rate merges. First, attention moves before stock ends. Second, the remaining stock is concentrated in extreme sizes. Third, markdown arrives late and still clears middle sizes faster than extreme sizes.\n\nThe argument is not that every weekly window is wasteful. A window can inform shoppers, show fit, signal price and help a small store survive. Brazilian evidence links window information about trends, price and promotion to store entry and purchase decisions [3]. The audit question is comparative and conditional. What happens to the previous cohort when novelty is displayed weekly but the old cohort is hidden, crowded and discounted late?\n\nThe method uses a declared invented composite, not field data. Ten styles enter with 1,200 garments in five sizes. Four weekly windows promote them, then the next cohort takes the glass. The remaining 360 garments move to a back rack. Markdown steps follow at weeks seven and nine, and the audit closes after week twelve. Every count is invented for teaching and checking, and no real store is described.\n\nThis design lets the arithmetic stay visible. Readers can recompute the size curve, the back-rack clearance and the revenue loss from stated inputs. The composite also prevents a false empirical claim. It does not estimate how common the pattern is in Brazil or elsewhere. It shows what a store, a researcher or a consumer group should count before calling a rotation successful [10][11].\n\nThree questions organise the audit. How concentrated are the leftovers in extreme sizes after the window period ends? How unequally do those leftovers clear once they reach the back rack? Which repair changes the result most: earlier markdown, a rebalanced size curve, or keeping one older style visible beside the new window? Each question has a numeric answer inside the composite and a cautious interpretation outside it.\n\nThe stakes are social as well as commercial. Fast fashion depends on frequent novelty, low prices and short garment use [10]. Consumers may value sustainability while still choosing fashionable novelty, a tension McNeill and Moore call a conundrum [11]. Fletcher's slow fashion proposal asks for system change rather than a new label on the same speed [12]. A size audit gives that debate a concrete object: the unsold extra-large garment at the back.\n\nThat garment also challenges a common moral story. Unsold stock is often blamed on shoppers who failed to buy responsibly. Yet a shopper cannot buy a size that was never stocked in sufficient depth. Nor can she easily find a size buried behind denser rails with weak signage. The store first designs the curve, then designs the attention path, and only then meets the shopper's choice [4].\n\nThe article proceeds in four moves. The theoretical background links fashion dating, window attention, perceived obsolescence and size substitution. The approach states the composite, definitions, equations and limits. The development section reports the audit, tests repairs and discusses equity, waste and responsibility. The conclusion states what should be counted in any real follow-up study."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Fashion theory begins with a paradox of sameness and difference. People dress to belong, and they also dress to stand apart. Simmel treated fashion as imitation that equalises within a group while differentiating one period and stratum from another [1]. A weekly window performs that paradox on a calendar. It tells passers-by what belonging looks like this week, and it quietly marks last week as difference.\n\nBlumer complicated any simple trickle-down story. Fashion, for Blumer, emerges through collective selection, as designers, buyers and consumers sense a shared direction of taste [2]. That correction matters here. The window does not merely impose novelty from above. It guesses, tests and amplifies what shoppers may already be learning to want. Still, the store controls the timing and placement of the guess.\n\nBourdieu's account of distinction adds the question of who can read the signal. Taste classifies objects, and it also classifies the people who choose them [13]. A dated garment can therefore carry a social cost beyond its cloth. The cost is not equal for everyone. A shopper with money, time and a middle size can replace the dated piece quickly. A shopper at the edge of the size curve may have waited weeks for that same piece to appear.\n\nThe culture industry debate sharpens the point about manufactured novelty. Standardised products can be sold through small, heavily promoted differences. The difference need not improve warmth, fit or durability. It only needs to be visible enough to restart desire. Weekly rotation is a modest, local version of that logic. The glass changes faster than the wardrobe needs to change [8][9].\n\nWindow display research shows why placement is not decoration. Oh and Petrie found that merchandise-focused and artistic windows affect entry differently under different shopping motives and cognitive loads [3]. A hurried shopper reads the window as a shortcut. A browsing shopper may read it as atmosphere. In both cases, the front glass allocates scarce attention before any garment is touched.\n\nKalantari and colleagues studied transparency in storefront windows. More transparent displays were associated with greater attractiveness and longer observation, partly through lower perceived complexity and greater pleasure [5]. A crowded back rack reverses those conditions. It raises visual complexity, hides price and size information, and shortens search. The same shopper who was invited in by clarity may abandon the old cohort in clutter.\n\nChoi, Jang and Choo examined creativity in fashion store windows. Originality, relevance and artistry formed distinct dimensions, with relevance and artistry supporting arousal and pleasure [6]. Relevance is the key word for this audit. A garment moved to the back loses relevance cues even when its size is exactly what a shopper needs. The store stops saying, in effect, this piece is for someone like you, now.\n\nBrazilian window research is especially relevant to the catalogue scene. In a study of fashion retail customers, trend, price and sale information in the window predicted store entry, and entry mattered for purchase [3]. That finding warns against treating the window as pure symbolism. It carries practical information. When the old cohort leaves the glass, it loses trend information, price clarity and sale visibility at the same time.\n\nPerceived obsolescence connects those losses to replacement buying. Baša and Szabó Farkas found that many respondents bought fashion monthly or every six months, often because an item was no longer wearable or because they wanted something new [7]. Psychological obsolescence appeared beside functional failure. A garment can thus be retired by feeling before it is retired by damage.\n\nSchreiber and Hupffer argue that advertising helps consolidate programmed obsolescence by stimulating the perception that goods are outdated [8]. Their claim should not be stretched into mind control. Shoppers resist, repair, swap, ignore and reinterpret. Yet repeated dating cues change the default. Keeping last month's garment begins to require a justification, while replacing it feels like keeping up.\n\nFashion editorials perform a similar dating function in media form. Casagrande Dal Bello and colleagues describe editorials as brand communication that moves clothing from necessity toward desire and status [9]. The shop window is an editorial in glass. It selects a few bodies, colours and combinations, then presents that selection as the present tense of dress.\n\nFast fashion research explains why the present tense keeps shortening. Niinimäki and colleagues link frequent novelty, low prices, recurring consumption and impulse buying to large environmental costs [10]. Short garment use is not an accident of that model. It is one of its engines. A weekly window can belong to a slower store, but it borrows the fast model's clock whenever the old cohort is treated as expired.\n\nMcNeill and Moore show why consumer attitudes alone do not break that clock. Fashionable consumers may hold sustainability concerns while still prioritising social image or immediate desire [11]. The audit therefore avoids blaming individual shoppers for a pattern built into display and stocking. If the only visible sizes are new and middle, the sustainable choice may not be practically available in the shopper's size.\n\nFletcher's slow fashion argument points toward redesigning the system, not merely slowing a purchase [12]. Applied to a single store, system redesign could mean fewer styles, deeper size curves, longer display life and earlier honest markdown. It could also mean showing an older garment styled with a new one. That display would break the equation between age in store and social expiry.\n\nSize substitution research supplies the missing retail mechanism. Akchen and Caro model how shoppers respond when a best-fit size is unavailable and adjacent sizes remain [4]. Some demand spills to neighbouring sizes, but substitution is limited, especially where fit matters. Clothing is less forgiving than many goods. A neighbouring size may gap, pull, shorten or shame the wearer in the fitting room.\n\nThat limit is sociologically important. A size is not a preference like a colour. It is a relation between a garment and a body. When middle sizes sell out first, the remaining extreme sizes are not simply unpopular units. They may reflect a curve that underbought the middle, overbought the edges, or failed to learn local demand. They may also reflect bodies that the store invited symbolically but served poorly in depth.\n\nThe term orphan size is used here in a precise audit sense. An orphan unit is a remaining garment in an extreme size after the window period, separated from the fuller curve that once made the style look complete. The term does not mean the size is rare in the population. It means the unit has been left without the display, neighbours and information that helped other units sell.\n\nThree theoretical expectations follow. First, leftovers should concentrate where the initial curve and demand were mismatched, often at the extremes. Second, back-rack clearance should favour sizes with more potential wearers and easier substitution. Third, repairs that restore attention or correct the curve should outperform a late price cut alone. The composite is built to test those expectations arithmetically, not to prove their frequency [7][4].\n\nA final distinction prevents overclaiming. Dating is not the same as disposal. A garment can look old in the window and still be loved for years by its buyer. Conversely, a garment can remain unsold without any shopper rejecting its style. It may simply never meet the body it fits. The audit keeps those paths separate, because each path implies a different responsibility and a different repair [10][12]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical closure audit of an invented composite. No interviews were conducted and no store records were used. The composite is declared so that every number can be checked without pretending to describe a real business. This follows the article type: theory is tested for coherence against a transparent model, not presented as field evidence [10][4].\n\nThe cohort contains ten styles launched together. Each style has 120 garments, giving 1,200 garments in total. The size curve for each style is extra-small 12, small 24, medium 36, large 30 and extra-large 18. Across ten styles, the initial counts are therefore 120, 240, 360, 300 and 180. Extreme sizes together supply 300 garments, or 25 percent of the cohort.\n\nThe selling period has three phases. In weeks one to four, the cohort occupies the weekly window in rotation. Different styles and combinations appear in the glass, but the cohort remains the current offer. In week five, a new cohort takes the window and the old cohort moves to a back rack. In weeks five to twelve, the old cohort sells only from that rack.\n\nFull-price sales during the window phase are set by size. Extra-small sells 40 percent, small sells 80 percent, medium sells 85 percent, large sells 80 percent and extra-large sells 30 percent. These rates are invented, but they encode a familiar mismatch. The curve over-supplies the edges relative to demand in this composite, while the middle is comparatively scarce [4].\n\nThe resulting sales are easy to verify. Extra-small sells 48 of 120 and leaves 72. Small sells 192 of 240 and leaves 48. Medium sells 306 of 360 and leaves 54. Large sells 240 of 300 and leaves 60. Extra-large sells 54 of 180 and leaves 126. Total full-price sales are 840, and total leftovers are 360.\n\nPrice is held constant at 100 currency units per garment. The unit is abstract, so the audit does not depend on exchange rates or local price levels. Markdown steps are also abstract. The back rack sells at full price in weeks five and six, at 80 units in weeks seven and eight, and at 60 units in weeks nine to twelve. No further discount is offered before the audit closes.\n\nBack-rack sales are set in three blocks. Thirty-six garments sell at full price, 72 sell at the first markdown and 108 sell at the second markdown. The back rack therefore sells 216 of 360 garments, or 60 percent. The remaining 144 garments are unsold at closure. They may later be donated, returned, destroyed, stored or sold elsewhere, but the composite does not follow them beyond the store audit.\n\nSize clearance on the back rack is specified separately. Extreme sizes begin that phase with 198 garments and sell 99, a clearance rate of 50 percent. Middle sizes, defined here as small, medium and large, begin with 162 garments and sell 117, a clearance rate of 72.2 percent. The two groups sum to 216 sales and 144 unsold garments, matching the markdown blocks.\n\nAttention conditions are also stated. The window shows eight garments at a time under focused light, with size and price cards visible. The back rack holds all 360 leftovers on six metres of rail, a density of 60 garments per metre. The front rail, by contrast, is assumed to hold 20 garments per metre. Density is not used as a causal coefficient. It is an audit descriptor for search cost [3][5].\n\nFour indicators carry the analysis. Leftover concentration is extreme leftovers divided by all leftovers. Back-rack clearance is back-rack sales divided by leftovers, computed overall and by size group. Revenue recovery is actual revenue divided by the 120,000 units that full sell-through at full price would have produced. Unsold share is unsold garments divided by the original 1,200.\n\nThree repair scenarios are compared with the base case. Early markdown moves the 20 percent cut to week five and is assumed to sell 72 of the 144 base-case unsold garments at 80 units. Curve rebalance shifts 120 initial units from extreme sizes to middle sizes before launch, holding total stock at 1,200. Visible continuity keeps one older style in the window beside the new cohort and is assumed to sell 48 extra back-rack garments at full price.\n\nEach repair is deliberately simple. The point is not to forecast a real store's profit. The point is to show which lever acts on which failure. Early markdown acts on price after attention has moved. Curve rebalance acts before launch on the mismatch itself. Visible continuity acts on dating and search while the garment still has a public present tense [6][12].\n\nSensitivity checks guard against a single fragile assumption. One check asks what happens if extreme sizes clear at the middle-size rate. Another asks how many extra sales would be needed to halve unsold stock. A third asks whether revenue recovery can look acceptable while unsold garments remain high. These checks separate commercial comfort from material and equity outcomes [10][11].\n\nThe audit has clear limits. It uses one cohort, one price, five sizes and no returns, repairs, theft, damage or online sales. It does not model weather, payday timing, school calendars, religious festivals or local body-size distribution. It also treats extra-small and extra-large symmetrically in definition, although their social meanings and demand patterns may differ sharply in a real place.\n\nThose limits are not hidden weaknesses. They mark what a real study must measure. A field version would need size-level stock and sales by week, window photographs, rail location, markdown dates, fitting-room requests and unsold disposition. It would also need shopper accounts, because a size can be present yet socially unavailable through stigma or poor presentation [2][13].\n\nEthically, the composite avoids inventing people. No shopper is quoted and no worker is described as observed. The store is a model, not an accusation. That restraint matters because window rotation is ordinary retail practice. The audit criticises a measurable configuration: weekly dating, hidden leftovers, late markdown and a mismatched curve occurring together [8][9].\n\nReproducibility is straightforward. A reader needs only the initial curve, the five full-price sales rates, the three markdown blocks and the two size-group clearance counts. Every percentage in the development section can be recomputed from those inputs. If a reader prefers different rates, the same equations accept them and the conclusions should be revised accordingly."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the window phase looks successful in aggregate. The cohort sells 840 of 1,200 garments at full price. That is a 70 percent full-price sell-through in four weeks. A manager reading only the style total could reasonably celebrate. The size table tells a less comfortable story, because the 360 leftovers are not a miniature copy of the original curve [4].\n\nExtra-small and extra-large together supplied 300 garments, one quarter of the cohort. After four weeks they supply 198 of the 360 leftovers. Leftover concentration is therefore 55 percent. The edges were 25 percent of what entered and become 55 percent of what remains. That single contrast is the audit's central finding, and it is invisible in the headline sell-through rate.\n\nExtra-large is the largest leftover group. It leaves 126 garments, more than small, medium and large leftovers combined would suggest at a glance. Extra-small leaves 72 garments. Middle sizes together leave 162 garments, fewer than the two extremes together. The back rack thus begins its life already marked as a place for bodies at the edge of the curve.\n\nThis concentration should not be read as proof that extreme sizes are unwanted. In the composite, the initial curve and the demand rates were mismatched by construction. A real store might instead underbuy extra-large and sell out early. The audit lesson is to compare leftover share with initial share by size. Without that comparison, a store can mistake its own curve error for a fact about customers [7][4].\n\nThe second result concerns clearance after demotion to the back rack. The rack sells 216 of 360 garments over eight weeks. Overall clearance is 60 percent, leaving 144 unsold. Those 144 garments equal 12 percent of the original cohort. A cohort that sold 70 percent at full price ends with more than one in ten garments unsold inside the audit window.\n\nClearance is unequal by size group. Extreme sizes sell 99 of 198 garments, exactly half. Middle sizes sell 117 of 162 garments, or 72.2 percent. The gap is 22.2 percentage points. Put differently, an extreme leftover is much more likely than a middle leftover to still be hanging there when the audit closes.\n\nUnsold stock inherits that inequality. Of the 144 unsold garments, 99 are extreme sizes and 45 are middle sizes. Extreme sizes are therefore 68.8 percent of final unsold stock. They were 25 percent of initial stock, 55 percent of leftovers and nearly 69 percent of what never sold. Each phase filters the cohort further toward the edges.\n\nRevenue softens the picture without removing it. Full-price window sales produce 84,000 units. Back-rack sales produce 3,600 at full price, 5,760 at 80 units and 6,480 at 60 units. Back-rack revenue is 15,840 units, and total revenue is 99,840 units. Revenue recovery is 83.2 percent of the 120,000 units that complete full-price sell-through would have produced.\n\nA store might accept 83.2 percent revenue recovery and move on. The material account is less forgiving. One hundred forty-four garments were cut, sewn, transported, displayed, moved and discounted without reaching a wearer in the audit. Niinimäki and colleagues remind readers that unsold product is part of fashion's waste problem, not an accounting footnote [10]. The composite cannot assign an emissions value, but it can count the garments at risk.\n\nThe markdown path also deserves scrutiny. Only 36 back-rack garments sell at full price in weeks five and six. Sales rise to 72 after the first cut and 108 after the second. Price clearly matters in the model. Yet the deepest cut arrives in week nine, five weeks after the cohort lost the window. By then, the garment has been socially dated for more than a month [8].\n\nThat timing creates a quiet contradiction. The store first teaches shoppers that last month's clothes are old. It then asks shoppers to rescue those clothes at a discount, from a crowded rail, often in sizes that were hardest to serve from the start. The discount compensates for dating that the store itself produced. It does not restore the size curve or the attention path [3][9].\n\nSearch cost helps explain why price alone may not equalise clearance. The back rack holds 60 garments per metre, three times the assumed front-rail density. Size tabs are harder to scan, colours repeat, and a shopper must pull garments aside to read labels. Window research on complexity and approach suggests that such clutter can shorten search [5]. The composite does not estimate that effect, but it names where to measure it.\n\nSubstitution limits deepen the problem. A shopper who needs extra-large may try large if the cut is generous. A shopper who needs extra-small may try small with a belt or alteration. Some substitution will happen, and Akchen and Caro show that adjacent-size spillover can be substantial in footwear [4]. Clothing fit, however, carries comfort and dignity costs that a sales record does not capture.\n\nThose dignity costs are sociologically real even when they are not counted. Trying a too-small garment in a bright fitting room can feel like a judgement on the body. Bourdieu's distinction framework helps explain why that feeling is social rather than merely personal [13]. The store may record no sale. The shopper may remember that the fashionable present was not cut for her.\n\nEarly markdown is the first repair tested. Moving the 20 percent cut to week five is assumed to sell 72 of the 144 base-case unsold garments at 80 units. Unsold stock falls from 144 to 72, or from 12 percent to 6 percent of the cohort. Extra revenue is 5,760 units, lifting total revenue to 105,600 and recovery to 88 percent. The repair is powerful because it acts before dating hardens.\n\nEarly markdown still has a limit. It does not change which sizes were overbought. If the extra 72 sales follow the base clearance pattern, extreme sizes will still dominate the remaining 72. The store also gives up margin on garments that might have sold later at higher prices. A real test would need week-by-week size sales, not a single assumed rescue count [11].\n\nCurve rebalance attacks the mismatch before launch. Shifting 120 units from extreme sizes to middle sizes would make extremes 180 of 1,200 initial garments, or 15 percent. If extreme demand stayed at 102 full-price sales, extreme leftovers would fall from 198 to 78. That arithmetic is illustrative, not a forecast. It shows why buying depth by size can matter more than discounting depth after the window turns [4].\n\nRebalance carries its own equity risk. Cutting extreme sizes merely because they were left over can become exclusion. If local demand for extra-large is growing, or if the store previously stocked it badly, a smaller curve would repeat the failure. The correct lesson is not buy fewer edge sizes. The correct lesson is measure demand, requests, sell-outs and leftovers by size, then buy the curve that serves local bodies.\n\nVisible continuity is the third repair. Keeping one older style in the window beside the new cohort is assumed to sell 48 extra garments at full price. Unsold stock falls from 144 to 96, and revenue rises by 4,800 units to 104,640. Recovery becomes 87.2 percent. The gain is smaller than early markdown in this model, but it acts on meaning as well as price.\n\nThat meaning matters for perceived obsolescence. An older garment styled beside a new one is no longer presented as expired. It becomes part of a continuing wardrobe story. Fletcher's slow fashion invitation can be read at this small scale: change the system of presentation, not only the speed of buying [12]. A window that mixes weeks weakens the calendar of shame.\n\nSensitivity analysis shows how much equality would change the ending. If extreme leftovers cleared at the middle rate of 72.2 percent, they would sell about 143 garments instead of 99. That is roughly 44 extra sales. Unsold stock would fall from 144 to about 100. The store would still have waste, but the final rack would no longer be so heavily an extreme-size remainder.\n\nHalving unsold stock requires 72 extra sales, as the early-markdown scenario assumes. Those sales equal 20 percent of all back-rack leftovers. That is a large behavioural change to expect from signage alone. It is more plausible when earlier price action, better rail order and visible continuity are combined. The audit therefore favours a bundle of repairs over a single heroic discount.\n\nResponsibility should be assigned carefully. Designers choose size ranges, buyers choose curves, visual merchandisers choose windows, and managers choose markdown dates. Shoppers choose within the field those decisions create. Blumer's collective selection reminds us that taste is shared, but shared taste does not mean equal power over the rail [2]. The party that sets the calendar should also count its leftovers.\n\nWorkers belong in that responsibility account. Weekly window changes require labour: steaming, dressing mannequins, moving rails, retagging and cleaning glass. The composite does not count those hours, and a real audit should. A repair that adds constant re-merchandising without staffing may simply move the cost onto sales assistants. Slow fashion cannot mean slow for customers and frantic for workers [12].\n\nConsumers also need better information. A back rack organised by size, with honest price cards and a sign saying last month's styles, would reduce search cost. It would also refuse the fiction that the garments are defective. They are dated by display, not necessarily by quality. Clear information was part of what made windows effective in the first place [3][6].\n\nThe environmental discussion should stay proportionate. This composite does not prove that weekly windows cause a specific amount of textile waste. It shows a pathway by which dating, curve mismatch and late markdown can leave garments unsold. That pathway is consistent with fast fashion accounts of frequent novelty and short use [10]. A field study could test whether the pathway appears in real size-level records.\n\nThe strongest objection is that the composite built in its own result. Extreme sizes were assigned lower full-price sales rates, so of course they dominate leftovers. The objection is partly right and should be stated plainly. The contribution is not the invented rates. The contribution is the indicator set that reveals concentration, clearance gaps and final unsold composition in any real cohort.\n\nA second objection is that some stores rotate windows without demoting old stock. They may keep the full curve on the front rail, mark down early and organise the back by size. Those stores are exactly the comparison cases a field study needs. The audit predicts smaller leftover concentration and smaller clearance gaps there. If real data showed no such difference, the theory would need revision [5][7].\n\nA third objection concerns body-size politics. Extra-small and extra-large are not mirror images in stigma, demand or availability. Grouping them as extremes is an arithmetic convenience, not a social claim. A real audit should report each size separately and listen to shoppers at both ends. It should also record sizes that were never offered, because absence is the first form of exclusion [13].\n\nWhat, then, does the weekly window do? In this model, it succeeds as communication and fails as stewardship. It sells the middle of the curve quickly, dates the remainder, and leaves the edges to a late, crowded discount. The garment that looks old is often the garment whose body was least well served. That sentence is the sociological heart of the audit."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the afterlife of clothing after weekly shop window rotation. The method was a transparent invented composite of 1,200 garments, four window weeks and eight back-rack weeks. The results are now compact enough to state plainly. Full-price sell-through reached 70 percent, yet extreme sizes formed 55 percent of leftovers and 68.8 percent of final unsold stock [4].\n\nBack-rack clearance was 60 percent overall. It was 50 percent for extreme sizes and 72.2 percent for middle sizes. Revenue recovery reached 83.2 percent, while 144 garments remained unsold. Those numbers can coexist because revenue counts money, not bodies served or garments wasted. A sociological audit must count all three [10][11].\n\nThe conclusion is that perceived obsolescence is also a sizing event. A window dates a garment socially, as Simmel and Blumer help explain [1][2]. Display then withdraws attention, price clarity and relevance from the dated cohort [3][5][6]. If the remaining curve is concentrated at the edges, dating falls hardest on shoppers whose sizes were already hardest to find.\n\nRepairs should match the failure they claim to fix. Earlier markdown can rescue stock before dating hardens. A measured size curve can prevent the mismatch, provided it does not become an excuse to exclude edge sizes. Visible continuity can present last month's garment as part of a wardrobe rather than as expired novelty [12]. Organising the back rack by size is a small repair with a clear search-cost rationale.\n\nFuture research should replace the composite with size-level store records. It should photograph windows weekly, track rail location and markdown dates, and record requests for unavailable sizes. It should follow unsold garments to donation, resale, storage or destruction. It should also ask workers how rotation labour is staffed and ask shoppers how dated stock feels in the fitting room [7][13].\n\nThe final claim is modest but firm. Do not judge a window only by what enters the store or sells at full price. Judge it also by what remains, in which sizes, after the glass has moved on. Last month's clothes may look old because the store taught shoppers to see them that way. The back rack reveals who pays for that lesson.\n\nA store that wants to act on this audit does not need new software first. It needs a weekly size sheet for the cohort leaving the window. That sheet should show initial units, window sales, leftovers, back-rack sales and unsold units for every size separately. It should also record the date each markdown began and the rail where the cohort waited. With those columns, leftover concentration and clearance gaps become routine management facts rather than discoveries made after disposal.\n\nThe same sheet would protect workers and shoppers from vague blame. If extra-large leftovers rise while extra-large requests also rise, the problem is depth or presentation, not absence of demand. If a size sells out in week one, the lost sales belong in the record beside the leftovers. If rotation labour is rushed, rail disorder should be read as a staffing signal. Counting by size therefore improves fairness inside the store as well as accuracy about the market.\n\nFor researchers, the composite offers a checklist rather than a conclusion to copy. Measure the curve that entered, the attention each cohort received, the price path after demotion and the bodies that could not be served. Compare stores that rotate weekly with stores that keep continuity displays. Follow unsold garments beyond the shop door. Only then can the field say how often orphan sizes are produced, and which repair actually returns them to wearers."
+    }
+  ],
+  "slug": "shop-window-weekly-rotation-orphan-size-back-rack-markdown-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite size curve, window sales and back-rack clearance for ten fashion styles.",
+      "rows": [
+        [
+          "Size",
+          "Initial",
+          "Sold in window",
+          "Leftover",
+          "Back-rack outcome"
+        ],
+        [
+          "Extra-small",
+          "120",
+          "48",
+          "72",
+          "Extreme group"
+        ],
+        [
+          "Small",
+          "240",
+          "192",
+          "48",
+          "Middle group"
+        ],
+        [
+          "Medium",
+          "360",
+          "306",
+          "54",
+          "Middle group"
+        ],
+        [
+          "Large",
+          "300",
+          "240",
+          "60",
+          "Middle group"
+        ],
+        [
+          "Extra-large",
+          "180",
+          "54",
+          "126",
+          "Extreme group"
+        ],
+        [
+          "Extreme sizes",
+          "300",
+          "102",
+          "198",
+          "99 sold, 99 unsold"
+        ],
+        [
+          "Middle sizes",
+          "900",
+          "738",
+          "162",
+          "117 sold, 45 unsold"
+        ],
+        [
+          "Whole cohort",
+          "1200",
+          "840",
+          "360",
+          "216 sold, 144 unsold"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real store, brand or shopper."
+    },
+    {
+      "caption": "Repair scenarios compared with the invented composite base case.",
+      "rows": [
+        [
+          "Scenario",
+          "Unsold garments",
+          "Unsold share",
+          "Revenue units",
+          "Revenue recovery"
+        ],
+        [
+          "Base case",
+          "144",
+          "12 percent",
+          "99840",
+          "83.2 percent"
+        ],
+        [
+          "Early markdown",
+          "72",
+          "6 percent",
+          "105600",
+          "88 percent"
+        ],
+        [
+          "Visible continuity",
+          "96",
+          "8 percent",
+          "104640",
+          "87.2 percent"
+        ],
+        [
+          "Extreme clearance at middle rate",
+          "about 100",
+          "about 8.3 percent",
+          "not priced",
+          "not priced"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "Last Month on the Back Rack: Weekly Shop Window Rotation, Orphan Sizes and Perceived Obsolescence in Fashion Retail"
+}
