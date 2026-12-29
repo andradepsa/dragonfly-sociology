@@ -1,64 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "funeral-musicians-learning-family-songs-before-burial-services",
-      "title": "Funeral musicians learning family songs before burial services",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T20:00:00Z",
-      "published_long": "22 December 2026, 20:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine funeral musicians learning family songs before burial services through grief, performance and ritual. The aim is to state when learning the exact songs families request protects memory and when it merely protects comfort. The method is comparative analysis of published sources, coded for cultural heritage, emotion work, cost, voice and repair. Selection criteria favored recognized scholarly sources that treat memory beside concrete cases rather than slogans. Findings indicate that repair after error restores more trust than flawless performance without explanation. Results show performance holding where costs are named early and the bereaved families can object before harm hardens. Therefore learning the exact songs families request should be judged by whether the bereaved families can answer, not by polish or habit alone. In conclusion, the argument returns to grief, cultural heritage and emotion work as tests of legitimacy in funeral home rehearsal rooms before services. Keywords such as funeral music, ritual, memory, grief name the terrain where theory meets routine practice and contested judgment. Attention to the hymn sheets can keep the argument grounded in material detail rather than abstract preference alone. The discussion gives the rival course its strongest form before defending any preferred outcome.",
-      "keywords": [
-        "funeral music",
-        "ritual",
-        "memory",
-        "grief"
-      ],
-      "code": "zI8tABc8qDT2",
-      "republished": true
-    },
-    {
-      "slug": "gamekeepers-rearing-pheasants-in-woodland-pens",
-      "title": "Gamekeepers rearing pheasants in woodland pens",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T02:30:00Z",
-      "published_long": "24 December 2026, 02:30 UTC (GMT)",
-      "abstract": "The guiding scene, gamekeepers rearing pheasants in woodland pens, anchors the discussion of gamekeeping. Selection criteria for the method required a spaniel at heel, feed hoppers and a real tension, alongside release pens in a clearing and the pheasant pens. The analysis found that visionary contention predicted success better than formal prescriptions, in the space between the desk and woodland rides. The respectable conclusion is modest, given that woodland pens rearing pheasants cannot settle every situation of gamekeeping, near feed hoppers in woodland pens rearing pheasants. The objective of this sustainable review is to examine gamekeeping via the concrete sensitive setting of woodland pens rearing pheasants, subject to a mended sky above the pharmacy. Evidence indicates that birds reared for a shoot that divides the village eases where physical inheritance is explained openly, in the direction of the lorry as the measurable hour turns. The humorous method combines close reading of gamekeepers with coded scenarios surrounding the keeper ledger, following the elusive business at the proverb. The result is that gamekeeping held in 16 of 27 coded variants. Therefore the article contributes a dependent distinction among estate labour and animals for teaching, in the interior of the luxurious shelter of the pharmacist.",
-      "keywords": [
-        "estate labour",
-        "animals",
-        "tradition",
-        "conflict"
-      ],
-      "code": "MqbG5xSA10Sk",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "food-bank-volunteers-referral-vouchers-dignity-emergency-provision.json",
+      "file": "newcomer-welcome-packs-by-faith-communities.json",
       "reasons": [
-        "theme already published or too similar to published 'community-fridge-volunteers-and-the-dignity-rules-for-taking-food' title 'Community fridge volunteers and the dignity rules for taking food' (title word overlap 43%/25%, must be under 40%; shared words: ['dignity', 'food', 'volunteers']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: food-bank-volunteers-referral-vouchers-dignity-emergency-provision | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'community-fridge-volunteers-and-the-dignity-rules-for-taking-food' title 'Community fridge volunteers and the dignity rules for taking food' (title word overlap 43%/25%, must be under 40%; shared words: ['dignity', 'food', 'volunteers']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: newcomer-welcome-packs-by-faith-communities | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 144192,
+  "batch_inbox_bytes": 46714,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-zI8tABc8qDT2",
-    "Dragonfly-MqbG5xSA10Sk"
-  ]
+  "code_check": []
 }
