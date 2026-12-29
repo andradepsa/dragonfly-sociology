@@ -1,0 +1,279 @@
+{
+  "abstract": "The objective of this article is to audit how a firm can report near parity inside every job grade while women still earn far less overall. The method is a theoretical level-sorting audit of a declared invented composite with 1,000 employees, 500 women and 500 men, across three grades. The protocol separates the headline mean gap into a within-grade pay component and a grade-distribution component, then standardises both groups to common weights. The results show a headline gap of 40.7 percent, although each grade gap stays between 3.2 and 4.0 percent. Standardisation shrinks the gap to 3.6 percent, and sorting explains about nine tenths of the total difference. The conclusion is that a diversity seal should never certify only same-grade pay. It must also publish who reaches each grade, how promotion queues move, and what happens when the weights change. Without that second ledger, formal equality inside grades can coexist with durable inequality in the building.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the firm, employees, grades, salaries, counts and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Female mean: (300 x 3000 + 150 x 6000 + 50 x 12000) / 500 = 4800 units",
+    "Male mean: (100 x 3100 + 200 x 6200 + 200 x 12500) / 500 = 8100 units",
+    "Headline gap: (8100 - 4800) / 8100 = 40.7 percent",
+    "Standardised female mean: 0.40 x 3000 + 0.35 x 6000 + 0.25 x 12000 = 6300 units",
+    "Standardised male mean: 0.40 x 3100 + 0.35 x 6200 + 0.25 x 12500 = 6535 units",
+    "Women at male distribution: 0.20 x 3000 + 0.40 x 6000 + 0.40 x 12000 = 7800 units",
+    "Sorting share at male weights: (7800 - 4800) / 3300 = 90.9 percent",
+    "Within-grade correction cost: 300 x 100 + 150 x 200 + 50 x 500 = 85000 units per month",
+    "Pay correction only female mean: (300 x 3100 + 150 x 6200 + 50 x 12500) / 500 = 4970 units"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "gender pay gap",
+    "level sorting",
+    "diversity seal",
+    "standardisation",
+    "glass ceiling",
+    "organisational inequality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:18:50Z",
+  "references": [
+    {
+      "authors": "Blau, F. D.; Kahn, L. M.",
+      "database": "crossref",
+      "source": "Journal of Economic Literature",
+      "source_site": "https://www.aeaweb.org/",
+      "title": "The gender wage gap: extent, trends, and explanations",
+      "url": "https://doi.org/10.1257/jel.20160995",
+      "year": 2017
+    },
+    {
+      "authors": "England, P.",
+      "database": "sage journals",
+      "source": "Gender & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The gender revolution: uneven and stalled",
+      "url": "https://doi.org/10.1177/0891243210361475",
+      "year": 2010
+    },
+    {
+      "authors": "Ridgeway, C. L.; Correll, S. J.",
+      "database": "sage journals",
+      "source": "Gender & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Unpacking the gender system: a theoretical perspective on gender beliefs and social relations",
+      "url": "https://doi.org/10.1177/0891243204265269",
+      "year": 2004
+    },
+    {
+      "authors": "Acker, J.",
+      "database": "sage journals",
+      "source": "Gender & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Inequality regimes: gender, class, and race in organizations",
+      "url": "https://doi.org/10.1177/0891243206289499",
+      "year": 2006
+    },
+    {
+      "authors": "Cotter, D. A.; Hermsen, J. M.; Ovadia, S.; Vanneman, R.",
+      "database": "oxford academic",
+      "source": "Social Forces",
+      "source_site": "https://academic.oup.com/",
+      "title": "The glass ceiling effect",
+      "url": "https://doi.org/10.1353/sof.2001.0091",
+      "year": 2001
+    },
+    {
+      "authors": "Goldin, C.",
+      "database": "openalex",
+      "source": "American Economic Review",
+      "source_site": "https://openalex.org/",
+      "title": "A grand gender convergence: its last chapter",
+      "url": "https://doi.org/10.1257/aer.104.4.1091",
+      "year": 2014
+    },
+    {
+      "authors": "Silva, Y. G.; Vaz, D. V.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos de Populacao",
+      "source_site": "https://www.scielo.br/",
+      "title": "Por que as ocupacoes femininas pagam menos? Um estudo longitudinal",
+      "url": "https://doi.org/10.20947/S0102-3098a0212",
+      "year": 2022
+    },
+    {
+      "authors": "Passos, L.; Machado, D. C.",
+      "database": "scielo",
+      "source": "Revista de Economia Contemporanea",
+      "source_site": "https://www.scielo.br/",
+      "title": "Diferenciais salariais de genero no Brasil: comparando os setores publico e privado",
+      "url": "https://doi.org/10.1590/198055272607",
+      "year": 2022
+    },
+    {
+      "authors": "Oaxaca, R.",
+      "database": "jstor",
+      "source": "International Economic Review",
+      "source_site": "https://www.jstor.org/",
+      "title": "Male-female wage differentials in urban labor markets",
+      "url": "https://doi.org/10.2307/2525981",
+      "year": 1973
+    },
+    {
+      "authors": "Blyth, C. R.",
+      "database": "taylor francis",
+      "source": "Journal of the American Statistical Association",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "On Simpson's paradox and the sure-thing principle",
+      "url": "https://doi.org/10.1080/01621459.1972.10482387",
+      "year": 1972
+    },
+    {
+      "authors": "Weichselbaumer, D.; Winter-Ebmer, R.",
+      "database": "wiley",
+      "source": "Journal of Economic Surveys",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A meta-analysis of the international gender wage gap",
+      "url": "https://doi.org/10.1111/j.0950-0804.2005.00256.x",
+      "year": 2005
+    },
+    {
+      "authors": "Bertrand, M.; Goldin, C.; Katz, L. F.",
+      "database": "semantic scholar",
+      "source": "American Economic Journal: Applied Economics",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "Dynamics of the gender gap for young professionals in the financial and corporate sectors",
+      "url": "https://doi.org/10.1257/app.2.3.228",
+      "year": 2010
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A company publishes a diversity seal on its website. The seal says that women and men receive almost equal pay. The supporting table compares women and men inside each job grade. Junior women earn 3,000 units per month, while junior men earn 3,100. Middle-grade women earn 6,000, while middle-grade men earn 6,200. Senior women earn 12,000, while senior men earn 12,500. Each comparison looks reassuringly small. No grade shows a gap above four percent. A reader could reasonably conclude that the pay problem is nearly solved.\n\nThen another table appears in the same report. Women average 4,800 units per month across the whole firm. Men average 8,100 units across the whole firm. The overall gap is therefore 3,300 units, or 40.7 percent of the male mean. Both tables are arithmetically correct. Neither table contains a typing error. The contradiction is only apparent, and it carries the central sociological lesson. Where people sit inside a hierarchy can matter more than small pay differences at each seat.\n\nThis article audits that apparent contradiction. Its setting is a declared invented composite, not a real company. The composite contains exactly 1,000 employees, divided into 500 women and 500 men. Three grades structure the firm, labelled junior, middle and senior. Women are concentrated in the junior grade, with 300 of 500 women there. Only 50 women occupy senior posts. Men show the opposite distribution, with 200 of 500 men in senior posts. The firm therefore combines near parity within grades with sharp segregation between grades.\n\nThe distinction matters because public debate often treats one number as the whole story. A headline gap can hide genuine progress inside comparable jobs. A within-grade gap can hide blocked movement between jobs. Reviews of the gender wage gap stress that occupation, industry and position continue to explain much of the difference [1]. Sociological accounts add that devaluation follows work associated with women, even when formal access expands [2]. An audit needs both ledgers at once. It must ask what comparable workers receive today. It must also ask who becomes comparable to whom over time.\n\nThe novel contribution of this article is a simple two-ledger audit for diversity seals. The first ledger records pay inside each grade. The second ledger records the distribution of women and men across grades. A standardisation step then reprices both groups using identical grade weights. That step separates unequal treatment at a given level from unequal arrival at that level. The contribution is deliberately elementary, because elementary arithmetic is what seal reports usually present. If the arithmetic can mislead, the remedy should also be readable by non-specialists.\n\nThree questions organise the analysis. First, how large is the headline gap in the composite? Second, how much of that gap survives when both groups receive the same grade weights? Third, what would a credible seal have to publish so that neither ledger can be used to hide the other? These questions are theoretical and methodological, not empirical claims about any employer. The invented numbers are chosen so that every reader can check each division by hand.\n\nThe argument proceeds in four movements. The theoretical background connects gender beliefs, organisational inequality regimes, glass ceilings and occupational devaluation. The approach section states the selection criteria, sample construction, data definitions and audit protocol. The development section computes the decomposition, tests alternative weights and examines promotion scenarios. The conclusion converts the arithmetic into reporting rules for seals, managers and workers. Throughout, the word sorting means the distribution of people across grades. It does not imply that the distribution arose through free choice alone.\n\nA warning belongs at the start. Decomposition is accounting, not absolution. Calling nine tenths of a gap a sorting component does not make that component fair. Sorting may reflect hiring channels, care burdens, sponsorship, biased promotion or earlier schooling. It may also reflect preferences formed under unequal constraints. The audit separates components so that responsibility can be investigated in the right place. It never treats the larger component as natural or deserved. That caution follows the literature on how gender systems reproduce themselves inside ordinary relations [2].\n\nThe composite also simplifies reality in declared ways. Everyone works full time, and pay means fixed monthly salary only. Bonuses, overtime, benefits and part-time penalties are excluded by design. Race, age, disability, region and field of study are not modelled. Those omissions make the arithmetic transparent, but they limit direct policy transfer. A real audit would need intersectional cells and longitudinal promotion records. The theoretical point survives the simplification. Aggregation can conceal hierarchy even when every local comparison looks calm.\n\nReaders should therefore resist two opposite misreadings. The first misreading says that a 40.7 percent headline gap proves unequal pay for identical work. It does not, because the grades contain different proportions of women and men. The second misreading says that gaps near three percent prove equality. They do not, because access to senior grades is radically unequal. Between those errors lies the useful sociological question. Which organisational processes place people in grades, and which processes price the grades themselves [1]?\nA classroom analogy may help readers who distrust corporate language. Imagine two schools with identical average marks inside each year group. One school places most girls in the youngest classes and most boys in the oldest. Its overall average for girls will look lower, even with equal marks by year. Nobody would call that pattern proof of equal opportunity. The missing question concerns progression through the years. Grades in a firm work similarly, except that they also carry salary and authority. The analogy is imperfect, because employment is not schooling. It nevertheless shows why conditional equality cannot settle an unconditional claim.\n"
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Gender inequality at work is rarely produced by one dramatic refusal. More often, small expectations accumulate inside routine encounters. Ridgeway and Correll argue that widely shared gender beliefs shape social relational contexts [3]. In meetings, assignments and evaluations, those beliefs can alter whose competence is presumed. A woman may need extra proof before receiving a visible task. A man may receive the benefit of the doubt after an ambiguous result. Neither event needs to appear in a payroll file. Yet both events can change who is ready when a senior vacancy opens.\n\nOrganisations convert such encounters into durable structures. Acker describes inequality regimes as interlocked practices that reproduce class, gender and racial inequality [4]. Job descriptions, wage-setting routines, supervision and informal interaction all belong to that regime. The ideal worker is often imagined as continuously available and free from care duties. That image fits some biographies better than others. Promotion criteria may then reward uninterrupted presence while calling it commitment. The resulting grade distribution looks like merit after the fact. Its history, however, includes the rules that defined merit in advance.\n\nThe glass ceiling literature gives this process a sharper test. Cotter and colleagues require disadvantage to grow stronger near the top of a hierarchy [5]. They also require barriers in advancement, not merely unequal outcomes at one date. That distinction is crucial for a diversity seal. A snapshot can show few senior women without revealing why. Longitudinal records can show whether equally rated women wait longer for promotion. They can also show whether women leave after repeated delays. A seal that audits only current salaries cannot distinguish those histories [5].\n\nEconomists add a complementary mechanism through job structure and time. Goldin argues that pay gaps persist where firms reward long and particular hours disproportionately [6]. Temporal flexibility is then expensive, even when total output is similar. Senior roles often carry exactly that premium for constant availability. Care responsibilities remain unevenly distributed in many households. The interaction can push women toward grades or tracks with lower ceilings. Again, the payroll gap appears later as a distribution across levels. The causal chain begins earlier, in how work is organised and rewarded [6].\n\nBrazilian evidence shows why occupational composition cannot be treated as background noise. Silva and Vaz find that moving into predominantly female occupations lowers earnings in longitudinal Brazilian data [7]. Their result supports a devaluation account of feminised work. The occupation itself can lose pay as women enter it. That mechanism differs from women simply choosing lower-paid fields. It suggests that social valuation follows the gender composition of the job. A firm-level audit should therefore examine grade prices as well as grade membership [7].\n\nSector and position also shape Brazilian gender differentials. Passos and Machado compare public and private sectors and find that characteristics leave much of the gap unexplained [8]. Their analysis warns against assuming that formal rules erase inequality. Public employment may have transparent salary tables and competitive entry. Even there, distribution across careers and senior posts can sustain differences. Private firms may add discretionary bonuses and negotiation to the same sorting problem. The composite firm in this article isolates sorting by removing bonuses entirely. Real settings usually stack several mechanisms at once [8].\n\nThe theoretical background therefore distinguishes three sites of inequality. The first site is valuation, meaning how much a grade or occupation is paid. The second site is allocation, meaning who enters and advances through each grade. The third site is recognition, meaning whose work is seen as senior-worthy. These sites interact rather than compete as explanations. Devalued work may attract fewer sponsors and weaker promotion ladders. Blocked allocation may keep senior rooms homogeneous and protect their norms. Recognition biases may then present the outcome as a talent shortage [3][4].\n\nA diversity seal intervenes mainly at the level of public recognition. It tells customers, recruits and regulators that equality has been checked. That signal can create pressure for better data and fairer routines. It can also freeze a favourable metric into a marketing claim. The risk is greatest when the metric is technically correct but socially incomplete. Within-grade parity is a genuine achievement worth reporting. It becomes misleading only when presented as the whole equality story. The seal should certify a system, not a selected denominator.\n\nSociology also warns against treating grades as neutral containers. Grades bundle authority, income, security, voice and future employability. A senior title changes pension contributions and bargaining power outside the firm. It changes who speaks in strategy meetings and whose signature binds the organisation. It changes the reference group for the next promotion round. Two workers with similar monthly pay may still hold unequal organisational power. Conversely, equal pay inside a grade does not equalise power across the building. The second ledger is therefore about status and command, not salary alone [4].\n\nIntersectionality deepens the same warning. Acker insists that gender, class and race are mutually reproduced inside organisations [4]. A firm could promote some women while leaving Black women concentrated in junior grades. Its aggregate gender distribution might improve while racial hierarchy remains intact. The composite does not model race, so it cannot test that possibility. That absence is a limitation, not a licence to ignore it. Any real seal should report grade distribution by gender and race together. Small cells require privacy protection, but privacy cannot justify publishing only the flattering margin.\n\nThe theory yields a clear expectation for the audit. If allocation is unequal, the headline gap should exceed every within-grade gap. Standardising the grade weights should then shrink the gap sharply. That shrinkage would not prove fairness in allocation. It would locate the largest accounting component in distribution rather than same-grade pricing. The next question would concern promotion queues, hiring channels and attrition. Theory thus turns one confusing contrast into a researchable organisational problem [5][6].\n\nIt also yields a warning about remedies. Raising junior women's pay to junior men's pay would close the first ledger. It would leave only 50 women in senior posts. Promoting women without fixing within-grade gaps would improve the second ledger. It would still leave a residual penalty at every level. A credible programme needs both corrections, sequenced and monitored separately. Otherwise, success in one ledger can be used to postpone the other indefinitely.\nStatus beliefs also affect how identical behaviour is interpreted during promotion discussions. Assertiveness may read as leadership in one candidate and abrasiveness in another. Availability may read as commitment in one biography and poor boundaries in another. Such readings rarely announce themselves as gender rules. They appear as judgements about fit, polish, presence or readiness. Because the vocabulary sounds neutral, minutes can record it without alarm. Over several rounds, however, the pattern becomes a distribution. Theory therefore directs auditors toward language in evaluation records, not only toward final counts [3].\n"
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of a declared invented composite. No real firm, worker or payroll record was observed. The sample was constructed for transparent arithmetic rather than statistical inference. It contains 1,000 employees, with 500 women and 500 men. Every employee belongs to exactly one of three grades. Junior, middle and senior grades represent increasing authority and pay. The selection criteria were round counts, round salaries and a stark distribution contrast. Those criteria let readers verify each step without software.\n\nThe data definitions are intentionally narrow. Pay means fixed gross monthly salary in abstract units. It excludes bonuses, overtime, profit sharing, benefits and allowances. All employees work the same contracted hours. Tenure, education, performance and department are held outside the model. Gender is recorded as a binary administrative category for arithmetic clarity. That simplification does not describe all identities or all payroll systems. It mirrors the binary tables that many seal reports still publish. The audit criticises those tables from inside their own categories.\n\nTable 1 states the invented distribution and salary for each cell. Women number 300 junior, 150 middle and 50 senior employees. Men number 100 junior, 200 middle and 200 senior employees. Women's salaries are 3,000, 6,000 and 12,000 units by grade. Men's salaries are 3,100, 6,200 and 12,500 units by grade. The within-grade gaps are therefore 100, 200 and 500 units. Expressed against men's pay, they equal about 3.2, 3.2 and 4.0 percent. The protocol treats those percentages as the first ledger.\n\nThe second ledger begins with grade shares inside each gender. Sixty percent of women sit in the junior grade. Thirty percent sit in the middle grade, and ten percent sit in the senior grade. Men show shares of twenty, forty and forty percent respectively. The senior share for men is four times the senior share for women. That ratio is the organisational fact hidden by same-grade comparisons. It also explains why the female mean is pulled toward junior pay. Means are weighted averages, and the weights differ radically by gender.\n\nThe audit protocol has six explicit steps. Step one computes each group's headline mean from cell counts and salaries. Step two computes the within-grade gap for every grade. Step three reprices women using men's grade distribution. Step four reprices men using women's grade distribution. Step five standardises both groups to the pooled grade distribution. Step six tests promotion scenarios and the cost of closing within-grade gaps. Each step uses only the declared composite inputs. No hidden parameter enters the analysis at any point.\n\nThe decomposition logic follows the classic Oaxaca tradition in wage analysis [9]. That tradition separates differences associated with characteristics from differences associated with returns. Here, grade membership plays the role of the characteristic. Salary inside each grade plays the role of the return. The analogy is accounting rather than causal identification. Grade membership is itself an outcome of organisational processes. Treating it as an explanatory characteristic must not naturalise it. The protocol therefore reports components without calling either component justified [9].\n\nAggregation reversals and attenuations have a long statistical history. Blyth formalised discussion of Simpson's paradox and the sure-thing principle [10]. The present case is an attenuation rather than a full reversal. Women earn less inside every grade and less overall. Only the magnitude changes dramatically when grades are pooled. That makes the example less dramatic than a sign reversal. It also makes it more common in organisational reporting. A small conditional gap can coexist with a large unconditional gap [10].\n\nMeta-analytic research warns that design choices move measured gender gaps. Weichselbaumer and Winter-Ebmer show that sample restrictions strongly affect estimated differentials [11]. Restricting attention to one grade is an extreme version of such a choice. It answers a precise question about comparable posts. It cannot answer the broader question about equality in the firm. The protocol therefore keeps conditional and unconditional estimates side by side. Neither estimate is allowed to replace the other in the report. Their contrast is the finding, not a nuisance [11].\n\nThree criteria judge whether the audit succeeds. First, every number must be reproducible from Table 1 by hand. Second, alternative weights must be shown, because decomposition shares depend on the reference distribution. Third, scenarios must distinguish pay correction from promotion correction. A scenario that only raises salaries should not claim to fix representation. A scenario that only promotes should not claim to fix same-grade penalties. These criteria prevent the analysis from becoming another selective seal metric.\n\nThe procedure also includes a cost calculation for within-grade parity. Each woman's shortfall is the male salary minus the female salary in her grade. Multiplying by the number of women gives the monthly correction cost. That figure measures only the first ledger. It does not price the historical cost of delayed promotions. Nor does it estimate productivity effects from fairer allocation. Keeping the cost narrow avoids inventing benefits that the composite cannot support. Decision-makers can still see that one correction is comparatively cheap.\n\nSensitivity analysis uses two promotion scenarios. The modest scenario moves 50 women from junior to middle and 50 from middle to senior. The parity scenario gives women the same grade distribution as men. Salaries inside grades remain at women's current levels in both scenarios. That choice isolates allocation from pay correction. A combined scenario then adds within-grade parity to distribution parity. Comparing the three scenarios shows which lever moves the headline mean. It also shows why both levers remain necessary.\n\nFinally, the protocol states what the composite cannot prove. It cannot prove discrimination by any manager or firm. It cannot estimate the Brazilian gender pay gap. It cannot rank causes such as care, negotiation, sponsorship or schooling. It can prove an arithmetic possibility with organisational meaning. A seal can truthfully report small within-grade gaps while the building remains unequal. That possibility is enough to demand better reporting rules. Empirical audits must then supply the causal evidence that theory requires.\nThe analysis also records a simple representation ratio for the senior grade. Women hold 50 of 250 senior posts, which is twenty percent. Men hold 200 of 250 senior posts, which is eighty percent. Because women are half the firm, parity would imply about 125 senior women. The shortfall against that benchmark is therefore 75 senior posts. This benchmark is descriptive rather than a quota recommendation. It gives readers a second scale beside salary percentages. Representation shortfalls and pay gaps answer related but distinct questions. Reporting both prevents either scale from being mistaken for the whole problem.\n"
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline calculation is straightforward. Women's monthly payroll equals 900,000 units in the junior grade. It equals another 900,000 units in the middle grade. Senior women add 600,000 units, giving a total of 2,400,000. Dividing by 500 women yields a mean of 4,800 units. Men's payroll equals 310,000 junior, 1,240,000 middle and 2,500,000 senior units. The male total is 4,050,000 units, and the male mean is 8,100. The headline gap is 3,300 units, which is 40.7 percent of the male mean.\n\nThe first ledger tells a much calmer story. Junior women earn 96.8 percent of junior men's salary. Middle-grade women earn 96.8 percent of middle-grade men's salary. Senior women earn 96.0 percent of senior men's salary. A seal built only on those ratios could claim near parity. The claim would be accurate about pricing inside grades. It would be silent about the fact that only ten percent of women are senior. Silence, in a public equality claim, functions as a misleading implication. Readers naturally hear a whole-firm promise in a seal.\n\nStandardisation exposes the role of weights. The pooled firm contains 400 junior, 350 middle and 250 senior employees. The common weights are therefore forty, thirty-five and twenty-five percent. Applying those weights to women's salaries gives a standardised mean of 6,300 units. Applying them to men's salaries gives 6,535 units. The standardised gap is 235 units, or 3.6 percent of the standardised male mean. That figure sits inside the range of the grade-specific gaps. Once both groups occupy the same grade mix, the dramatic headline mostly disappears.\n\nThe counterfactual decomposition reaches the same conclusion from another direction. If women kept their own grade salaries but received men's distribution, their mean would be 7,800 units. The calculation is twenty percent of 3,000, plus forty percent of 6,000, plus forty percent of 12,000. Moving from the actual female mean of 4,800 to 7,800 accounts for 3,000 units. The remaining distance to the male mean is 300 units. Sorting thus accounts for 90.9 percent of the 3,300-unit gap under male weights. Within-grade pricing accounts for the remaining 9.1 percent.\n\nReference weights change the exact shares, as decomposition theory predicts [9]. If men kept their salaries but received women's distribution, their mean would fall to 4,970 units. The within-grade component measured at female weights is then 170 units. The sorting component becomes 3,130 units, or 94.8 percent of the total. The two references bound the sorting share between about ninety-one and ninety-five percent. That range is more honest than a single false-precision figure. Either way, allocation dominates the accounting. A seal that ignores allocation ignores the main component [9].\n\nThis dominance must not be read as innocence. Bertrand, Goldin and Katz show how earnings gaps can grow through training, interruptions and hours after similar starting points [12]. Their professional sample begins with near equality and diverges over a decade. The composite freezes one moment after such divergence may already have occurred. Grade distribution is therefore a record of past processes, not a neutral control variable. Controlling for grade answers who is paid equally now. It does not answer who was allowed to become senior [12].\n\nThe cost of fixing only the first ledger is surprisingly small. Junior correction costs 300 women times 100 units, or 30,000 units monthly. Middle correction costs 150 women times 200 units, another 30,000. Senior correction costs 50 women times 500 units, or 25,000. The total is 85,000 units per month, or 1,020,000 units per year. That equals about 1.3 percent of the firm's total monthly payroll of 6,450,000 units. A firm could buy within-grade parity relatively cheaply. It could then advertise equality while senior rooms remain eighty percent male.\n\nThat possibility reveals a perverse incentive in seal design. The cheapest correction produces the most marketable metric. Managers may rationally fix same-grade salaries first, which is genuinely good. The danger begins when the seal rewards stopping there. Promotion reform is slower, more contested and harder to photograph. It requires succession planning, sponsorship and scrutiny of readiness criteria. It may also require redesigning senior jobs around temporal flexibility [6]. A seal should therefore make the harder ledger equally visible. Otherwise, certification can subsidise delay.\n\nPromotion scenarios show the scale of the second ledger. Moving 50 women from junior to middle and 50 from middle to senior changes the female distribution. Women would number 250 junior, 150 middle and 100 senior. Their mean would rise from 4,800 to 5,700 units at current female grade salaries. The headline gap would fall from 40.7 to 29.6 percent. That is substantial progress, yet far from parity. One hundred net promotions still leave women underrepresented among seniors. The scenario also assumes senior posts exist or are created. Real promotion queues face vacancies, budgets and retirement timing.\n\nFull distribution parity is more demanding. Women would need 100 junior, 200 middle and 200 senior employees. Compared with the starting point, senior women would rise by 150. Middle-grade women would rise by 50, while junior women would fall by 200. At women's current grade salaries, the female mean would reach 7,800 units. The remaining gap against men would be 300 units, or 3.7 percent. Adding within-grade parity would then raise the female mean to 8,100. Only the combined correction closes the headline gap completely.\n\nTable 2 summarises these scenarios and their interpretation. Its lesson is that each lever has a distinct signature. Pay correction alone raises the female mean from 4,800 to 4,970 units. Wait, that figure requires care, because it reprices women at male grade salaries. The female mean becomes 300 times 3,100, plus 150 times 6,200, plus 50 times 12,500, all divided by 500. The result is indeed 4,970 units, a gain of only 170. Distribution parity alone raises the mean to 7,800. The contrast quantifies why representation dominates the headline. It also shows why a three percent correction cannot repair a forty percent structure.\n\nNone of this makes the three percent correction optional. A persistent penalty inside every grade signals unequal valuation or negotiation outcomes. It compounds through pensions, bonuses calculated as salary percentages and future offers. Senior women's 500-unit monthly shortfall equals 6,000 units per year. Over a long career, that sum becomes material wealth. The audit therefore rejects any hierarchy of excuses. Sorting explains more of the headline, but within-grade gaps remain unjustified until explained. Both ledgers require owners, deadlines and published progress.\n\nThe analysis also clarifies what a better seal report would contain. It would publish counts and shares by grade, gender and race. It would publish mean and median pay inside each grade. It would publish the headline gap and the standardised gap together. It would publish promotion, hiring and exit rates by grade. It would state whether senior jobs require constant availability. It would name the reference weights used in every decomposition. Those disclosures follow directly from the mechanisms in the literature [4][5][6].\n\nCritics might object that grade distribution reflects qualifications rather than bias. The composite cannot refute that objection, because qualifications were excluded by design. The correct response is evidentiary, not rhetorical. A real firm should show applicant pools, promotion nominations and success rates. It should show performance ratings and how those ratings are calibrated. It should show who receives revenue-bearing assignments before promotion decisions. If qualified women are missing from the pipeline, hiring and development become the audit site. If qualified women are present but not promoted, selection becomes the site [5].\n\nCritics might also object that women choose flexibility over senior pay. Goldin's account shows why that choice is structured by job design [6]. If senior roles penalise any interruption, the choice is not between equal options. Care work outside the firm further constrains the feasible set. A seal should ask whether flexibility is genuinely incompatible with senior output. It should also ask whether men who seek flexibility face the same penalty. Choice language cannot settle those questions without data on alternatives.\n\nThe Brazilian studies reinforce the need to examine valuation beyond one firm [7][8]. If feminised occupations pay less, internal grade parity may still import external devaluation. A company could equalise pay inside a female-dominated grade that the market undervalues. Its seal would look clean while occupational segregation persists across the economy. Firm audits and labour-market audits therefore complement each other. Neither level can certify equality for the other. Sociology keeps both levels in view at once [7].\n\nThe new approach can be stated as a reporting rule. No equality claim may publish a conditional gap without its conditioning distribution. If a report says women earn ninety-seven percent of men in the same grade, it must say how many women reach each grade. If it publishes a headline gap, it must also publish the standardised gap. That paired disclosure prevents both exaggeration and concealment. It is cheap, auditable and understandable to workers. Its novelty lies in making the denominator part of the claim.\n\nLimitations remain substantial and should accompany any use of the composite. The model excludes race, age, tenure, education, department and hours. It treats grades as homogeneous, although real grades contain varied jobs. It assumes salaries are fixed points rather than distributions. It ignores bonuses, which often widen gaps at senior levels. It also ignores movement over time, except through hypothetical scenarios. Those limits mean the percentages must never be quoted as empirical estimates. They are teaching numbers that reveal a reporting problem.\n\nEven with those limits, the audit changes the managerial question. The old question asks whether women are paid like men in the same grade. The better question asks why so few women are in the grades where pay is high. The first question belongs to payroll correction. The second belongs to organisational design, sponsorship and care infrastructure. A diversity seal that asks only the first question certifies the smaller problem. The composite proves that the smaller problem can look almost solved while the larger one remains intact."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A firm can be nearly equal inside every grade and deeply unequal as a building. In the invented composite, women earn about ninety-seven percent of men's pay within grades. Yet women average only 4,800 units against men's 8,100. The headline gap is 40.7 percent, while the standardised gap is 3.6 percent. Sorting across grades accounts for roughly nine tenths of the difference. Those figures are not empirical estimates for any real employer. They are a checkable demonstration of how aggregation hides hierarchy [1][10].\n\nThe contribution of this article is the two-ledger audit. One ledger prices comparable posts inside each grade. The other ledger counts who reaches each grade. Standardisation connects the ledgers by applying common weights to both groups. Alternative reference weights bound the decomposition instead of pretending to exactness. Promotion scenarios then separate representation reform from salary correction. Together, those steps turn a confusing seal claim into an accountable organisational question.\n\nThe policy implication is direct. Diversity seals should require paired disclosure of conditional and unconditional gaps. They should require grade shares by gender and race, with privacy safeguards. They should require promotion, hiring and exit flows, not only salary snapshots. They should ask whether senior work is designed around constant availability [6]. They should also examine whether feminised grades are undervalued relative to comparable demands [7]. A seal that omits those items certifies a denominator, not equality.\n\nManagers should sequence both corrections rather than choosing between them. Within-grade parity in the composite costs 85,000 units monthly, about 1.3 percent of payroll. That correction should happen immediately and transparently. Promotion reform takes longer and needs pipeline evidence, sponsorship and vacancy planning. Its slower pace is precisely why it needs public milestones. Workers and regulators should not accept a polished same-grade ratio as a substitute. The second ledger is where authority and lifetime earnings accumulate [4][5].\n\nFuture empirical work should replace the composite with longitudinal payroll and promotion records. It should model race, class, age, tenure, department and working time together. It should examine bonuses and equity, especially at senior levels. It should follow cohorts from hiring through promotion, exit and return after care leave. Such data could test where allocation diverges and which interventions move it. The theoretical audit supplies the questions and the accounting discipline. Real organisations must supply the evidence.\n\nEquality inside a grade is necessary, but it is not the whole building. Until women reach senior rooms in fair proportions, near parity at each desk can coexist with unequal command. \nThe same paired disclosure would help workers negotiate from evidence rather than rumour. A junior woman could see whether her grade is a waiting room or a trap. A senior man could see whether his cohort reflects open competition or inherited advantage. Union representatives could track whether promotion flows change after each intervention. Investors could distinguish firms that correct salaries from firms that also open authority. None of those uses requires revealing any individual's pay. Aggregated counts, shares and standardised means are enough for public accountability. Privacy and transparency are compatible when cells are designed responsibly.\n\nThere is also a lesson for how equality language should be written. Claims should name their comparison group, their weights and their time window. A claim without those qualifiers invites the reader to imagine the broadest meaning. Precise language may sound less triumphant in a press release. That loss of triumph is exactly the point. Honest qualification protects workers from false reassurance and firms from later distrust. It also protects genuine progress from being dismissed when the headline gap remains. Progress in one ledger deserves credit, provided the other ledger stays visible.\nThe honest seal is the one that shows both facts on the same page."
+    }
+  ],
+  "slug": "gender-pay-level-sorting-within-grade-standardisation-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite grade distribution and monthly salary by gender in a 1,000-employee firm.",
+      "rows": [
+        [
+          "Grade",
+          "Women",
+          "Men",
+          "Women salary",
+          "Men salary",
+          "Within-grade gap"
+        ],
+        [
+          "Junior",
+          "300",
+          "100",
+          "3000 units",
+          "3100 units",
+          "3.2 percent"
+        ],
+        [
+          "Middle",
+          "150",
+          "200",
+          "6000 units",
+          "6200 units",
+          "3.2 percent"
+        ],
+        [
+          "Senior",
+          "50",
+          "200",
+          "12000 units",
+          "12500 units",
+          "4.0 percent"
+        ],
+        [
+          "All grades",
+          "500",
+          "500",
+          "4800 mean",
+          "8100 mean",
+          "40.7 percent headline"
+        ],
+        [
+          "Standardised",
+          "500",
+          "500",
+          "6300 mean",
+          "6535 mean",
+          "3.6 percent standardised"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real firm, worker or payroll."
+    },
+    {
+      "caption": "Sensitivity scenarios separating within-grade pay correction from grade-distribution reform in the invented composite.",
+      "rows": [
+        [
+          "Scenario",
+          "Women junior middle senior",
+          "Female mean",
+          "Gap against male mean",
+          "Interpretation"
+        ],
+        [
+          "Starting point",
+          "300 150 50",
+          "4800 units",
+          "40.7 percent",
+          "Near parity inside grades only"
+        ],
+        [
+          "Pay correction only",
+          "300 150 50",
+          "4970 units",
+          "38.6 percent",
+          "First ledger fixed, sorting untouched"
+        ],
+        [
+          "Modest promotion",
+          "250 150 100",
+          "5700 units",
+          "29.6 percent",
+          "Second ledger improves partly"
+        ],
+        [
+          "Distribution parity only",
+          "100 200 200",
+          "7800 units",
+          "3.7 percent",
+          "Sorting fixed, grade gaps remain"
+        ],
+        [
+          "Both corrections",
+          "100 200 200",
+          "8100 units",
+          "0 percent",
+          "Both ledgers fixed together"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in Table 1."
+    }
+  ],
+  "title": "Equal in Every Grade, Unequal in the Building: Level Sorting and the Gender Pay Gap Behind a Diversity Seal"
+}
