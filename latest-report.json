@@ -1,34 +1,58 @@
 {
-  "approved": [],
-  "rejected": [
+  "approved": [
     {
-      "file": "railway-model-club-layout-night-track-slot-mentor-sociology.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      "slug": "shared-sauna-session-booking-heat-etiquette-cleaning-sociology",
+      "title": "Heat, towels and turn-taking: booking and etiquette in the shared neighbourhood sauna",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T13:21:00Z",
+      "published_long": "28 December 2026, 13:21 UTC (GMT)",
+      "abstract": "Objective: This study examines how a shared neighbourhood sauna should allocate bench space in the hot room so that the group can keep bathing restorative, clean and open to newcomers. The title terms heat towels turn-taking booking etiquette shared frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 90 potential participants and 60 bench places per evening sauna session compared four regimes over 300 runs each: walk-in only; full advance booking; capped booking plus host; and cap, host, timers and checklist. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with bathers completing a session/evening rising from 60.0 to 60.0 and disputes falling from 2.63 to 0.49. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for sauna users, especially older bathers and low-income neighbours for whom the sauna is affordable warmth. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
+      "keywords": [
+        "shared sauna",
+        "booking systems",
+        "etiquette",
+        "neighbourhood commons",
+        "wellbeing",
+        "cleaning rota"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: railway-model-club-layout-night-track-slot-mentor-sociology | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/8 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "mNADY03cR0Wr"
     },
     {
-      "file": "town-twinning-associations-and-citizen-diplomacy.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      "slug": "soup-kitchen-volunteer-shift-choice-dignity-handover-sociology",
+      "title": "Serving with choice: volunteer shifts, dignity and handover in the community soup kitchen",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T14:28:00Z",
+      "published_long": "28 December 2026, 14:28 UTC (GMT)",
+      "abstract": "Objective: This study examines how a community soup kitchen should allocate hot meals, seats and serving time so that the group can feed everyone promptly while protecting guest dignity and choice. The title terms serving with choice volunteer shifts dignity frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 220 potential participants and 160 meal places per evening meal service compared four regimes over 300 runs each: queue and single menu; choice menu only; choice plus table service; and choice, table service and handover sheet. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with guests served with choice/service rising from 160.0 to 160.0 and disputes falling from 2.42 to 0.44. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for volunteers and guests, especially guests whose religious, medical or cultural needs are invisible in a single menu. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
+      "keywords": [
+        "soup kitchen",
+        "food charity",
+        "dignity",
+        "volunteer shifts",
+        "choice",
+        "food insecurity"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: town-twinning-associations-and-citizen-diplomacy | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "university-societies-membership-and-belonging-for-commuters.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: university-societies-membership-and-belonging-for-commuters | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+      "code": "47UDXK2LYvXq"
     }
   ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 139412,
+  "batch_inbox_bytes": 87961,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-mNADY03cR0Wr",
+    "Dragonfly-47UDXK2LYvXq"
+  ]
 }
