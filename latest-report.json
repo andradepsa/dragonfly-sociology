@@ -1,12 +1,120 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "global-health-consultants-indicator-dashboards-diseases-reduced-targets",
+      "title": "Global Health Consultants: Indicator Dashboards, Diseases reduced, Targets",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines global health consultants, indicator dashboards, diseases reduced and targets as connected features of globalization, development and empire. Its aim is to trace impression management in global health conferences, showing why exclusion accumulates for some global health consultants and not others. A structured review of studies concerning global health consultants supplies the evidence base, supplemented by training manuals and policy material. Negative cases receive particular attention, especially arrangements where transport subsidies changed defaults for global health consultants. The evidence suggests that minor routines in global health conferences convert documentation into durable exclusion over time. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Attention to voice, timing and criteria gives the argument practical reach beyond global health conferences. The discussion also considers recognition, curiosity and the politics of predictable schedules allocation. Such attention matters because global health consultants experience policy through routines, not abstract rules alone. Comparison with relief depots underlines that context changes what selective attention does to people.",
+      "keywords": [
+        "global health consultants",
+        "indicator dashboards",
+        "diseases reduced",
+        "targets",
+        "international norms"
+      ],
+      "code": "E8xsI4nc80Oz",
+      "republished": true
+    },
+    {
+      "slug": "grandparents-teach-grandchildren-mend-fishing-nets",
+      "title": "Grandparents teach grandchildren to mend fishing nets on a harbour wall",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-26T11:05:00Z",
+      "published_long": "26 December 2026, 11:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how grandparents teach grandchildren to mend fishing nets on a harbour wall and how demonstration pace shapes skill passed hand to hand. The method reviews published literature and applies a declared protocol to composite harbour sessions, comparing generous, typical and strained holidays with stated criteria and repeatable arithmetic. The result shows slow demonstration with stories raising correct knots from nine to twenty three per hour, while a real working net holds attention twice as long as a practice scrap. Three indicators are tracked throughout, namely knots tied correctly each session, minutes before attention wanders and grandchildren returning next holiday. The conclusion is that intergenerational teaching earns trust only when real consequences, tea breaks and praise support the learner. This original contribution offers a novel account of net mending as governance of skill, extending apprenticeship research beyond craft heritage. Implications are practical, since protecting harbour wall space for working repair can begin small and be reviewed within one summer.",
+      "keywords": [
+        "fishing net mending",
+        "grandparents teaching",
+        "harbour wall learning",
+        "intergenerational skill",
+        "craft apprenticeship"
+      ],
+      "code": "h3hmBNsPuZUD",
+      "republished": true
+    },
+    {
+      "slug": "gym-regulars-mirror-territories-bodies-compared-without-conversation",
+      "title": "Gym Regulars: Mirror Territories, Bodies compared without Conversation",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines gym regulars, mirror territories and bodies compared without conversation as connected features of sport, leisure and play. The purpose is to connect commercialisation pressures with talking on doorsteps, clarifying how language fluency becomes privacy under staff shortages. Methodologically, it reviews scholarship and service evaluations, selecting tangible that describes process in cricket fields rather than outcomes alone. Analysis follows gym regulars across thresholds, asking when reciprocal obligation hardens and when talking on doorsteps interrupts it. Findings indicate that respect is honoured in speech while resource pooling silently allocates advantage to already recognised groups. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. In conclusion, studying gym regulars reveals how societies allocate recognition through ordinary arrangements that appear merely concrete. Attention to voice, timing and criteria gives the argument practical reach beyond cricket fields. The discussion also considers reliability, attachment and the politics of childcare allocation. Such attention matters because gym regulars experience policy through routines, not abstract rules alone. Comparison with river banks underlines that context changes what reciprocal obligation does to people.",
+      "keywords": [
+        "gym regulars",
+        "mirror territories",
+        "bodies compared without conversation",
+        "ritual rivalry"
+      ],
+      "code": "yD1VgFedVYLe",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "gig-delivery-riders-algorithmic-management.json",
+      "reasons": [
+        "theme already published or too similar to published 'delivery-riders-waiting-beside-a-mall-kitchen-door-in-the-rain' title 'Delivery riders waiting beside a mall kitchen door in the rain' (title word overlap 40%/18%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'delivery-riders-waiting-together-outside-restaurants-that-deny-them-toilets' title 'Delivery riders waiting together outside restaurants that deny them toilets' (title word overlap 40%/15%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'bicycle-mechanics-teaching-delivery-riders-to-patch-punctures-roadside' title 'Bicycle mechanics teaching delivery riders to patch punctures roadside' (title word overlap 40%/18%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
+        "theme already published or too similar to published 'delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain' title 'Delivery riders sharing phone chargers under a bridge during heavy rain' (title word overlap 40%/15%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: gig-delivery-riders-algorithmic-management | discipline: Sociology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'delivery-riders-waiting-beside-a-mall-kitchen-door-in-the-rain' title 'Delivery riders waiting beside a mall kitchen door in the rain' (title word overlap 40%/18%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n2. theme already published or too similar to published 'delivery-riders-waiting-together-outside-restaurants-that-deny-them-toilets' title 'Delivery riders waiting together outside restaurants that deny them toilets' (title word overlap 40%/15%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. theme already published or too similar to published 'bicycle-mechanics-teaching-delivery-riders-to-patch-punctures-roadside' title 'Bicycle mechanics teaching delivery riders to patch punctures roadside' (title word overlap 40%/18%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. theme already published or too similar to published 'delivery-riders-sharing-phone-chargers-under-a-bridge-during-heavy-rain' title 'Delivery riders sharing phone chargers under a bridge during heavy rain' (title word overlap 40%/15%, must be under 40%; shared words: ['delivery', 'riders']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "goldsmiths-soldering-chains-at-a-bench-under-bright-lamps.json",
+      "reasons": [
+        "generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 154.\n\n[8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 159.\n\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 159.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 161.\n\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 165.\n\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 167.\n\n[9]\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: goldsmiths-soldering-chains-at-a-bench-under-bright-lamps | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. generation/LaTeX compilation failed (RuntimeError): LaTeX compilation failed with pdflatex:\n\n\nLaTeX Warning: Citation `ref9' on page 8 undefined on input line 154.\n\n[8]\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 159.\n\n\nLaTeX Warning: Citation `ref1' on page 9 undefined on input line 159.\n\n\nLaTeX Warning: Citation `ref2' on page 9 undefined on input line 161.\n\n\nLaTeX Warning: Citation `ref3' on page 9 undefined on input line 165.\n\n\nLaTeX Warning: Citation `ref4' on page 9 undefined on input line 167.\n\n[9]\n\nLaTeX Warning: Cit; fix the JSON content named above (common causes: unescaped & % $ # _ in text, broken equation LaTeX, missing figure file) and resubmit the complete JSON\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "grandmothers-running-a-rotating-savings-circle-in-a-church-basement.json",
+      "reasons": [
+        "page/JSON missing section 'Theoretical Background' body (expected text starting 'The study of \"WhatsApp University\": Digital Trust, Kinship E')",
+        "page/JSON missing reference [3]: expected 'Hungund, S. (2026). \"WhatsApp University\": Digital Trust, Kinship Epistemology, '"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: grandmothers-running-a-rotating-savings-circle-in-a-church-basement | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing section 'Theoretical Background' body (expected text starting 'The study of \"WhatsApp University\": Digital Trust, Kinship E')\n2. page/JSON missing reference [3]: expected 'Hungund, S. (2026). \"WhatsApp University\": Digital Trust, Kinship Epistemology, '\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "language-shift-street-vendors-in-mexico-city-through-food-and-eating.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: language-shift-street-vendors-in-mexico-city-through-food-and-eating | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "medicalization-susu-collectors-in-accra-through-translation.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'accra-susu-collectors-daily-deposit-trust' title 'Susu Collectors and Daily Deposit Trust in Accra Markets' (title word overlap 43%/20%, must be under 40%; shared words: ['accra', 'collectors', 'susu']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: medicalization-susu-collectors-in-accra-through-translation | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'accra-susu-collectors-daily-deposit-trust' title 'Susu Collectors and Daily Deposit Trust in Accra Markets' (title word overlap 43%/20%, must be under 40%; shared words: ['accra', 'collectors', 'susu']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 390067,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-E8xsI4nc80Oz",
+    "Dragonfly-h3hmBNsPuZUD",
+    "Dragonfly-yD1VgFedVYLe"
+  ]
 }
