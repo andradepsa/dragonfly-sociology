@@ -1,0 +1,263 @@
+{
+  "abstract": "The objective of this article is to audit whether a municipal public hearing becomes usable for a deaf community when Libras interpreting is present but the agenda arrives late. The method is a theoretical audit of a declared invented composite with one hundred prepared intervention opportunities, twenty-four agenda documents, eighty technical terms and forty-eight recorded commitments. Four gates are tested in sequence: agenda lead time, glossary preparation, interpreter sightline and a visual speaking queue, followed by a minutes correction window. The results show that the late bundle leaves only eighteen of one hundred opportunities usable, while early accessible documents raise the figure to about thirty-six. Repairing every gate raises usable participation to about seventy-three, and a correction window catches five of six invented minute errors. The conclusion is that interpreter presence alone is an incomplete accessibility measure. Councils should therefore publish accessible agendas early, agree a Libras glossary with deaf participants, reserve clear sightlines and allow signed corrections to draft minutes before decisions harden into record.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the council, deaf residents, interpreters, documents, seats, delays and minute errors are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Late bundle: 100 x 0.50 x 0.80 x 0.60 x 0.75 = 18 usable opportunities",
+    "Early accessible bundle: 100 x 0.90 x 0.90 x 0.60 x 0.75 = 36.45 usable opportunities",
+    "Full repair: 100 x 0.90 x 0.95 x 0.95 x 0.90 = 73.1475 usable opportunities",
+    "Agenda-only repair: 100 x 0.90 x 0.80 x 0.60 x 0.75 = 32.4 usable opportunities",
+    "Sightline share: 54 clear seats / 90 public seats = 0.60",
+    "Document load: 24 files x 18 pages = 432 pages, and 432 / 12 = 36 reading hours",
+    "Glossary time saving: 240 occurrences x (6 - 1) seconds = 1200 seconds = 20 minutes",
+    "Minutes errors: 6 / 48 = 12.5 percent before correction, and 1 / 48 = about 2.1 percent after correction",
+    "Staff preparation: 6 summary hours + 6 glossary hours + 3 correction hours = 15 staff hours"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "deaf community",
+    "Libras interpreter",
+    "public hearing",
+    "agenda lead time",
+    "glossary sightline",
+    "minutes correction"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:07:55Z",
+  "references": [
+    {
+      "authors": "Holmström, I.; Bagga-Gupta, S.",
+      "database": "semantic scholar",
+      "source": "Scandinavian Journal of Disability Research",
+      "source_site": "https://pdfs.semanticscholar.org/",
+      "title": "Patient or citizen? Participation and accessibility for deaf and hard-of-hearing people in the context of interpretation in Sweden",
+      "url": "https://doi.org/10.16993/sjdr.733",
+      "year": 2021
+    },
+    {
+      "authors": "United Nations",
+      "database": "united nations",
+      "source": "United Nations Treaty Series",
+      "source_site": "https://www.aph.gov.au/",
+      "title": "Convention on the Rights of Persons with Disabilities",
+      "url": "https://www.aph.gov.au/parliamentary_business/committees/house_of_representatives_committees.html?url=jsct/4june2008/treaties/disabilities_text.pdf",
+      "year": 2006
+    },
+    {
+      "authors": "Brasil",
+      "database": "planalto",
+      "source": "Presidência da República, Casa Civil",
+      "source_site": "https://www.planalto.gov.br/",
+      "title": "Lei nº 10.436, de 24 de abril de 2002: dispõe sobre a Língua Brasileira de Sinais - Libras",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2002/l10436.htm",
+      "year": 2002
+    },
+    {
+      "authors": "Padden, C.; Humphries, T.",
+      "database": "harvard university press",
+      "source": "Harvard University Press",
+      "source_site": "https://www.google.fi/books/edition/Inside_Deaf_Culture/2B4XWIFPgowC",
+      "title": "Inside Deaf Culture",
+      "url": "https://doi.org/10.4159/9780674041752",
+      "year": 2005
+    },
+    {
+      "authors": "Ladd, P.",
+      "database": "multilingual matters",
+      "source": "Multilingual Matters",
+      "source_site": "https://www.google.com.au/books/edition/Understanding_Deaf_Culture/Pr649oNCaSMC",
+      "title": "Understanding Deaf Culture: In Search of Deafhood",
+      "url": "https://www.google.com.au/books/edition/Understanding_Deaf_Culture/Pr649oNCaSMC?hl=en",
+      "year": 2003
+    },
+    {
+      "authors": "Clifford, S.",
+      "database": "springer",
+      "source": "Contemporary Political Theory",
+      "source_site": "https://link.springer.com/",
+      "title": "Making disability public in deliberative democracy",
+      "url": "https://doi.org/10.1057/cpt.2011.11",
+      "year": 2012
+    },
+    {
+      "authors": "Raisio, H.; Valkama, K.; Peltola, E.",
+      "database": "doaj",
+      "source": "Scandinavian Journal of Disability Research",
+      "source_site": "https://doaj.org/",
+      "title": "Disability and deliberative democracy: towards involving the whole human spectrum in public deliberation",
+      "url": "https://doi.org/10.1080/15017419.2013.781957",
+      "year": 2014
+    },
+    {
+      "authors": "Napier, J.",
+      "database": "gallaudet university press",
+      "source": "Gallaudet University Press",
+      "source_site": "https://gupress.gallaudet.edu/",
+      "title": "Linguistic Coping Strategies in Sign Language Interpreting",
+      "url": "https://gupress.gallaudet.edu/Books/L/Linguistic-Coping-Strategies-in-Sign-Language-Interpreting",
+      "year": 2016
+    },
+    {
+      "authors": "Pereira, K. L.; Freitas-Reis, I.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Educação Especial",
+      "source_site": "https://www.scielo.br/",
+      "title": "Discursos sobre o papel do tradutor-intérprete educacional de Libras/Português",
+      "url": "https://doi.org/10.1590/1980-54702023v29e0200",
+      "year": 2023
+    },
+    {
+      "authors": "Albres, N. A.; Rodrigues, C. H.",
+      "database": "scielo",
+      "source": "Bakhtiniana: Revista de Estudos do Discurso",
+      "source_site": "https://www.scielo.br/",
+      "title": "As funções do intérprete educacional: entre práticas sociais e políticas educacionais",
+      "url": "https://doi.org/10.1590/2176-457335335",
+      "year": 2018
+    },
+    {
+      "authors": "Krause, J. C.; Smith, A. A.; Surrency, S. F.",
+      "database": "pubmed",
+      "source": "Journal of Deaf Studies and Deaf Education",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Conceptually accurate signed English transliteration: effects of speaking rate and lag time on production accuracy",
+      "url": "https://doi.org/10.1093/jdsade/enaf008",
+      "year": 2025
+    },
+    {
+      "authors": "Moraes, R. R.; Pereira, L. S. S.; Francisco, P. M. S. B.; Pico, G. A.; Vianna, N. G.",
+      "database": "scielo",
+      "source": "Cadernos de Saúde Pública",
+      "source_site": "https://www.scielo.br/",
+      "title": "Surdos que se comunicam por meio da língua de sinais: a complexidade do acesso aos serviços de saúde",
+      "url": "https://doi.org/10.1590/0102-311XPT00211524",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A deaf resident enters a council chamber for a public hearing about a new health centre. Two Libras interpreters stand beside the chair, exactly as the notice promised. The resident can follow the opening speeches through interpretation. Yet the agenda bundle reached her phone only eighteen hours earlier. It contains twenty-four documents, most of them dense Portuguese files. No summary in Libras accompanied the bundle. No glossary explains the budget codes, zoning labels or clinical abbreviations. Her seat sits behind a pillar, so the interpreter disappears whenever the chair moves. When she raises her hand, the clerk watches a spoken list and misses the visual signal. Afterward, the draft minutes shorten her objection into a sentence she never signed. She was present, and interpretation was present, but participation remained fragile.\n\nThis scene states the problem examined here. Public bodies often count accessibility as a booked interpreter and a reserved chair. That count says little about whether deaf citizens could prepare, follow technical language, see the signing clearly, enter the speaking queue and correct the official record. Research on interpretation and participation shows that services can position deaf people as patients receiving help rather than citizens exercising rights [1]. The gap between service delivery and citizenship is therefore the central question of this article. How much usable participation survives when each practical gate around interpreting is weak, and which repair buys the largest gain?\n\nThe objective is deliberately narrow. This article audits the document, language, sightline, queue and minutes conditions surrounding one invented municipal hearing. It does not estimate conditions in any real Brazilian council. Every person, document, delay, seat and error in the composite is invented and declared as such. The value of the exercise lies in making hidden losses countable. A hearing can look inclusive in a photograph while losing most deaf interventions before anyone reaches the microphone. Conversely, modest administrative repairs can recover participation without changing the political merits of the proposal under debate.\n\nThree questions organise the audit. First, how many prepared deaf intervention opportunities remain usable under a late agenda bundle? Second, which single repair produces the largest improvement when the other gates stay weak? Third, what happens after the hearing, when draft minutes convert signed speech into the written record that officials later quote? These questions shift attention from the interpreter as an isolated professional to the institution that schedules, writes, seats, chairs and records. Interpreters cannot compensate indefinitely for documents released too late or for a chair who recognises only raised voices.\n\nThe contribution is a new approach to hearing accessibility called a gate audit. Its novel feature is multiplicative accounting. Each condition retains a fraction of the opportunities that survived the previous condition, so small weaknesses compound instead of merely adding together. The article also extends accessibility beyond the hearing room by treating minutes correction as part of participation. A signed objection that enters the record incorrectly has not received equal civic standing. The contribution therefore connects preparation before the event, perception during the event and authorship after the event in one transparent calculation.\n\nThe argument speaks to sociology because institutions distribute voice through routines that appear technical. Release dates, file formats, seating plans and minute-taking conventions decide whose knowledge arrives prepared and whose arrives improvised. Hearing participants usually receive the same late bundle, but they can skim Portuguese, overhear corridor explanations and interrupt by voice. Deaf participants who use Libras face a different preparation burden when no signed summary or agreed terminology exists. Formal sameness can thus produce unequal capacity to deliberate. The audit makes that inequality visible without claiming that every deaf person has identical language preferences or needs.\n\nThe article proceeds in four moves. The theoretical background links rights, Deaf culture, deliberative inclusion and interpreting research. The approach defines the invented composite, the selection criteria for each gate and the arithmetic protocol. The development compares a late bundle, an early accessible bundle and a full repair, then tests sensitivity, cost and record correction. The conclusion states the practical standard that follows. Throughout, citations support the concepts, while the numbers remain openly invented teaching values rather than disguised field data.\nA municipal hearing also creates a public record of who was heard. That record can shape later budget votes, press coverage and court challenges. If deaf interventions are lost through late documents or an invisible queue, the record falsely suggests consent or indifference. Silence produced by procedure is then misread as absence of opinion. The audit therefore protects both participation and the historical meaning of participation. It asks officials to prove that the route from community knowledge to public record was open at every step, not merely unlocked at the chamber door.\nRights language already points beyond the interpreter booking. Accessibility includes professional sign language interpreters, access to information and recognition of sign languages [2]. Brazilian recognition of Libras as a legal means of communication gives that duty a local language and a local community [3]. The hearing therefore begins when information is released, not when the chair calls the first speaker. It ends when the record is approved, not when the room empties. Between those moments, every routine either carries deaf citizenship forward or quietly taxes it."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Accessibility in a public hearing is a citizenship practice before it is a technical service. Holmström and Bagga-Gupta show how interpretation arrangements can frame deaf and hard-of-hearing people either as patients dependent on provision or as citizens participating in ordinary social life [1]. That distinction matters in a council chamber. A patient frame asks whether help was supplied. A citizen frame asks whether the person could prepare an argument, challenge a proposal, be recognised by the chair and see the challenge preserved accurately. The gate audit adopts the citizen frame. It therefore refuses to treat the physical presence of interpreters as proof that democratic access occurred.\n\nInternational rights language supports that wider test. The Convention on the Rights of Persons with Disabilities requires accessibility, live assistance including professional sign language interpreters, access to information and recognition of sign languages [2]. Read together, those duties cover more than the minutes when someone is speaking. Information must arrive in a form and at a time that permit use. A bundle released the night before a hearing may be formally public while remaining practically unusable. Timeliness is thus part of accessibility, not an administrative courtesy added after the right has been satisfied.\n\nBrazilian law gives the local anchor for the composite. Federal Law 10.436 of 2002 recognises Libras as a legal means of communication and expression originating in deaf communities in Brazil [3]. Recognition matters because Libras is not a gestural aid to Portuguese. It is a visual-motor language with its own grammar, used by a linguistic community with shared norms and history. A hearing that supplies interpretation into Libras but supplies all preparatory material only as dense written Portuguese still privileges one language community. The imbalance appears before the chair opens the session.\n\nDeaf studies explains why that imbalance cannot be reduced to individual hearing loss. Padden and Humphries describe Deaf people searching for a voice of their own and defining themselves as a flourishing culture [4]. Their account warns against institutions that invite deaf bodies into hearing spaces while retaining hearing rules for preparation, turn-taking and record keeping. Inclusion then becomes assimilation to an unchanged procedure. A sociological audit should instead ask which procedures must change so that a signing community can deliberate as itself. Agenda summaries in Libras, visual queues and signed correction routes are examples of procedural change.\n\nLadd develops a related claim through the idea of Deafhood and the contribution of Deaf cultures to wider human understanding [5]. From that perspective, deaf participants bring knowledge about visual communication, collective memory and institutional exclusion. They are not empty recipients of a council decision. When documents arrive too late for community discussion, the hearing loses that collective knowledge. Deaf associations often need time to compare experiences, agree priorities and choose speakers. Lead time therefore protects collective authorship, not merely individual reading speed. A last-minute bundle fragments a community into isolated attendees.\n\nDeliberative theory adds a second warning. Clifford argues that democratic theory disables participation when it imagines legitimate speech as calm, verbal and disembodied [6]. Signed intervention is embodied, visual and collaborative with interpreters, yet it remains political speech. A chair who scans only for voices, or a clerk who records only spoken summaries, enacts the narrow model Clifford criticises. The visual speaking queue in this audit is consequently a democratic device. It recognises a raised hand, a light signal or a signed request as a claim to the floor equal to a spoken interjection.\n\nRaisio, Valkama and Peltola likewise examine how deliberative formats can involve disabled citizens across the whole human spectrum [7]. Their work supports attention to format design rather than goodwill alone. A citizens jury, a council hearing and a neighbourhood assembly all contain hidden rules about pace, evidence and acceptable expression. Changing those rules can widen who counts as a competent participant. The present audit applies that insight to one format. It asks whether document timing, terminology, sightlines and minutes rules quietly preselect hearing speakers as the competent public.\n\nInterpreting research supplies the mechanism linking preparation to quality. Napier shows that familiarity with discourse and subject matter shapes the strategies sign language interpreters use, including omissions under lexical density [8]. An interpreter meeting eighty unfamiliar technical terms for the first time must fingerspell, approximate or omit. Each choice consumes time and may alter meaning. A glossary agreed in advance with deaf participants does not make interpreting mechanical. It gives the team shared signs for recurring concepts and flags terms that need explanation rather than a single sign. Preparation is therefore quality control.\n\nBrazilian studies of Libras interpreters reinforce the institutional point. Pereira and Freitas-Reis found educational interpreters describing themselves as inclusion collaborators, cultural mediators, co-formers and linguistic mediators [9]. Although their setting was education, the plurality of roles is instructive. Interpreters work inside institutions whose timetables, materials and expectations shape what mediation can achieve. A council that books interpreters but withholds the agenda until the previous evening transfers institutional failure onto their shoulders. The audit assigns responsibility back to the organiser, where document release and room design are controlled.\n\nAlbres and Rodrigues similarly show that interpreter roles are defined through social practices and public policies, not by language conversion alone [10]. Their analysis helps separate three responsibilities in the hearing. Interpreters are responsible for faithful, ethical mediation within workable conditions. Deaf participants are responsible for their arguments, not for repairing the council timetable. The council is responsible for accessible preparation, visible communication channels and an accurate record. Confusing those responsibilities produces the familiar claim that access was provided because professionals attended, even when the surrounding system defeated them.\n\nRecent evidence on speaking rate also cautions against heroic expectations. Krause, Smith and Surrency found that faster speech reduced transliteration accuracy, mainly through omissions [11]. A public hearing often accelerates when speakers read technical slides or answer hostile questions. Advance documents and a glossary reduce the surprise load, while a chair who pauses between agenda items protects accuracy. The composite does not model speaking rate as a separate gate, because its focus is the administrative chain. Nevertheless, the finding supports the premise that interpreting quality depends on conditions set by others.\n\nAccess research in Brazil shows the same pattern outside education. Moraes and colleagues analysed healthcare access among deaf Libras users and found communication complexity shaping use of public and private services [12]. A hearing is not a clinic, but both settings convert language access into decisions about bodies, budgets and services. In both, a formally open door can coexist with unequal capacity to understand options and contest outcomes. The theoretical claim is therefore general. Accessibility must be audited as a chain from information release to recorded decision, because exclusion can enter at any link."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical gate audit of a declared invented composite. No real council, resident, interpreter, document or minute was observed. The composite hearing concerns a proposed health centre and lasts three hours. Eighty residents attend, including eighteen deaf participants who use Libras. Two qualified interpreters work as a team with planned rotation, so interpreter absence is not the variable under test. That selection is deliberate. By holding professional presence constant, the audit isolates the surrounding conditions that institutions often forget to count.\n\nThe sample unit is one hundred prepared intervention opportunities. An opportunity means a question, objection, proposal or correction that deaf participants could plausibly prepare from the agenda. It is not a count of people, speeches or votes. Using one hundred units makes percentages readable and avoids pretending that eighteen attendees each generated a measured number of interventions. The data are invented assumptions, stated before calculation. Another reader can replace any retention rate and repeat the protocol. Transparency, rather than empirical realism, is the standard for this theoretical exercise.\n\nFour sequential gates define usable participation. The first gate is agenda lead time with accessible format. In the late bundle, documents arrive eighteen hours before the hearing as Portuguese files without a Libras summary. Half of the opportunities survive preparation, giving a retention rate of 0.50. In the early bundle, the same documents arrive seven days ahead with a plain-language summary and a signed video summary. Retention rises to 0.90, because community discussion and individual preparation become feasible. The remaining loss allows for work, care duties and documents that stay difficult despite summaries.\n\nThe second gate is terminology readiness. The bundle contains eighty recurring technical terms covering budgets, zoning, staffing and clinical services. Without a glossary, retention is 0.80, because some prepared points become hard to express or follow when terms are fingerspelled inconsistently. With a glossary agreed by interpreters and deaf participants, retention rises to 0.95 in the full repair. The early bundle scenario uses 0.90, representing a glossary drafted by officials but not yet checked with the deaf community. This distinction tests co-production rather than mere document production.\n\nThe third gate is sightline clarity. The invented chamber has ninety public seats. Fifty-four seats offer an unobstructed view of both interpreters and the chair, while thirty-six seats lose the signing behind pillars, heads or a raised lectern. The clear share is therefore 54 divided by 90, or 0.60. In the full repair, the council reserves a front arc with tested sightlines, lighting and a screen showing the current speaker. Retention rises to 0.95, allowing for movement and occasional obstruction. Seating is treated as communication infrastructure, not hospitality.\n\nThe fourth gate is recognition in the speaking queue. Under the spoken-list procedure, the clerk records names called aloud and often misses raised hands. Retention is 0.75. Under a visual queue, deaf participants press a numbered light or sign to a queue steward who displays the order on screen. Retention rises to 0.90 in the full repair. The loss that remains reflects time limits and chair discretion, which affect all speakers. The gate therefore measures unequal recognition, not a guarantee that every request receives unlimited time.\n\nThree scenarios combine the gates. The late bundle uses retention rates of 0.50, 0.80, 0.60 and 0.75. The early accessible bundle improves agenda and terminology to 0.90 and 0.90, while sightline and queue remain weak. The full repair uses 0.90, 0.95, 0.95 and 0.90. Multiplication gives usable opportunities in each scenario. The procedure is intentionally simple. Its purpose is to reveal compounding and rank repairs, not to predict behaviour in a named municipality.\n\nSensitivity analysis then repairs one gate at a time from the late bundle. Agenda repair moves the first rate from 0.50 to 0.90. Terminology repair moves the second rate from 0.80 to 0.95. Sightline repair moves the third rate from 0.60 to 0.95. Queue repair moves the fourth rate from 0.75 to 0.90. Comparing the four results identifies leverage. This step prevents a common policy error in which the most visible repair, such as new chairs, is funded before the largest loss, such as late documents, is addressed.\n\nTwo supporting calculations test plausibility and cost. The document load assumes twenty-four files averaging eighteen pages, giving 432 pages. At twelve pages per hour for dense administrative reading, full reading would take thirty-six hours. Nobody needs to read every annex, but the figure exposes why eighteen hours is not preparation time for a working resident. The glossary calculation assumes 240 occurrences of technical terms. Fingerspelling each occurrence takes six seconds, while an agreed sign takes one second. The difference is five seconds multiplied by 240, or twenty minutes across the hearing.\n\nThe minutes protocol adds a post-hearing test. Draft minutes record forty-eight decisions and commitments. Six entries contain invented errors, such as a reversed condition, a missing deadline or a softened objection. Without a correction window, all six errors stand. With a seven-day window accepting signed video corrections, five errors are caught and one remains. The analysis compares error rates before and after correction. Inclusion criteria for an error are material changes to meaning, responsibility, timing or the position attributed to a speaker. Typographical slips are excluded.\n\nSeveral limits are explicit. Retention rates are assumptions, not measurements. Gates may interact in reality, because early documents can improve glossary quality and confident participants may demand better seats. The composite also centres Libras users and does not model deafblind participants, oral deaf residents, caption users or people who prefer written Portuguese. Those groups need their own gates and co-design. Finally, usable opportunity is not influence. A council can hear every intervention and still vote against the community. The audit measures access to deliberation, not victory.\nCitation discipline supports the protocol design. The citizen frame comes from interpretation research that distinguishes service receipt from participation [1]. The terminology gate follows evidence that familiarity with discourse shapes omission and coping choices during sign language interpreting [8]. Those sources justify why preparation and glossary work belong inside the audit rather than outside it. They do not supply the retention rates, which remain invented. Separating conceptual grounding from numerical assumptions prevents a common misuse of literature. A cited theory can explain a mechanism without turning a teaching composite into measured evidence.\n\nA replication checklist makes the procedure portable. Step one records the release time and format of every agenda document. Step two counts recurring technical terms and asks whether deaf participants checked the glossary. Step three tests each seat for a clear view of interpreters, chair and speaker display. Step four observes how speaking requests are recognised and displayed. Step five compares draft minutes with signed corrections before approval. The selection criteria are visibility, timeliness and authorship. Any council can apply the same sample definition, data sheet and analysis sequence to its next hearing."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The late bundle result is stark. One hundred prepared opportunities enter the agenda gate, and fifty survive preparation. Terminology weakness reduces fifty to forty. Poor sightlines reduce forty to twenty-four. Queue recognition then leaves eighteen usable opportunities. The multiplication is 100 multiplied by 0.50, 0.80, 0.60 and 0.75, which equals eighteen. Eighty-two opportunities are lost although two interpreters attended for the full hearing. That finding is the article in miniature. Presence at the front of the room cannot recover arguments that were never prepared, terms that were never stabilised, signing that could not be seen or hands that were never recognised.\n\nThe distribution of loss matters for accountability. The agenda gate loses fifty opportunities, more than any later gate. Terminology loses ten of the fifty that remained. Sightlines lose sixteen of forty. The queue loses six of twenty-four. A council reviewing only the event might blame the chair for missing hands or praise the interpreters for staying. The audit shows that the largest exclusion happened before the doors opened. Document release is therefore a democratic decision with measurable consequences in the composite. Calling it administration hides its political effect.\n\nThe early accessible bundle improves the outcome without fixing the room. Agenda retention rises to 0.90 and terminology retention to 0.90, while sightlines remain at 0.60 and queue recognition at 0.75. The calculation gives 100 multiplied by 0.90, 0.90, 0.60 and 0.75, which equals 36.45 usable opportunities. Rounded for discussion, about thirty-six opportunities survive. Early documents double usable participation compared with the late bundle. Yet sixty-four opportunities still disappear, mainly because participants cannot reliably see the interpreters or enter the queue. Preparation alone does not complete access.\n\nThe full repair reaches about seventy-three usable opportunities. Its rates are 0.90 for agenda, 0.95 for terminology, 0.95 for sightline and 0.90 for queue recognition. Multiplication gives 73.1475, reported here as about seventy-three. The gain over the late bundle is roughly fifty-five opportunities. No single professional performs that gain. It comes from a chain of institutional choices made by document officers, deaf community representatives, interpreters, room staff and the chair. Accessibility appears as coordinated governance rather than a purchased add-on.\n\nSensitivity analysis ranks the first repair. Repairing only the agenda raises usable opportunities from eighteen to 32.4. Repairing only sightlines raises the figure to 28.5. Repairing only the queue gives 21.6, and repairing only terminology gives 21.375. Agenda lead time is therefore the highest-leverage single change in this composite. That ranking follows from the low starting rate of 0.50. If another council already publishes early documents but seats deaf residents behind pillars, its ranking would differ. The method travels better than the specific ranking, because each institution must find its weakest gate.\n\nThe document-load calculation explains why lead time dominates. Twenty-four files at eighteen pages each contain 432 pages. At twelve pages per hour, reading them would require thirty-six hours. The late bundle allows eighteen clock hours, including sleep, work, travel and care. Even a resident who reads Portuguese fluently cannot inspect the full bundle, discuss it with neighbours and prepare a signed intervention. A plain-language summary and Libras video summary change the task from excavation to deliberation. Seven days also allow a deaf association to meet, compare the proposal with lived experience and choose who speaks on each item.\n\nGlossary preparation produces a smaller numerical gain but a distinct qualitative one. Eighty technical terms recur 240 times in the invented hearing. Fingerspelling each occurrence at six seconds consumes 1,440 seconds. Agreed signs at one second consume 240 seconds. The saving is 1,200 seconds, or twenty minutes. Twenty minutes can hold several interventions in a three-hour hearing. More importantly, agreed signs stabilise concepts such as catchment area, referral, tender and operating budget. Participants can argue about the policy instead of decoding a new spelling each time the term returns.\n\nCo-production is the difference between a glossary as a handout and a glossary as shared language. Officials may invent signs that deaf residents do not use, or choose a sign that carries an unwanted meaning. Interpreters may know regional variants but should not impose them without community consent. The early bundle scenario therefore assigns terminology retention of 0.90 when officials draft the glossary alone. The full repair assigns 0.95 when deaf participants check and amend it. The five-point difference encodes respect for linguistic authority. It also follows the citizen frame, because the community helps define the language of debate.\n\nSightline repair looks mundane until its arithmetic is seen. Only fifty-four of ninety seats give a clear view, so the clear share is sixty percent. A deaf resident in the other forty percent receives fragments whenever heads move or the interpreter steps aside. Hearing residents in those seats still hear every word. Equal seating thus produces unequal information. Reserving a front arc is not segregation when deaf participants choose it and can sit with companions. It becomes segregation only if officials confine deaf residents there or deny them other seats with equivalent visual access.\n\nThe visual queue addresses recognition, the moment when preparation becomes speech. Under the spoken list, retention is 0.75, so one quarter of surviving opportunities fail at the point of claiming the floor. A numbered light, a steward watching for signed requests and a screen showing the order make the queue public. Hearing participants also benefit, because they can see who speaks next and prepare responses. Universal design often works this way. A repair demanded by a minority exposes opacity that burdened everyone, then improves the procedure for the whole room.\n\nMinutes correction extends the audit after applause and adjournment. Forty-eight commitments enter the draft record, and six contain material errors. The uncorrected error rate is 6 divided by 48, or 12.5 percent. A seven-day correction window accepting signed video catches five errors, leaving one. The corrected error rate falls to about 2.1 percent. That change protects implementation. A missing deadline or softened objection can alter what officials later claim was agreed. Record accuracy is therefore part of participation, not clerical tidiness after democracy has finished.\n\nThe correction window also redistributes authorship. In many hearings, hearing speakers can email the clerk in Portuguese and request amendments. Deaf speakers may be told to submit the same written email, even when their intervention was signed. Accepting a signed video correction, interpreted and attached to the draft, treats Libras as a language of record. The clerk still produces the official written minutes. The difference is that the speaker can verify how signed meaning became written text. That verification right should apply before approval, while correction is still routine rather than accusatory.\n\nCosts in the composite are modest and mostly staff time. Preparing signed summaries for twenty-four documents at fifteen minutes each requires six hours. Building and checking the glossary requires another six hours. Managing corrections requires three clerk hours. The total is fifteen staff hours, excluding interpreter fees that the council already pays in every scenario. Fifteen hours buy a rise from eighteen to about seventy-three usable opportunities when combined with sightline and queue repairs. The comparison does not prove real-world cost-effectiveness. It shows where a council should look before claiming that access is unaffordable.\n\nObjections deserve direct answers. One objection says hearing residents also received the bundle late, so treatment was equal. The reply is that equal timing imposed unequal preparation burdens because only one group received material in its community language and could use corridor speech to fill gaps. Another objection says summaries may simplify away important detail. The reply is that summaries should signpost the full documents, name uncertainties and be checked with deaf representatives. Simplification is a risk of bad summaries, not a reason to withhold accessible entry points.\n\nA third objection warns that reserving seats and displaying a queue may single out deaf participants. That risk is real if officials design the system without consent. The safeguard is co-design, choice of seats, companions included and queue displays used for everyone. A fourth objection says interpreters should simply work harder. Napier and the Brazilian interpreter studies show why that demand misplaces responsibility [8][9][10]. Professionals need materials, terminology, visibility and a chair who recognises signed claims. Heroic coping can hide institutional failure for one evening while exhausting the people asked to absorb it.\n\nThe findings also clarify what success should look like in a report. A council should not report only that interpreters were booked and eighteen deaf residents attended. It should report when accessible documents were released, whether a glossary was co-produced, how many seats had tested sightlines, how queue requests were recognised and how many minute corrections were accepted. Those indicators are auditable by residents. They also create a record for improvement across hearings. Without them, every event starts again from goodwill and memory.\n\nThe composite has limits that qualify the discussion. Multiplicative gates assume sequential independence, while real participation can recover through neighbour explanation, repeated agenda items or a skilled chair. Retention rates could be challenged, and different values would change the totals. The health centre topic may attract organised associations, while a routine budget hearing may draw fewer prepared interventions. None of those limits rescues the late bundle. They mean the exact figure of eighteen is illustrative, while the compounding mechanism and the need to find the weakest gate remain the durable results.\nImplementation order follows the sensitivity ranking. A council with limited staff should first fix release timing, because early accessible documents also make glossary work and community preparation possible. Sightline testing comes next, since it requires a room walk-through rather than new technology. Queue display can begin with numbered cards and a steward before any electronic system is purchased. Minutes correction needs only a published deadline, a signed-video route and a clerk instructed to attach corrections. Sequence matters because each repair increases the value of the next one. Early documents without sightlines waste preparation, while perfect sightlines without documents display an unprepared debate clearly."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whether Libras interpreting alone makes a municipal public hearing usable for a deaf community. The method followed one hundred invented intervention opportunities through agenda lead time, glossary preparation, interpreter sightline and visual queue recognition, then tested minutes correction. The results show eighteen usable opportunities under the late bundle, about thirty-six under early accessible documents and about seventy-three under full repair. Agenda repair gave the largest single gain, rising to 32.4 usable opportunities. A signed correction window reduced material minute errors from six of forty-eight to one of forty-eight.\n\nThe conclusion is that interpreter presence is necessary but not sufficient. Councils should publish plain-language and Libras summaries at least seven days before a hearing, co-produce a glossary with deaf participants, reserve tested sightlines without confining residents, operate a visible speaking queue and accept signed corrections to draft minutes. Those steps convert accessibility from a booked service into citizenship in practice. The novel contribution of the gate audit is to make each loss countable, rank repairs and include the written record as part of participation. A hearing deserves to be called accessible only when deaf citizens can prepare, see, speak and correct the record on equal terms.\nThe practical standard can be stated as five promises. Documents will arrive early in plain language and Libras summary, with full files signposted rather than hidden. Technical terms will be agreed with deaf participants before the hearing, and interpreters will receive the same materials in time to prepare. Seats offered to signing residents will have tested views of interpreters, chair and speaker display, without separating companions. Speaking requests will be recognised visually and shown in a public order. Draft minutes will accept signed corrections before approval, and material changes will be traceable.\n\nThose promises also give residents a way to judge the next hearing. They can ask for the release timestamp, inspect the glossary, sit in the reserved seats before the session, watch the queue display and compare the draft record with their signed intervention. Officials who meet the standard gain a stronger mandate, because disagreement was heard under fair conditions. Officials who miss it cannot hide behind interpreter booking alone. The audit thus serves democratic legitimacy as well as accessibility. A decision reached after usable participation may still be contested, but it cannot plausibly claim that deaf citizens were absent when procedure made them hard to hear.\n\nFuture work should replace invented retention rates with co-designed observation. Deaf associations could define what counts as a prepared intervention, which documents mattered and where recognition failed. Interpreters could log terminology problems without exposing private content. Clerks could publish correction counts by type of error. Such evidence would test whether the multiplicative model fits real hearings or whether recovery routes soften the losses. Until then, the composite offers a disciplined warning. Accessibility fails quietly at administrative gates, and it can be repaired at the same gates when institutions count what citizens actually experience.\nThat standard returns to the citizen frame with which the article began [1]. Deaf residents should not have to prove gratitude for a service while the institution keeps control of timing, terminology, visibility, recognition and record. Equal participation means sharing control over those conditions. When councils publish early, prepare language together, design sightlines honestly, recognise signed claims and accept signed corrections, the hearing becomes a place where a signing community can govern with others rather than merely attend decisions made elsewhere."
+    }
+  ],
+  "slug": "deaf-hearing-accessible-agenda-lead-time-glossary-sightline-minutes-correction-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite gate audit for one hundred deaf intervention opportunities in a municipal public hearing.",
+      "rows": [
+        [
+          "Scenario",
+          "Agenda gate",
+          "Terminology gate",
+          "Sightline gate",
+          "Queue gate",
+          "Usable opportunities"
+        ],
+        [
+          "Late bundle",
+          "0.50",
+          "0.80",
+          "0.60",
+          "0.75",
+          "18 of 100"
+        ],
+        [
+          "Early accessible bundle",
+          "0.90",
+          "0.90",
+          "0.60",
+          "0.75",
+          "36.45 of 100"
+        ],
+        [
+          "Full repair",
+          "0.90",
+          "0.95",
+          "0.95",
+          "0.90",
+          "73.15 of 100"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real council, deaf community or interpreter team."
+    },
+    {
+      "caption": "Sensitivity, document load and minutes correction in the invented composite hearing audit.",
+      "rows": [
+        [
+          "Test",
+          "Input",
+          "Result",
+          "Interpretation"
+        ],
+        [
+          "Repair agenda only",
+          "0.50 to 0.90",
+          "32.4 usable",
+          "Largest single gain"
+        ],
+        [
+          "Repair sightline only",
+          "0.60 to 0.95",
+          "28.5 usable",
+          "Second largest gain"
+        ],
+        [
+          "Repair queue only",
+          "0.75 to 0.90",
+          "21.6 usable",
+          "Recognition still limited by preparation"
+        ],
+        [
+          "Repair terminology only",
+          "0.80 to 0.95",
+          "21.375 usable",
+          "Quality gain with small count effect"
+        ],
+        [
+          "Document load",
+          "24 files x 18 pages",
+          "432 pages, 36 reading hours",
+          "Eighteen hours is not preparation"
+        ],
+        [
+          "Minutes correction",
+          "6 errors in 48 entries, 5 caught",
+          "1 error remains, about 2.1 percent",
+          "Signed correction protects the record"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The Agenda Arrived Too Late: Lead Time, Glossary, Sightlines and Minutes Correction for Deaf Participation in a Public Hearing"
+}

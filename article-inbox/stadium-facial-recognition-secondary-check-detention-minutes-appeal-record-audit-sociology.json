@@ -1,0 +1,271 @@
+{
+  "abstract": "The objective of this article is to audit the secondary check that follows a facial recognition alert at a stadium gate. The method is a theoretical audit of a declared invented composite with 20000 entrants, 240 alerts, four check desks and three arrival windows. The audit counts detention minutes, missed kickoff, appeal receipts and complete records by arrival window and by smartphone access. The results show 216 innocent fans among 240 alerts, 5400 detention minutes, 72 innocent fans missing kickoff and only 36 complete appeal records. Peak demand reaches twice desk capacity and produces most detention time, while phone based receipts favour connected fans five to one. The conclusion is that camera accuracy cannot justify a slow, understaffed and poorly documented correction desk. Peak staffing, a fifteen minute cap and an automatic paper receipt are auditable remedies with stated costs and limits. The audit template can be reused with real local logs, fan testimony and independent legal review before any deployment decision is defended in public.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the stadium, fans, alerts, desks, delays, receipts and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Alert share: 240 / 20000 = 1.2 percent of entrants",
+    "Innocent share: 216 / 240 = 90 percent, and confirmed share: 24 / 240 = 10 percent",
+    "Desk capacity: 4 desks x 15 checks per hour = 60 checks per hour, against peak demand of 120 alerts per hour",
+    "Detention minutes: 60 x 8 + 120 x 34 + 60 x 14 = 480 + 4080 + 840 = 5400 minutes = 90 hours",
+    "Peak share of detention: 4080 / 5400 = 75.6 percent of all detention minutes",
+    "Missed kickoff: 54 + 18 = 72 innocent fans, and 72 / 216 = 33.3 percent of innocent fans",
+    "Receipt coverage: 54 / 216 = 25 percent, and complete records: 36 / 216 = 16.7 percent",
+    "Phone receipt ratio: 45 / 108 = 41.7 percent versus 9 / 108 = 8.3 percent, a ratio of 5",
+    "Added peak desks: 120 x (34 - 8) = 3120 minutes saved = 52 hours, at 4 x 2 x 30 = 240 currency units"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "facial recognition",
+    "stadium gate",
+    "secondary check",
+    "detention minutes",
+    "appeal record",
+    "digital inequality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T14:02:49Z",
+  "references": [
+    {
+      "authors": "Melo, P. V.; Serra, P.",
+      "database": "scielo",
+      "source": "Comunicação e Sociedade",
+      "source_site": "https://www.scielo.pt/",
+      "title": "Tecnologia de reconhecimento facial e segurança pública nas capitais brasileiras: apontamentos e problematizações",
+      "url": "https://doi.org/10.17231/comsoc.42(2022).3984",
+      "year": 2022
+    },
+    {
+      "authors": "Silva, M. R.; York, S. W.",
+      "database": "scielo",
+      "source": "Revista Estudos Feministas",
+      "source_site": "https://www.scielo.br/",
+      "title": "Vigilantismo e periferização smart: uma abordagem transfeminista",
+      "url": "https://doi.org/10.1590/1806-9584-2025v33n1104270",
+      "year": 2025
+    },
+    {
+      "authors": "Grother, P.; Ngan, M.; Hanaoka, K.",
+      "database": "nist",
+      "source": "National Institute of Standards and Technology",
+      "source_site": "https://www.nist.gov/",
+      "title": "Face recognition vendor test part 3: demographic effects",
+      "url": "https://doi.org/10.6028/NIST.IR.8280",
+      "year": 2019
+    },
+    {
+      "authors": "Haggerty, K. D.; Ericson, R. V.",
+      "database": "taylor francis",
+      "source": "British Journal of Sociology",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The surveillant assemblage",
+      "url": "https://doi.org/10.1080/00071310020015280",
+      "year": 2000
+    },
+    {
+      "authors": "Introna, L. D.; Wood, D.",
+      "database": "surveillance and society",
+      "source": "Surveillance and Society",
+      "source_site": "https://ojs.library.queensu.ca/",
+      "title": "Picturing algorithmic surveillance: the politics of facial recognition systems",
+      "url": "https://doi.org/10.24908/ss.v2i2/3.3373",
+      "year": 2004
+    },
+    {
+      "authors": "van der Ploeg, I.",
+      "database": "springer",
+      "source": "Ethics and Information Technology",
+      "source_site": "https://link.springer.com/",
+      "title": "The illegal body: Eurodac and the politics of biometric identification",
+      "url": "https://doi.org/10.1023/A:1010064613240",
+      "year": 1999
+    },
+    {
+      "authors": "Amoore, L.",
+      "database": "elsevier",
+      "source": "Political Geography",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Biometric borders: governing mobilities in the war on terror",
+      "url": "https://doi.org/10.1016/j.polgeo.2006.02.001",
+      "year": 2006
+    },
+    {
+      "authors": "Buolamwini, J.; Gebru, T.",
+      "database": "pmlr",
+      "source": "Proceedings of Machine Learning Research",
+      "source_site": "https://proceedings.mlr.press/",
+      "title": "Gender shades: intersectional accuracy disparities in commercial gender classification",
+      "url": "https://proceedings.mlr.press/v81/buolamwini18a.html",
+      "year": 2018
+    },
+    {
+      "authors": "Raji, I. D.; Gebru, T.; Mitchell, M.; Buolamwini, J.; Lee, J.; Denton, E.",
+      "database": "acm",
+      "source": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society",
+      "source_site": "https://dl.acm.org/",
+      "title": "Saving face: investigating the ethical concerns of facial recognition auditing",
+      "url": "https://doi.org/10.1145/3375627.3375820",
+      "year": 2020
+    },
+    {
+      "authors": "Denton, E.; Hanna, A.; Amironesei, R.; Smart, A.; Nicole, H.",
+      "database": "sage journals",
+      "source": "Big Data and Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "On the genealogy of machine learning datasets: a critical history of ImageNet",
+      "url": "https://doi.org/10.1177/20539517211035955",
+      "year": 2021
+    },
+    {
+      "authors": "Scheuerman, M. K.; Paul, J. M.; Brubaker, J. R.",
+      "database": "acm",
+      "source": "Proceedings of the ACM on Human-Computer Interaction",
+      "source_site": "https://dl.acm.org/",
+      "title": "How computers see gender: an evaluation of gender classification in commercial facial analysis and image labeling services",
+      "url": "https://doi.org/10.1145/3359246",
+      "year": 2019
+    },
+    {
+      "authors": "Learned-Miller, E.; Ordóñez, V.; Morgenstern, J.; Buolamwini, J.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Facial recognition technologies in the wild: a call for a federal office",
+      "url": "https://arxiv.org/abs/2005.14592",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fan reaches the stadium gate with a valid ticket. A camera compares the face with a watchlist in seconds. The screen then shows an alert instead of a welcome. A steward points the fan toward a side desk. Friends continue through the gate and disappear into the crowd. The fan now has to prove a negative under time pressure. The match clock keeps moving while the queue barely moves. This article studies that side desk rather than the camera alone.\n\nFacial recognition at a stadium is usually sold as speed. Organizers promise shorter lines and safer stands. Brazilian public debate shows a different starting point for such promises. Melo and Serra found digital security proposals in many capital city programmes [1]. They also found that possible harms were often hidden in those proposals [1]. Silva and York link facial recognition to control over peripheral populations in Brazil [2]. Their argument warns against treating a gate system as socially neutral [2]. A stadium gate is smaller than a city system. It still sorts bodies into those who pass and those who wait.\n\nThe innocent fan in this audit is not a rare exception. The declared invented composite contains 20000 entrants at one match. It contains 240 alerts sent to secondary checking. It contains 216 innocent fans and 24 confirmed cases. Thus nine of every ten people stopped are innocent. That share is an assumption for teaching and audit design. It is not an estimate for any real stadium or vendor. The value of the composite lies in its visible arithmetic. Every count can be checked from the stated inputs.\n\nThe central question is sociological rather than narrowly technical. What does an alert do to time, dignity and proof? A false match becomes a public interruption at the gate. Other fans can see who was pulled aside. The stopped fan may miss kickoff with family or friends. The fan may receive no paper that proves the stop occurred. Later complaint then depends on memory against an institution. The institution holds logs, images, rosters and legal advice. The fan may hold only a ticket stub and anger.\n\nThis imbalance is why detention minutes matter. A minute at a side desk is not an abstract error rate. It is paid leisure time taken from a named person. It can also mean a missed goal or a separated child. It can mean explaining suspicion to companions after release. Error rates reported by vendors rarely carry this lived cost. NIST testing shows that demographic differentials vary across algorithms and uses [3]. That finding makes local outcome counting more important, not less [3]. A stadium cannot import a laboratory average as its own record.\n\nThe audit therefore follows three clocks at once. The first clock is the queue at the secondary desk. The second clock is the match approaching kickoff. The third clock is the later appeal window after release. A system can look efficient on the first clock alone. It can still fail badly on the second and third clocks. Peak arrivals make the first clock run against the fan. Missing receipts make the third clock run against the fan. Sociology should count all three clocks together.\n\nFour check desks serve the composite stadium. Each completed check takes four minutes of desk work. Four desks can therefore finish sixty checks in one hour. The peak hour sends 120 alerts to those same desks. Demand is exactly twice the stated checking capacity. A queue must grow under those stated conditions. No goodwill from stewards can repeal that arithmetic. The problem is designed into staffing before any fan arrives.\n\nThe article makes a limited and testable claim. Secondary checking is part of the recognition system itself. It cannot be treated as a free correction after the alert. If most alerts are innocent, correction is the main product. Its staffing, time cap and receipt deserve public standards. The audit shows how such standards can be counted. It also shows what each remedy would change in the composite. Readers can replace the inputs with real local logs later.\n\nThe argument proceeds in four steps. First, theory explains why a face alert becomes a social classification. Second, the approach defines the composite and its audit rules. Third, the discussion counts minutes, kickoff loss and appeal records. Fourth, remedies are priced against the harms they remove. The conclusion states a minimum record for any future deployment. No real fan, club, vendor or stadium is described here. All composite people and counts are invented and declared as such.\n\nConsider the same alert at two different arrival times. An early fan waits eight minutes and still finds a seat. A peak fan waits 34 minutes and hears kickoff from the queue. The camera error may be identical in both cases. The social harm is not identical at all. Time of arrival converts a technical false match into unequal punishment. That conversion is invisible in a simple accuracy percentage. It becomes visible only when minutes and kickoff are counted.\n\nConsider also two fans released after the same wait. One receives a message with a case number and appeal link. The other receives a nod and is waved toward the stairs. Their detention minutes match exactly in a spreadsheet. Their ability to contest the stop does not match. Documentation is therefore a second distribution after the queue. It distributes proof, memory and bargaining power after release. An audit that stops at release misses half the injustice.\n\nThese contrasts explain the choice of a stadium setting. A match has a fixed start that everyone understands. Missed minutes have an obvious and shared meaning there. A hospital queue or border queue would raise other stakes. The stadium makes time harm unusually easy to see. It also shows how leisure can become a site of suspicion. Fans buy belonging for an afternoon and receive classification instead. That tension is central to the sociology of surveillance [4][5]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Surveillance theory helps explain why the side desk matters. Haggerty and Ericson describe a surveillant assemblage of linked data flows [4]. Bodies are abstracted from settings and separated into discrete flows [4]. At the stadium gate, a face becomes a template and a score. The score then travels faster than the person can explain. The steward meets the score before meeting the fan. That order of encounter shapes the whole interaction. The fan must answer a classification made elsewhere.\n\nIntrona and Wood call facial recognition a form of algorithmic surveillance [5]. They argue that mundane design decisions can carry political consequences [5]. A threshold setting is one such mundane decision. A desk roster is another mundane decision with visible effects. A receipt printer is a third decision that looks trivial. Together these choices decide who waits and who can appeal. Politics here is not only a speech about security. Politics is also the number of chairs beside the desk.\n\nVan der Ploeg shows how biometrics make the body readable as text [6]. The readable body is transformed into digital codes for machine reading [6]. At the gate, that reading can override ordinary social proof. A ticket, a document and a companion may not suffice. The machine reading demands a second reading by staff. Innocence must then be performed in a small public space. The fan smiles, turns, waits and answers questions. This performance is itself a social cost of error.\n\nAmoore describes biometric borders that govern mobility through risk profiles [7]. Legitimate and illegitimate mobilities are separated before movement occurs [7]. A stadium gate is a small border inside the city. It separates welcome supporters from suspected persons in seconds. The separation is temporary for most innocent fans. Temporary separation can still mark a person before peers. It can also teach some fans to arrive much earlier. That extra arrival burden rarely enters vendor calculations.\n\nAccuracy research gives a second theoretical warning. Buolamwini and Gebru found large intersectional disparities in commercial gender classification [8]. Their audit showed that aggregate accuracy can hide subgroup harm [8]. Gender classification is not the same task as watchlist matching. The methodological lesson still transfers with care. A single stadium alert rate can hide unequal burdens. Audits should therefore disaggregate outcomes where lawful and safe. They should also avoid collecting new sensitive data carelessly.\n\nNIST vendor testing strengthens that caution about averages. Grother and colleagues measured demographic effects across many algorithms [3]. They found that differentials depend on algorithm, data and application [3]. A stadium result cannot be inferred from a brochure. Lighting, camera angle, crowd speed and watchlist quality matter. So do hats, glasses, ageing photographs and poor enrolment images. The side desk receives the combined effect of all these factors. Its queue is an outcome measure for the whole system.\n\nRaji and colleagues warn that auditing itself has ethical tensions [9]. An audit can legitimize a system that should be refused [9]. This article accepts that warning as a real limit. Counting detention minutes does not prove deployment is justified. It only prevents one common evasion in public debate. That evasion calls every alert a success for safety. The audit asks how many alerts were innocent and costly. A decision to ban or suspend remains a political option.\n\nDataset genealogy adds a further layer of explanation. Denton and colleagues treat datasets as informational infrastructure with histories [10]. Watchlists also have histories, sources and stale entries. A person may resemble an old photograph of someone else. A banned person may have completed a sanction years ago. A namesake may enter the list through clerical error. The gate alert compresses that history into one red signal. Secondary checking must unpack what the signal compressed.\n\nScheuerman and colleagues show that facial analysis can fail gender diversity [11]. Their systems performed worse on transgender people in evaluation [11]. The stadium desk must therefore avoid humiliating identity questions. A check that demands binary presentation adds harm to delay. Staff scripts and private space are part of audit quality. Dignity is not decoration added after technical design. It is a condition for a lawful and humane correction process.\n\nBrazilian scholarship situates these general claims in local inequality. Melo and Serra connect facial recognition to surveillance capitalism and algorithmic racism [1]. Silva and York describe smart peripheralization through security technologies [2]. A stadium crowd contains the same unequal city outside. Fans arrive with different phones, documents, time and legal knowledge. A remedy that requires a smartphone will not reach everyone equally. Paper proof remains important in an unequal digital society. The composite tests that point through receipt coverage.\n\nThe theory yields three expectations for the audit. First, peak demand should convert small errors into long waits. Second, documentation should decide whether harm can be contested later. Third, phone based remedies should favour already connected fans. These expectations are not treated as empirical findings here. They organize the invented composite and its sensitivity tests. Real deployment would need observed logs and fan testimony. The composite shows which fields those logs must contain.\n\nLearned-Miller and colleagues call for stronger public oversight of facial recognition [12]. Their proposal responds to deployment running ahead of accountable governance [12]. A stadium contract is a small version of that governance gap. Procurement may specify camera uptime and alert speed in detail. It may say nothing about innocent detention or paper receipts. The unmeasured outcomes then become nobody's contractual responsibility. Vendors report detections while clubs absorb complaints informally. Fans carry the cost between those two reporting systems.\n\nProcedural justice adds a useful distinction for the desk. People judge institutions by voice, neutrality, respect and trustworthy motives. A fan who cannot speak, see evidence or receive a record experiences all four failures. Even a correct final release may not restore legitimacy. The fan remembers being treated as a suspect in public. Companions remember it as well and retell the story. Institutional trust is spent during those minutes. It is not automatically refunded when the gate opens.\n\nStigma theory clarifies the public character of the stop. Being pulled aside marks a person before strangers and friends. The mark may last only until release from the desk. It can still require explanation for the rest of the day. Some fans may avoid future matches after such treatment. Others may arrive earlier, dress differently or avoid certain gates. These adaptations are hidden costs of an error prone system. They rarely appear in procurement documents or safety reports.\n\nThe Brazilian context makes adaptation costs unequal. Fans with flexible work can arrive before the peak window. Fans with long commutes cannot choose arrival so freely. Fans with smartphones can store digital proof more easily. Fans with legal knowledge can demand names and records. A formally equal gate procedure can therefore produce unequal burdens. Melo and Serra place this problem inside structural racism [1]. Silva and York place it inside peripheral control [2]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented composite. No human participants were studied for this article. No stadium logs, images or personal data were used. The composite is declared in the abstract, tables and declarations. Its purpose is to make audit arithmetic fully inspectable. A reader can change one input and recalculate every result. That transparency is the method rather than a weakness. It separates design logic from claims about a real place.\n\nThe composite match admits 20000 entrants through eight gates. Facial recognition sends 240 entrants to secondary checking. The alert share is therefore 1.2 percent of entrants. Secondary checking confirms 24 cases from the watchlist. It releases 216 fans as innocent after checking. The innocent share among alerts is 90 percent. The confirmed share among alerts is 10 percent. These shares are assumptions, not measured stadium rates.\n\nArrival time is divided into three windows. The early window sends 60 alerts to the desks. The peak window sends 120 alerts in one hour. The late window sends 60 alerts near kickoff. Mean detention is eight minutes in the early window. Mean detention is 34 minutes in the peak window. Mean detention is 14 minutes in the late window. Detention includes queue waiting and the check itself.\n\nFour desks staff the secondary check area. Each check requires four minutes of desk work. One desk can complete fifteen checks per hour. Four desks can complete sixty checks per hour. Peak demand is 120 alerts in one hour. Peak demand is therefore twice desk capacity. Early and late demand are each 60 alerts. Their windows are longer and less compressed than peak.\n\nMissed kickoff is counted only among innocent fans. No early innocent fan misses kickoff in the composite. Fifty four peak innocent fans miss kickoff. Eighteen late innocent fans miss kickoff. The total is 72 innocent fans missing kickoff. That total is one third of 216 innocent fans. Confirmed cases are excluded from this harm count. Their exclusion keeps the innocent burden clearly visible.\n\nAppeal documentation is counted in two levels. A receipt is any proof that the stop occurred. A complete record has four stated fields. The fields are time, reason, outcome and appeal route. Only 54 innocent fans receive any receipt. Only 36 innocent fans receive a complete record. Receipt coverage is therefore 25 percent. Complete record coverage is about 16.7 percent.\n\nPhone access divides innocent fans into two equal groups. Each group contains 108 innocent fans. The smartphone group receives 45 receipts. The group without a smartphone receives nine receipts. Complete records number 32 in the smartphone group. Complete records number four in the other group. This split tests digital remedy design, not fan worth. It reflects unequal access described in Brazilian research [1][2].\n\nThree remedies are tested against the same composite. The first remedy adds four desks during the peak hour. The second remedy imposes a fifteen minute escalation cap. The third remedy prints a complete paper receipt for everyone. Each remedy is scored by minutes or records changed. Staff cost uses thirty invented currency units per staff hour. The currency unit avoids pretending to price a real labour market. Costs are therefore comparative rather than budgetary estimates.\n\nSensitivity tests guard against one fragile assumption. Alert volume is halved and doubled in discussion. Innocent share is varied while alert volume stays fixed. Desk service time is varied from three to six minutes. These tests show which conclusions survive input changes. They also show where a remedy stops working. A threshold change is treated with special caution. It may reduce innocent alerts and confirmed detections together.\n\nThe audit uses six decision rules throughout. Count innocent fans separately from confirmed cases. Count minutes as well as people stopped. Count missed kickoff as a distinct harm. Count receipts and complete records separately. Disaggregate by arrival window and phone access. State every invented input beside its result. These rules follow warnings about hidden subgroup harm [8][9]. They also follow the demand for local evidence [3].\n\nLimitations are explicit and substantial. The composite cannot estimate any real alert rate. It cannot identify demographic disparities in a real crowd. It cannot measure fear, embarrassment or family separation. It cannot prove that extra desks would be funded. It cannot decide whether facial recognition should exist. Its narrower contribution is an audit template with arithmetic. Real use requires logs, testimony, legal review and public debate.\n\nThe audit treats a minute as a unit of social cost. It does not convert minutes into wages or ticket refunds. Such conversion would require local prices and contested assumptions. Minutes remain comparable across windows and remedies without monetization. Missed kickoff is counted separately from total minutes. A short wait can still cause that discrete loss. A long early wait may cause no kickoff loss. Both measures are therefore necessary for a fair account.\n\nThe composite also separates alerts from entrants throughout. Alert share uses 20000 entrants as its denominator. Innocent share uses 240 alerts as its denominator. Missed kickoff uses 216 innocent fans as its denominator. Receipt coverage uses the same innocent denominator. Mixing these denominators would create misleading percentages. Every rate in the article names its base in words. That discipline follows audit warnings about aggregate claims [8][9].\n\nNo demographic split is invented for the composite fans. Inventing racial or gender outcomes would pretend to knowledge. It could also reproduce stereotypes inside a teaching model. The audit instead specifies how real demographic testing should occur. Independent auditors should design lawful and protected measurement. Results should be reported with small cell protection. Absence of a split here is a declared limitation. It must never be read as evidence of equal treatment.\n\nRemedy scoring uses a narrow and explicit rule. A remedy is credited only for outcomes it directly changes. Extra desks are credited with detention minutes saved. Paper receipts are credited with records completed. A time cap is credited with breaches made visible. No remedy receives credit for general trust or safety. Those wider effects require field evidence beyond the composite. Narrow scoring keeps the arithmetic honest and contestable."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scale of innocent stopping. The composite stops 240 people at secondary desks. It releases 216 of them as innocent. That is nine innocent fans for each confirmed case. A safety report could call all 240 alerts detections. Such language would hide the main social outcome. The honest headline is 216 innocent interruptions. Confirmed cases matter, but they do not erase those interruptions. Both numbers must appear in any public report.\n\nDetention time turns that headline into lived cost. Early alerts produce 480 detention minutes. Peak alerts produce 4080 detention minutes. Late alerts produce 840 detention minutes. The total is 5400 minutes, or ninety hours. Peak alerts are half of all alerts. They produce about 75.6 percent of detention minutes. Time harm is therefore concentrated in the peak hour. Staffing only for the average hour misses the problem.\n\nThe queue arithmetic explains that concentration. Four desks complete sixty checks per hour. Peak demand reaches 120 alerts per hour. The backlog grows by sixty alerts in that hour. Mean peak detention reaches 34 minutes in the composite. Early mean detention is only eight minutes. The same innocent fan faces different harm by arrival time. Arrival time is partly chosen and partly imposed by work. Fans leaving jobs late should not pay with suspicion time.\n\nMissed kickoff sharpens the inequality further. Seventy two innocent fans miss the start of the match. Fifty four of them were stopped in the peak window. Eighteen were stopped in the late window. None were stopped in the early window. One third of innocent fans lose the opening moment. That loss cannot be refunded by a later apology alone. The ticket promised a match from its beginning. The system took part of that promise without cause.\n\nDocumentation failure then extends the harm after release. Only 54 innocent fans receive any receipt. Thus 162 innocent fans leave without proof of stopping. Only 36 receive a complete four field record. Thus 180 innocent fans lack a complete record. A complaint process without records favours the institution. Staff can dispute time, reason and even occurrence. The fan must reconstruct a stressful public episode from memory.\n\nPhone access divides documentation sharply in the composite. Smartphone owners receive receipts in 45 of 108 cases. Fans without smartphones receive receipts in nine of 108 cases. The receipt rate is five times higher with a smartphone. Complete records show an eightfold ratio between groups. Thirty two complete records go to smartphone owners. Four complete records go to the other group. A digital only remedy would reproduce this access gap.\n\nThis result connects design to Brazilian social inequality. Melo and Serra warn that security technologies can perpetuate discrimination [1]. Silva and York warn that smart systems marginalize peripheral populations [2]. The receipt gap is a small mechanism of that marginalization. It does not require hostile intent from a steward. It only requires a form sent to a phone. Fans without data, battery or a smartphone disappear from records. Invisible harm then looks like no harm in reports.\n\nAdding four peak desks changes the time result directly. Eight desks complete 120 checks per hour. That capacity matches peak demand in the composite. Mean peak detention is assumed to fall to eight minutes. Peak detention falls from 4080 to 960 minutes. The saving is 3120 minutes, or 52 hours. Total detention falls from 5400 to 2280 minutes. The remedy targets the hour where harm concentrates.\n\nThe staffing cost is modest inside the composite assumptions. Four extra staff work a two hour peak shift. Each staff hour costs thirty invented currency units. The total added cost is 240 currency units. The saving is 52 detention hours. Cost per saved detention hour is about 4.6 units. This comparison does not price dignity or missed kickoff. It only shows that peak staffing is not extravagant. Real budgets must use local wages and labour rules.\n\nA fifteen minute cap attacks the longest waits instead. Under the cap, unresolved cases move to a supervisor. The fan is released unless confirmation is already documented. This rule prevents queue delay from becoming open ended detention. It also creates a clear breach count for managers. Every cap breach requires a named reason in the log. The cap does not solve understaffing by itself. It limits how much understaffing can hurt one fan.\n\nPaper receipts attack the appeal problem at low cost. A printer at each desk can issue the four fields. Time, reason, outcome and appeal route fit one slip. Coverage could rise from 54 to 216 innocent fans. Complete coverage could rise from 36 to 216 fans. The phone access gap would close for basic proof. Digital copies could remain an extra convenience. Paper must be the default rather than a special request.\n\nThreshold raising looks attractive but needs careful audit. Halving alerts would leave 120 secondary checks. If shares stayed fixed, innocent stops would fall to 108. Confirmed detections would also fall from 24 to twelve. That proportional pattern is only one possible outcome. A better threshold might remove mostly innocent alerts. A worse threshold might remove mostly confirmed cases. Vendor claims therefore need outcome data by threshold setting [3][9].\n\nDoubling alerts shows the fragility of average staffing. Alerts would rise from 240 to 480 people. At the same means, detention would reach 10800 minutes. Peak demand would reach 240 alerts per hour. Eight desks would still complete only 120 checks hourly. The queue would again grow beyond capacity. Surge staffing must scale with alert volume, not crowd size alone. A small alert rate change can overwhelm four desks.\n\nChanging innocent share changes the moral headline. If innocent share fell to 50 percent, stops would split evenly. Innocent fans would number 120 among 240 alerts. Detention minutes would stay 5400 under fixed means. The system would still impose ninety hours of waiting. Half of that waiting would fall on innocent fans. Accuracy improvement alone does not fix queue design. Both error composition and correction capacity require standards.\n\nService time sensitivity gives another warning. At three minutes per check, four desks finish eighty hourly. Peak demand of 120 still exceeds capacity by forty. At six minutes per check, capacity falls to forty hourly. Peak backlog then grows by eighty alerts in one hour. Rushing checks to three minutes may create new errors. It may also humiliate fans with complex documents. Speed targets must not replace careful and private checking.\n\nThe audit also reveals a reporting trap. A club could report 24 confirmed cases as success. It could omit 216 innocent stops from the same report. It could report mean detention across all windows. That mean would be 22.5 minutes per alert. The peak mean of 34 minutes would disappear. It could report receipts sent rather than receipts received. Each choice makes the system look better without changing it.\n\nA minimum public report should prevent that trap. It should state entrants, alerts, innocent releases and confirmations. It should state detention minutes by arrival window. It should state missed kickoff among innocent fans. It should state receipts and complete records received. It should state desk numbers and service capacity by hour. It should state cap breaches with reasons. These fields make evasion harder and comparison possible.\n\nDemographic auditing requires both courage and restraint. Buolamwini and Gebru show why subgroup results matter [8]. NIST shows why local demographic effects must be measured [3]. Yet collecting race or gender at a desk can add harm. Independent audit design should use lawful, voluntary and protected methods. Small groups must not become identifiable in published tables. The absence of demographic data is not proof of fairness. It is a stated limit that decision makers must confront.\n\nThe strongest conclusion is institutional rather than technological. The side desk is where abstract error becomes social fact. Its queue, cap and receipt decide the real burden. A camera vendor should not define success without those outcomes. A club should not buy alerts without buying correction capacity. A city should not approve gates without appeal records. Fans should not need a smartphone to prove innocence. These are governable choices, not technical fate.\n\nThe peak hour deserves a staffing rule of its own. Average demand across three windows is eighty alerts hourly. Even that average exceeds four desk capacity of sixty. Peak demand reaches 120 alerts in one hour. Planning from the match average would still understaff the desk. Planning from entrant totals would hide alerts entirely. The correct planning unit is alerts per hour by window. Rosters should follow that unit rather than gate totals.\n\nA surge protocol could use the alert queue itself as trigger. When waiting fans exceed a stated number, reserve desks open. Reserve staff could come from ticket resolution or guest services. Their training must cover privacy, de escalation and record fields. Untrained surge staff could shorten queues while adding humiliation. Speed without dignity is not a successful correction. The audit should therefore record complaints beside minutes saved. A faster desk that frightens fans has not solved the problem.\n\nTicket remedies should follow automatically from documented delay. A fan who misses kickoff through innocent stopping deserves redress. Options include partial refund, future ticket credit or hospitality access. The receipt can carry a code for that redress. Automatic redress avoids forcing fans into a second queue. It also gives the operator a financial reason to staff desks. Harm that costs the operator nothing will be undercounted. Harm with a price enters management meetings quickly.\n\nThe composite finally warns against success theatre. A photograph of a confirmed case can dominate a press release. Ninety hours of waiting cannot be photographed as easily. Seventy two missed kickoffs leave no single dramatic image. One hundred sixty two missing receipts look like nothing at all. Sociology must make those dispersed harms countable and public. Counting does not settle the political decision about deployment. It prevents that decision from resting on selective visibility."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The composite audit gives a clear numerical story. A stadium stops 240 people and releases 216 as innocent. Those stops consume 5400 detention minutes in total. Seventy two innocent fans miss kickoff. Only 54 innocent fans receive an appeal receipt. Only 36 receive a complete record. Peak demand doubles desk capacity and concentrates time harm. Phone based documentation leaves disconnected fans with weaker proof.\n\nThese numbers are invented, but the audit questions are real. Any operator can answer them from proper logs. How many alerts were innocent rather than confirmed? How many minutes did innocent fans wait by window? How many missed kickoff or another paid event moment? How many received a complete paper record? How many desks served the peak hour? How many waits breached a stated time cap?\n\nTheory explains why those questions are sociological. Facial recognition turns a face into a travelling classification [4][5]. Biometric borders separate legitimate from illegitimate movement [7]. Readable bodies can override ordinary proof of identity [6]. Dataset and watchlist histories hide inside a single alert [10]. Brazilian research warns that such systems meet structural inequality [1][2]. The side desk is where all those forces meet one fan.\n\nRemedies should match the counted harms. Peak staffing should meet peak alert demand. A fifteen minute cap should trigger supervisor review or release. A complete paper receipt should be automatic for every stop. Public reports should separate innocent releases from confirmations. Threshold changes should publish outcome composition, not only alert counts [3][9]. Demographic effects should be audited lawfully and independently [8]. None of these remedies proves that deployment is justified.\n\nThe final standard is simple to state. No fan should lose ninety collective hours without a record. No innocent fan should miss kickoff invisibly. No appeal should depend on owning a smartphone. If an operator cannot staff and document correction, it cannot claim accuracy. The alert is only the beginning of the system. Justice is decided at the secondary desk.\n\nOperators who want public trust should publish the desk numbers. Clubs should state innocent releases beside confirmed cases. Cities should require detention and receipt reporting in contracts. Vendors should disclose threshold outcomes rather than alert totals [3][12]. Fan groups should ask for paper proof as a basic right. Each actor can act on one part of the audit. Together they can stop error from becoming invisible punishment.\n\nThe side desk is small, but its lesson is large. Automated classification always creates a correction burden somewhere. That burden can be staffed, capped, documented and redressed. It can also be dumped on the least connected person present. The composite shows the second path in plain arithmetic. Choosing the first path is a governance decision. Refusing the system altogether remains another legitimate decision [9].\n\nThe contribution of this article is a new framework for counting correction burdens after automated alerts. It extends surveillance research from classification accuracy toward detention, documentation and redress after release. Future field studies can test the framework with observed gate logs and interviews. They should report who waited, who missed the event and who received proof. They should also report who never returned to the stadium again. That final absence is the hardest outcome to count. It may be the most important signal of lost trust. A system that empties its own crowd has failed socially. Safety claims should answer that failure rather than hide it. The audit framework makes such an answer possible in public. It gives fans, clubs and cities a shared numerical language. Shared language does not guarantee agreement about deployment. It does prevent disagreement from resting on missing numbers."
+    }
+  ],
+  "slug": "stadium-facial-recognition-secondary-check-detention-minutes-appeal-record-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite secondary check outcomes by arrival window at a stadium facial recognition gate.",
+      "rows": [
+        [
+          "Arrival window",
+          "Alerts",
+          "Innocent released",
+          "Mean detention",
+          "Detention minutes",
+          "Innocent missing kickoff"
+        ],
+        [
+          "Early",
+          "60",
+          "54",
+          "8 minutes",
+          "480",
+          "0"
+        ],
+        [
+          "Peak",
+          "120",
+          "108",
+          "34 minutes",
+          "4080",
+          "54"
+        ],
+        [
+          "Late",
+          "60",
+          "54",
+          "14 minutes",
+          "840",
+          "18"
+        ],
+        [
+          "Total",
+          "240",
+          "216",
+          "22.5 minutes",
+          "5400",
+          "72"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real stadium, club, vendor or fan."
+    },
+    {
+      "caption": "Invented composite appeal documentation and remedy tests for innocent fans.",
+      "rows": [
+        [
+          "Group or remedy",
+          "Innocent fans",
+          "Any receipt",
+          "Complete record",
+          "Detention minutes"
+        ],
+        [
+          "Smartphone access",
+          "108",
+          "45",
+          "32",
+          "not split"
+        ],
+        [
+          "No smartphone access",
+          "108",
+          "9",
+          "4",
+          "not split"
+        ],
+        [
+          "Base case total",
+          "216",
+          "54",
+          "36",
+          "5400"
+        ],
+        [
+          "Four added peak desks",
+          "216",
+          "54",
+          "36",
+          "2280"
+        ],
+        [
+          "Automatic paper receipt",
+          "216",
+          "216",
+          "216",
+          "5400"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "Stopped at the Side Desk: Detention Minutes and Appeal Records after a Stadium Facial Recognition Alert"
+}
