@@ -1,101 +1,37 @@
 {
-  "approved": [
+  "approved": [],
+  "rejected": [
     {
-      "slug": "humanitarian-logisticians-warehouse-stocks-preparing-disasters-not-yet-happened",
-      "title": "Humanitarian Logisticians: Warehouse Stocks, Preparing, Disasters not yet Happened",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "Focusing on humanitarian logisticians, warehouse stocks, preparing and disasters not yet happened, this study asks how commonplace arrangements distribute stability and humiliation. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. The approach is comparative synthesis: academic sources, meeting minutes and practitioner narratives were coded for mechanism, timing and voice. Analysis follows humanitarian logisticians across thresholds, asking when spatial sorting hardens and when warning others interrupts it. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Brokerage emerges as pivotal, since intermediaries who translate between groups can widen or restrict access to reputation. Therefore the article contributes to globalization, development and empire by joining commodity chains, evidence and a mechanism-based explanation. Attention to voice, timing and criteria gives the argument practical reach beyond climate summits. The discussion also considers fairness, fatigue and the politics of credentials allocation. Such attention matters because humanitarian logisticians experience policy through routines, not abstract rules alone. Comparison with diaspora businesses underlines that context changes what spatial sorting does to people.",
-      "keywords": [
-        "humanitarian logisticians",
-        "warehouse stocks",
-        "preparing",
-        "disasters not yet happened",
-        "transnational governance"
+      "file": "sociology-class-ageing-university-classrooms-data-and-interpretation-1189.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'sociology-urbanisation-culture-open-courses-data-and-interpretation-143' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "code": "2P2g6T39c9M3",
-      "republished": true
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-class-ageing-university-classrooms-data-and-interpretation-1189 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-urbanisation-culture-open-courses-data-and-interpretation-143' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "intersex-adults-childhood-surgeries-campaigns-bodily-autonomy",
-      "title": "Intersex Adults: Childhood Surgeries, Campaigns, Bodily Autonomy",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "This article examines intersex adults, childhood surgeries, campaigns and bodily autonomy as connected features of gender and sexuality. The goal is to explain these arrangements without reducing outcomes to individual character, effort or symbolic disposition alone. Using a comparative review method, the analysis synthesises published studies, media reports and documented cases chosen by explicit criteria. Negative cases receive particular attention, especially arrangements where transport subsidies changed defaults for intersex adults. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. A central finding concerns thresholds, after which labels applied to intersex adults shape later interactions with local councils. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Future research should follow intersex adults longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers fairness, boredom and the politics of physical strength allocation. Such attention matters because intersex adults experience policy through routines, not abstract rules alone. Comparison with repair workshops underlines that context changes what quiet resistance does to people.",
-      "keywords": [
-        "intersex adults",
-        "childhood surgeries",
-        "campaigns",
-        "bodily autonomy",
-        "intimate citizenship"
+      "file": "sociology-family-ageing-university-classrooms-data-and-interpretation-1192.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'sociology-urbanisation-culture-open-courses-data-and-interpretation-143' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "code": "VBOlUTvSVEKn",
-      "republished": true
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-family-ageing-university-classrooms-data-and-interpretation-1192 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-urbanisation-culture-open-courses-data-and-interpretation-143' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     },
     {
-      "slug": "janitors-eating-lunch-in-the-stairwell-of-a-glass-tower",
-      "title": "Janitors eating lunch in the stairwell of a glass tower",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-22T15:00:00Z",
-      "published_long": "22 December 2026, 15:00 UTC (GMT)",
-      "abstract": "The objective is to examine glass tower openness beside backstage segregation through the moment of janitors eating lunch in the stairwell of a glass tower. This review asks what does a stairwell lunch reveal about rank and handles the problem as practical ahead of it is theoretical. The contribution is a novel, case grounded treatment that extends debate on this form of solidarity and architecture. Evidence from lunch boxes balanced on stair railings indicates that moment, witnesses and material sustain decide many outcomes. Results show that the assertions of invisible labour protects people only when segregation and shared routines bear part of the load. Changes follow from the examples: require staff rooms in tower licences, and bring cleaning in house with full rights. Screening preferred accounts where a janitor and an office manager appear as people with prices, not as illustrations. Findings also reveal dignity masquerading as the assertions of invisible labour whenever applaud is plentiful and resources are scarce. The method compares studies on the claims of invisible labour, segregation and dignity beside recorded examples at a tangible stairwell behind glass offices. In conclusion, what a stairwell lunch reveals about corporate rank, and the moment shows conditional hope rather than simple celebration.",
-      "keywords": [
-        "invisible labour",
-        "segregation",
-        "dignity",
-        "architecture"
+      "file": "sociology-race-ageing-university-classrooms-data-and-interpretation-1191.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'sociology-urbanisation-culture-open-courses-data-and-interpretation-143' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
       ],
-      "code": "fpiLbHzZTIYQ",
-      "republished": true
-    },
-    {
-      "slug": "kindergarten-yards-sharing-rules-first-lessons-fairness",
-      "title": "Kindergarten Yards: Sharing Rules, First Lessons, Fairness",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand kindergarten yards, sharing rules, first lessons and fairness? This article answers through symbolic classification and safety. The goal is to explain these settlements without reducing outcomes to individual character, effort or meaning-laden disposition alone. Using a comparative review method, the analysis synthesises published studies, archived correspondence and documented cases chosen by explicit criteria. Negative cases receive particular attention, especially arrangements where translation support changed defaults for kindergarten children. Results indicate that fairness depends on timing, documentation, brokerage and confident self-presentation as much as formal eligibility. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. The conclusion links educational transitions with institutional design, contributing a novel and testable account of how symbolic classification operates. Keywords including kindergarten yards and peer status mark a problem that is organisational, symbolic and material at once. The discussion also considers competence, patience and the politics of institutional backing allocation. Such attention matters because kindergarten children experience policy through routines, not abstract rules alone. Comparison with evening classes underlines that context changes what blame avoidance does to people.",
-      "keywords": [
-        "kindergarten yards",
-        "sharing rules",
-        "first lessons",
-        "fairness",
-        "credentialism"
-      ],
-      "code": "WLHtoAjYw7Y2",
-      "republished": true
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-race-ageing-university-classrooms-data-and-interpretation-1191 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-urbanisation-culture-open-courses-data-and-interpretation-143' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
     }
   ],
-  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 195612,
+  "batch_inbox_bytes": 141282,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-2P2g6T39c9M3",
-    "Dragonfly-VBOlUTvSVEKn",
-    "Dragonfly-fpiLbHzZTIYQ",
-    "Dragonfly-WLHtoAjYw7Y2"
-  ]
+  "code_check": []
 }
