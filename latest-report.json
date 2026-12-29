@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "chess-clubs-silence-rules-status-measured-rating-points",
-      "title": "Chess Clubs: Silence Rules, Status measured, Rating Points",
+      "slug": "choir-members-section-rivalries-harmony-as-social-discipline",
+      "title": "Choir Members: Section Rivalries, Harmony as Social Discipline",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
@@ -10,50 +10,48 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-21T18:55:00Z",
       "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "How should sociology understand chess clubs, silence rules, status measured and rating points? This article answers through reputational accounting and courage. The objective is to explain how reputational accounting shapes access to equipment, exposure to humiliation, and claims to courage among chess players. A structured review of studies concerning chess clubs supplies the evidence base, supplemented by photographs and policy material. Contrasting settings are compared, turning points traced, and counter-cases tested where outreach visits weakened expected patterns. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. The conclusion links sporting capital with institutional design, contributing a novel and testable account of how reputational accounting operates. Keywords including chess clubs and embodied identity mark a problem that is organisational, symbolic and material at once. The discussion also considers privacy, belonging and the politics of predictable schedules allocation. Such attention matters because chess players experience policy through routines, not abstract rules alone.",
+      "abstract": "Focusing on choir members, section rivalries and harmony as social discipline, this study asks how everyday arrangements distribute reputation and dependence. The objective is to explain how temporal coordination shapes access to reputation, exposure to dependence, and claims to autonomy among choir members. Methodologically, it reviews scholarship and service evaluations, selecting material that describes process in choir halls rather than outcomes alone. Negative cases receive particular attention, especially arrangements where early intervention changed defaults for choir members. Results show that reputation depends on timing, documentation, brokerage and confident self-presentation as much as official eligibility. A central finding concerns thresholds, after which labels applied to choir members shape later encounters with housing associations. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Keywords including choir members and collective identity mark a problem that is organisational, cultural and economic at once. The discussion also considers reliability, reputation and the politics of childcare allocation. Such attention matters because choir members experience policy through routines, not abstract rules alone.",
       "keywords": [
-        "chess clubs",
-        "silence rules",
-        "status measured",
-        "rating points",
-        "ritual rivalry"
+        "choir members",
+        "section rivalries",
+        "harmony as social discipline",
+        "mutual aid"
       ],
-      "code": "AQplU2BXQWYL",
-      "republished": true
-    },
-    {
-      "slug": "children-incarcerated-parents-visiting-sociology-review",
-      "title": "Visiting day behind glass: children of incarcerated parents and punished kinship",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T16:00:00Z",
-      "published_long": "21 December 2026, 16:00 UTC (GMT)",
-      "abstract": "The purpose here is to investigate visiting day behind glass in relation to incarcerated parents, children, prison visiting, and kinship. A concrete starting issue involves the child travelling to visit and the incarcerated father behind glass, with children attachment and wellbeing set against family income following imprisonment. The guiding question asks how imprisonment punishes kin through distance, visiting standards, stigma, and lost income. Methodologically, the review joins conceptual analysis to research on children of incarcerated parents and ethnographies of prison visiting. Alternative accounts face exceptions, whilst the distribution of loads across actors is kept in view. The main finding is that children of incarcerated parents require proximity, humane visiting, and physical support as punishment should not silently extend to kin. Results vary with administrative design and resources; contestability for the grandmother organising transport backs humane visiting conditions, whilst prevented challenge alters loads toward the prison officer enforcing search standards. Neither wholesale praise nor wholesale condemnation survives scrutiny; a nuanced stance centred on successful reentry is argued instead. In conclusion, visiting day behind glass should be organised so that children attachment and wellbeing is defended without surrendering family income following imprisonment, and this contribution develops controversy on incarcerated parents by bridging collateral consequence with reentry and secondary prisonisation.",
-      "keywords": [
-        "incarcerated parents",
-        "children",
-        "prison visiting",
-        "kinship",
-        "punishment",
-        "stigma"
-      ],
-      "code": "Arq5E2LRr5P8",
+      "code": "58pJOq4KllnB",
       "republished": true
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "church-bell-ringers-climbing-the-tower-for-weekly-practice-night.json",
+      "reasons": [
+        "page/JSON missing reference [10]: expected 'Suber, P. (2004). \"An alarm bell is ringing...\". Front Matter. https://doi.org/1'"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: church-bell-ringers-climbing-the-tower-for-weekly-practice-night | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. page/JSON missing reference [10]: expected 'Suber, P. (2004). \"An alarm bell is ringing...\". Front Matter. https://doi.org/1'\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cleaners-mansions-intimate-knowledge-class-distance-wealthy-homes.json",
+      "reasons": [
+        "theme already published or too similar to published 'dog-walkers-with-keys-to-wealthy-homes' title 'Dog walkers with keys to wealthy homes' (title word overlap 40%/18%, must be under 40%; shared words: ['homes', 'wealthy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cleaners-mansions-intimate-knowledge-class-distance-wealthy-homes | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'dog-walkers-with-keys-to-wealthy-homes' title 'Dog walkers with keys to wealthy homes' (title word overlap 40%/18%, must be under 40%; shared words: ['homes', 'wealthy']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "political-donations-disclosure-and-public-suspicion.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: political-donations-disclosure-and-public-suspicion | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/9 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[4]', '[5]', '[6]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 95967,
+  "batch_inbox_bytes": 191186,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-AQplU2BXQWYL",
-    "Dragonfly-Arq5E2LRr5P8"
+    "Dragonfly-58pJOq4KllnB"
   ]
 }
