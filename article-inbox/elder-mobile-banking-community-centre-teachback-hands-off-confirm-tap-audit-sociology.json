@@ -1,0 +1,280 @@
+{
+  "abstract": "The objective of this article is to audit who performs mobile banking when older adults learn with grandchildren at a community centre. The method is a theoretical hands-off teach-back audit of a declared invented composite with forty-eight learners, four tasks and a graded prompt ladder. The results show assisted payment completion of forty-two of forty-eight at baseline against eighteen hands-off, rising in the model to thirty-six hands-off, thirty completing all four tasks and a twenty-five percentage point schooling gap. The conclusion is that programmes should report assisted, prompted and hands-off completion separately, protect password secrecy, require confirmation reading aloud and count fraud refusal as success. The audit distinguishes access, assistance and authorship, because a finished transaction may belong to younger hands while the older account holder carries the risk. It also records prompt level, timeout, entry error, self-correction and teach-back explanation for each task. Equity is reported with equal schooling denominators so that average gains cannot hide a widening gap. The invented counts are a transparent worked example for inspection, not evidence about any real centre, bank or family.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the community centre, learners, grandchildren, facilitators, counts, times and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Baseline gap: 42 - 18 = 24 learners, and 87.5 - 37.5 = 50.0 percentage points",
+    "Final categories: 36 + 9 + 3 = 48 learners",
+    "Hands-off gain: 36 - 18 = 18 additional learners, from 37.5 percent to 75.0 percent",
+    "All-four completion: 30 / 48 = 62.5 percent",
+    "Schooling total check: 15 + 21 = 36 hands-off completions",
+    "Schooling gap: 87.5 - 62.5 = 25.0 percentage points",
+    "Error recovery: 13 / 16 = 81.25 percent of entry errors self-corrected",
+    "Facilitator hours: 6 groups x 12 sessions x 1.5 hours = 108 hours",
+    "Facilitation cost: 108 x 40 = 4320 units, and 4320 / 48 = 90 units per learner",
+    "Cost per added hands-off learner: 4320 / 18 = 240 units"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "older adults",
+    "mobile banking",
+    "intergenerational learning",
+    "digital literacy",
+    "teach-back audit",
+    "community centre"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:24:05Z",
+  "references": [
+    {
+      "authors": "Panetta, I. C.; Anjomrouz, E.; Paiardini, P.; Leo, S.",
+      "database": "crossref",
+      "source": "Journal of Risk and Financial Management",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Digital by Default? A Critical Review of Age-Driven Inequalities in Payment Innovation",
+      "url": "https://doi.org/10.3390/jrfm18060313",
+      "year": 2025
+    },
+    {
+      "authors": "Flauzino, K. L.; Pimentel, M. G. C.; Batistoni, S. S. T.; Zaine, I.; Vieira, L. O. B.; Rodrigues, K. R. H.; Cachioni, M.",
+      "database": "scielo",
+      "source": "Educação & Realidade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Digital Literacy for Older Adults: perceptions about teaching-learning",
+      "url": "https://doi.org/10.1590/2175-6236104913",
+      "year": 2020
+    },
+    {
+      "authors": "Msweli, N. T.; Mawela, T.",
+      "database": "springer",
+      "source": "Lecture Notes in Computer Science",
+      "source_site": "https://link.springer.com/",
+      "title": "Enablers and Barriers for Mobile Commerce and Banking Services Among the Elderly in Developing Countries: A Systematic Review",
+      "url": "https://doi.org/10.1007/978-3-030-45002-1_27",
+      "year": 2020
+    },
+    {
+      "authors": "Choudrie, J.; Junior, C.-O.; McKenna, B.; Richter, S.",
+      "database": "semantic scholar",
+      "source": "Journal of Business Research",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "Understanding and conceptualising the adoption, use and diffusion of mobile banking in older adults: A research agenda and conceptual framework",
+      "url": "https://doi.org/10.1016/j.jbusres.2017.11.029",
+      "year": 2018
+    },
+    {
+      "authors": "Cachioni, M.; Flauzino, K. L.; Batistoni, S. S. T.; Cliquet, L. O. B. V.; Zaine, I.; Pimentel, M. G. C.",
+      "database": "crossref",
+      "source": "Estudos Interdisciplinares sobre o Envelhecimento",
+      "source_site": "https://crossref.org/",
+      "title": "Idosos on-line: tecnologia como recurso para a aprendizagem ao longo da vida",
+      "url": "https://doi.org/10.22456/2316-2171.118156",
+      "year": 2021
+    },
+    {
+      "authors": "Cheng, H.; Lyu, K.; Li, J.; Shiu, H.",
+      "database": "pubmed central",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Bridging the Digital Divide for Rural Older Adults by Family Intergenerational Learning: A Classroom Case in a Rural Primary School in China",
+      "url": "https://doi.org/10.3390/ijerph19010371",
+      "year": 2022
+    },
+    {
+      "authors": "Freeman, S.; Marston, H. R.; Olynick, J.; Musselwhite, C.; Kulczycki, C.; Genoe, R.; Xiong, B.",
+      "database": "pubmed central",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Intergenerational Effects on the Impacts of Technology Use in Later Life: Insights from an International, Multi-Site Study",
+      "url": "https://doi.org/10.3390/ijerph17165711",
+      "year": 2020
+    },
+    {
+      "authors": "Mei, Y.",
+      "database": "pubmed",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Exploring the mechanisms driving elderly Fintech engagement: the role of social influence and the elderly's digital literacy",
+      "url": "https://doi.org/10.3389/fpsyg.2024.1420147",
+      "year": 2024
+    },
+    {
+      "authors": "Hong, W.; Liang, C.; Ma, Y.; Zhu, J.",
+      "database": "nature",
+      "source": "Humanities and Social Sciences Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "Intergenerational digital feedback and digital social integration of older adults: an empirical study from personal initiative perspective",
+      "url": "https://doi.org/10.1057/s41599-025-05518-z",
+      "year": 2025
+    },
+    {
+      "authors": "Santos, S. O.; Rodrigues, A. B. A. M.; Ribeiro, I. M. S.",
+      "database": "openalex",
+      "source": "Proceedings of the XXII Brazilian Symposium on Human Factors in Computing Systems",
+      "source_site": "https://openalex.org/",
+      "title": "Usability Evaluation of mobile banking applications in the context of the elderly in a city of Ceará",
+      "url": "https://doi.org/10.1145/3638067.3638087",
+      "year": 2023
+    },
+    {
+      "authors": "Jin, X.; Fan, M.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "I Used To Carry A Wallet, Now I Just Need To Carry My Phone: Understanding Current Banking Practices and Challenges Among Older Adults in China",
+      "url": "https://doi.org/10.1145/3517428.3544820",
+      "year": 2022
+    },
+    {
+      "authors": "Gomez-Hernandez, M.; Ferre, X.; Moral, C.; Villalba-Mora, E.",
+      "database": "pubmed central",
+      "source": "JMIR mHealth and uHealth",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Design Guidelines of Mobile Apps for Older Adults: Systematic Review and Thematic Analysis",
+      "url": "https://doi.org/10.2196/43186",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A grandmother sits at a plastic table in a community centre with her phone in both hands. Her grandson sits beside her, close enough to see the screen and far enough, this time, not to touch it. The task is ordinary and consequential: open the banking application, check the balance, find a recent payment, prepare a simulated transfer, read the confirmation screen aloud, and stop before any real money moves. She hesitates at the password field. He starts to reach across, remembers the rule of the session, and folds his hands in his lap instead. That small restraint is the object of this article. It turns a familiar family scene into a sociological question about who actually performs digital banking when an older adult is said to have learned it [1][2].\n\nThe catalogue theme behind this study is older adults learning to use a bank by mobile phone with help from grandchildren in a community centre. The new audit angle is narrower than adoption, satisfaction or confidence. It asks whether the learner's own finger makes the decisive taps, especially the tap that confirms a payment, and whether the learner can explain each step back to the helper without the helper taking the device. A completed transaction can hide two very different social arrangements. In one, the older person commands the sequence and the younger relative witnesses, prompts and reassures. In the other, the younger relative quietly becomes the operator while the older person supplies the account, the password and the legal responsibility. Both arrangements may end with the same green tick on the screen, but only the first deserves to be called learning [3][4].\n\nThis distinction matters because banking is not a neutral consumer skill. It joins income, debt, family obligation, fear of fraud and the right to act without asking permission. Reviews of digital payments show that older adults face usability problems, security worries, skill gaps and designs that presume fast reading and steady touch [1]. Work on mobile banking in developing countries likewise names security, trust, privacy, weak personalisation and limited technical knowledge as recurring barriers [3]. A programme that counts finished transactions may therefore celebrate inclusion while transferring practical control to a son, daughter or grandchild. The audit proposed here separates access, assistance and authorship, three ideas that public discussion often compresses into the single word use [4][5].\n\nThe community centre setting is also deliberate. A kitchen table lesson can be warm, patient and private, yet it can also be rushed by work, interrupted by children and governed by old family hierarchies. A centre adds a timetable, a facilitator, peers of the same generation and a public norm that questions are expected rather than shameful. Brazilian research on digital literacy programmes for older adults stresses patience, calm attention and respect for the learner's pace [2]. Intergenerational learning studies similarly suggest that grandchildren can teach in ways fitted to a grandparent's interests and daily needs [6]. The centre does not replace the family. It gives the family a stage on which help can be observed, graded and gradually withdrawn [6][7].\n\nThree questions organise the article. First, how large is the gap between assisted completion, where a helper may touch the phone, and hands-off completion, where the learner performs every tap? Second, which step breaks the sequence most often: authentication, searching, entering an amount, reading confirmation, recovering from an error, or refusing a fraudulent message? Third, what simple protocol would let a centre, a bank or a family know that help is building autonomy rather than dependence? These questions are sociological because the unit of analysis is not only an individual mind. It is a relationship among learner, helper, device, bank interface and institution, arranged around a consequential tap [8][9].\n\nThe evidence used here is a declared invented composite, not fieldwork and not an estimate for any real centre. Its counts are constructed so that every percentage can be checked from the stated denominators. That honesty is a limitation and also the point. Before a real programme spends money or a bank claims inclusion, it needs definitions sharp enough to be audited. The composite supplies a worked example of such definitions, with forty-eight fictional learners, forty-eight younger helpers, six groups of eight and four banking tasks repeated across twelve sessions. Readers should treat the numbers as a transparent model for inspection, never as findings about Brazil, older adults in general or any named institution [2][10].\n\nThe argument is that teach-back with hands off the phone is a better success criterion than task completion alone. Teach-back means the learner narrates what the screen shows, what will happen next and how an error would be undone, while performing the taps herself or himself. The helper may speak, point at a printed card and ask questions, but may not hold the device, type a password, read a one-time code aloud or press confirm. This rule protects dignity and security at the same time. It also reveals where design, not age, creates the obstacle, because repeated failure at the same screen across many learners points back to the interface [11][12].\n\nConsider the ordinary language of family help. A daughter says that her father now pays everything by phone, and the sentence sounds like progress. Yet the father may hand her the device at the password screen, watch her fingers move and sign nothing because the application needs no signature. His name is on the account and his pension carries the risk, but the practical knowledge sits in her hands. If she travels, falls ill or quarrels with him, the capability travels with her. The audit asks programmes to notice that difference before it becomes a crisis at a rent deadline or a hospital payment desk [7][4].\n\nThe article proceeds in four moves. The theoretical background connects the grey digital divide, intergenerational support, social influence and age-friendly design. The approach defines the composite, the tasks, the prompt ladder and the arithmetic. The development and discussion section reads the invented results step by step, including equity gaps and error recovery. The conclusion proposes a short audit standard that a community centre could apply without turning a family lesson into an examination. Throughout, citations mark the published literature, while every composite count is labelled as invented so that theory and illustration are never confused [1][6]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The first theoretical idea is the grey digital divide, meaning age-related inequality in access, skills, confidence and benefit from digital services. Panetta and colleagues review sixty-six contributions on age and digital payments and organise the barriers into demographic determinants, behavioural drivers, structural obstacles and emerging questions about cognition [1]. Their account warns against treating non-use as a simple refusal. An older adult may own a smartphone, value the service and still avoid it because a small error feels irreversible. Fear is not ignorance in that case. It is a reasonable reading of a system where one tap can move a pension and where reversing the move may require queues, passwords and proof [1][3].\n\nChoudrie and colleagues make a related point for mobile banking specifically. Their framework treats adoption, use and diffusion among older adults as shaped by trust, risk, lifestyle compatibility, support and the perceived value of the service [4]. That framework helps explain why a grandchild's presence changes behaviour even before any skill is learned. The helper lowers perceived risk by standing nearby. Yet the same presence can conceal whether trust has moved from the person to the process. If confidence collapses when the grandchild leaves the room, the programme has produced accompanied use, not independent capability. The audit therefore tests the learner with the helper present but silent-handed, then with prompts reduced in a planned order [4][8].\n\nSocial influence is the second idea, and it cuts both ways. Mei's study of elderly fintech engagement finds that word of mouth and peer engagement shape perceived usefulness of mobile banking, with digital literacy altering that relationship [8]. A respected peer who says that she pays her electricity bill by phone may persuade more effectively than a bank advertisement. A grandchild may do the same through affection and authority inside the family. But influence can also become substitution when the influential person performs the task to save time. Sociology needs a vocabulary for that slide. Encouragement, demonstration, prompting, co-operation and takeover are different acts, even when all five are described warmly as help [8][7].\n\nIntergenerational learning supplies the third idea. Cheng and colleagues describe a family intergenerational learning project in rural China in which grandchildren taught grandparents digital knowledge fitted to personal interests and needs [6]. Freeman and colleagues, in an international multi-site study, report that older adults used relationships with children and grandchildren to adjust to technologies and remain connected [7]. Hong and colleagues add that intergenerational digital feedback from family, community and society can support older adults' digital social integration, especially when personal initiative grows [9]. Read together, these studies reject the stereotype of the passive elder. They also imply a test: good feedback should increase the learner's initiative, not merely the household's transaction count [6][9].\n\nBrazilian studies ground that test in teaching practice. Flauzino and colleagues analysed perceptions from two hundred and seventy-eight older participants in digital literacy programmes and concluded that instructors should value human aspects, especially patience, calm and attention [2]. Cachioni and colleagues present digital technology as a resource for lifelong learning, health, comfort, social well-being and engagement in one's own learning path [5]. Neither result suggests that kindness alone is enough. Patience must be structured so that waiting does not become doing. A facilitator who waits ten seconds before prompting gives memory time to work. A grandchild who answers instantly may be loving and still prevent retrieval practice, the very effort that makes the next attempt easier [2][5].\n\nDesign is the fourth idea, because failure at a screen is not automatically failure by the learner. Jin and Fan interviewed older adults in China about digital banking and found frictions including insufficient error-recovery support, trust and security concerns and low perceived self-efficacy [11]. Santos and colleagues evaluated mobile banking usability with elderly users in a city in Ceará, placing the problem in a Brazilian context rather than treating interface difficulty as abstract [10]. Gomez-Hernandez and colleagues reviewed usability studies with adults over sixty and distilled guidelines such as simplifying screens and increasing the size and distance between interactive controls [12]. A hands-off audit can locate the exact screen where many learners stall, which turns private embarrassment into public design evidence [10][12].\n\nAutonomy is the fifth idea, and it needs precision. Autonomy does not mean doing everything alone, refusing help or memorising every menu. Older adults, like younger adults, may reasonably delegate tasks, ask for a second pair of eyes or choose a branch counter for a large payment. Autonomy means knowing what is being authorised, being able to stop the process, choosing who may help and retaining a route to act when the usual helper is absent. That definition protects both independence and interdependence. It also explains why password sharing is a red line in this article. A learner who must reveal a password to complete a lesson has not gained a secure capability, however friendly the helper may be [3][11].\n\nThe confirmation screen deserves special theoretical attention. In many banking flows it is the last reversible moment, the point where amount, recipient and date can still be checked before commitment. Sociologically, it is a boundary object between family talk and institutional consequence. Before it, errors are rehearsals. After it, errors become claims, deadlines and possible losses. Who reads that screen aloud therefore matters. If the grandchild reads and taps, the older adult may be authorising a summary she never inspected. If the learner reads the recipient and amount, compares them with a paper bill and states the stop rule, the tap becomes an act of authorship. The audit treats that reading as a required step, not as decoration [1][12].\n\nFraud refusal belongs inside banking literacy for the same reason. A learner who can pay a bill but cannot distinguish a bank message from a criminal imitation has gained speed without safety. Msweli and Mawela identify security concerns, trust and privacy among the main barriers in the literature on elderly mobile commerce and banking in developing countries [3]. The composite therefore includes a simulated fraudulent message as a fourth task. Success is not tapping faster. Success is stopping, refusing to share a code, and naming a verification route outside the message itself. In a well-designed programme, the proudest sentence may be: I did nothing, because the request was wrong [3][11].\n\nA further distinction separates confidence from competence. Confidence can be borrowed from a trusted grandchild, a friendly facilitator or a room full of peers who are all succeeding. Competence is what remains on a wet Tuesday when the helper is at work, the application has updated and a bill is due before noon. Programmes often measure confidence because it is easy to ask and pleasant to report. The hands-off audit measures a narrower and harder thing: unaided performance with explanation, under a mild time limit, including refusal. That narrowness is deliberate, because banking errors are narrow too, usually one wrong recipient, one extra zero or one code shared with a stranger [8][11].\n\nFinally, equity must be built into the theory rather than added after averages. Schooling, vision, hearing, tremor, income, rural connectivity and prior work with machines can all change the learning path. A mean completion rate can rise while the learners with least schooling fall further behind. Panetta and colleagues' review of age-driven payment inequality supports that caution [1]. The composite therefore reports a schooling split with equal denominators, so the gap can be seen without statistical decoration. The point is not to rank older adults. It is to ask whether the programme gives more time, larger print, quieter rooms and extra sessions to those whom the interface serves worst [1][2]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical closure audit applied to a declared invented composite. No human participants were recruited, no real bank account was opened and no real payment was made. The composite imagines a community centre running twelve ninety-minute sessions over six weeks, with two sessions each week. Forty-eight older learners attend in six groups of eight. Each learner is paired with a younger helper, usually imagined as a grandchild, giving forty-eight helpers in total. One facilitator leads each group, so the model contains six facilitators across the programme, although each learner meets the same facilitator throughout [2][6].\n\nEvery learner attempts four tasks at the first session and again at the twelfth. The first task is to open the banking application, authenticate without sharing a password and check the balance. The second is to find a named recent payment in the statement and state its date and amount. The third is to prepare a simulated transfer or bill payment, compare recipient and amount with a printed slip, read the confirmation screen aloud and stop at the final tap in rehearsal mode. The fourth is to inspect a simulated message that imitates a bank alert, refuse any code request and name a safe verification route. The tasks move from reading, to searching, to authorising, to refusing [11][10].\n\nAssistance is graded with a prompt ladder. Level zero means the learner completes the task with no prompt and no touch from the helper. Level one means a verbal hint, such as asking what the screen title says. Level two means pointing to a printed step card or naming the next menu without touching the phone. Level three means the helper touches the device, types, holds it steady for a tap or presses a control. Level four, forbidden in the protocol, means the helper knows or enters the learner's password or one-time code. The headline outcome is hands-off completion at levels zero to two, with the learner making every tap [2][12].\n\nTeach-back is scored separately from completion. After each task, the learner answers three questions in ordinary words. What did the screen show? What would happen if you pressed confirm? How would you stop or undo a mistake? A teach-back is counted as complete only when all three answers are correct without the helper supplying the missing phrase. This separation matters because fast fingers can imitate a sequence while understanding remains thin. It also matters in reverse: a slow learner who explains the stop rule clearly may be safer than a fast learner who taps through warnings. The audit values explanation as evidence of authorship [6][5].\n\nThe baseline in the composite is deliberately unflattering to assisted success. At session one, forty-two of forty-eight learners finish the simulated payment when helpers may touch the phone, which is eighty-seven point five percent. Only eighteen of forty-eight finish hands-off, which is thirty-seven point five percent. The gap is therefore twenty-four learners, or fifty percentage points. That invented gap is the problem the protocol addresses. It shows how a programme report could claim near-universal completion while half of the apparent success belongs to younger hands. Any real centre using this audit should publish both figures side by side [1][4].\n\nBy session twelve, the composite sets hands-off completion of the simulated payment at thirty-six of forty-eight learners, or seventy-five percent. The model states the categories cleanly: thirty-six complete hands-off, nine complete after extra verbal prompts but still without helper touch, and three still need helper touch. The three categories sum to forty-eight. For the stricter headline, only the first thirty-six count as independent hands-off success, because extra prompting shows that the sequence is not yet stable. The nine are recorded as progressing, not failing [8][7].\n\nTask-level results use the same denominator of forty-eight. Balance checking reaches forty-four hands-off completions, statement searching reaches thirty-nine, simulated payment confirmation reaches thirty-six and fraud refusal reaches forty-one. Thirty learners complete all four tasks hands-off, which is sixty-two point five percent. The all-four figure is lower than each single-task figure, as it must be, because it requires the same learner to clear every gate. That arithmetic is a useful guard against selective reporting. A centre that reports only balance checking would look excellent while hiding the harder authorisation and refusal steps [10][12].\n\nEquity is modelled with two equal schooling groups. Twenty-four learners are imagined as having up to eight years of schooling and twenty-four as having more than eight years. In the lower-schooling group, fifteen complete the simulated payment hands-off. In the higher-schooling group, twenty-one complete it hands-off. The rates are sixty-two point five percent and eighty-seven point five percent, a gap of twenty-five percentage points. The total is fifteen plus twenty-one, which equals the thirty-six hands-off completions already stated. Equal denominators make the gap readable without weights, models or hidden adjustments [1][2].\n\nTime and interruption are recorded because a session can succeed in a quiet room and fail in a queue. The composite sets median simulated-payment time at eleven minutes in session one and seven minutes in session twelve. It also imagines a five-minute inactivity timeout in the application. Fourteen learners are timed out at least once during the final assessment and must authenticate again. Of those fourteen, eleven re-enter without helper touch and three need touch assistance, matching the three helper-touch cases in the headline count. The point is not to blame slow reading. A timeout that punishes careful confirmation reading is a design choice with social consequences [11][12].\n\nError recovery is counted before confirmation, where recovery is still cheap. Sixteen learners type a wrong amount or choose a wrong recipient during the final simulated payment. Thirteen notice the mismatch while reading the confirmation screen and correct it without helper touch. Three do not notice until the helper intervenes by touch, again matching the same three cases. The recovery rate among those who made an entry error is thirteen divided by sixteen, or eighty-one point two five percent. That figure may be the most hopeful in the model. It suggests that teaching a pause at confirmation can convert many errors into self-correction [11][10].\n\nCosts are expressed in neutral units so that no currency claim is invented. Six groups multiplied by twelve sessions multiplied by one point five hours gives one hundred and eight facilitator hours. If one facilitator hour costs forty units, the facilitation cost is four thousand three hundred and twenty units. Divided by forty-eight learners, that is ninety units per learner. Divided by the eighteen additional hands-off completions gained from baseline to final, it is two hundred and forty units per additional independent learner. The calculation excludes room hire, devices, data, transport and helper time, and the article says so wherever the figure appears [6][9].\n\nThe audit rules are simple enough to print on one card. The learner holds the phone. The learner types secrets. The helper speaks, waits and asks, but does not touch. The learner reads recipient, amount and date aloud before any confirmation. A wrong amount is corrected by the learner or the task stops. A message asking for a code ends the task as a successful refusal. The facilitator records prompt level, time, timeout, error and teach-back for each task. Those seven rules convert family goodwill into observable practice without requiring the centre to buy software or the bank to change its application first [3][2]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result to discuss is the fifty-point gap between assisted and hands-off completion at baseline. Forty-two assisted completions sound like a programme that has already worked. Eighteen hands-off completions tell a different story about where capability resides. Neither figure is dishonest by itself. The dishonesty would lie in reporting only the first while using language that implies the second. Banks, municipalities and charities all face pressure to show digital inclusion quickly. That pressure can reward transaction counts over authorship. A sociological audit resists by naming the hand on the phone as part of the outcome [1][4].\n\nThe final composite figure of thirty-six hands-off payment completions is an improvement of eighteen learners over baseline. In percentage terms, the rate rises from thirty-seven point five to seventy-five percent, exactly doubling. That neatness is a property of the invented model, not a promise about real teaching. Its value lies in showing what a centre should be able to state after a course: how many entered, how many can now act without touch assistance, how many still need prompts and how many need a different route altogether. A learner who still needs help is not a programme failure to hide. She may need larger text, a quieter room, treatment for vision, a trusted branch routine or more sessions [2][5].\n\nBalance checking is the easiest task in the model, with forty-four of forty-eight learners succeeding hands-off. That result fits the literature on perceived usefulness: seeing a pension arrive is a concrete reward that motivates practice [8]. It also carries a warning. Balance checking is read-only, so an error rarely moves money. Confidence built there may not transfer to payment authorisation, where the cost of error changes. Programmes should therefore sequence tasks by consequence, not only by menu order. Reading first is sensible. Stopping at reading and calling the learner digitally included is not [8][4].\n\nStatement searching, at thirty-nine of forty-eight, is harder than balance checking because it requires scrolling, date recognition and resistance to similar names. In daily life this skill matters when a learner asks whether a benefit arrived, whether a debit was duplicated or whether a grandchild's transfer landed. It also supports dispute. A person who can find the exact entry can ask a bank a precise question instead of saying that money seems missing. The audit treats searching as a civic skill inside banking, because evidence turns anxiety into a claim that an institution must answer [7][5].\n\nSimulated payment confirmation remains the hardest productive task, with thirty-six of forty-eight succeeding hands-off. The confirmation screen concentrates reading, arithmetic, memory and courage in a few seconds. Amounts may use commas and decimal points that differ from the printed slip. Recipient names may be abbreviated. A timeout may threaten to erase the work if the learner reads carefully. Jin and Fan's finding about weak error-recovery support is relevant here, because the learner needs a safe way back before commitment [11]. Santos and colleagues' Brazilian usability evaluation likewise reminds designers that elderly users are not an edge case to be patched later [10].\n\nFraud refusal reaches forty-one of forty-eight in the composite, higher than payment confirmation. That ordering is plausible only because the drill teaches a simple stop rule: a message that asks for a code is refused, whatever logo it carries. Five learners ask the helper before deciding, which the audit records as safe but not independent. Two say they would tap the link, and those two need immediate reteaching rather than shame. The categories sum to forty-eight. In a real centre, those two cases would matter more than the average, because one successful fraud can erase months of pension income and destroy trust in every digital service [3][11].\n\nThe all-four figure of thirty of forty-eight should be the public headline if a single number is required. It prevents cherry-picking the easiest task and recognises that banking capability is a chain. A learner who checks a balance but cannot refuse a fraudulent code request is partly included and partly exposed. A learner who refuses fraud but cannot search a statement may be safe yet dependent. The chain metaphor also helps families. Instead of saying that grandmother cannot use the phone, they can say that she checks and refuses independently, searches with a prompt and needs practice at confirmation reading. Specificity protects dignity [6][9].\n\nThe schooling gap of twenty-five percentage points is the equity warning inside the model. Fifteen of twenty-four learners with less schooling complete payment hands-off, against twenty-one of twenty-four with more schooling. If the centre celebrates the overall seventy-five percent and closes the course, it may widen the very inequality it was funded to reduce. The remedy is not lower standards. It is more time, printed step cards in large type, practice with amounts drawn from real bills, and permission to repeat a session without being labelled slow. Flauzino and colleagues' emphasis on patience becomes an allocation rule here: patience must be budgeted where need is greatest [2][1].\n\nPrompt counts show whether help is fading or merely changing costume. In the composite final assessment, the thirty-six independent learners need no more than two planned verbal prompts each. The nine progressing learners need extra prompts, and the three remaining learners need touch. A real audit should record prompts per task, not only final success, because a learner who succeeds after twelve hints is in a different position from one who succeeds after a single question. Mei's work on social influence suggests that encouragement matters, but encouragement should become less necessary as perceived usefulness and skill grow [8]. Fading help is the observable sign that influence has become capability [8][9].\n\nTimeouts expose a conflict between security design and careful reading. Fourteen final-assessment timeouts in the model are not a footnote. Each timeout forces re-authentication, raises anxiety and creates a moment where a helper may grab the phone to save the session. Gomez-Hernandez and colleagues include help, navigation, visual design, cognitive load and interaction among their guideline categories for older adults' mobile applications [12]. A bank that shortens timeouts for security should offer a visible countdown, a safe extension that does not weaken authentication and a confirmation screen that survives re-entry. Otherwise security policy quietly selects for fast readers [12][1].\n\nError recovery is where teach-back earns its keep. Thirteen of sixteen entry errors are caught by learners reading the confirmation screen aloud. That invented rate shows the mechanism the protocol is trying to create: speech slows the hand, comparison catches mismatch and correction remains with the learner. The three uncaught errors are equally instructive. They mark the point where facilitator intervention must stop the task and reteach, not complete the payment for the learner. In real banking, a stopped rehearsal is a success of the safety system. A completed wrong payment is not [11][10].\n\nThe grandchild's role changes under this protocol, and that change is social, not merely technical. At first, the younger helper may feel that not touching the phone is unkind, especially when a queue is forming or a bill is due. By the final sessions, restraint can become a form of respect. The helper learns to ask what the screen says instead of announcing the answer. The learner learns that a pause will not be filled by someone else's hand. Freeman and colleagues show that intergenerational technology support is tied to connectedness and independence in later life [7]. Hands-off help protects both, because connection remains while control moves back to the older adult [7][6].\n\nThere are limits that a responsible audit must state plainly. A simulated payment cannot reproduce the fear of moving real rent money. A community centre cannot guarantee that a learner's home has connectivity, a charged phone or privacy from relatives who demand transfers. A grandchild may be patient in class and coercive at home, or the reverse. Financial abuse inside families is a real risk that a skills audit cannot detect by counting taps. The protocol therefore needs a safeguarding route: private conversation with the facilitator, information about bank dispute channels and a rule that no learner is required to bring a relative to access help [3][9].\n\nThe model also cannot prove that twelve sessions are the right dose. It assumes attendance, working devices and a facilitator who can resist taking over. Real programmes would need to report absence, device failure, data cost and transport barriers alongside completion. Cachioni and colleagues frame technology as part of lifelong learning rather than a one-off fix [5]. That framing suggests refresher sessions after application updates, because a redesigned menu can return a confident learner to dependence overnight. Banks that change interfaces frequently should fund or provide accessible relearning, not treat confusion as user error [5][12].\n\nWhat should a bank take from this audit? First, measure authorship, not only adoption. Second, design confirmation screens for reading aloud: recipient, amount in figures and words, date, fee and undo route in large type. Third, make error recovery visible before commitment and forgiving after a mistaken tap that has not yet authorised payment. Fourth, treat fraud refusal as a core banking skill and never train customers to share codes. Fifth, publish age-related usability results with the same seriousness as uptime. Panetta and colleagues' review implies that payment innovation without those measures can deepen inequality while calling itself progress [1][12].\n\nWhat should a community centre take? Recruit helpers, but train them in restraint. Pair each learner with a younger person where possible, yet keep a facilitator responsible for the prompt ladder and the record sheet. Use printed slips and simulated messages so that no real money is risked during practice. Report assisted, prompted and hands-off completion separately. Follow up after one month with a single task and a fraud drill, because capability that vanishes without the class timetable was partly timetable, not skill. Hong and colleagues' emphasis on personal initiative supports that follow-up test [9][6].\n\nWhat should families take? The kindest hand is sometimes the one that stays in the lap. A grandchild can sit beside, read a printed card, ask what the screen shows and celebrate a self-corrected error. That restraint may feel slower on the day a bill is due. It is faster over a year, because the older adult gains a route that works when the grandchild is travelling, ill or busy. Intergenerational learning succeeds when the younger generation becomes less necessary for the task and more present for the relationship [6][7]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article began with a hand that did not reach across a table. That restraint is the audit in miniature. Older adults learning mobile banking with grandchildren in a community centre should not be judged only by whether a transaction finishes. They should be judged by who holds the phone, who types the secret, who reads the confirmation screen, who catches the wrong amount and who refuses the fraudulent code request. Those five acts separate accompanied use from authorship [1][3].\n\nThe invented composite makes the separation countable. Assisted payment completion starts at forty-two of forty-eight, while hands-off completion starts at eighteen. After twelve imagined sessions, hands-off payment completion reaches thirty-six, all-four-task completion reaches thirty and a twenty-five-point schooling gap remains visible. Because the data are declared invented, they prove nothing about a real centre. They do prove that the definitions can be applied, checked and argued with. That is the contribution a theoretical audit can honestly make before fieldwork begins [2][4].\n\nThe literature supports the direction of travel. Digital payment inequality is structural as well as individual [1]. Mobile banking barriers include trust, security, privacy and limited technical knowledge [3]. Social influence and peer engagement shape perceived usefulness [8]. Patience and calm attention matter in Brazilian digital literacy teaching [2]. Error recovery, usability in a Brazilian elderly context and age-friendly design guidelines all point to screens that should carry more of the burden [11][10][12]. Intergenerational feedback helps most when it grows the older adult's initiative [6][7][9].\n\nA practical standard follows. No helper touches the learner's phone during assessment. No password or code is shared. The learner reads recipient, amount and date aloud before confirmation. Prompt level, timeout, error, recovery and teach-back are recorded for each task. Assisted, prompted and hands-off results are reported separately, with equity splits where denominators allow. A fraudulent code request refused counts as success. Those rules are cheap, observable and respectful. They also give banks a design brief written in the language of real hands and real fear [5][12].\n\nThe final claim is modest. A community centre cannot by itself repair payment inequality, redesign a banking application or guarantee safety at home. It can refuse to mistake a grandchild's competence for a grandmother's inclusion. It can teach the pause before confirm, the sentence that stops a fraud and the confidence to say that the amount is wrong. When the learner's own finger makes the decisive tap, and she can explain why, help has done its proper work. The phone returns to her hands, where the account, the risk and the right to decide already were [6][7].\n\nThe contribution of this article is a new approach to judging digital inclusion in later life. It extends adoption research by asking who performs the decisive act, and it offers a new framework that any centre can apply with a paper record sheet. That framework has three columns that should never be merged: assisted completion, prompted completion and hands-off completion with teach-back. A fourth column records refusal of a fraudulent request, because safety is part of capability rather than an optional extra. Together, the columns turn a warm family practice into evidence that managers, banks and families can discuss without exaggeration [8][9].\n\nFuture fieldwork should test the protocol where it can fail. A real centre would need consent, safeguarding, accessible rooms, spare devices and a plan for learners who arrive without a grandchild. Researchers should follow learners home only with permission, check whether skills survive an application update and record transport, data and device costs that the composite excludes. They should also interview helpers, whose restraint is labour and whose own time has value. If the audit still separates authorship from assistance under those conditions, it will have earned a place in programme evaluation rather than remaining a teaching model [6][5]."
+    }
+  ],
+  "slug": "elder-mobile-banking-community-centre-teachback-hands-off-confirm-tap-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite hands-off completion by mobile banking task among forty-eight older learners at a community centre.",
+      "rows": [
+        [
+          "Task",
+          "Hands-off",
+          "Denominator",
+          "Rate"
+        ],
+        [
+          "Check balance",
+          "44",
+          "48",
+          "91.7 percent"
+        ],
+        [
+          "Find statement entry",
+          "39",
+          "48",
+          "81.3 percent"
+        ],
+        [
+          "Simulated payment confirmation",
+          "36",
+          "48",
+          "75.0 percent"
+        ],
+        [
+          "Refuse fraudulent code request",
+          "41",
+          "48",
+          "85.4 percent"
+        ],
+        [
+          "All four tasks",
+          "30",
+          "48",
+          "62.5 percent"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real centre, bank, family or learner."
+    },
+    {
+      "caption": "Invented composite assistance, equity and recovery counts for the simulated payment task.",
+      "rows": [
+        [
+          "Measure",
+          "Count",
+          "Denominator",
+          "Rate or gap"
+        ],
+        [
+          "Baseline assisted completion",
+          "42",
+          "48",
+          "87.5 percent"
+        ],
+        [
+          "Baseline hands-off completion",
+          "18",
+          "48",
+          "37.5 percent"
+        ],
+        [
+          "Final hands-off completion",
+          "36",
+          "48",
+          "75.0 percent"
+        ],
+        [
+          "Final extra verbal prompts only",
+          "9",
+          "48",
+          "18.8 percent"
+        ],
+        [
+          "Final helper touch needed",
+          "3",
+          "48",
+          "6.3 percent"
+        ],
+        [
+          "Lower schooling hands-off",
+          "15",
+          "24",
+          "62.5 percent"
+        ],
+        [
+          "Higher schooling hands-off",
+          "21",
+          "24",
+          "87.5 percent"
+        ],
+        [
+          "Entry errors self-corrected",
+          "13",
+          "16",
+          "81.3 percent"
+        ]
+      ],
+      "source": "Invented composite stated in this article; counts are constructed to sum to the stated denominators."
+    }
+  ],
+  "title": "Hands Off the Phone: Teach-Back, Grandchildren and Older Adults Learning Mobile Banking at a Community Centre"
+}
