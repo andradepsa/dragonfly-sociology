@@ -1,0 +1,258 @@
+{
+  "abstract": "The objective of this article is to audit the time promised by car advertising that links freedom with driving alone on an empty road. The method is a theoretical door-to-door audit of a declared invented composite covering a twelve-kilometre weekday journey, with sensitivity scenarios for off-peak driving, reserved parking, transit and cycling. The results show that an implied speed of eighty kilometres per hour gives a nine-minute trip, whereas access, congestion, parking search and walking produce sixty minutes and an effective speed of twelve kilometres per hour. Parking search alone takes eleven minutes, and non-driving stages take 36.7 percent of the journey. The conclusion is that empty-road freedom deletes other people, journey ends, upkeep and earning time, so mobility should be judged from door to door. The original contribution is a layered clock that separates pictured motion, travel, maintenance and labour exchange for advertising literacy and policy. It also gives students, consumers and municipalities a shared vocabulary for comparing promised speed with lived access, shared street space and unequal time burdens in everyday urban journeys.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the driver, journey, costs and times are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Advertised time: 12 / 80 x 60 = 9 minutes",
+    "Door-to-door time: 4 + 38 + 11 + 7 = 60 minutes",
+    "Effective speed: 12 kilometres / 1 hour = 12 kilometres per hour",
+    "Non-driving share: (4 + 11 + 7) / 60 = 36.7 percent",
+    "Weekly time: 10 x 60 = 600 minutes, versus 10 x 9 = 90 advertised minutes",
+    "Annual travel: 10 hours x 46 weeks = 460 hours for 5520 kilometres",
+    "Earning time: 1800 / 30 = 60 hours per month, or 720 hours per year",
+    "Layered effective speed: 5520 / (460 + 36 + 720) = 4.5 kilometres per hour"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "car advertising",
+    "automobility",
+    "door-to-door time",
+    "parking search",
+    "car dependence",
+    "consumer culture"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T15:47:14Z",
+  "references": [
+    {
+      "authors": "Sheller, M.; Urry, J.",
+      "database": "wiley",
+      "source": "International Journal of Urban and Regional Research",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The city and the car",
+      "url": "https://doi.org/10.1111/1468-2427.00276",
+      "year": 2000
+    },
+    {
+      "authors": "Urry, J.",
+      "database": "sage journals",
+      "source": "Theory, Culture & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The 'system' of automobility",
+      "url": "https://doi.org/10.1177/0263276404046059",
+      "year": 2004
+    },
+    {
+      "authors": "Nogueira, M. A. de F.",
+      "database": "intexto",
+      "source": "Intexto",
+      "source_site": "https://seer.ufrgs.br/index.php/intexto",
+      "title": "Do movimento à mobilidade: uma análise semiótica da comunicação publicitária de marcas globais de automóveis",
+      "url": "https://doi.org/10.19132/1807-8583201841.112-124",
+      "year": 2018
+    },
+    {
+      "authors": "Sheller, M.",
+      "database": "sage journals",
+      "source": "Theory, Culture & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Automotive emotions: feeling the car",
+      "url": "https://doi.org/10.1177/0263276404046068",
+      "year": 2004
+    },
+    {
+      "authors": "Steg, L.",
+      "database": "elsevier",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Car use: lust and must. Instrumental, symbolic and affective motives for car use",
+      "url": "https://doi.org/10.1016/j.tra.2004.07.001",
+      "year": 2005
+    },
+    {
+      "authors": "Shoup, D. C.",
+      "database": "elsevier",
+      "source": "Transport Policy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Cruising for parking",
+      "url": "https://doi.org/10.1016/j.tranpol.2006.05.005",
+      "year": 2006
+    },
+    {
+      "authors": "Jain, J.; Lyons, G.",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The gift of travel time",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2007.05.001",
+      "year": 2008
+    },
+    {
+      "authors": "Duranton, G.; Turner, M. A.",
+      "database": "jstor",
+      "source": "American Economic Review",
+      "source_site": "https://www.jstor.org/",
+      "title": "The fundamental law of road congestion: evidence from US cities",
+      "url": "https://doi.org/10.1257/aer.101.6.2616",
+      "year": 2011
+    },
+    {
+      "authors": "Mattioli, G.; Roberts, C.; Steinberger, J. K.; Brown, A.",
+      "database": "elsevier",
+      "source": "Energy Research & Social Science",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The political economy of car dependence: a systems of provision approach",
+      "url": "https://doi.org/10.1016/j.erss.2020.101486",
+      "year": 2020
+    },
+    {
+      "authors": "Mokhtarian, P. L.; Salomon, I.",
+      "database": "elsevier",
+      "source": "Transportation Research Part A: Policy and Practice",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "How derived is the demand for travel? Some conceptual and measurement considerations",
+      "url": "https://doi.org/10.1016/S0965-8564(00)00013-6",
+      "year": 2001
+    },
+    {
+      "authors": "Gartman, D.",
+      "database": "sage journals",
+      "source": "Theory, Culture & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Three ages of the automobile: the cultural logics of the car",
+      "url": "https://doi.org/10.1177/0263276404046066",
+      "year": 2004
+    },
+    {
+      "authors": "Costa, R. G.-R.; Silva, C. G. T. da; Cohen, S. C.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://www.scielo.br/",
+      "title": "A origem do caos: a crise de mobilidade no Rio de Janeiro e a ameaça à saúde urbana",
+      "url": "https://doi.org/10.1590/2236-9996.2013-3003",
+      "year": 2013
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A car advertisement rarely shows a queue. It shows one driver, one polished vehicle and a road without neighbours. The road bends through clean light, perhaps beside the sea or across an open plain. No bus blocks the lane, no delivery rider crosses the frame and no child waits at a crossing. Freedom is attached to solitude, speed and the apparent absence of obligation. The image is familiar enough to need no explanation. That familiarity is precisely the sociological problem examined here [1][2][3].\n\nThe question is not whether driving can feel liberating. It plainly can, for some people, on some journeys, under some conditions. Nor is the question whether a private car can be useful. It can carry tools, protect a passenger from rain and reach places poorly served by collective transport. The narrower question concerns the clock hidden inside the advertisement. When freedom is pictured as an empty road, which minutes are allowed to count? Which minutes are pushed outside the frame before the journey begins and after the engine stops [4][5]?\n\nThis article audits that hidden clock. Its objective is to compare the time implied by an empty-road image with the door-to-door time of an ordinary weekday journey. The comparison uses a declared invented composite, not fieldwork and not a claim about a real city. A twelve-kilometre trip is priced first as advertising time and then as lived time. Advertising time begins when the car is already moving. Lived time begins at the front door and ends at the destination door. The difference exposes access, congestion, parking search and the final walk [6][7].\n\nThe central result is stark. At an implied eighty kilometres per hour, twelve kilometres take nine minutes. In the composite weekday case, the same distance takes sixty minutes from door to door. The effective speed is therefore twelve kilometres per hour, not eighty. Parking search alone takes eleven minutes, longer than the whole advertised journey. Access, search and walking together take twenty-two minutes, or 36.7 percent of the trip. The car is moving towards its destination for only part of the time supposedly saved by owning it [6][8].\n\nThis result does not prove that every car journey is slow. An off-peak version of the same composite takes twenty-nine minutes. A reserved parking place cuts the peak journey to forty-five minutes. Those alternatives matter because they show where time is actually lost. Congestion is the largest single block, but it is not the only one. The search for a legal place to stop can erase the advantage of a faster road. A short walk at each end can outweigh several minutes of smooth driving. Advertising removes all three frictions at once [6][8][9].\n\nThe article also separates three kinds of time that public discussion often mixes. First comes travel time, measured between doors. Second comes maintenance time, spent fuelling, cleaning, repairing and administering the vehicle. Third comes earning time, the paid work needed to cover ownership costs. The third measure is a lens, not a literal diary entry. It asks how much labour a household exchanges for the kilometres it drives. Under the stated composite assumptions, that lens lowers effective speed still further [5][10][9].\n\nWhy does the empty road remain persuasive if ordinary experience contradicts it? One answer is that the advertisement sells a feeling rather than a timetable. Research on car use distinguishes instrumental, symbolic and affective motives [5]. A driver may value privacy, status, control, music, shelter or the pleasure of motion itself. Travel can also be desired for its own sake, rather than only as a cost between activities [10]. The audit therefore does not call drivers irrational. It asks why one selected feeling, solitary speed, is allowed to stand for the whole social arrangement [11][4].\n\nA second answer is institutional. Roads, parking rules, land use, credit, fuel supply and weak alternatives can make car dependence feel like personal choice [9]. The driver chooses a departure time, yet the menu of choices was built earlier. Homes may be far from work because land was organised around cars. Shops may provide parking while bus stops remain exposed and infrequent. In that setting, the advertisement does not invent dependence from nothing. It gives dependence a heroic name: freedom [1][2][12].\n\nBrazilian scholarship makes this tension concrete. Studies of mobility advertising show how global car brands represent circulation, potency and individual escape [3]. Work on Brazilian urban mobility links the prestige of the automobile to congestion, pollution and unequal access to the city [12]. The empty road is therefore not a neutral landscape. It is a selective geography. It shows the driver who can buy speed and hides the people who wait, walk, breathe exhaust or lose street space [12][3].\n\nThe original contribution is a new framework for reading that selectivity with a stopwatch. It divides the promise into pictured motion, door-to-door travel, upkeep time and earning time. Each layer can be checked with simple arithmetic. Each layer also names a different responsible actor. Advertisers control the picture, drivers choose some departures, employers set schedules, and municipalities govern parking and street space. A single complaint about traffic cannot assign those responsibilities clearly. The layered clock can [2][6][9].\n\nThe argument proceeds in four moves. The theoretical background explains automobility, automotive emotion and car dependence. The approach states the composite, the inclusion rules and every formula before presenting results. The development tests peak, off-peak, reserved-parking, transit and bicycle scenarios. It also examines who bears the hidden minutes and why averages conceal unequal burdens. The conclusion returns to advertising literacy and public policy. Its claim is modest but firm: freedom should be audited from door to door, not from the middle of an empty road [1][7][3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Automobility names more than the presence of many cars. Sheller and Urry describe a system linking vehicles, roads, fuel, drivers, suburbs, industries and cultural expectations [1]. Urry later calls this arrangement a self-reinforcing system with its own character of domination [2]. The phrase matters because no single purchase creates the whole pattern. A household buys one car, yet it enters timetables, debts, road designs and status codes prepared by others. Choice remains real, but it is choice inside an organised field [2][9].\n\nThe city and the car reshape each other. Car-oriented development spreads homes, jobs and shops across longer distances. Longer distances then make walking and frequent transit harder to sustain. As alternatives weaken, another household concludes that it needs a car. This feedback loop can continue even when each individual decision looks sensible. The empty road interrupts the loop visually. It shows distance without the land-use pattern that produced the distance [1][12][9].\n\nGartman traces changing cultural logics of the automobile across the twentieth century [11]. Cars have signified class distinction, mass individuality and lifestyle identity in different periods. The contemporary advertisement often blends all three. The vehicle is presented as distinct from ordinary cars, available to the individual buyer and expressive of a chosen life. Solitude completes the blend. Other drivers would turn distinction into congestion and individuality into imitation. Their absence is therefore part of the sales logic, not a photographic accident [11][3].\n\nSheller adds the emotional and sensory dimension of driving [4]. People may feel the car through acceleration, enclosure, sound, comfort and kinship routines. A parent may value a sleeping child in the back seat. A worker may value ten quiet minutes before entering a noisy home. A disabled driver may value control that an inaccessible bus denies. These experiences should not be dismissed as false consciousness. They explain why a purely numerical critique of speed rarely changes behaviour by itself [4][5].\n\nSteg separates instrumental, symbolic and affective motives for car use [5]. Instrumental motives concern convenience, flexibility, safety and speed. Symbolic motives concern identity and social position. Affective motives concern pleasure, excitement, calm or irritation. The advertisement compresses the three into one scene. Speed supplies the instrumental claim, solitude supplies identity and open landscape supplies feeling. The audit pulls them apart again. It asks whether the instrumental claim survives when the full journey is timed [5].\n\nMokhtarian and Salomon challenge the idea that travel demand is purely derived from destinations [10]. Some travel is undirected, exploratory or enjoyed as movement itself. A Sunday drive may have no urgent destination. A commuter may also enjoy part of a familiar route. This insight protects the analysis from a crude error. Not every minute in a car is wasted, and not every slow journey is a failed journey. The problem begins when leisure imagery is used to sell a weekday necessity [10][7].\n\nJain and Lyons similarly argue that travel time can sometimes be experienced as a gift [7]. Time in motion may permit rest, reading, conversation, planning or transition between roles. Yet the gift depends on conditions. A passenger can read while someone else drives. A driver in stop-start traffic must watch the road and cannot use the time so freely. Parking search is especially poor gift time because attention is tense and progress is circular. The audit therefore distinguishes motion towards a destination from time spent managing the vehicle [6][7].\n\nParking is the point where private freedom meets scarce public space. Shoup models cruising for parking as a rational response to underpriced curb space [6]. When curb spaces are full and garages are expensive, drivers circle in hope of a vacancy. Their search adds traffic for everyone else. The advertisement never shows this final competition. It ends before arrival, precisely where the promise of effortless access must be redeemed. A door-to-door audit refuses that convenient ending [6].\n\nCongestion has a similar collective structure. Duranton and Turner find that vehicle kilometres travelled rise roughly in proportion to road capacity in United States cities [8]. Their result is often called the fundamental law of road congestion. New capacity can invite more driving until delay returns. The finding does not mean every road project is useless. It means an empty lane is an unstable promise when many people receive the same invitation. If the advertisement succeeds for everyone, the pictured condition disappears [8].\n\nThat paradox is central to the sociology of consumption. Some goods retain value when widely shared, such as clean water or literacy. Empty-road speed is positional because it depends on others being absent. One driver can enjoy it only while most potential drivers are elsewhere. Marketing nevertheless addresses each viewer as the exceptional person who will escape. The exception is sold at mass scale. Traffic is then experienced as betrayal, although it is the aggregate result of successful persuasion [2][11][8].\n\nMattioli and colleagues place this paradox inside a political economy of car dependence [9]. They identify the automotive industry, car infrastructure, sprawl, public transport provision and cultures of consumption as connected elements. Advertising belongs to the last element, but it draws strength from the other four. A beautiful image works harder when jobs are dispersed and buses are poor. Conversely, reliable alternatives make the image easier to refuse. Cultural critique without material provision leaves people with guilt instead of options [12][9].\n\nBrazilian research connects these global mechanisms to local inequality. Costa and colleagues discuss how the automobile became the privileged mode for better-off classes in Brazil [12]. They link excessive car use to air quality, stress, noise and long traffic jams. Nogueira shows how advertising for global car brands represents mobility as potency and circulation [3]. Together, the two perspectives join street and screen. The screen promises escape from the very congestion that mass car ownership helps produce [12][3].\n\nTime is also unequally distributed. A salaried professional may shift departure, work from home or pay for reserved parking. A cleaner, nurse or delivery worker may face fixed shifts and long peripheral commutes. A caregiver may chain school, shopping and clinic trips into one route. The solo driver in the advertisement has no such chain. Care appears as freedom from responsibility, although many real journeys exist because responsibility cannot be postponed. Hidden minutes therefore have a class and gender pattern, even when a composite cannot measure it [4][12][9].\n\nThe theoretical claim can now be stated precisely. Empty-road advertising performs three deletions. It deletes other road users, deletes the ends of the journey and deletes the labour that pays for and maintains the car. Those deletions convert a dependent system into an image of autonomy. The audit restores each deletion in sequence. It does not deny pleasure, usefulness or occasional open-road freedom. It denies that a selected moment can represent the whole arrangement without qualification [1][2][3]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite. No advertisement, driver, street or household was observed. No personal data were collected. The composite is a teaching construction with round numbers chosen for checking, not an estimate for Brazil or any named city. This boundary is essential. The article tests the arithmetic of a promise, rather than measuring how often that promise occurs. Readers can replace every input with local values and repeat the procedure [6][7].\n\nThe sample consists of one twelve-kilometre one-way journey. Twelve kilometres is long enough for congestion and parking to matter. It is short enough that walking, cycling and transit remain plausible comparisons. The advertised scenario assumes continuous travel at eighty kilometres per hour. That speed represents the visual grammar of an open road, not a legal claim by a named manufacturer. The weekday scenario assumes a peak-hour trip to a dense destination with scarce curb parking. Both scenarios cover the same origin, destination and distance [8][3].\n\nThe inclusion rule is door to door. The clock starts when the traveller leaves the origin building. It stops when the traveller enters the destination building. For the car, four stages are included: reaching and starting the vehicle, driving the route, searching for parking and walking from the parked car. Time spent dressing, eating or preparing children is excluded. Those activities matter socially, but they are not specific to the vehicle. Excluding them keeps the comparison conservative [7].\n\nThe base inputs are four minutes for access, thirty-eight minutes for driving, eleven minutes for parking search and seven minutes for the final walk. Their sum is sixty minutes. The driving stage covers the twelve-kilometre route in traffic. The search stage adds circling near the destination, but its extra distance is not added to the twelve kilometres. That choice avoids inflating distance to make speed look better. Effective speed is useful distance divided by total door-to-door time [6].\n\nFive comparison scenarios test sensitivity. The off-peak car trip uses four, eighteen, three and four minutes across the same stages. The reserved-parking trip keeps peak driving but removes search and shortens the walk to three minutes. The transit trip uses five minutes to reach the stop, six minutes waiting, thirty-two minutes riding and five minutes walking. The bicycle trip assumes sixteen kilometres per hour plus three minutes for locking and entry. Each scenario is invented and labelled as such [7][9].\n\nA weekly extension assumes ten one-way trips, namely two trips on each of five weekdays. An annual extension assumes forty-six such weeks. The remaining six weeks represent holidays, illness, remote work or other absence. These assumptions are deliberately visible. A reader with three office days can use six weekly trips instead of ten. A reader with a shorter route can replace twelve kilometres with the relevant distance. The framework is portable because its assumptions are not buried in prose [10][7].\n\nMaintenance time is treated separately from travel time. The composite assigns three hours per month to fuelling or charging, cleaning, servicing, repairs, inspection and paperwork. That equals thirty-six hours per year. Some owners will spend less, especially with a new vehicle and home charging. Others will spend more when repairs require repeated workshop visits. The audit reports this layer separately so that it cannot be confused with minutes on the road [9].\n\nEarning time is also reported separately. The composite assigns ownership and running costs of 1,800 currency units per month. It assigns net pay of thirty units per hour. Dividing cost by pay gives sixty earning hours per month, or 720 hours per year. Sensitivity tests use fifteen and sixty units per hour. This is not a claim that the driver literally works only to pay for the car. It is an opportunity-cost lens showing how much paid labour the vehicle absorbs [5][9].\n\nSeveral exclusions protect the audit from exaggeration. Crash risk, pollution, noise, road building and land consumed by parking are not converted into minutes. Debt interest is included only inside the broad monthly cost, without a separate financing model. The value of carrying goods, sheltering passengers or enjoying music is not subtracted. Travel pleasure is discussed qualitatively, following the literature on affective motives [4][5][10]. The numerical result is therefore narrower than the full social cost.\n\nThe analysis follows a fixed sequence. First, it calculates advertised time and base door-to-door time. Second, it decomposes the sixty minutes by stage. Third, it compares scenarios that change one condition at a time. Fourth, it extends the result to a week and a year. Fifth, it adds maintenance and earning-time layers without merging them silently. Finally, it asks who can buy their way out of each hidden stage. That last step returns arithmetic to sociology [12][9].\n\nReplication requires only a notebook and a clock. A student can record departure from the building, arrival at the vehicle, arrival near the destination, completion of parking and entry into the destination. The same student can record an advertisement's implied setting and speed. No specialist software is needed. Privacy requires care: exact home and work locations should not be published. Aggregated stage times are enough for classroom comparison. The protocol can also be applied to buses, bicycles and walking [7][3].\n\nThe main limitation is that a composite cannot show distribution. It cannot say how many drivers search for eleven minutes or walk for seven. It cannot represent disability, safety, weather, income or neighbourhood form. Those omissions are not minor details. They are reasons to treat the numbers as an audit template, not as findings about a population. The literature supplies context, while the composite supplies transparent arithmetic [1][12][9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The advertised journey takes nine minutes. Twelve kilometres divided by eighty kilometres per hour equals 0.15 hours. Multiplied by sixty, that is nine minutes. The calculation is correct inside its own frame. Its weakness is the frame itself. The driver is already seated, the road is already clear and arrival requires no parking. The advertisement begins after access and ends before arrival. It presents the middle of a journey as if it were the whole [3].\n\nThe composite weekday journey takes sixty minutes. Access takes four minutes, driving takes thirty-eight, parking search takes eleven and walking takes seven. The sum is sixty. Effective speed is twelve kilometres in one hour, hence twelve kilometres per hour. The door-to-door trip lasts 6.7 times as long as the advertised trip. The difference is fifty-one minutes on a single one-way journey. That gap is the audit's first result [6][8].\n\nDriving remains the largest stage. Thirty-eight of sixty minutes, or 63.3 percent, are spent covering the route in traffic. The average route speed during that stage is about 18.9 kilometres per hour. Congestion therefore matters greatly. Yet the non-driving stages still total twenty-two minutes. They account for 36.7 percent of the journey. A policy or advertisement that discusses only road speed ignores more than one third of lived travel time [7][8].\n\nParking search is the most revealing stage. Eleven minutes exceed the nine minutes promised for the entire advertised trip. During search, the driver has technically arrived in the destination area. Socially and practically, the journey is not over. The driver circles, watches for vacancies, blocks lanes and competes with other arrivals. Shoup's analysis explains why this behaviour can be individually rational under poor curb pricing [6]. The advertisement deletes the competition that its own success helps create.\n\nAccess and walking add another eleven minutes together. Four minutes to reach and start the car may seem trivial. Seven minutes from a distant parking space may also seem minor. Together they equal the parking search. They also expose a quiet irony. The car journey contains a substantial walk, but that walk is not counted as walking in mode statistics. The driver becomes a pedestrian at both ends, often on streets designed mainly for vehicles. Freedom from walking is therefore partial even for the car owner [1][12].\n\nThe weekly extension magnifies the gap. Ten advertised trips would take ninety minutes. Ten composite weekday trips take 600 minutes, or ten hours. The weekly difference is 510 minutes, equal to eight and a half hours. That is roughly a working day spent inside the hidden portion of the promise. The figure depends on five commuting days, so it should not be universalised. Its purpose is to show accumulation. Small daily deletions become large when repeated [7][9].\n\nOver forty-six weeks, the composite traveller spends 460 hours travelling door to door. The advertised equivalent is sixty-nine hours. The annual difference is 391 hours. Annual useful distance is 5,520 kilometres. Those numbers describe the invented schedule only. They nevertheless clarify why a nine-minute image can mislead household planning. A family choosing housing around an imagined short drive may inherit hundreds of uncounted hours [12][9].\n\nThe off-peak scenario shows that the car can perform much better. Access takes four minutes, driving eighteen, search three and walking four. The total is twenty-nine minutes. Effective speed rises to about 24.8 kilometres per hour. This is still far below eighty, mainly because access and walking remain. It is, however, less than half the peak time. The audit therefore identifies schedule and destination conditions, not the vehicle alone, as decisive. Flexibility is a resource, and not every worker possesses it [5][9].\n\nReserved parking improves the peak trip without changing traffic. Access takes four minutes, driving thirty-eight, search zero and walking three. The total becomes forty-five minutes. Effective speed rises to sixteen kilometres per hour. Fifteen minutes are saved by guaranteeing a place to stop. That saving exceeds the entire advertised journey. It also raises an equity question. Reserved spaces are often allocated by employers, income or property ownership. Those who can buy certainty escape a friction imposed on others [6][12].\n\nThe transit scenario takes forty-eight minutes. Five minutes reach the stop, six are spent waiting, thirty-two riding and five walking. Effective speed is fifteen kilometres per hour. In this invented peak case, transit beats the unreserved car by twelve minutes. It loses to the car with reserved parking by three minutes. The comparison is not a general claim about buses. It shows that waiting and walking must be counted for every mode, including the car. Fair comparison begins when no mode is allowed to hide its ends [7][9].\n\nThe bicycle scenario also takes forty-eight minutes. Twelve kilometres at sixteen kilometres per hour require forty-five minutes. Locking the bicycle and entering the building add three minutes. Effective speed is fifteen kilometres per hour. This result will not suit every body, route, load or climate. It still challenges the assumption that a motor guarantees superior urban speed. In dense conditions, continuity can beat power. A slow but uninterrupted mode may arrive before a fast vehicle that must queue and park [8][12].\n\nMaintenance adds a second clock. Three hours per month become thirty-six hours per year. Adding maintenance to the 460 travel hours gives 496 hours. Annual distance remains 5,520 kilometres. Effective speed across travel plus upkeep falls to about 11.1 kilometres per hour. The change is modest beside congestion and parking. Its sociological importance lies elsewhere. Upkeep is often unpaid household labour, and it may fall unevenly within families. The advertisement shows a clean car without the work that keeps it clean [4][9].\n\nEarning time creates a third and more controversial clock. Monthly costs of 1,800 units divided by net pay of thirty units per hour equal sixty hours. Across twelve months, earning time is 720 hours. Travel, maintenance and earning time together total 1,216 hours. Dividing 5,520 kilometres by 1,216 hours gives about 4.5 kilometres per hour. That figure should not be quoted without its assumptions. It is a lens on labour exchange, not a speedometer reading [5][9].\n\nSensitivity analysis shows how income changes the lens. At sixty units per hour, annual earning time falls to 360 hours. Total committed time becomes 856 hours and effective speed rises to about 6.4 kilometres per hour. At fifteen units per hour, earning time rises to 1,440 hours. Total committed time becomes 1,936 hours and effective speed falls to about 2.9 kilometres per hour. The same car therefore consumes very different amounts of life at different pay levels. Advertising addresses viewers as if the price of freedom were equal [11][12].\n\nThis income effect helps explain status competition. A higher earner can buy a newer car, reserved parking, a home nearer work and schedule flexibility. Each purchase removes hidden minutes. A lower earner may buy an older car because alternatives are poor, then lose more time to repairs and distant parking. The visible symbol is similar, but the time bargain is not. Gartman's account of distinction remains relevant because the car displays success while concealing unequal costs [11][12].\n\nThe audit also clarifies why road widening alone may disappoint. Suppose peak driving falls from thirty-eight to twenty-eight minutes. The total journey falls from sixty to fifty minutes, a real improvement. Effective speed rises to 14.4 kilometres per hour. Yet access, search and walking still take twenty-two minutes. If induced traffic later restores driving to thirty-eight minutes, the gain vanishes. Duranton and Turner's evidence warns against treating initial emptiness as permanent [8]. Parking and land use must enter the same policy conversation [6][9].\n\nA rival interpretation deserves attention. Perhaps viewers never believed the advertisement literally. They may enjoy the fantasy while knowing that traffic exists. That is plausible, and the composite cannot measure belief. But literal belief is not the only mechanism. Repeated images can normalise the idea that a good life requires solitary car ownership. They can make buses look like failure and walking look like deprivation. Nogueira's work on mobility advertising supports this cultural reading [3]. The audit addresses the norm, not only individual gullibility.\n\nAnother rival interpretation is that pleasure compensates for delay. Sheller and Steg show why this cannot be dismissed [4][5]. Music, privacy, comfort and control may make sixty minutes preferable to forty-eight minutes on a crowded bus. Mokhtarian and Salomon add that movement itself can be valued [10]. The audit does not assign a monetary or emotional price to those benefits. It insists only that pleasure should be named as pleasure. It should not be disguised as speed that the clock does not confirm [4][10].\n\nSafety and care complicate the comparison further. A car may protect a night-shift worker on an unsafe route. It may carry a wheelchair, tools, medicine or a sleeping infant. It may be the only practical option where transit is absent. Those cases expose failures of public provision rather than personal extravagance. Criticising advertising must not become blaming drivers trapped by the system. Mattioli and colleagues direct attention to provision, infrastructure and political economy for this reason [9].\n\nThe policy implication is therefore double. Advertising should be read and regulated as a claim about time, space and social worth. At the same time, cities should reduce the hidden minutes of collective modes. Frequent buses cut waiting. Safe pavements cut the burden of access walks. Integrated fares cut transfer friction. Priced and well-managed curb parking can cut cruising [6]. Each measure attacks a named stage rather than invoking freedom in the abstract [12][9].\n\nFor education, the audit offers a simple exercise. Students first describe everything absent from a car advertisement. They then time a real journey in stages, without publishing exact addresses. Finally, they compare the pictured road with the recorded clock. The exercise joins media literacy to arithmetic. It also teaches that a correct calculation can still mislead when its boundaries are dishonest. That lesson extends beyond cars to diets, phones, courses and financial products [3].\n\nThe strongest finding is not the exact figure of sixty minutes. Another city, route or schedule would produce another total. The durable finding is the structure of deletion. Pictured motion excludes access, congestion, parking search, walking, upkeep and earning time. Once those stages return, freedom looks less like solitary speed and more like a negotiated claim on shared space. The empty road remains possible as an occasional experience. It fails as a general account of urban mobility [1][2][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit the clock hidden inside empty-road car advertising. The method compared an implied nine-minute journey with a declared invented composite measured from door to door. The results show a sixty-minute peak trip for the same twelve kilometres. Effective speed falls from an implied eighty kilometres per hour to twelve. Parking search alone takes eleven minutes. More than one third of that hour is spent before, after and around the act of driving itself [6][3].\n\nThe scenario results prevent a simplistic conclusion. Off-peak driving takes twenty-nine minutes in the composite. Reserved parking cuts the peak trip to forty-five minutes. Transit and cycling each take forty-eight minutes under the stated assumptions. The car is neither always slow nor automatically free. Its performance depends on schedule, destination, parking rights and the quality of alternatives. Those dependencies are exactly what the empty road removes [7][8][9].\n\nThe weekly and annual extensions show why repeated deletions matter. Ten peak trips take ten hours rather than the advertised ninety minutes. Across forty-six weeks, door-to-door travel reaches 460 hours. Maintenance adds thirty-six hours. Earning time adds a separate labour lens that varies sharply with pay. The same vehicle can therefore represent very different exchanges of life time for distance [5][12][9].\n\nTheory explains why the image survives contrary experience. Automobility is a system, not only a consumer preference [1][2]. Cars carry symbolic and affective meanings beyond transport [11][4][5]. Travel itself can be pleasurable [10][7]. None of those insights rescues a misleading speed claim. They show that honest discussion should separate pleasure, status, usefulness and time. Freedom may include all four, but they should not be collapsed into an empty lane [4][3].\n\nThe original contribution is a layered audit that readers can repeat with local inputs. It separates pictured motion, door-to-door travel, upkeep and earning time. It names the actor who controls each stage. Advertisers choose the image, municipalities govern streets and parking, employers shape schedules and households bear costs. That separation turns a vague complaint about traffic into accountable questions. Who removed the other people? Who owns the parking space? Who can travel off-peak? Who pays with the most hours [6][12][9]?\n\nThe conclusion is that freedom should be judged by access to a full life, not by solitude in a photograph. A city is freer when a worker can reach a job without surrendering a working day each week to hidden travel. It is freer when a caregiver can chain trips safely and when a non-driver is not treated as a failed consumer. The empty road can remain a holiday pleasure. As a promise for everyday urban life, it must answer to the door-to-door clock [1][12][3].\n\nA final caution concerns the status of the numbers. They are not measurements of a real commute and should never be quoted as such. Their value lies in making assumptions visible enough to dispute. A reader who searches for three minutes, walks for two and drives off-peak will obtain a different total. That disagreement is productive because it identifies the exact stage under dispute. Public argument improves when rival claims share a clock and name their boundaries [7][9].\n\nThe same discipline should apply to promises made for collective transport. A bus network should not advertise only in-vehicle speed while hiding waiting, transfers and unsafe walks. A cycling scheme should count locking, weather exposure and secure storage. A walking route should count crossings, lighting and pavement quality. Door-to-door honesty is not an anti-car slogan. It is a common standard for every mode competing for time, space and public money [12][9]."
+    }
+  ],
+  "slug": "car-advertisement-empty-road-door-to-door-time-parking-search-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite door-to-door audit of a twelve-kilometre car journey.",
+      "rows": [
+        [
+          "Stage",
+          "Minutes",
+          "Share of sixty minutes"
+        ],
+        [
+          "Access and starting the car",
+          "4",
+          "6.7 percent"
+        ],
+        [
+          "Driving the route in traffic",
+          "38",
+          "63.3 percent"
+        ],
+        [
+          "Searching for parking",
+          "11",
+          "18.3 percent"
+        ],
+        [
+          "Walking from parked car",
+          "7",
+          "11.7 percent"
+        ],
+        [
+          "Whole door-to-door journey",
+          "60",
+          "100 percent"
+        ],
+        [
+          "Advertised empty-road journey",
+          "9",
+          "15 percent of sixty"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real driver, street or city."
+    },
+    {
+      "caption": "Sensitivity scenarios in the invented composite twelve-kilometre journey.",
+      "rows": [
+        [
+          "Scenario",
+          "Minutes",
+          "Effective speed"
+        ],
+        [
+          "Advertised empty road",
+          "9",
+          "80 kilometres per hour"
+        ],
+        [
+          "Peak car, scarce parking",
+          "60",
+          "12 kilometres per hour"
+        ],
+        [
+          "Off-peak car",
+          "29",
+          "24.8 kilometres per hour"
+        ],
+        [
+          "Peak car, reserved parking",
+          "45",
+          "16 kilometres per hour"
+        ],
+        [
+          "Transit with waiting and walking",
+          "48",
+          "15 kilometres per hour"
+        ],
+        [
+          "Bicycle with locking time",
+          "48",
+          "15 kilometres per hour"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "Freedom Stops to Park: Door-to-Door Time and Parking Search in Empty-Road Car Advertising"
+}
