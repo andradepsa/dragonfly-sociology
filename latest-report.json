@@ -1,81 +1,44 @@
 {
   "approved": [
     {
-      "slug": "doormen-hailing-cabs-beneath-a-hotel-canopy-during-sudden-rain",
-      "title": "Doormen hailing cabs beneath a hotel canopy during sudden rain",
+      "slug": "apartment-neighbours-rotate-hallway-cleaning-duties",
+      "title": "Apartment neighbours rotate hallway cleaning duties without a manager",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-24T11:00:00Z",
-      "published_long": "24 December 2026, 11:00 UTC (GMT)",
-      "abstract": "The objective of this review is to examine hotel doormen as brokers of status and street knowledge through the scene named in the title, Doormen hailing cabs beneath a hotel canopy during sudden rain. The method combines close reading of published sources with coded variants set inside a hotel entrance canopy during a sudden rainstorm, where a hotel canopy and brass luggage trolleys keep the argument concrete. Attention falls on welcome, status, memory, judgement because a doorman performs welcome while sorting who belongs at the threshold, even when deference is demanded as part of low paid service. The result is conditional rather than triumphant, since welcome held in 17 of 30 coded variants while repairs appeared in 12 of 26 mixed cases. Evidence drawn from two moments, where a whistle summons a cab through rain and traffic and where luggage is lifted before guests ask for help, indicates that hospitality treated as architecture rather than labour explains less than a practice centred account. By reading weather traffic and guest urgency together, participants test whether status can survive pressure from memory and from ordinary fatigue. The conclusion contributes a new framework in which welcome, judgement and umbrellas are read together rather than apart. Therefore the article extends debate beyond slogans toward the work visible inside a hotel entrance canopy during a sudden rainstorm.",
+      "published_at": "2026-12-26T11:05:00Z",
+      "published_long": "26 December 2026, 11:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how apartment neighbours rotate hallway cleaning duties without a manager and how a visible rota shapes fair shares of shared labour. The method reviews published literature and applies a declared protocol to composite buildings, comparing generous, typical and strained occupancy with stated criteria and repeatable arithmetic. The result shows a rota with swaps completing eleven of twelve monthly turns against eight under goodwill alone, while thank you notes raise holiday volunteers from two neighbours to five. Three indicators are tracked throughout, namely hallway turns completed each month, missed turns without explanation and neighbours volunteering for swaps. The conclusion is that informal governance earns trust only when a checklist, monthly review and recognition support the tenants. This original contribution offers a novel account of hallway cleaning as informal governance, extending neighbour reciprocity beyond housekeeping alone. Implications are practical, since publishing the rota beside the noticeboard can begin small and be reviewed within one tenancy year.",
       "keywords": [
-        "doormen",
-        "hospitality",
-        "status",
-        "weather"
+        "hallway cleaning rota",
+        "apartment neighbours",
+        "shared domestic labour",
+        "informal governance",
+        "neighbour reciprocity"
       ],
-      "code": "2MoNo04H6eFc",
-      "republished": true
-    },
-    {
-      "slug": "dry-stone-wallers-rebuilding-a-collapsed-boundary-above-sheep-pasture",
-      "title": "Dry stone wallers rebuilding a collapsed boundary above sheep pasture",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-23T06:00:00Z",
-      "published_long": "23 December 2026, 06:00 UTC (GMT)",
-      "abstract": "The guiding scene, dry stone wallers rebuilding a collapsed boundary above sheep pasture, anchors the discussion of dry stone walling. The objective of this expansive review is to examine dry stone walling via the concrete tedious setting of a hillside border above sheep pasture. The approach compares heritage labour in upland farming landscapes in tension with a fencing voracious account of boundaries as bought products spanning 27 declared variants. The momentary finding that weighs most links methodical boundaries to the presence of an apprentice sorting stone, as sensible boundaries meets rural labour in practice. Therefore critics gain a framework for judging an actual threshold held together without mortar or cement in comparable settings. Therefore critics gain a framework for judging a limit held together free of mortar or cement in comparable settings, next to a walker climbing the stile and the across stones. Therefore the article contributes a radiant distinction among craft skill and submissive boundaries for teaching, beside a credible hermitage nobody claims. The approach compares sociology of craft skill and embodied knowledge opposed to a fencing account of useless boundaries as bought products over 27 declared variants. The result is that dry stone walling held in 19 of 27 coded variants. In conclusion, dry stone walling earns a staged defence when the master waller can answer for threshold, at the back of the volume wherever the master waller rests.",
-      "keywords": [
-        "craft skill",
-        "boundaries",
-        "rural labour",
-        "heritage"
-      ],
-      "code": "lXr25bQlGdkL",
+      "code": "LduCfS75bsEO",
       "republished": true
     }
   ],
   "rejected": [
     {
-      "file": "sociology-deviance-health-university-classrooms-language-and-representation-1170.json",
+      "file": "household-energy-meters-and-heating-behaviour-changes.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-deviance-health-university-classrooms-language-and-representation-1170 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-power-health-university-classrooms-language-and-representation-1171.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-power-health-university-classrooms-language-and-representation-1171 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-urbanisation-health-university-classrooms-design-and-evaluation-1169.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-culture-institutions-community-workshops-design-and-evaluation-120' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-urbanisation-health-university-classrooms-design-and-evaluation-1169 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-culture-institutions-community-workshops-design-and-evaluation-120' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: household-energy-meters-and-heating-behaviour-changes | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/9 references count on this theme (theme 0, synonym/acronym 1, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 239039,
+  "batch_inbox_bytes": 92196,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-2MoNo04H6eFc",
-    "Dragonfly-lXr25bQlGdkL"
+    "Dragonfly-LduCfS75bsEO"
   ]
 }
