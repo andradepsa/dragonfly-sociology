@@ -1,0 +1,285 @@
+{
+  "abstract": "The objective of this article is to audit whether a published reply-window charter can protect a teacher who records lessons at home and answers student messages until midnight, without abandoning students who genuinely need help. The method is a theoretical burden audit of a declared invented composite evening with 36 messages, comparing instant answering against two announced batch windows plus a narrow urgent channel. The results show evening message work falling from 180 minutes to 99 minutes, a saving of 81 minutes or 45 percent, while interruptions fall from 36 to 5. Same-evening resolution moves only from 34 of 36 messages to 33 of 36, whereas the median wait for a non-urgent answer rises from 6 minutes to 74 minutes. Over five evenings the saving reaches 405 minutes, or 6.75 hours, and it grows when message volume rises by half. The conclusion is that speed is a poor proxy for care, because a predictable window can preserve almost all resolution while returning the late evening to rest, family life and lesson preparation. The original contribution is a new approach that prices instant availability in interruptions, refocusing minutes and expectation ratchets, rather than counting messages alone.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the teacher, students, messages, counts and times are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Composite inbox: 14 + 8 + 6 + 5 + 3 = 36 messages",
+    "Instant cost per message: 3 handling minutes + 2 refocusing minutes = 5 minutes",
+    "Instant evening work: 36 x 5 = 180 minutes, half of the 360-minute evening",
+    "Charter non-urgent work: 21 unique threads x 4 minutes = 84 minutes",
+    "Charter total work: 84 + (3 urgent x 5) = 99 minutes",
+    "Evening saving: 180 - 99 = 81 minutes; 81 / 180 = 45 percent",
+    "Weekly saving: 5 evenings x 81 = 405 minutes = 6.75 hours",
+    "Resolution: 34 / 36 = 94 percent instant against 33 / 36 = 92 percent charter",
+    "High-volume charter: 32 threads x 4 + 4 urgent x 5 = 148 minutes against 54 x 5 = 270 instant"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "teacher evening messages",
+    "reply window charter",
+    "boundary work",
+    "telepressure",
+    "digital labour",
+    "right to disconnect"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:32:04Z",
+  "references": [
+    {
+      "authors": "Kuusimäki, A.-M.; Uusitalo-Malmivaara, L.; Tirri, K.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "The role of digital school-home communication in teacher well-being",
+      "url": "https://doi.org/10.3389/fpsyg.2019.02257",
+      "year": 2019
+    },
+    {
+      "authors": "Barber, L. K.; Santuzzi, A. M.",
+      "database": "pubmed",
+      "source": "Journal of Occupational Health Psychology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Please respond ASAP: workplace telepressure and employee recovery",
+      "url": "https://doi.org/10.1037/a0038278",
+      "year": 2015
+    },
+    {
+      "authors": "Nippert-Eng, C.",
+      "database": "springer",
+      "source": "Sociological Forum",
+      "source_site": "https://link.springer.com/",
+      "title": "Calendars and keys: the classification of home and work",
+      "url": "https://doi.org/10.1007/BF02408393",
+      "year": 1996
+    },
+    {
+      "authors": "Ashforth, B. E.; Kreiner, G. E.; Fugate, M.",
+      "database": "crossref",
+      "source": "Academy of Management Review",
+      "source_site": "https://journals.aom.org/",
+      "title": "All in a day's work: boundaries and micro role transitions",
+      "url": "https://doi.org/10.5465/amr.2000.3363315",
+      "year": 2000
+    },
+    {
+      "authors": "Clark, S. C.",
+      "database": "sage",
+      "source": "Human Relations",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Work/family border theory: a new theory of work/family balance",
+      "url": "https://doi.org/10.1177/0018726700536001",
+      "year": 2000
+    },
+    {
+      "authors": "Kreiner, G. E.; Hollensbe, E. C.; Sheep, M. L.",
+      "database": "crossref",
+      "source": "Academy of Management Journal",
+      "source_site": "https://journals.aom.org/",
+      "title": "Balancing borders and bridges: negotiating the work-home interface via boundary work tactics",
+      "url": "https://doi.org/10.5465/amj.2009.43669916",
+      "year": 2009
+    },
+    {
+      "authors": "Johnson, N. F.",
+      "database": "taylor and francis",
+      "source": "Technology, Pedagogy and Education",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Digital labour and temporal priorities within a secondary school",
+      "url": "https://doi.org/10.1080/1475939X.2021.1946419",
+      "year": 2021
+    },
+    {
+      "authors": "Bordalba, M. M.; Bochaca, J. G.",
+      "database": "elsevier",
+      "source": "Computers and Education",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Digital media for family-school communication? Parents' and teachers' beliefs",
+      "url": "https://doi.org/10.1016/j.compedu.2019.01.006",
+      "year": 2019
+    },
+    {
+      "authors": "Park, Y.; Liu, Y.; Headrick, L.",
+      "database": "crossref",
+      "source": "Academy of Management Annual Meeting Proceedings",
+      "source_site": "https://journals.aom.org/",
+      "title": "Improving lives of teachers: staying connected to work, work-family boundary control, and strain",
+      "url": "https://doi.org/10.5465/AMBPP.2018.7",
+      "year": 2018
+    },
+    {
+      "authors": "Wang, X.; Li, C.",
+      "database": "frontiers",
+      "source": "Frontiers in Public Health",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "After-hours online parent-teacher communication, work-related burnout, and sleep quality among preschool teachers",
+      "url": "https://doi.org/10.3389/fpubh.2026.2039724",
+      "year": 2026
+    },
+    {
+      "authors": "Eurofound",
+      "database": "eurofound",
+      "source": "Publications Office of the European Union",
+      "source_site": "https://www.eurofound.europa.eu/",
+      "title": "Right to disconnect: implementation and impact at company level",
+      "url": "https://doi.org/10.2806/430915",
+      "year": 2023
+    },
+    {
+      "authors": "Guidi, A. C.; Vasconcelos, C. R. M. de",
+      "database": "scielo",
+      "source": "Organizações e Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Work-home boundary limits: a study of evangelical pastors' daily lives",
+      "url": "https://doi.org/10.1590/1984-9240838",
+      "year": 2017
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A teacher finishes recording a lesson at the kitchen table, uploads the file, and sits down to eat. The phone lights up beside the plate. A student cannot open the exercise link. Another asks whether tomorrow's quiz covers chapter four. A third sends a photograph of a notebook page and asks, simply, whether the answer is right. None of these messages is unreasonable on its own. Together, arriving one by one until midnight, they turn the home into an annex of the school and the evening into an unpaid second shift. The catalogue variant behind this article is exactly that scene: a teacher recording lessons at home and answering student messages until midnight. This article audits one specific remedy, a published reply-window charter, and asks what it costs, what it saves, and who bears each side of the exchange.\n\nDigital communication between school and home is usually praised for speed, reach and partnership. Finnish research on digital school-home communication found broad satisfaction with such contact, while also showing that teachers experienced more ambiguity about its proper use than parents did [1]. That ambiguity is the sociological core of the problem. A message channel with no stated hours carries an implicit promise, and the promise is set by the fastest previous reply. If a question sent at 23:40 was answered in four minutes last Tuesday, then silence at 23:40 this Tuesday feels like neglect, even when the teacher is asleep, ill or caring for a child. Availability therefore ratchets upward through ordinary kindness, without any formal decision ever being taken.\n\nThe pressure to answer quickly has a name in the organisational literature. Workplace telepressure describes the preoccupation with message-based communication and the urge to respond quickly to colleagues, clients or supervisors [2]. Telepressure matters here because it operates even between messages. A teacher who checks the phone during dinner, during a film and before sleep is working in a thin but real sense, since attention is held in reserve for the next arrival. Counting only the minutes spent typing therefore understates the burden. Any honest audit must also count interruptions, the refocusing time after each one, and the longest stretch of evening that remains genuinely unbroken.\n\nSchools rarely measure any of this. Message volume is visible, response speed is visible, and student satisfaction is occasionally surveyed, yet the teacher's fragmented evening leaves no administrative trace. The result is an accounting asymmetry. Benefits appear as responsiveness, while costs disappear into private life. When the teacher eventually answers more slowly, burns out or leaves, the system records a personal failure rather than the predictable end of an unpriced obligation. A sociological audit should reverse that asymmetry by making the hidden side countable, even if the counting begins with a declared composite rather than fieldwork.\n\nThe research problem can be stated plainly. Under what conditions does instant evening availability help students enough to justify its cost to the teacher, and can a slower but predictable arrangement preserve the help while reducing the cost? The question is not whether teachers should communicate with students outside class. They should, and for some students the evening message is the only realistic moment to ask, because work, caring duties or a shared family phone govern the rest of the day. The question is whether help must arrive instantly and unpredictably, or whether it can arrive at announced times through a channel whose rules everyone knows in advance.\n\nThis article answers with a theoretical burden audit built on an invented composite evening, declared as such throughout. The composite teacher receives 36 student messages between 18:00 and midnight. Two regimes handle the identical inbox. In the instant regime, every message is answered as it arrives. In the charter regime, non-urgent messages are answered in two announced windows, at 18:30 and 20:30, while a narrow urgent channel remains open for welfare and access emergencies. Because the inbox is held constant, every difference in outcome comes from the organisation of time, not from a change in student need.\n\nThe headline result is that the charter saves 81 of 180 evening minutes while resolving only one fewer message on the same evening. Interruptions collapse from 36 to 5. The price is real and should not be hidden: the median wait for a non-urgent answer rises from 6 minutes to 74 minutes. Whether that price is acceptable is a value judgement, but it is now a judgement about stated numbers rather than about a vague feeling that good teachers are always reachable. The original contribution of this article is to price instant availability in interruptions, refocusing minutes and expectation ratchets. Its new approach treats the reply window as a piece of social infrastructure, comparable to office hours, rather than as a private act of teacher self-defence.\n\nThree cautions frame everything that follows. First, the composite is invented, so its numbers illustrate a mechanism and must never be quoted as measurements of any real school. Second, urgent need is not a rhetorical device; a safeguarding message at 23:00 must not wait for a morning window, which is why the charter keeps an urgent channel and defines it narrowly. Third, a charter imposed by one teacher alone, against the expectations of students, families and school leadership, will leak. The remedy is collective or it is fragile, a point the discussion returns to after the arithmetic is on the table."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Boundary work is the classic sociological lens for this problem. Nippert-Eng showed that people classify home and work through everyday practices involving calendars, keys, clothing and space, placing themselves on a continuum between segmentation and integration [3]. A phone that carries student messages into the kitchen collapses several of those classifications at once. The device is the same object used for family photographs and banking, the room is the same room used for rest, and the hour belongs formally to neither timetable nor contract. Segmentation then depends on willpower alone, which is the weakest material from which to build a boundary.\n\nRole-transition theory adds a second layer. Ashforth, Kreiner and Fugate argued that boundaries differ in flexibility and permeability, and that people move between roles through micro-transitions whose ease depends on how the boundary is drawn [4]. Each student message demands a micro-transition: out of parent, partner or resting person, into teacher, and back again. A single transition is trivial. Thirty-six transitions in one evening are not, because the return journey is never instantaneous. Attention lingers on the anxious student, the unresolved link, the reply that may have sounded curt. The audit therefore charges each instant answer a refocusing cost in addition to its typing cost, following the logic that transitions, not messages, are the true unit of fragmentation.\n\nWork-family border theory supplies the institutional counterpart. Clark proposed that borders between work and family vary in strength, and that people negotiate them with domain members on both sides [5]. Students and families are domain members in this sense, even though they never signed the teacher's contract. A reply window is a border-strengthening device that works only if the other side recognises it. Announcing the window in class, in the course page and in an automatic acknowledgement turns a private preference into a shared border, which is precisely what border theory predicts will hold better than silent endurance followed by sudden withdrawal.\n\nBoundary-work tactics research shows how such borders are maintained in practice. Kreiner, Hollensbe and Sheep classified behavioural, temporal, physical and communicative tactics that people use to reach their preferred level of segmentation or integration [6]. The charter in this article combines three of the four. It is temporal, because it fixes answering times. It is communicative, because it explains the times and the urgent exception in advance. It is behavioural, because notifications stay off outside the windows. Notably, it does not require a second phone or a separate room, the physical tactics that cost money and space many teachers do not have. That economy matters for equity among teachers themselves.\n\nDigital labour research in schools warns against treating these tactics as purely individual coping. Johnson's study of a secondary school found that digital devices expanded the amount and changed the nature of staff labour, with teachers differing in whether constant connection felt like autonomy or obligation [7]. The distinction is important. Some teachers genuinely enjoy evening contact and experience it as professional freedom, particularly when they control its timing. The charter protects that freedom rather than abolishing contact, because a teacher who wishes to answer at 21:00 may still do so. What the charter removes is the obligation to answer at 21:00, 21:07 and 21:13, which is a different thing entirely.\n\nFamily-school communication research adds the demand side. Bordalba and Bochaca found that parents and teachers both valued digital media for family-school communication, while differing in their beliefs about its proper frequency and content [8]. Expectation gaps of this kind are where midnight answering is born. If families believe a good teacher replies within the hour, and teachers believe a good colleague never leaves a message unread, the two beliefs reinforce each other until nobody remembers choosing the arrangement. A published window interrupts that mutual escalation by giving both sides a third reference point, the stated rule, against which a wait can be judged as normal rather than as rejection.\n\nTeacher-specific evidence on after-hours contact points in the same direction. Park, Liu and Headrick linked parents' after-work communication expectations to greater information and communication technology demands on elementary teachers, with boundary control buffering the strain that followed [9]. The mechanism fits the composite in this article closely. Demand is not only the messages themselves; it is the expectation surrounding them. Reducing the expectation, through an announced window, should reduce strain even before a single message is removed, because the teacher no longer monitors the phone in anticipation.\n\nMore recent health-oriented research sharpens the stakes. A 2026 cross-sectional study of preschool teachers associated after-hours online parent-teacher communication with higher work-related burnout and poorer sleep quality, partly through work-to-family conflict [10]. Cross-sectional associations cannot prove that messages caused the outcomes, and this article does not claim otherwise. They do, however, make it harder to treat the fragmented evening as a harmless professional virtue. Sleep is where the midnight inbox collects its final payment, and sleep loss is carried into the next day's classroom, where students pay a second time for the previous night's responsiveness.\n\nPolicy experience with disconnection rights offers a sobering parallel. Eurofound's study of right-to-disconnect implementation found that formal policies coexisted with persistent out-of-hours contact, and that impact depended on company-level practice rather than on the existence of a rule alone [11]. The lesson transfers directly to schools. A charter printed in a handbook while leadership still praises the teacher who answers at midnight will fail. Conversely, a modest window that leadership defends publicly, including when a family complains, can hold. Rules protect rest only when the organisation absorbs the friction that the rule creates.\n\nBrazilian boundary research, finally, reminds us that the work-home interface is lived differently across occupations and households. Guidi and Vasconcelos examined boundary limits in the daily lives of evangelical pastors, another occupation where availability is moralised as devotion [12]. Teaching shares that moralisation. The teacher who answers at midnight is praised as dedicated, which quietly reclassifies the teacher who sleeps as less committed. Naming this moral economy is essential, because an audit that counts minutes but ignores praise will misunderstand why the minutes keep being given. The charter must therefore be framed as care made reliable, not as care withdrawn.\n\nA further concept, temporal autonomy, helps explain why some teachers defend constant connection while others experience it as capture. Johnson found that staff who invested in digital skill sometimes felt they gained freed time and control, even inside a school saturated with platforms [7]. The difference lies in who sets the tempo. A teacher who chooses to clear messages at 20:30 exercises autonomy; a teacher who must clear each message within minutes of arrival has surrendered tempo to the inbox. The charter is therefore not an anti-technology measure. It is a tempo measure, returning the scheduling decision to the professional and the institution jointly, where it can be debated, rather than leaving it to the accidental order of arrivals.\n\nSociology of time adds one more distinction, between clock time and experienced time. Thirty-six interruptions of five minutes each occupy 180 clock minutes, yet they damage the remaining 180 minutes as well, because no activity inside them can assume it will continue. A meal, a conversation with a partner, help with a child's homework and the first drift toward sleep all require a horizon of expected continuity. Fragmentation shortens that horizon to the gap between notifications. This is why teachers often report that an evening of light messaging left them more tired than an evening of solid marking. Marking ends; monitoring does not. The audit's interruption count is a crude proxy for that horizon effect, but even a crude proxy is better than the current accounting, which records neither the minutes nor the fragmentation."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical burden audit of a declared invented composite. No real teacher, student, school or message was observed, and no figure in this article estimates any actual institution. The composite exists to make a mechanism countable: identical student need, handled under two different organisations of evening time, with every assumption stated so that a reader can change it and recompute. This follows the discipline that a transparent invented model, honestly labelled, is more useful than a vague claim that evenings feel endless.\n\nThe composite evening runs from 18:00 to midnight, a span of 360 minutes. The teacher has already recorded and uploaded the day's lesson before 18:00, so recording time is excluded and only message work is audited. Thirty-six student messages arrive across the evening. Fourteen ask for homework clarification. Eight concern timetable or administrative matters. Six express grade anxiety. Five report technical access problems. Three are urgent, involving welfare or a complete inability to reach required material before a deadline. The categories sum to 36, and the urgent share, 3 of 36 or about 8 percent, is deliberately small but never zero.\n\nIn the instant regime, each message is answered as it arrives. Handling one message, meaning reading it, checking any attached photograph or link, and typing a reply, takes 3 minutes. Returning attention to the interrupted evening activity takes a further 2 minutes of refocusing. Each message therefore costs 5 minutes, and 36 messages cost 180 minutes, exactly half of the 360-minute evening. Interruptions number 36, one per message. The median wait for an answer is 6 minutes, reflecting arrivals during cooking, conversation or sleep preparation. Thirty-four of the 36 messages are resolved the same evening; two require information the teacher cannot obtain until morning.\n\nIn the charter regime, the school publishes two reply windows, 18:30 and 20:30, and an urgent channel for the three welfare or access emergencies. Notifications for ordinary messages stay off outside the windows. The 33 non-urgent messages are read together in the windows, where 12 of them turn out to duplicate questions already asked by classmates. Merging duplicates leaves 21 unique non-urgent threads. Each unique thread takes 4 minutes to handle, one minute more than an instant reply, because the answer is written once for several students and must be clearer. Batch handling therefore costs 84 minutes. The 3 urgent messages are still answered immediately at 5 minutes each, costing 15 minutes. Total charter message work is 99 minutes.\n\nInterruptions under the charter number 5: two planned windows and three urgent arrivals. The median wait for a non-urgent answer rises to 74 minutes, because a message sent just after the 18:30 window waits for the 20:30 window, while one sent just before a window is answered quickly. Same-evening resolution falls slightly, from 34 to 33 of 36, because one duplicated grade-anxiety thread needs a follow-up that the batch format postpones to morning. That small loss is kept in the model deliberately. A remedy that claimed to improve every dimension at once would deserve suspicion, and the honest trade-off is the heart of the audit.\n\nFour outcome measures carry the comparison. The first is message-work minutes, the direct time cost. The second is interruptions, the fragmentation cost. The third is same-evening resolution, the student-facing benefit. The fourth is median non-urgent wait, the student-facing price. A fifth, derived measure, the longest unbroken evening stretch, is discussed qualitatively, since it depends on arrival times the composite does not fix. Under instant answering, arrivals spread across six hours make a long unbroken stretch unlikely. Under the charter, the stretch after the 20:30 window is protected except for urgent arrivals, which is precisely the stretch that contains sleep preparation.\n\nSensitivity tests then stress the result. The first raises message volume by half, to 54 messages, keeping the same category proportions approximately. The second removes duplicate merging, so the charter batches messages without ever combining repeated questions. The third keeps instant answering but adds an automatic acknowledgement, testing whether reassurance alone, without any change in teacher behaviour, saves time. The fourth examines a charter that exists on paper while notifications remain on, the failure mode that disconnection research predicts [11]. Each test changes one assumption at a time, so the reader can see which ingredient of the charter does the work.\n\nEquity checks run alongside the arithmetic. Students are not identical in their access to the evening. One shares a phone with siblings and can only ask after 21:00. Another works an afternoon job and studies late. A third has anxious parents who monitor every reply time. The audit therefore asks, for each regime, who waits, who is reassured, and who might stop asking altogether. A regime that saves teacher time by silencing the students with the least access would be a failure wearing the costume of efficiency, and the discussion treats that possibility seriously.\n\nTwo measurement decisions deserve explicit defence. The first is charging refocusing time at all. A sceptical reader may argue that glancing at a phone costs nothing beyond the reply itself. Telepressure research suggests otherwise, since preoccupation with quick response persists between messages and interferes with recovery [2]. The 2-minute charge is modest against that literature, and the sensitivity logic shows the conclusion does not depend on its exact size. Even at 1 minute of refocusing, instant answering costs 144 minutes against the charter's 99, and the interruption gap remains 36 against 5. At 3 minutes, instant answering reaches 216 minutes and the charter's advantage widens further. The direction of the result is robust; only its magnitude moves.\n\nThe second decision is treating resolution, rather than satisfaction, as the student-facing benefit. Satisfaction surveys reward speed because speed is what respondents notice, yet a fast answer that resolves nothing, or a slow answer that resolves everything, exposes the weakness of that measure. Resolution asks whether the student's problem actually ended that evening. By that standard the charter loses almost nothing. Schools recalibrating the model locally should keep the same discipline, recording whether each evening thread closed, carried to morning, or escalated, instead of asking families to rate responsiveness in the abstract. What gets counted as care will shape what teachers are pressured to provide."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The base comparison is stark. Instant answering consumes 180 of the 360 evening minutes, while the charter consumes 99. The saving is 81 minutes, which is 45 percent of the instant regime's message work. Interruptions fall from 36 to 5, a reduction of about 86 percent. Resolution, the benefit students actually receive, barely moves: 34 of 36 messages resolved the same evening under instant answering, against 33 of 36 under the charter. In percentage terms, resolution moves from about 94 percent to about 92 percent, a difference of one message. The audit's central finding is therefore an asymmetry. Almost all of the cost of instant availability buys almost none of the resolution, because most evening questions are not emergencies and most answers do not lose value by waiting an hour.\n\nThe price of the charter is waiting, and it should be stated without minimising. The median non-urgent wait rises from 6 minutes to 74 minutes, more than twelve times longer. For a student stuck on homework at 19:00, that wait is felt, not theoretical. Three considerations nevertheless qualify the price. First, the wait is predictable, so the student can plan around it, moving to another subject and returning after the window. Second, the published window converts silence from a possible rejection into a known schedule, which telepressure research suggests matters for both sides of the exchange [2]. Third, the alternative is not a costless instant answer; it is an answer purchased with a fragmented evening, repeated nightly, until the teacher's capacity to answer well at all begins to erode.\n\nWeekly accumulation shows why nightly figures that look modest become structural. Across five school evenings, instant answering costs 900 minutes, or 15 hours, of message work. The charter costs 495 minutes, or 8.25 hours. The weekly saving is 405 minutes, or 6.75 hours, roughly a full working day returned to the teacher each week. No contract describes this time, no timetable protects it, and no salary line recognises it, yet it exceeds the contact time of many part-time posts. Sociologically, this is invisible labour in its purest form: necessary for the institution's reputation for responsiveness, performed in a private home, and recorded nowhere.\n\nDuplicate merging deserves separate attention, because it is where batching creates value rather than merely postponing work. Twelve of the 33 non-urgent messages repeat a classmate's question. Answered instantly and privately, each repetition costs the full 5 minutes and teaches nothing to the other students who shared the confusion. Answered once in a window, the merged reply can be posted to the class space, where it also serves students who were too shy, too busy or too poorly connected to ask. The charter thus converts private reassurance into a small public good. This is the opposite of the usual fear that boundaries reduce care; here, the boundary is what makes the care shareable.\n\nThe sensitivity tests identify which ingredients matter. When message volume rises by half to 54, instant answering costs 270 minutes, three quarters of the evening. The charter, with about 50 non-urgent messages merging into 32 unique threads at 4 minutes each, plus 4 urgent messages at 5 minutes, costs 148 minutes. The saving grows from 81 to 122 minutes. Batching therefore scales better than instant answering, because duplicates multiply with volume while windows do not. A school whose enrolment or platform use is growing should read this as a warning: the instant regime's cost rises linearly with success, until the evening simply runs out.\n\nRemoving duplicate merging weakens but does not destroy the charter. Handling all 33 non-urgent messages individually at 3 minutes costs 99 minutes, plus 15 urgent minutes and 4 minutes of refocusing after the two windows, for a total of 118 minutes. The saving against instant answering falls from 81 to 62 minutes. Most of the gain, in other words, comes from abolishing per-message refocusing, not from merging. Merging adds a further 19 minutes and the public-good benefit, but the temporal boundary alone does the heavy lifting. This ordering matters for implementation, because switching off notifications is easier than redesigning how answers are shared.\n\nThe automatic-acknowledgement test isolates reassurance. If every message instantly receives a polite confirmation while the teacher still answers each one on arrival, message work remains 180 minutes and interruptions remain 36. Students may feel briefly reassured, but the teacher's evening is unchanged, and the acknowledgement may even raise expectations by proving the system is awake. Reassurance without a boundary is decoration. Conversely, the paper-charter test, where windows are published but notifications stay on and the teacher keeps glancing at arrivals, reproduces the failure mode found in disconnection policy research [11]. The rule exists, the behaviour does not change, and the eventual conclusion that charters do not work will be drawn from a charter that was never actually practised.\n\nExpectation ratchets explain why the instant regime cannot be stabilised by goodwill. Each fast reply resets the reference point for the next one, so the median wait students consider normal drifts downward toward the fastest reply ever received. The teacher is then trapped by her own best evening. A published window breaks the ratchet by replacing the reference point with a rule. Seventy-four minutes of waiting inside a known window feels different from seventy-four minutes of unexplained silence, even though the clock shows the same number. Border theory predicts exactly this: a border recognised by both sides produces less conflict than the same border defended alone [5][6].\n\nEquity analysis complicates any simple celebration of the charter. The student who shares a family phone and can only write after 21:00 misses both windows and waits until morning, whereas instant answering might have caught her at 21:20. The student with an afternoon job faces the same problem. Mitigations exist and should be designed rather than improvised. A third, shorter window at 21:30 on two evenings a week would catch late-access students while still protecting the final stretch before sleep. Alternatively, the morning window can open before the first class, with yesterday's late questions answered first. What equity forbids is pretending that all students experience the same evening and then designing for the median one.\n\nThe urgent channel is the charter's most delicate component. Define urgent too broadly and every grade-anxiety message arrives through it, restoring the instant regime under a new name. Define it too narrowly and a genuine welfare disclosure waits until morning, which is unacceptable. The composite defines urgent as welfare risk or complete loss of access to required material before a deadline, and routes it to a school duty contact rather than to the individual teacher's private phone. That routing is crucial. A safeguarding message should reach an institution with a rota, not a sleeping person whose dedication is the only safety net. Schools that rely on individual teachers' midnight availability for welfare are not being caring; they are being unorganised at the exact point where organisation matters most.\n\nGender and household composition quietly shape who pays for instant availability. Teachers who also carry the larger share of domestic care work experience each interruption twice, once as a role transition and once as a negotiation with the household that absorbs the delay. The composite does not assign the teacher a gender, because the mechanism operates regardless, but implementation should not be blind to the distribution. A charter defended by school leadership protects precisely those teachers least able to defend a boundary alone, including early-career teachers and those on insecure contracts, for whom refusing a midnight message can feel like risking renewal.\n\nWhat, then, should a school actually do? The audit supports a collective charter with four elements. First, publish two evening reply windows and a morning catch-up, in the course space and in an automatic acknowledgement that states the next window. Second, route urgent welfare contact to a duty rota, never to a private number. Third, post merged answers to shared questions in the class space, turning repetition into a resource. Fourth, leadership must absorb complaints about waiting publicly and consistently, since a single public reversal teaches everyone that the window is negotiable. None of these steps requires new technology. All of them require the institution to spend a little authority so that individual teachers do not spend their evenings.\n\nThe limits of this audit are plain. The composite is invented, its handling and refocusing times are assumptions, and real inboxes differ by subject, age group and platform. A mathematics teacher receiving photographs of workings may need longer per message; a language teacher may merge more duplicates. The correct use of the model is therefore local recalibration: count one real week of messages by category, time a sample of replies, and recompute. If the local numbers still show resolution barely moving while interruptions collapse, the charter deserves a trial. If urgent share is far higher than 8 percent, the duty rota matters even more than the windows. Either way, the school will be arguing about stated numbers, which is already progress over arguing about dedication.\n\nImplementation sequence matters as much as design. A school that announces windows during a calm week, explains them to students in class, and pairs the announcement with the first merged-answer posts will teach the new rhythm quickly. A school that announces windows after a conflict, as a defensive reaction to complaints, will teach families that pressure produced the rule and that more pressure may repeal it. Timing also interacts with assessment calendars. Launching a charter in examination week, when grade anxiety peaks, invites the urgent channel to flood. Launching it at the start of term, when routines form, lets the window become part of the course's ordinary furniture, like the timetable itself.\n\nEvaluation after one term should examine four indicators together. Message-work minutes and interruptions measure the teacher side. Same-evening resolution and median wait measure the student side. A fifth indicator, the number of students who ask at least one question per month, guards against silent withdrawal by those with least access. If teacher time falls while asking collapses among late-access students, the charter has redistributed voice rather than protected rest, and the late window or morning catch-up must be strengthened. If asking holds steady and resolution barely moves, the school has evidence, not merely hope, that predictable care can replace instant care without loss. That evidence is what converts a fragile individual boundary into durable institutional practice [9][11]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a simple scene with large consequences: a teacher recording lessons at home and answering student messages until midnight. The problem was never the messages themselves, most of which express ordinary and legitimate need. The problem was an organisation of time in which every need, urgent or not, interrupted the evening on arrival, and in which each fast reply raised the expectation for the next. That arrangement converts kindness into an unpriced obligation and then moralises the obligation as dedication.\n\nThe declared composite audit compared instant answering with a published reply-window charter across an identical inbox of 36 messages. Instant answering cost 180 evening minutes and 36 interruptions, resolving 34 messages the same evening. The charter, with two announced windows and a narrow urgent channel, cost 99 minutes and 5 interruptions, resolving 33. The saving of 81 minutes per evening, or 405 minutes across five evenings, was purchased at the price of a longer median non-urgent wait, rising from 6 to 74 minutes. Sensitivity tests showed the saving growing with message volume, surviving the removal of duplicate merging, and disappearing when the charter existed only on paper.\n\nThe conclusion follows from the asymmetry those numbers reveal. Speed is a poor proxy for care. Almost all of the cost of instant availability buys almost none of the resolution, because most evening questions keep their value for an hour and many are shared by classmates who never asked. A predictable window preserves the help, makes part of it public through merged answers, and returns the late evening to rest, family life and preparation for the next day's teaching. Students are served by a teacher who can still think clearly in the morning, not only by a teacher who replied at midnight.\n\nThe contribution of this article is a new approach to an old complaint. Instead of lamenting that teachers are always connected, it prices the connection in minutes, interruptions, resolution and waiting, with every assumption stated for local recalibration. Schools can count their own inboxes, substitute their own times, and discover whether the asymmetry holds for them. Where it does, the remedy is collective: published windows, an institutional urgent rota, shared answers and leadership that defends the boundary when waiting draws complaints.\n\nA final word concerns the meaning of the boundary itself. A reply window is not a wall between teacher and student. It is a door with stated opening hours, which is how every other part of school life already works. Classrooms, offices and libraries all keep hours without being accused of indifference. Extending the same courtesy to the teacher's evening recognises that the home is not an annex of the school, and that rest is part of the work of teaching rather than its opposite."
+    }
+  ],
+  "slug": "teacher-midnight-inbox-batch-reply-window-charter-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite evening inbox of 36 student messages handled under instant answering and under a reply-window charter.",
+      "rows": [
+        [
+          "Measure",
+          "Instant answering",
+          "Reply-window charter",
+          "Reading"
+        ],
+        [
+          "Messages received",
+          "36",
+          "36",
+          "Identical inbox"
+        ],
+        [
+          "Non-urgent messages",
+          "33",
+          "33, merged into 21 threads",
+          "12 duplicates combined"
+        ],
+        [
+          "Urgent messages",
+          "3",
+          "3, via urgent channel",
+          "Welfare or access only"
+        ],
+        [
+          "Message-work minutes",
+          "180",
+          "99",
+          "Saving of 81 minutes (45 percent)"
+        ],
+        [
+          "Interruptions",
+          "36",
+          "5",
+          "Two windows plus three urgent"
+        ],
+        [
+          "Median non-urgent wait",
+          "6 minutes",
+          "74 minutes",
+          "The stated price"
+        ],
+        [
+          "Resolved same evening",
+          "34 of 36 (94 percent)",
+          "33 of 36 (92 percent)",
+          "One message difference"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real teacher, student or school."
+    },
+    {
+      "caption": "Sensitivity tests for the reply-window charter in the invented composite audit.",
+      "rows": [
+        [
+          "Scenario",
+          "Evening minutes",
+          "Interruptions",
+          "Interpretation"
+        ],
+        [
+          "Instant answering, base volume",
+          "180",
+          "36",
+          "Half the evening consumed"
+        ],
+        [
+          "Charter, base volume",
+          "99",
+          "5",
+          "Saving of 81 minutes"
+        ],
+        [
+          "Instant answering, volume up by half",
+          "270",
+          "54",
+          "Three quarters of the evening"
+        ],
+        [
+          "Charter, volume up by half",
+          "148",
+          "6",
+          "Saving grows to 122 minutes"
+        ],
+        [
+          "Charter without duplicate merging",
+          "118",
+          "5",
+          "Boundary alone saves 62 minutes"
+        ],
+        [
+          "Instant plus automatic acknowledgement",
+          "180",
+          "36",
+          "Reassurance without relief"
+        ],
+        [
+          "Charter on paper, notifications on",
+          "180",
+          "36",
+          "Rule without practice fails"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The Door With Stated Hours: A Reply-Window Charter Audit of the Teacher Answering Student Messages Until Midnight"
+}
