@@ -1,8 +1,8 @@
 {
   "approved": [
     {
-      "slug": "apartment-bicycle-room-abandoned-tag-wait-permit-removal-sociology",
-      "title": "Dust is not abandonment: tag-and-wait, permits, and immediate clearance in the apartment bicycle room",
+      "slug": "coworking-phone-booth-occupancy-cap-timer-booking-queue-sociology",
+      "title": "The glass box at eleven: caps, timers, and booking slots for coworking phone booths",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "research",
@@ -10,26 +10,34 @@
       "orcid": "0009-0007-6299-2008",
       "published_at": "2026-12-28T23:41:00Z",
       "published_long": "28 December 2026, 23:41 UTC (GMT)",
-      "abstract": "Objective: This study asks how a residential building can reclaim its bicycle room from abandoned machines without taking transport away from owners who are travelling, ill, or riding only in season. Method: A year-long simulation of a ninety-space room compares four clearance logics: removing suspect bicycles at sight, tagging with a fortnight to respond, tagging with photographs, building-wide notice and a month to respond, and annual permit stickers. Results: All four approaches freed roughly the same amount of space and removed a similar number of genuinely abandoned bicycles. They differed sharply in collateral damage, from about a dozen owned bicycles taken under clearance at sight to fewer than two when owners had a month, a photograph, and a notice. Conclusion: The contribution is to show that patience, not paperwork or speed, is the instrument that separates relinquished property from temporarily unused property. Buildings should tag, photograph, notify, wait, and hold removed bicycles before disposal.",
+      "abstract": "Objective: This study examines how a coworking space should govern scarce phone booths that members need for private calls. Method: A simulation follows 120 members and four booths over repeated working days, comparing no rule, a thirty-minute cap, visible occupancy timers with a queue display, and booking in fifteen-minute slots. Results: The cap completed the most calls, about 77.2 per day, cut mean waiting to 2.19 minutes, and reduced abandoned calls to 1.24 per day. Visibility completed about 75.4 calls with no truncation, because occupants wrapped up when a queue was actually waiting. Booking completed the fewest calls, about 61.5, with the longest waits and most abandonments, while no rule taxed the least assertive members. Conclusion: The contribution is a layered model of phone booth governance: visibility by default, a peak-only cap when scarcity bites, and booking reserved for a minority of capacity. A timer outside the door governs the booth commons with less resentment than laissez-faire or scheduling software.",
       "keywords": [
-        "bicycle parking",
-        "abandoned property",
-        "tag and wait",
-        "residential commons",
-        "trust"
+        "coworking",
+        "phone booth",
+        "queueing",
+        "social norms",
+        "privacy"
       ],
-      "code": "uyk1zNrS8IQI"
+      "code": "aGBPxPj7dkSf"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "homeless-shelters-curfews-and-employment-schedules.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: homeless-shelters-curfews-and-employment-schedules | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 38733,
+  "batch_inbox_bytes": 86012,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-uyk1zNrS8IQI"
+    "Dragonfly-aGBPxPj7dkSf"
   ]
 }
