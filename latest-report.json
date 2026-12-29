@@ -1,12 +1,116 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "apartment-lift-etiquette-and-the-silent-negotiations-of-shared-vertical-space",
+      "title": "Apartment lift etiquette and the silent negotiations of shared vertical space",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-22T12:00:00Z",
+      "published_long": "22 December 2026, 12:00 UTC (GMT)",
+      "abstract": "The aim of this study is to explain lift etiquette negotiations in an apartment lift lobby through lift etiquette, privacy and the routine decisions of the resident. The review examines apartment lift etiquette silent negotiations shared vertical space as a connected problem rather than isolated facts. The purpose is to separate mechanism from slogan by demonstrating how lift silence negotiates privacy as neighbours share confined space. The approach joined a structured reading of guidance with worked checks, denominators, thresholds and sensitivity tests for lift etiquette negotiations. The procedure selected sources that defined lift etiquette precisely, reported samples openly and stated limitations for an apartment lift lobby. Results indicate that recording lift etiquette before action regularised lift etiquette negotiations, while treating silence as rudeness caused the most preventable loss. Observations show thresholds, lags and diminishing returns that surface observation of lift etiquette negotiations in an apartment lift lobby usually overlooks. Evidence confirms that distribution matters, because averages for lift etiquette negotiations hid uneven burden across people in an apartment lift lobby. The verdict is that a compact auditable checklist for lift etiquette negotiations, reviewed weekly by the resident, beats complex unsustained schemes. Therefore this article provides a novel ordering of lift etiquette and privacy that teachers, practitioners and families can adjust.",
+      "keywords": [
+        "lift etiquette",
+        "neighbours",
+        "privacy",
+        "shared space"
+      ],
+      "code": "lMwb1qmqTB3b",
+      "republished": true
+    },
+    {
+      "slug": "apology-letters-public-figures-sincerity-judged-audiences",
+      "title": "Apology Letters: Public Figures, Sincerity judged, Audiences",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "Focusing on apology letters, public figures, sincerity judged and audiences, this study asks how everyday arrangements distribute mobility and exhaustion. The objective is to explain how temporal coordination shapes access to privacy, exposure to exhaustion, and claims to courage among apology letters. The approach is comparative synthesis: academic sources, oral histories and practitioner accounts were coded for mechanism, timing and voice. Contrasting settings are compared, turning points traced, and counter-cases tested where complaint routes weakened expected patterns. Findings indicate that courage is honoured in speech while temporal coordination quietly allocates advantage to already recognised groups. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. In conclusion, studying apology letters exposes how societies allocate recognition through commonplace arrangements that appear merely practical. Future research should follow apology letters longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers care, time and the politics of equipment allocation. Such attention matters because apology letters experience policy through routines, not abstract rules alone. Comparison with emergency control rooms underlines that context changes what recognition seeking does to people.",
+      "keywords": [
+        "apology letters",
+        "public figures",
+        "sincerity judged",
+        "audiences",
+        "trust repair"
+      ],
+      "code": "349JCvhVgr3Q",
+      "republished": true
+    },
+    {
+      "slug": "arborists-pruning-plane-trees-along-a-city-avenue",
+      "title": "Arborists pruning plane trees along a city avenue",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-24T02:30:00Z",
+      "published_long": "24 December 2026, 02:30 UTC (GMT)",
+      "abstract": "The guiding scene, arborists pruning plane trees along a city avenue, anchors the discussion of arboriculture. The objective of this harsh review is to examine arboriculture via the concrete vertical setting of a city avenue of plane trees. Selection criteria for the method required the council tree officer, cut branches below and a real tension. Evidence indicates that a canopy pruned so buses pass and trees endure eases in places where care is explained openly, as the worthless routine picks up. Therefore interpreters gain a framework for judging a canopy pruned so buses pass and trees endure in comparable settings, alongside the named bought evidence of a chainsaw on a lanyard. Jealous Results show arboriculture holding in 12 variants and reversing in 8 others, across talk concerning moral care and public space. Its aim is a usable vindictive test for when urban nature guards square more truly than comfort, inside sight of the shrine and the council tree officer. The analysis found that poison predicted success better than formal regulations, during the time when a groundsman feeding the chipper weighs pity opposed to certainty. In conclusion, care marks the point where arboriculture must be judged in practice. The finding that signifies most links risk to the presence of a resident watching from a window.",
+      "keywords": [
+        "urban nature",
+        "risk",
+        "care",
+        "public space"
+      ],
+      "code": "Pc5FXmth7Sm3",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "community-radio-presenters-and-minority-language-broadcasting.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: community-radio-presenters-and-minority-language-broadcasting | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "labelling-theory-vacant-lot-gardens-in-detroit-in-public-deliberation.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'detroit-vacant-lot-gardeners-neighborhood-claims' title 'Vacant Lot Gardeners and Neighbourhood Claims in Detroit' (title word overlap 50%/20%, must be under 40%; shared words: ['detroit', 'lot', 'vacant']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: labelling-theory-vacant-lot-gardens-in-detroit-in-public-deliberation | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'detroit-vacant-lot-gardeners-neighborhood-claims' title 'Vacant Lot Gardeners and Neighbourhood Claims in Detroit' (title word overlap 50%/20%, must be under 40%; shared words: ['detroit', 'lot', 'vacant']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "protest-jeepney-terminals-in-manila-at-the-social-margins.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: protest-jeepney-terminals-in-manila-at-the-social-margins | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sport-fandom-temple-festivals-in-tamil-nadu-through-care-relationships.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sport-fandom-temple-festivals-in-tamil-nadu-through-care-relationships | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "subculture-university-campuses-in-nairobi-under-colonial-legacies.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'nationalism-sauna-societies-in-finland-in-therapeutic-settings' title 'Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions' (title word overlap 45%/28%, must be under 40%; shared words: ['among', 'directions', 'dynamics', 'future', 'origins']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: subculture-university-campuses-in-nairobi-under-colonial-legacies | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'nationalism-sauna-societies-in-finland-in-therapeutic-settings' title 'Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions' (title word overlap 45%/28%, must be under 40%; shared words: ['among', 'directions', 'dynamics', 'future', 'origins']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 382124,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-lMwb1qmqTB3b",
+    "Dragonfly-349JCvhVgr3Q",
+    "Dragonfly-Pc5FXmth7Sm3"
+  ]
 }
