@@ -1,0 +1,298 @@
+{
+  "abstract": "The objective of this article is to audit how a ride-hailing risk map can refuse night rides to a peripheral neighbourhood at a single street boundary. The method is a theoretical paired-address audit of a declared invented composite with 240 address pairs, 480 night requests and a daytime control of equal size. Each pair holds distance, destination, hour and passenger profile constant, while only the pickup pin crosses the risk polygon by a median of 120 metres. The results show completion of 120 of 240 requests inside the polygon, or 50 percent, against 204 of 240 outside it, or 85 percent. Discordant pairs favour the outside address by 90 cases to 6, and median waiting time rises from 7 minutes outside to 18 minutes inside. The daytime gap is only 5 percentage points, so the night excess gap reaches 30 percentage points in the composite. The conclusion is that a boundary, not a neighbourhood essence, produces much of the refusal, and platforms should audit paired addresses, publish boundary effects and guarantee a night service floor. The original contribution is a new approach that turns an invisible polygon edge into a measurable sociological object with checkable arithmetic.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the neighbourhood, addresses, passengers, drivers, requests, incidents, prices and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Night completion inside: 120 / 240 = 50 percent; outside: 204 / 240 = 85 percent",
+    "Night gap: 85 - 50 = 35 percentage points, or 204 - 120 = 84 trips",
+    "Completion ratio: 50 / 85 = 0.59, approximately",
+    "Discordant pairs: 90 / 6 = 15, and 114 + 90 + 6 + 30 = 240 pairs",
+    "Daytime gap: 90 - 85 = 5 points; night excess gap: 35 - 5 = 30 points",
+    "Waiting ratio: 18 / 7 = 2.6, approximately, with a difference of 11 minutes",
+    "Return bonus cost: 180 x 12 = 2160 units; per added completion: 2160 / 60 = 36 units",
+    "Combined repair gain: 204 - 120 = 84 added completions, reaching 85 percent"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "ride-hailing refusal",
+    "algorithmic platform",
+    "mobility and transport",
+    "peripheral neighbourhood",
+    "risk map boundary",
+    "paired-address audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:12:15Z",
+  "references": [
+    {
+      "authors": "Ge, Y.; Knittel, C. R.; MacKenzie, D.; Zoepf, S.",
+      "database": "elsevier",
+      "source": "Journal of Public Economics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Racial discrimination in transportation network companies",
+      "url": "https://doi.org/10.1016/j.jpubeco.2020.104205",
+      "year": 2020
+    },
+    {
+      "authors": "Duarte, L. R.; Tozi, F.",
+      "database": "scielo",
+      "source": "Cadernos Metropole",
+      "source_site": "https://www.scielo.br/",
+      "title": "Platformization and algorithmic exclusion: iFood territorial strategies in Belo Horizonte",
+      "url": "https://doi.org/10.1590/2236-9996.2025-6469570-en",
+      "year": 2025
+    },
+    {
+      "authors": "Lucas, K.",
+      "database": "elsevier",
+      "source": "Transport Policy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Transport and social exclusion: Where are we now?",
+      "url": "https://doi.org/10.1016/j.tranpol.2012.01.013",
+      "year": 2012
+    },
+    {
+      "authors": "Sheller, M.; Urry, J.",
+      "database": "sage journals",
+      "source": "Environment and Planning A",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The new mobilities paradigm",
+      "url": "https://doi.org/10.1068/a37268",
+      "year": 2006
+    },
+    {
+      "authors": "Kaufmann, V.; Bergman, M. M.; Joye, D.",
+      "database": "wiley",
+      "source": "International Journal of Urban and Regional Research",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Motility: mobility as capital",
+      "url": "https://doi.org/10.1111/j.0309-1317.2004.00549.x",
+      "year": 2004
+    },
+    {
+      "authors": "Fourcade, M.; Healy, K.",
+      "database": "oxford academic",
+      "source": "Socio-Economic Review",
+      "source_site": "https://academic.oup.com/",
+      "title": "Seeing like a market",
+      "url": "https://doi.org/10.1093/ser/mww033",
+      "year": 2017
+    },
+    {
+      "authors": "Barocas, S.; Selbst, A. D.",
+      "database": "jstor",
+      "source": "California Law Review",
+      "source_site": "https://www.jstor.org/",
+      "title": "Big data disparate impact",
+      "url": "https://doi.org/10.15779/Z38BG31",
+      "year": 2016
+    },
+    {
+      "authors": "Vallas, S.; Schor, J. B.",
+      "database": "annual reviews",
+      "source": "Annual Review of Sociology",
+      "source_site": "https://www.annualreviews.org/",
+      "title": "What do platforms do? Understanding the gig economy",
+      "url": "https://doi.org/10.1146/annurev-soc-121919-054857",
+      "year": 2020
+    },
+    {
+      "authors": "Rosenblat, A.; Stark, L.",
+      "database": "semantic scholar",
+      "source": "International Journal of Communication",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "Algorithmic labor and information asymmetries: a case study of Uber drivers",
+      "url": "https://doi.org/10.2139/ssrn.2686227",
+      "year": 2016
+    },
+    {
+      "authors": "Lee, M. K.; Kusbit, D.; Metsky, E.; Dabbish, L.",
+      "database": "acm",
+      "source": "Proceedings of the ACM Conference on Human Factors in Computing Systems",
+      "source_site": "https://dl.acm.org/",
+      "title": "Working with machines: the impact of algorithmic and data-driven management on human workers",
+      "url": "https://doi.org/10.1145/2702123.2702548",
+      "year": 2015
+    },
+    {
+      "authors": "Kitchin, R.",
+      "database": "taylor francis",
+      "source": "Information, Communication and Society",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Thinking critically about and researching algorithms",
+      "url": "https://doi.org/10.1080/1369118X.2016.1154087",
+      "year": 2017
+    },
+    {
+      "authors": "Hughes, R.; MacKenzie, D.",
+      "database": "elsevier",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Transportation network company wait times in Greater Seattle, and relationship to socioeconomic indicators",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2016.08.014",
+      "year": 2016
+    },
+    {
+      "authors": "Pereira, R. H. M.; Schwanen, T.; Banister, D.",
+      "database": "taylor francis",
+      "source": "Transport Reviews",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Distributive justice and equity in transportation",
+      "url": "https://doi.org/10.1080/01441647.2016.1257660",
+      "year": 2017
+    },
+    {
+      "authors": "Saxena, N. A.; Zhang, W.; Shahabi, C.",
+      "database": "springer",
+      "source": "AI and Ethics",
+      "source_site": "https://link.springer.com/",
+      "title": "Unveiling and mitigating bias in ride-hailing pricing for equitable policy making",
+      "url": "https://doi.org/10.1007/s43681-024-00498-3",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A nurse finishes a night shift and requests a ride home. Her pickup point stands on a lit avenue near a hospital gate. The destination pin falls inside a peripheral neighbourhood across a wide road. A driver accepts the request within one minute. The car icon moves toward the hospital and then stops. A cancellation message replaces the car icon without a reason. She requests again and watches the same sequence repeat. A colleague who lives two streets closer to the centre leaves quickly. The difference between the two homes is small on a street map. The difference inside the application can be decisive after midnight.\n\nThis article examines that small difference as a sociological problem. Ride-hailing promises a car for anyone with a phone and a payment method. The promise sounds universal because the interface looks identical everywhere. Yet the service behind the interface can vary sharply by place and hour. Field experiments have already shown unequal waiting and cancellation in ride-hailing markets [1]. Brazilian research on platform geofencing shows how a territory can become algorithmically undesirable [2]. Transport exclusion research warns that access failure can block work, care and social participation [3]. A cancelled night ride therefore carries more than inconvenience. It can mean a missed shift, an unsafe walk or a costly informal alternative.\n\nThe catalogue theme behind this article is simple and concrete. An application refuses night rides to peripheral neighbourhoods through a risk map. Earlier treatments often compare a whole centre with a whole periphery. That comparison mixes distance, income, road quality and demand density. It also lets defenders blame every gap on geography alone. The present article uses a sharper angle of audit. It compares paired addresses separated by one polygon boundary. The two addresses share a street segment, a destination and an hour. Only the classification of the pickup or drop-off pin changes. A large gap under those conditions points toward the boundary itself.\n\nThe research problem can be stated in one sentence. How much night refusal remains when two nearly identical addresses receive different risk labels? The question matters for residents, drivers and city regulators. Residents need a reliable way home after late work. Drivers need safety and a fare that covers empty return travel. Platforms need a matching system that does not quietly abandon districts. Regulators need evidence that separates real danger from inherited stigma. A paired-address audit speaks to all four needs at once. It also avoids accusing every driver of personal prejudice. Refusal appears here as a system output with several contributing parts.\n\nThe contribution of this article is explicit. It offers a boundary audit for ride-hailing refusal at night. The new approach pairs addresses across a risk polygon edge. It then follows each request through matching, cancellation and pickup. It adds a daytime control for the same pairs. It also tests three repairs inside the same invented composite. Those repairs hide destination details, guarantee a return bonus and combine both measures. The article therefore moves from complaint toward a testable protocol. A city could repeat the protocol with real requests and consent. A platform could run the same test inside its own logs.\n\nAll numerical cases in this article form an invented composite. The composite contains 240 address pairs and 480 night requests. It also contains 480 daytime requests for control purposes. No real passenger, driver, street or platform appears in the counts. Every percentage can be checked from the stated numerators and denominators. The numbers teach how an audit should reason about a boundary. They do not estimate refusal in any actual Brazilian city. This declaration protects readers from mistaking illustration for field evidence. It also keeps the theoretical claim honest and replicable.\n\nThe argument proceeds in four steps. First, the theoretical background links mobility, classification and platform power. Second, the approach defines pairs, stages, outcomes and repairs. Third, the development section computes gaps, discordant pairs and repair effects. Fourth, the conclusion states duties for platforms and regulators. The central claim stays narrow throughout the article. A risk boundary can manufacture a cliff in service where streets show a slope. Once that cliff becomes visible, it becomes governable. Visibility alone does not repair the cliff, however. Repair requires a service floor, a fair return fare and public reporting.\n\nA concrete scene clarifies why the boundary deserves separate study. Two sisters leave the same hospital after the same late shift. One sister requests a car to an address inside the polygon. The other sister requests a car to an address outside the polygon. Their homes stand on the same avenue, separated by one junction. The outside request succeeds on the first attempt within minutes. The inside request fails three times before an informal option appears. Neither sister changed her behaviour, income or destination distance. Only the map label changed between the two requests. That contrast captures the injustice that averages tend to conceal. It also shows why residents learn to walk across invisible lines. The walk becomes unpaid work imposed by a classification system."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mobility research treats movement as a social relation, not a private trait. The new mobilities paradigm links bodies, vehicles, infrastructures and meanings [4]. A ride home joins a tired worker, a car, a road and a phone signal. It also joins labour schedules, family duties and neighbourhood reputation. Immobility can therefore reveal power as clearly as movement does. Waiting at midnight exposes who must absorb delay and danger. The person with money can buy another option quickly. The person without money must wait, walk or ask for help. A cancellation thus redistributes risk toward the weaker party.\n\nMotility names the capacity to be mobile in social and geographic space [5]. That capacity depends on money, skills, networks and available services. A phone application can raise motility for many residents. It can also lower motility for a labelled district at night. The same tool then works as both bridge and gate. This duality matters for sociological interpretation. Average citywide completion can hide a severe local failure. Averages reward dense districts with many nearby drivers. They punish sparse districts where each cancellation hurts more. A boundary audit resists that averaging effect by design.\n\nClassification theory explains why a polygon edge can feel natural. Markets sort people into categories of risk, taste and worth [6]. A risk map sorts addresses before any individual appears. The resident inherits the label attached to a street. That inheritance can shape price, waiting time and driver acceptance. The label also gains facticity through repeated use in software. Each refusal generates records that seem to confirm the label. Low completion then looks like low demand or high danger. The map begins to grade its own steering as accuracy. Sociologists should treat that loop as a classification situation.\n\nDisparate impact analysis adds a legal and ethical lens. A neutral rule can still burden a protected or disadvantaged group [7]. A risk score may never mention race, income or gender. It can still concentrate refusal in poor and Black neighbourhoods. The relevant test concerns outcomes, burdens and less harmful alternatives. Intent matters, but intent does not exhaust responsibility. A platform chooses the polygon, the threshold and the information display. Those choices deserve scrutiny even without a hostile motive. The paired design helps locate where the burden begins.\n\nPlatform theory clarifies why responsibility often becomes blurred. Platforms govern transactions while externalising many risks to workers [8]. The company sets prices, matching rules and cancellation penalties. The driver supplies the car, fuel, time and bodily exposure. The passenger supplies demand, data and waiting time. Each party can blame another party after a refusal. The driver cites safety or an empty return journey. The platform cites driver choice and market freedom. The passenger receives only a generic cancellation notice. This triangle hides the design decisions that shaped the choice.\n\nAlgorithmic labour research shows strong information asymmetry in ride-hailing [9]. Drivers may see a destination late, briefly or not at all. Passengers rarely see why a match failed or vanished. The platform sees the full sequence across thousands of requests. That asymmetry gives the platform a unique duty to audit. Only the platform can measure boundary effects at scale. Outside researchers can approximate the effect with paired requests. Regulators can require the platform to publish the real figures. Without such duties, each refusal looks like private misfortune.\n\nAlgorithmic management research describes assignment, pricing and evaluation by software [10]. A risk map belongs to that management system. It can steer offers away from a district before a driver decides. It can raise surge prices for residents with few alternatives. It can also warn drivers in language that amplifies fear. None of those effects requires an explicit ban. Soft steering can produce hard exclusion after midnight. The audit must therefore record more than final completion. It must record matching, cancellation timing, price and waiting time.\n\nTransport justice research asks who receives access and who bears burdens [3]. A night ride home supports access to work and family care. Refusal can push a worker toward a long walk on dark streets. It can also push her toward an unregulated motorcycle ride. Those alternatives carry safety risks that the map claims to avoid. A narrow safety frame can therefore create wider danger. Driver safety remains a real and serious concern. Passenger safety deserves equal standing in the same analysis. A just system protects both parties instead of trading one against the other.\n\nThe Brazilian geofencing case gives this theory a territorial anchor [2]. Delivery platforms can draw service limits around stigmatised territories. Ride-hailing can produce a similar limit through softer signals. The boundary may follow a road, a river or an old administrative line. Residents learn the line through repeated failure at night. They may walk to a corner outside the polygon to request a car. That walk reveals the boundary more clearly than any policy document. It also transfers the cost of the map onto the resident body. The paired audit formalises that everyday knowledge into evidence.\n\nThree rival explanations deserve fair treatment in this framework. The first explanation invokes genuine danger on particular streets. The second invokes weak demand and long empty return trips. The third invokes driver prejudice against peripheral residents. Each explanation can hold in some places and hours. None of them justifies an unaudited cliff at a polygon edge. Genuine danger calls for lighting, safe pickup points and incident data. Weak return demand calls for a return bonus or staged supply. Prejudice calls for blind destination display and cancellation accountability. The boundary audit separates these remedies instead of mixing them together.\n\nThe framework yields four expectations for the composite audit. First, night completion should fall sharply across the boundary. Second, the daytime gap should remain much smaller. Third, discordant pairs should favour the outside address heavily. Fourth, repairs should narrow the gap without forcing unsafe trips. Those expectations guide the calculations in later sections. They also state conditions that could weaken the argument. A small night gap would weaken the boundary claim. A large daytime gap would suggest a broader service problem. Symmetric discordant pairs would suggest random failure rather than steering.\n\nTime adds another theoretical layer to the boundary problem. Night compresses alternatives because buses run rarely or stop entirely. Shops close, streets empty and informal help becomes harder to find. A refusal at noon may cause delay without serious danger. The same refusal at 02:00 can strand a worker far from home. Temporal vulnerability therefore interacts with spatial classification. A map that ignores hour treats unequal situations as equal. Sociologists should ask who bears the cost of that simplification. The answer usually falls on night workers with low wages. Cleaners, nurses, guards and kitchen staff depend on late transport. Their schedules rarely match the hours of dense platform supply. A just audit must centre those workers rather than daytime convenience."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit of an invented composite. It uses paired addresses across one risk polygon boundary. Each pair contains one address inside the polygon. Each pair also contains one address just outside the polygon. The median separation between paired pins equals 120 metres. Both pins share the same destination, hour and passenger profile. Both requests use the same payment method and rating band. Trip distance differs by only 0.1 kilometres at the median. Those controls isolate the boundary label as the main contrast.\n\nThe composite contains 240 pairs for the night period. Night means requests between 23:00 and 04:00 in the scenario. Each side therefore contributes 240 night requests. The total night sample equals 480 requests. A daytime control repeats the same pairs between 10:00 and 15:00. The daytime sample also equals 480 requests. No person in the composite exists outside this article. The counts were chosen for clean arithmetic and clear teaching. Readers can verify every rate with a pocket calculator.\n\nEach request passes through three recorded stages. Stage one records whether the platform matches a driver. Stage two records whether the match survives cancellation. Stage three records whether the trip reaches completion. Completion means pickup and arrival at the shared destination. Waiting time records minutes from request to pickup. Quoted price uses an index with a base value of 1.00. Safety incidents use a small invented count for context only. The audit treats completion as the primary outcome. Secondary outcomes explain where the pathway breaks.\n\nInside the polygon at night, 192 of 240 requests match a driver. That matching rate equals 80 percent. Of those matches, 144 survive cancellation. Survival equals 75 percent of matched requests. Of those surviving matches, 120 reach completion. Completion equals 50 percent of all inside requests. Outside the polygon at night, 228 of 240 requests match. That matching rate equals 95 percent. Of those matches, 216 survive cancellation, and 204 reach completion. Completion outside therefore equals 85 percent of requests.\n\nThe daytime control uses simpler completion counts. Inside addresses complete 204 of 240 daytime requests. That rate equals 85 percent. Outside addresses complete 216 of 240 daytime requests. That rate equals 90 percent. The daytime gap therefore equals 5 percentage points. The night gap equals 35 percentage points. Subtracting the daytime gap gives a night excess gap of 30 points. This difference-in-gaps logic guards against a general district effect. It asks what night and the boundary add together.\n\nPaired discordance adds a second check on the same data. Both addresses complete in 114 pairs. Only the outside address completes in 90 pairs. Only the inside address completes in 6 pairs. Neither address completes in 30 pairs. Those four counts sum to 240 pairs. They also reproduce both completion totals exactly. Inside completion equals 114 plus 6, or 120. Outside completion equals 114 plus 90, or 204. The discordant ratio equals 90 divided by 6, or 15.\n\nAlgorithm research warns against treating software outputs as neutral facts [11]. The audit therefore records design choices beside outcomes. It asks when the driver sees the destination. It asks whether a warning label appears before acceptance. It asks whether surge pricing compensates the return journey. It also asks whether cancellation carries any penalty. Those questions turn a rate gap into a governable mechanism. A gap without mechanism invites denial and delay. A mechanism without a gap invites speculation without burden. The protocol requires both forms of evidence together.\n\nWait-time research shows that service quality varies by neighbourhood conditions [12]. The composite sets median waiting time at 18 minutes inside. The outside median equals 7 minutes. The difference equals 11 minutes. The ratio equals 18 divided by 7, or about 2.6. Quoted price index averages 1.32 inside and 1.08 outside. Inside residents thus pay more for a worse service. That combination matters for transport equity analysis [13]. Price fairness research also shows disparate burdens for disadvantaged neighbourhoods [14]. A higher price cannot excuse a lower completion rate.\n\nThree repairs enter the composite as counterfactual scenarios. Repair A hides the exact destination until pickup. Repair B guarantees a return bonus for peripheral drop-offs. Repair C combines destination hiding with the return bonus. Each repair applies only to the 240 inside night requests. Repair A raises completion to 168 requests, or 70 percent. Repair B raises completion to 180 requests, or 75 percent. Repair C raises completion to 204 requests, or 85 percent. The combined repair reaches parity with the outside rate.\n\nCost arithmetic uses abstract units rather than a currency claim. The return bonus equals 12 units per completed inside trip. Under repair B, the bonus cost equals 180 times 12. That product equals 2160 units for the composite night set. Repair B adds 60 completions beyond the base case. Cost per added completion therefore equals 2160 divided by 60. That quotient equals 36 units. The figure excludes platform savings from fewer failed matches. It also excludes passenger savings from avoided informal transport. A real pilot should measure those offsets directly.\n\nThe protocol includes safeguards for any real replication. Researchers should obtain consent and avoid deceptive emergency requests. Drivers should never face punishment from an audit request alone. Exact home addresses should stay private in published data. Small cells should merge before any public release. Incident claims should use verified records with clear denominators. The audit should repeat across several boundaries and seasons. It should also separate pickup refusal from drop-off refusal. Those safeguards keep the method ethical and credible.\n\nSensitivity checks protect the audit from fragile conclusions. Analysts should move the boundary band inward and outward. They should test separations of 60, 120 and 240 metres. They should repeat the test on rainy nights and dry nights. They should separate weekdays from weekends and paydays from other dates. They should also vary the completion window for waiting time. A robust boundary effect should survive those reasonable variations. A fragile effect may reflect one street, one event or one storm. Reporting every sensitivity result prevents selective presentation. Negative results deserve the same visibility as dramatic gaps. That discipline distinguishes an audit from an advocacy leaflet. It also gives platforms a fair chance to contest the evidence."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a cliff, not a gentle slope. Inside completion reaches 120 of 240 requests at night. Outside completion reaches 204 of 240 requests at night. The absolute gap equals 84 completed trips. The percentage gap equals 35 percentage points. The completion ratio equals 50 divided by 85. That ratio equals about 0.59. An inside resident thus completes little more than half as often. The two pins stand a median of 120 metres apart. Street distance cannot plausibly explain a gap of that size.\n\nStage analysis locates the break in two places. Matching already favours the outside address by 15 points. Inside matching equals 80 percent, while outside matching equals 95 percent. Cancellation then widens the wound inside the polygon. Only 144 of 192 inside matches survive cancellation. Outside, 216 of 228 matches survive cancellation. Final completion converts those losses into the 35-point gap. A remedy aimed only at passengers would miss both stages. The platform controls matching order and cancellation consequences. Those controls belong at the centre of any repair plan.\n\nDiscordant pairs make the boundary effect harder to dismiss. In 90 pairs, only the outside address completes. In 6 pairs, only the inside address completes. Random failure would produce a far more balanced split. The ratio of 15 to 1 signals systematic steering. Both addresses complete in 114 pairs, so service remains possible. Neither address completes in 30 pairs, so night scarcity also exists. Scarcity explains some failure on both sides of the line. Scarcity does not explain the lopsided discordance. The boundary adds a directional penalty beyond general scarcity.\n\nThe daytime control strengthens that interpretation considerably. Daytime completion equals 85 percent inside the polygon. Daytime completion equals 90 percent outside the polygon. The daytime gap equals only 5 percentage points. Night therefore multiplies the boundary penalty sevenfold in points. The night excess gap equals 30 percentage points. Darkness, thin supply and fear likely interact after midnight. A static map cannot capture that interaction honestly. It treats a busy avenue and a dark alley as one label. Time-sensitive auditing would expose that crude aggregation.\n\nWaiting time and price deepen the inequity. Median waiting time reaches 18 minutes inside at night. The outside median reaches only 7 minutes. An inside resident waits about 2.6 times as long. She also faces a quoted price index of 1.32. The outside index equals 1.08 for a nearly identical trip. Higher price and longer waiting usually signal scarcity pricing. Here they accompany lower completion as well. The resident pays a premium for a less reliable promise. That pattern contradicts a simple market-clearing story.\n\nSafety evidence in the composite stays deliberately modest. Recorded incidents equal 3 inside and 2 outside. Those counts use completed trips as their exposure base. Inside incidence equals 3 per 120 completed trips. Outside incidence equals 2 per 204 completed trips. The counts remain too small for a firm risk claim. A serious audit would pool many nights with verified records. It would separate traffic danger from assault and robbery. It would also record lighting, roadworks and police operations. Fear deserves respect, but fear alone cannot draw a permanent border.\n\nDriver economics form the strongest sympathetic explanation. A peripheral drop-off can strand a driver far from demand. Empty return travel consumes fuel, time and earning chances. Night hours add fatigue and personal safety concerns. A driver who cancels may protect income rather than express prejudice. That reading aligns with platform labour research on dependence and precarity [8]. It also points toward a concrete remedy. Pay for the empty return instead of punishing the resident. Guarantee staged demand near safe pickup points. Protect drivers who report a genuine threat during a trip.\n\nDestination hiding attacks a different part of the mechanism. Repair A raises inside completion from 120 to 168. That gain equals 48 additional completed trips. Completion rises from 50 percent to 70 percent. The remaining gap against outside completion equals 15 points. Hiding the exact address reduces early screening by label. It can also frustrate drivers who need route information. A fair version shows distance, duration and return compensation upfront. It hides only the stigmatised neighbourhood name until pickup. Transparency about pay can coexist with blindness about stigma.\n\nThe return bonus attacks the economic motive directly. Repair B raises inside completion from 120 to 180. That gain equals 60 additional completed trips. Completion rises from 50 percent to 75 percent. The bonus costs 2160 abstract units in the composite. Cost per added completion equals 36 units. A platform could fund that bonus from night service fees. A city could subsidise it as transport access policy. Either funding route beats silent abandonment of a district. The bonus also respects driver autonomy better than compulsion does.\n\nCombining both repairs reaches parity in the composite. Repair C completes 204 of 240 inside requests. That rate equals the outside rate of 85 percent. The combined gain equals 84 additional completed trips. Neither repair alone reaches that level. Information design and pay design therefore complement each other. One repair reduces stigma screening at acceptance. The other repair compensates the empty return journey. Together they change both perception and incentives. That complementarity is a central practical lesson.\n\nA service floor would convert parity from hope into duty. The floor could require 80 percent night completion per district. It could also cap the paired boundary gap at 10 points. Platforms would report both measures every month. Failure would trigger bonus funding and supply staging automatically. Regulators would audit the reports with paired requests. Residents would gain a complaint route with a visible standard. Drivers would gain pay protection instead of blame. The floor thus distributes responsibility across the whole system.\n\nSeveral objections test the strength of this proposal. A platform may claim that polygons protect drivers from violence. The answer requires incident rates with honest denominators. A platform may claim that demand remains too thin at night. The answer requires staged supply and return compensation. A driver group may reject destination hiding as unsafe. The answer shows distance and pay while hiding stigma labels. A resident group may demand identical service everywhere. The answer promises a floor, not identical waiting everywhere. Each objection improves the design when taken seriously.\n\nThe composite also reveals a measurement trap for managers. Citywide completion can look healthy while a boundary fails. Dense districts generate enough successes to hide peripheral losses. Surge revenue can even rise as service worsens locally. Managers who watch only averages will miss the cliff. Paired boundary metrics correct that blindness with little data. They need addresses, hours, stages and completion outcomes. They do not need passenger identities or exact home locations. Privacy and accountability can therefore advance together.\n\nSociologically, the boundary teaches residents where they belong. Repeated cancellation sends a message about citizenship and worth. Walking to an outside corner becomes a nightly ritual of passage. That ritual costs time, safety and dignity. It also confirms the map in platform records. Requests from the corner look like outside demand. Inside demand appears weaker than it truly is. The classification loop then deepens through resident adaptation. Breaking the loop requires counting suppressed and displaced demand.\n\nThe new approach therefore contributes more than a technique. It names the polygon edge as a social actor in the city. It separates scarcity, stigma, pay and danger into distinct channels. It gives each channel a matching remedy and metric. It also protects drivers from simplistic moral condemnation. That balance makes the audit usable in public debate. A resident association can present the paired counts clearly. A regulator can demand the same counts from platform logs. A platform can test repairs before a mandate arrives.\n\nComparison with wait-time evidence keeps the claim proportionate [12]. Some cities show equitable waiting across income areas in daytime data. That finding does not settle the night boundary question. Waiting among completed trips excludes requests that never matched. Completion and cancellation must therefore accompany waiting measures. Equity analysis likewise requires attention to distribution, not averages alone [13]. Pricing evidence adds a further warning about disadvantaged neighbourhoods [14]. A resident can face surge pricing and refusal at the same time. Geofencing research shows how territories become undesirable through design [2]. Discrimination experiments show how cancellation can carry social bias [1]. Together, those studies support a boundary audit without overstating one composite. Each source illuminates one channel of the same urban mechanism.\n\nImplementation should begin with a ninety-night pilot in the scenario. The pilot would publish paired completion gaps every two weeks. It would fund return bonuses from a transparent night access pool. It would stage drivers near hospitals, depots and late-night workplaces. It would create lit pickup points at polygon edges. It would also track driver earnings, incidents and empty kilometres. Success would require a smaller gap without worse driver outcomes. Failure would trigger redesign rather than quiet abandonment. Residents and drivers would review the pilot data together. That shared review can build trust across the usual blame triangle. Trust matters because technical fixes fail without social legitimacy."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit a risk-map boundary at night. The method paired 240 inside addresses with 240 outside addresses. The results showed 50 percent completion inside the polygon. Outside completion reached 85 percent for nearly identical requests. Discordant pairs favoured the outside address by 90 to 6. The daytime gap reached only 5 percentage points. Night therefore added an excess gap of 30 points. Those figures come from a declared invented composite. Their value lies in the audit logic they make checkable.\n\nThe conclusion follows directly from those results. A boundary can manufacture refusal where streets show continuity. Platforms should measure that cliff instead of hiding behind averages. They should hide stigma labels while showing distance and pay. They should fund return bonuses for peripheral night trips. They should guarantee a district service floor after midnight. Regulators should require monthly boundary reporting with privacy safeguards. Drivers should receive safety protection and honest compensation. Residents should receive a reliable way home without walking to another label.\n\nThe contribution of this article is a paired-address boundary audit. The new approach turns an invisible polygon edge into evidence. It separates matching failure, cancellation and final completion. It adds daytime control, discordant pairs and repair scenarios. It keeps every denominator visible for public checking. Future work should repeat the protocol with consented real requests. It should compare several boundaries, cities and platform designs. It should also follow residents who stop requesting altogether. Suppressed demand may hide the deepest exclusion of all.\n\nA city reveals its values in the last ride home. The nurse at midnight should not need a luckier address. The driver at midnight should not subsidise the system alone. The platform should not profit from a map it refuses to audit. A fair night service protects all three parties together. That standard is demanding, measurable and achievable. The boundary audit shows where to begin.\n\nTransport exclusion research frames the final stake clearly [3]. Access failure can narrow work, care and participation over time. Mobility research likewise treats movement as a social relation [4]. Platform research warns that governance can hide behind market language [8]. Algorithmic classification can turn a street label into a life chance [6]. Those lessons converge on one practical duty for the city. Measure the boundary, publish the gap and fund the repair. Repeat the measurement until night completion reaches the service floor. Protect the driver, respect the resident and audit the platform. A map should describe the city without deciding who belongs there.\n\nThe paired-address design also offers a language for negotiation. Residents can point to discordant pairs instead of isolated anecdotes. Drivers can point to return costs instead of accepting blame. Platforms can point to repair effects instead of denying the gap. Regulators can point to a floor instead of issuing vague warnings. Each party gains a clearer object for discussion and compromise. That clarity does not erase conflict over money and safety. It does prevent conflict from dissolving into mutual suspicion. Good measurement cannot replace political choice, but it can discipline choice. The night boundary then becomes a decision that the city owns openly."
+    }
+  ],
+  "slug": "ride-hailing-risk-map-boundary-paired-address-night-refusal-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite night pathway for paired addresses across a ride-hailing risk-map boundary.",
+      "rows": [
+        [
+          "Stage",
+          "Inside polygon",
+          "Outside polygon",
+          "Gap"
+        ],
+        [
+          "Requests",
+          "240",
+          "240",
+          "0"
+        ],
+        [
+          "Matched with a driver",
+          "192 (80 percent)",
+          "228 (95 percent)",
+          "15 points"
+        ],
+        [
+          "Match survives cancellation",
+          "144 (60 percent)",
+          "216 (90 percent)",
+          "30 points"
+        ],
+        [
+          "Trip completed",
+          "120 (50 percent)",
+          "204 (85 percent)",
+          "35 points"
+        ],
+        [
+          "Median waiting time",
+          "18 minutes",
+          "7 minutes",
+          "11 minutes"
+        ],
+        [
+          "Quoted price index",
+          "1.32",
+          "1.08",
+          "0.24"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real neighbourhood, platform, driver or passenger."
+    },
+    {
+      "caption": "Paired discordance, daytime control and repair scenarios in the invented composite.",
+      "rows": [
+        [
+          "Measure",
+          "Count",
+          "Rate or value"
+        ],
+        [
+          "Both addresses complete",
+          "114 pairs",
+          "47.5 percent of pairs"
+        ],
+        [
+          "Only outside completes",
+          "90 pairs",
+          "37.5 percent of pairs"
+        ],
+        [
+          "Only inside completes",
+          "6 pairs",
+          "2.5 percent of pairs"
+        ],
+        [
+          "Neither completes",
+          "30 pairs",
+          "12.5 percent of pairs"
+        ],
+        [
+          "Daytime inside completion",
+          "204 of 240",
+          "85 percent"
+        ],
+        [
+          "Daytime outside completion",
+          "216 of 240",
+          "90 percent"
+        ],
+        [
+          "Repair A destination hiding",
+          "168 of 240",
+          "70 percent"
+        ],
+        [
+          "Repair B return bonus",
+          "180 of 240",
+          "75 percent"
+        ],
+        [
+          "Repair C both repairs",
+          "204 of 240",
+          "85 percent"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "One Street, Two Cities at Night: A Paired-Address Audit of Risk-Map Boundaries and Ride-Hailing Refusal in Peripheral Neighbourhoods"
+}
