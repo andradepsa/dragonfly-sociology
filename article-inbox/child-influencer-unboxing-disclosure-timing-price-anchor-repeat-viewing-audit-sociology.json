@@ -1,0 +1,293 @@
+{
+  "abstract": "The objective of this article is to audit whether sponsorship disclosure in child influencer unboxing remains legible when timing, plain language, price anchors and repeat viewing are examined together. The method is a theoretical disclosure-legibility audit of a declared invented composite containing 200 sponsored toy unboxing videos and five sequential tests. The results show that 170 videos carry a disclosure somewhere, 136 place it before the product reveal, 102 state it in spoken and written plain language, 68 give the full price before a purchase prompt and 51 keep the warning visible at excerpt or replay entry points. Only 25.5 percent therefore pass every test, although each separate stage retains between 66.7 and 85 percent. Fully legible videos reach 16 percent for younger-target content and 35 percent for older-target content. A headline price of 60 units becomes 90 units after instalments and delivery, so the anchor understates the payable total by one third. The conclusion is that platforms, brands and families should judge disclosure by completed legibility, not by the mere presence of a label. The original contribution is a new framework separating presence, timing, wording, price completeness and persistence across repeat viewing.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the channel, presenter, viewers, brands, videos, counts, prices, views and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Disclosure chain: 200 x 0.85 x 0.80 x 0.75 x 0.667 x 0.75 = 51 fully legible videos (rounded)",
+    "Overall completion: 51 / 200 = 25.5 percent; completion among disclosed videos: 51 / 170 = 30 percent",
+    "Loss accounting: 30 + 34 + 34 + 34 + 17 = 149, and 149 + 51 = 200",
+    "Equity gap: 35 / 100 = 35 percent versus 16 / 100 = 16 percent, a ratio of 2.19 and a gap of 19 percentage points",
+    "Price anchor: 6 x 12 = 72 instalment total; 72 + 18 delivery = 90 payable; 90 / 60 headline = 1.5",
+    "Disclosure duration: 5 / 720 = 0.69 percent of runtime; product play: 480 / 720 = 66.7 percent; ratio 480 / 5 = 96",
+    "Equal-view simplification: 2000000 x 0.255 = 510000 starts on fully legible videos; 2000000 - 510000 = 1490000 other starts",
+    "Audit labour: 2 x 200 x 18 = 7200 minutes = 120 hours; 120 + 20 adjudication = 140 hours; 140 x 50 = 7000 units",
+    "Largest single repair: 51 / 0.667 = 76.5 expected fully legible videos when full-price disclosure is repaired"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "child influencer",
+    "unboxing",
+    "sponsorship disclosure",
+    "advertising literacy",
+    "price anchor",
+    "repeat viewing"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T13:44:54Z",
+  "references": [
+    {
+      "authors": "Evans, N. J.; Hoy, M. G.; Childers, C. C.",
+      "database": "taylor and francis",
+      "source": "Journal of Advertising",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Parenting YouTube natives: The impact of pre-roll advertising and text disclosures on parental responses to sponsored child influencer videos",
+      "url": "https://doi.org/10.1080/00913367.2018.1544952",
+      "year": 2018
+    },
+    {
+      "authors": "Divon, T.; Annabell, T.; Goanta, C.",
+      "database": "sage journals",
+      "source": "New Media & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Children as concealed commodities: Ethnographic nuances and legal implications of kidfluencers' monetisation on TikTok",
+      "url": "https://doi.org/10.1177/14614448241304657",
+      "year": 2025
+    },
+    {
+      "authors": "Abidin, C.",
+      "database": "sage journals",
+      "source": "Social Media + Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "#familygoals: Family influencers, calibrated amateurism, and justifying young digital labour",
+      "url": "https://doi.org/10.1177/2056305117707191",
+      "year": 2017
+    },
+    {
+      "authors": "Boerman, S. C.; van Reijmersdal, E. A.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Disclosing influencer marketing on YouTube to children: The moderating role of para-social relationship",
+      "url": "https://doi.org/10.3389/fpsyg.2019.03042",
+      "year": 2020
+    },
+    {
+      "authors": "van Reijmersdal, E. A.; Rozendaal, E.; Hudders, L.; Vanwesenbeeck, I.; Cauberghe, V.; van Berlo, Z. M. C.",
+      "database": "elsevier",
+      "source": "Journal of Interactive Marketing",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Effects of disclosing influencer marketing in videos: An eye tracking study among children in early adolescence",
+      "url": "https://doi.org/10.1016/j.intmar.2019.09.001",
+      "year": 2020
+    },
+    {
+      "authors": "Hoek, R. W.; Rozendaal, E.; van Schie, H. T.; van Reijmersdal, E. A.; Buijzen, M.",
+      "database": "frontiers",
+      "source": "Frontiers in Psychology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Testing the effectiveness of a disclosure in activating children's advertising literacy in the context of embedded advertising in vlogs",
+      "url": "https://doi.org/10.3389/fpsyg.2020.00451",
+      "year": 2020
+    },
+    {
+      "authors": "Rozendaal, E.; van Reijmersdal, E. A.; van der Goot, M. J.",
+      "database": "springer",
+      "source": "Advances in Advertising Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Children's perceptions of sponsorship disclosures in online influencer videos",
+      "url": "https://doi.org/10.1007/978-3-658-32201-4_19",
+      "year": 2021
+    },
+    {
+      "authors": "Rozendaal, E.; Buijzen, M.; van Reijmersdal, E. A.",
+      "database": "taylor and francis",
+      "source": "The Routledge International Handbook of Children, Adolescents, and Media",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Persuasive messages and the development of advertising literacy in children and adolescents",
+      "url": "https://doi.org/10.4324/9781003118824-38",
+      "year": 2022
+    },
+    {
+      "authors": "Feijoo, B.; Sadaba, C.",
+      "database": "semantic scholar",
+      "source": "Media and Communication",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "When ads become invisible: Minors' advertising literacy while using mobile phones",
+      "url": "https://doi.org/10.17645/mac.v10i1.4720",
+      "year": 2022
+    },
+    {
+      "authors": "De Jans, S.; Hudders, L.",
+      "database": "elsevier",
+      "source": "Journal of Interactive Marketing",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Disclosure of vlog advertising targeted to children",
+      "url": "https://doi.org/10.1016/j.intmar.2020.03.003",
+      "year": 2020
+    },
+    {
+      "authors": "Wannapaschaiyong, P.; Saleepatcharaporn, K.; Rojmahamongkol, P.",
+      "database": "crossref",
+      "source": "Rama Medical Journal",
+      "source_site": "https://crossref.org/",
+      "title": "The impact of disclosing sponsored marketing to children: A pilot randomized controlled trial",
+      "url": "https://doi.org/10.33165/rmj.48.01.e271581",
+      "year": 2025
+    },
+    {
+      "authors": "Livingstone, S.; Pothong, K.",
+      "database": "wiley",
+      "source": "Policy & Internet",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Child rights impact assessment: A policy tool for a rights-respecting digital environment",
+      "url": "https://doi.org/10.1002/poi3.70008",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A sealed toy box fills the screen. Small hands shake it beside a microphone. The cardboard tears, coloured plastic appears, and an adult voice off camera gasps on cue. Millions of other children can watch the same surprise repeatedly. The scene looks like play recorded at home. It may also be a paid advertisement arranged before the camera started [1][2].\n\nThat ambiguity is the sociological problem examined here. Unboxing turns consumption into a performance of discovery. The child presenter appears to receive, open and judge a product in real time. Yet selection, scripting, editing, sponsorship and publication may all be controlled by adults. Research on kidfluencers shows how play, family intimacy and monetisation can become difficult to separate [2][3]. The audience is therefore asked to read several relationships at once. It must identify a toy, a presenter, a seller and a commercial motive. It must do so while music, suspense and repetition hold attention.\n\nA disclosure label is supposed to make the commercial relationship visible. Experimental research finds that disclosures can improve children's recognition of advertising when children notice and recall them [4][5]. Other studies report weaker or uneven effects, especially when wording, timing or format does not match children's processing [6][7]. Parents also respond differently depending on whether sponsorship is signalled before or inside a child influencer video [1]. Presence of a label is consequently a weak success measure. A label can arrive after desire has formed. It can use adult legal language. It can disappear when a clip is excerpted. It can sit beside a headline price that excludes delivery and instalment costs.\n\nThis article asks a narrower question than whether influencer marketing influences children. The question is where disclosure legibility is lost between publication and viewing. Five losses are distinguished. First, some sponsored videos may carry no disclosure at all. Second, a disclosure may appear only after the product reveal. Third, it may be written but never spoken, or spoken in jargon. Fourth, the price shown during excitement may not be the full payable price. Fifth, the warning may vanish when viewing starts midway, through an excerpt, autoplay or repeat play.\n\nThe objective is to audit those five losses as one chain. The aim is not to estimate the behaviour of any real channel. Every count in the composite is invented and declared as such. The numbers are a teaching construction with checkable arithmetic. They let readers see how respectable stage-by-stage percentages can multiply into a low completion rate. They also show which repair buys the largest improvement under stated assumptions. That distinction matters for sociology because responsibility is distributed across actors. Brands write briefs, adults manage channels, platforms design labels and families mediate viewing. A single percentage for labelled videos hides where that distributed responsibility fails.\n\nThe catalogue theme is the child influencer unboxing video watched by millions of other children. The new audit angle is disclosure legibility across timing, price completeness and repeat viewing. This angle extends research on advertising literacy in embedded influencer content [4][6][8]. It also connects cultural industry questions to ordinary interface details. A five-second label, a pinned purchase link and a cropped excerpt are small design choices. Together they decide whether commercial persuasion is recognisable at the moment of wanting. Consumer socialisation happens in those moments, not only in formal lessons about advertising.\n\nThree claims organise the argument. First, disclosure should be treated as a sequence, not a binary attribute. Second, price information belongs inside disclosure legibility when a purchase prompt follows play. Third, repeat viewing changes the unit of analysis from a video file to an entry point. A warning placed only at second five cannot help a child who enters at minute four. The original contribution is a new framework for counting those failures without pretending that invented counts describe a real platform. The framework can later be applied to consented, ethically approved empirical samples. Here it remains theoretical, transparent and deliberately limited.\n\nThe stakes are not limited to one toy purchase. Repeated unboxing teaches scripts about novelty, ownership and disappointment. It can normalise the idea that affection is proved through branded objects. It can also teach children that presenters are friends whose recommendations need no commercial explanation. Parasocial attachment may soften critical processing even when a disclosure is recalled [4]. Advertising literacy therefore involves recognition, understanding, scepticism and social interpretation together [8][9]. A child may know that a video is sponsored and still feel excluded without the toy. Legibility is necessary, but this article does not claim that legibility alone removes persuasion.\n\nNor is the child presenter only a marketing device. Kidfluencer labour raises questions about consent, earnings, privacy and the right to withdraw from a public childhood [2][3]. Those questions sit beside audience protection rather than beneath it. A complete audit must avoid treating one child as a shield for another. The presenter deserves protection from exploitative production. The viewer deserves protection from disguised persuasion. Adults and firms carry the duties in both directions. This article focuses on viewer-facing disclosure while keeping presenter labour visible in the theory.\n\nThe argument proceeds in four moves. Theoretical background links cultural industry, advertising literacy, parasocial relations and children's rights. Approach defines the invented composite, inclusion rules, coding criteria and arithmetic. Development and discussion reports the chain, tests repairs and examines equity, price anchors and repeat entry. Conclusion restates the objective, method and results in practical audit rules. Throughout, citations support concepts and prior findings. Composite numbers support only the internal arithmetic of the model. That boundary is stated repeatedly because confusing the two would be a serious error."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The culture industry tradition warns that entertainment can standardise desire while presenting each product as personal novelty. Unboxing fits that warning in a domestic format. The box is new, the reaction is spontaneous and the bedroom looks ordinary. Yet the sequence is highly repeatable across channels and brands. Suspense, reveal, demonstration, collection display and purchase prompt form a recognisable grammar. Children learn the grammar through repetition. They may anticipate the reveal before they understand the contract behind it. Sociological analysis should therefore examine form as well as message. The commercial meaning is carried by editing rhythm, camera distance, sound effects and adult prompts. A disclosure that interrupts none of that grammar may remain peripheral.\n\nAdvertising literacy research gives this problem a developmental vocabulary. Conceptual literacy includes recognising advertising and understanding selling and persuasive intent. Attitudinal literacy includes scepticism toward the message. Performance concerns whether knowledge is actually used during exposure. Rozendaal and colleagues distinguish these dimensions because knowing and applying are different achievements [8]. A child can answer a classroom question correctly and still process a favourite presenter uncritically. Embedded formats intensify that gap because entertainment and persuasion share the same scene [6][9]. The audit consequently separates label presence from usable recognition. It asks whether the warning is early, plain and persistent enough to be used.\n\nDisclosure experiments show why timing deserves its own stage. Van Reijmersdal and colleagues used eye tracking with children aged ten to thirteen. A disclosure shown before the video attracted more visual attention than one shown concurrently with its start. Better attention supported memory and understanding that content was sponsored [5]. Boerman and van Reijmersdal likewise found benefits when children correctly recalled a YouTube disclosure. Recognition and understanding of selling intent increased, while product desire could fall through that understanding [4]. These findings do not prove that every early label works. They do show that placement is not cosmetic. A warning after the reveal asks children to revise an emotional interpretation already formed.\n\nWording and modality form the next theoretical stage. Rozendaal and colleagues report that children aged ten to sixteen perceive spoken disclosures differently from textual disclosures. Spoken explanations were generally noticed, understood and evaluated more positively [7]. Hoek and colleagues, however, found that a disclosure did not necessarily activate advertising literacy more than no disclosure in vlogs. Their result warns against assuming that any standard label triggers critical processing [6]. De Jans and Hudders add that platform-generated and influencer-generated disclosures can produce different brand and recognition effects [10]. The present framework therefore requires both spoken and written plain language. Redundancy is not inefficiency here. It serves children who miss one channel because of sound settings, reading level, distraction or excerpting.\n\nPlain language also has a social meaning. Phrases such as partner, collaboration or gifted can be accurate while remaining opaque. A young viewer needs to know who paid, who received the toy and why praise appears. A sentence such as the company paid us to show this toy names the relationship directly. It avoids implying that payment proves dishonesty. It simply separates friendship, play and salesmanship. Recent pilot work with children aged six to eight used an explicit statement that a person received money to use the product. The disclosure protected advertising literacy scores compared with a control condition in that small trial [11]. The sample was small, so the result should not be overstated. Still, it supports testing child-specific wording rather than adult compliance phrases.\n\nParasocial relationship theory explains why a technically visible label may not create distance. Child presenters speak as peers, siblings or friends. Their bedrooms, jokes and family members create familiarity across episodes. Boerman and van Reijmersdal examined parasocial relationship as a moderator of disclosure effects [4]. Familiarity can make sponsorship feel like a friend sharing a discovery. It can also make scepticism feel like disloyalty. Sociology adds that trust is produced by repeated interaction, even when interaction is one-directional. The platform supplies comments, likes and notifications that simulate reciprocity. Disclosure must therefore compete with an accumulated relationship, not only with one video. Repetition strengthens both product memory and presenter attachment.\n\nKidfluencer scholarship shifts attention from audience effects to production relations. Abidin describes calibrated amateurism in family influencer content, where carefully produced material appears spontaneous and intimate [3]. Divon, Annabell and Goanta analyse children as concealed commodities across monetisation practices on TikTok [2]. Their work shows that a child's visibility can be commercially valuable while the child's labour remains weakly recognised. Unboxing is a clear case because the child's surprise is the persuasive asset. Adults may negotiate payment and control the account. The child supplies credibility that an adult salesperson cannot reproduce. Disclosure to viewers does not settle whether that labour is fair. It only makes one part of the arrangement visible.\n\nChildren's rights frameworks widen the audit beyond consumer choice. Livingstone and Pothong argue for child rights impact assessment in digital environments [12]. Such assessment asks how design affects privacy, development, participation and protection from exploitation. Applied here, it prevents a narrow focus on purchase intention. A disclosure system should be tested for comprehension by age, language, disability and access conditions. It should also consider data collection, comment exposure and pressure to keep watching. The presenter child's rights require separate assessment. Earnings, working time, schooling, privacy and later deletion cannot be solved by a viewer label. Rights language thus disciplines the framework. Legibility is one safeguard inside a larger duty of care.\n\nPrice anchors belong in the theory because wanting is quickly converted into asking. A headline price can frame a toy as affordable before delivery, batteries, accessories or instalment premiums appear. Children may repeat the smallest number to a parent. Parents then become the point where the full cost is discovered. Conflict is displaced into the family, while the video retains the excitement. Evans, Hoy and Childers show that parents interpret sponsorship transparency through cues around child influencer videos [1]. Price completeness is another transparency cue. It tells families whether the commercial proposition is being presented whole. The audit therefore treats a purchase prompt without total price as a legibility failure. This is a normative criterion, stated openly rather than smuggled into arithmetic.\n\nRepeat viewing completes the theoretical model. A video is not encountered only from its first frame. Children replay favourite reveals, follow excerpts, resume after interruption and receive autoplay suggestions. Each entry point creates a new disclosure need. A warning confined to the opening seconds has a short functional life. Persistent corner text, a repeated spoken line at reveal and disclosure inside excerpts extend that life. Feijoo and Sadaba show that minors can recognise some persuasive intent while missing hybrid digital formats [9]. Entry-point design determines whether recognition is cued at the relevant moment. The unit of audit must therefore include routes into content. Counting files alone understates exposure without warning.\n\nTogether, these theories predict multiplicative loss. Cultural form attracts attention, parasocial trust reduces distance and embedded advertising hides intent. Developmental differences affect reading, memory and scepticism. Interface design decides whether cues survive ordinary viewing. Family mediation can help, but it is unevenly available and should not excuse opaque design. The framework translates those mechanisms into five observable tests. Presence asks whether any warning exists. Timing asks whether it precedes desire formation at reveal. Wording asks whether a child can understand it through sound and sight. Price completeness asks whether the commercial offer is whole. Persistence asks whether warning survives repeat and excerpt entry. Each test is modest alone. Their conjunction defines fully legible disclosure."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit, not an empirical study of real videos. No child was observed, interviewed or exposed to content for this article. No channel, brand, platform or family is described. The composite contains 200 sponsored toy unboxing videos over an invented twelve-week period. Sponsored means that money, free product with posting obligation or affiliate commission is assumed in the scenario. That assumption is part of the model. It avoids the separate problem of detecting undisclosed sponsorship from public traces. A real audit would need contracts, platform labels, creator declarations and ethical review. Here the commercial status is given so that legibility can be isolated.\n\nSelection criteria are stated as if the protocol were later applied empirically. Inclusion requires a presenter who appears to be under thirteen. The main action must be opening or revealing a toy. The video must contain a brand name, product demonstration or purchase prompt. Exclusion removes trailers without a presenter, adult collectors reviewing toys and videos where opening occupies only a brief introduction. These criteria define a sample frame for replication. They do not describe data collected here. The distinction protects readers from mistaking a model for fieldwork. It also lets future researchers adapt the protocol with consent and safeguarding.\n\nThe sample is divided evenly by intended audience age. One hundred videos target younger children and one hundred target older children. Targeting is assumed from language, toy complexity and channel description in the scenario. This split permits an equity comparison without claiming developmental measurement. Fully legible status is counted within each half. The younger-target group contributes 16 fully legible videos. The older-target group contributes 35. Their sum is the overall 51. The comparison therefore reconciles exactly with the main chain. It should be read as a model of unequal design fit, not as evidence about real age groups.\n\nCoding follows five sequential criteria. Step one records whether any sponsorship disclosure is present in video, description, pinned comment or platform label. Step two asks whether disclosure begins before the product is revealed. Step three requires both spoken and written plain language naming payment or commercial obligation. Step four requires full payable price before the first purchase prompt or shopping link. Full price includes delivery and the total of instalments when instalments are promoted. Step five requires warning persistence at likely excerpt or replay entry points. Persistence can be a legible corner label, repeated spoken disclosure at reveal or disclosure embedded in excerpt versions. A video passes overall only when all five criteria pass.\n\nThe sequential order is analytical, not a claim that every failure causes the next. Counts are conditional because each stage is applied to survivors of the previous stage. This resembles a closure chain in service audits. It reveals cumulative loss while preserving the location of each loss. Alternative orders would change conditional percentages. They would not change the final intersection if criteria remained identical. Reporting both counts and conditional retention prevents a common misreading. A stage retaining 75 percent of survivors may still remove many videos from the original 200. The tables therefore show entering, retained and lost counts.\n\nArithmetic uses only the declared composite inputs. Disclosure is present in 170 of 200 videos. Timing retains 136 of those 170. Plain spoken and written wording retains 102 of 136. Full price retains 68 of 102. Persistence retains 51 of 68. Losses are 30, 34, 34, 34 and 17 respectively. Those losses sum to 149, and 149 plus 51 equals 200. Percentages are rounded to one decimal place where needed. Expected counts in sensitivity tests may be fractional because they are model expectations. They are labelled as expected rather than observed.\n\nSensitivity analysis repairs one stage at a time. Each repair sets that stage retention to 100 percent while holding other stages constant. This isolates the arithmetic value of each criterion under the composite assumptions. It does not predict behavioural response, brand compliance or platform feasibility. Repairing disclosure presence raises expected fully legible videos from 51 to 60. Repairing timing raises the expectation to 63.8. Repairing wording or persistence raises it to 68. Repairing full price raises it to 76.5, the largest single gain. Repairing every stage returns all 200 by definition. These comparisons support prioritisation only inside the model.\n\nPrice-anchor analysis uses one transparent example. The headline price is 60 currency units. Instalments are promoted as six payments of 12 units, totalling 72. Delivery adds 18 units. The payable total is therefore 90 units. The gap between headline and total is 30 units. The total is 1.5 times the headline. The instalment premium alone is 12 units, or 20 percent of the headline. No currency is named because the example is invented. The point is the ratio structure, not a market estimate. A real audit would record currency, date, seller, taxes and optional extras separately.\n\nExposure arithmetic is included only as an equal-view simplification. The composite assumes 2,000,000 video starts across 200 videos. If every video received equal starts, 25.5 percent of starts would fall on fully legible videos. That equals 510,000 starts. The remaining 1,490,000 starts would fall on videos failing at least one test. Real viewing is highly unequal, so this is not an exposure estimate. It demonstrates why video counts and audience exposure must be reported separately. A viral illegible video can matter more than many obscure compliant videos. Future empirical work should weight by starts, watch time and entry point where lawful data exist.\n\nReliability is modelled to show audit cost. Two coders each spend 18 minutes per video. That produces 7,200 coder-minutes, or 120 hours. Adjudication of 40 disagreements at 30 minutes adds 20 hours. Total labour is 140 hours. At an invented 50 units per hour, cost equals 7,000 units. Cost per audited video is 35 units. Cost per fully legible video identified is about 137.3 units. Initial agreement is set at 184 of 200 videos, or 92 percent. These figures are planning illustrations. They show that credible auditing is labour, not a free label scrape.\n\nValidity threats are explicit. The composite cannot estimate prevalence, causation or child comprehension. Criteria such as plain language require age-specific testing. Full price may vary by region, seller and time. Persistence depends on platform excerpt tools outside creator control. Equal-view exposure is unrealistic. Sensitivity repairs assume independence that real interventions may violate. Literature citations ground mechanisms, but they do not validate invented counts. The method is nevertheless useful as a protocol and arithmetic demonstration. It specifies what to count, in what order and with which denominators. That transparency is the contribution of the approach. The protocol follows the disclosure-timing and advertising-literacy mechanisms documented in prior experiments [4][5]. It also reserves a separate child-rights check for presenter labour and data exposure [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep difference between labelled and fully legible. Disclosure appears somewhere in 170 of 200 sponsored videos, or 85 percent. A platform report stopping there would sound reassuring. Timing reduces the count to 136 videos. Only 68 percent of the original sample warns viewers before the reveal. Plain spoken and written wording reduces the count to 102, or 51 percent of the original. Full price before a purchase prompt leaves 68 videos, or 34 percent. Persistence at excerpt and replay entry leaves 51 videos, or 25.5 percent. The chain therefore loses 149 videos across five ordinary design choices. Evidence from disclosure experiments makes this pattern plausible as a mechanism, though the counts remain invented [4][5][6].\n\nEach conditional retention looks moderate in isolation. Presence retains 85 percent, timing 80 percent and wording 75 percent. Price completeness retains 66.7 percent and persistence 75 percent. Multiplied together, those fractions produce 25.5 percent completion. This is the central arithmetic finding. Managers who review stages separately can miss cumulative failure. A brand may celebrate 85 percent label presence. A platform may celebrate a standard label format. A family still encounters a warning late, in jargon, beside an incomplete price or not at all in an excerpt. Sociological responsibility disappears between organisational dashboards. The chain makes that disappearance countable.\n\nLoss location matters as much as loss size. Thirty videos fail at presence, so no warning exists to repair through timing. Thirty-four fail because warning follows the reveal. Those videos may satisfy a formal rule while missing the psychological moment. Research on disclosure timing suggests that earlier warnings receive more attention and support sponsor understanding [5]. Thirty-four more fail wording because the message is not both spoken and written in plain terms. That failure is consistent with evidence that format and modality shape children's perceptions [7]. Another 34 fail full price, converting excitement into an incomplete commercial proposition. Seventeen fail persistence, so repeat or excerpt viewing removes the warning. Each loss points to a different owner and remedy.\n\nSensitivity results identify price completeness as the largest single arithmetic repair. Perfecting price disclosure raises expected fully legible videos from 51 to 76.5. The gain is 25.5 expected videos. Perfecting wording or persistence raises the total to 68, a gain of 17. Perfecting timing raises it to 63.8, a gain of 12.8. Perfecting presence alone raises it only to 60, a gain of 9. This ordering surprises because absence of disclosure seems most basic. The explanation is conditional multiplication. Newly labelled videos still face four later filters. Adding labels without fixing later stages therefore yields limited completion. Policy should sequence repairs across the whole chain rather than reward label counts alone.\n\nCombined repairs show the same lesson more strongly. Repairing price and persistence together doubles fully legible videos from 51 to 102. Repairing timing, wording, price and persistence leaves the 170 videos that had any disclosure. Repairing all five stages returns 200 by construction. These are not forecasts. They are accounting identities under fixed assumptions. Their value lies in preventing partial reform from being oversold. A spoken disclosure campaign, for example, should be evaluated with timing and persistence held visible. Otherwise improvement at one stage can be absorbed by failure elsewhere. Evaluation reports should publish the full chain before and after intervention.\n\nEquity results deepen the concern. Among younger-target videos, 16 of 100 are fully legible. Among older-target videos, 35 of 100 pass every test. The gap is 19 percentage points. The older-target rate is about 2.19 times the younger-target rate. In the model, design fits least well where developmental need is greatest. That pattern is theoretically coherent with advertising literacy research. Younger children have more difficulty recognising persuasive intent in embedded formats [8][11]. Written-only labels and abstract partnership language are especially mismatched to early readers. A rights-based audit should therefore set stricter, not weaker, legibility standards for younger audiences [12]. Equal treatment in label format can produce unequal comprehension.\n\nThe age split also warns against averaging. Overall completion of 25.5 percent hides the 16 percent younger-target rate. A regulator using only the average would understate risk for the group needing most protection. Reporting should stratify by intended age, language, caption availability and sound-off viewing. It should also separate presenter age from audience age. A young presenter may attract older collectors, while an older presenter may address very young viewers. Those combinations create different labour and persuasion risks. The composite simplifies by using target age only. Empirical audits should not.\n\nPrice-anchor findings show how a truthful number can still mislead. The headline price is 60 units. Six instalments of 12 units total 72 units. Delivery adds 18 units, producing a payable total of 90 units. The child hears or sees 60 during the reveal. The family discovers 90 at checkout. The difference is 30 units, equal to half the headline price. Put differently, the headline understates the total by one third of the payable amount. Instalments soften the premium by dividing it into small payments. Delivery appears after emotional commitment. Disclosure that names sponsorship but hides total cost is commercially incomplete. It identifies persuasion while understating its object.\n\nThis price stage also changes family conflict. A child may ask for a 60-unit toy in good faith. A parent refuses a 90-unit purchase and appears to break the video's promise. The presenter remains generous and exciting. The parent becomes the obstacle. That displacement is a social effect of interface ordering. Evans and colleagues show that parents judge sponsorship transparency through contextual cues [1]. Full price before the purchase prompt is such a cue. It lets parents mediate with accurate information before desire hardens. It also reduces the chance that comments and pinned links convert play into checkout pressure. Brands that resist total-price display should explain why excitement requires incomplete arithmetic.\n\nRepeat viewing creates a second exposure problem. In the illustrative runtime, a disclosure lasts five seconds inside a twelve-minute video. Five divided by 720 seconds equals about 0.69 percent of runtime. Product play occupies 480 seconds, or 66.7 percent of runtime. Play therefore receives 96 times the duration of the warning. Duration alone does not determine comprehension. A clear spoken sentence can matter more than minutes of background text. Still, the ratio exposes asymmetry. Persuasion is immersive and repeated. Warning is brief and front-loaded. When a child replays the reveal, the persuasive segment returns without the opening context. Persistence criteria correct that asymmetry.\n\nExcerpt entry intensifies the issue. A sixty-second clip beginning at the reveal can contain zero seconds of disclosure. The clip may travel through recommendations, messages or autoplay. Its title may name the toy but not the sponsor. Comments may supply purchase links without repeating the warning. Platform labels attached to the original upload may not travel with every excerpt. De Jans and Hudders distinguish platform-generated from influencer-generated disclosure effects [10]. Persistence requires both layers to survive redistribution. A corner label inside the video frame travels better than description text. A repeated spoken line at reveal travels better than an opening card. Design should assume clipping rather than treat it as misuse.\n\nEqual-view exposure arithmetic illustrates scale without claiming prevalence. With 2,000,000 starts spread evenly, 510,000 starts fall on fully legible videos. The other 1,490,000 starts fall on videos failing at least one criterion. Real platforms concentrate views, so the true distribution could be far better or worse. That uncertainty is itself a finding for audit design. Counting videos is insufficient when a small number of uploads dominate attention. Regulators need privacy-preserving exposure weights. Brands should report campaign-level impressions by disclosure quality. Platforms should not publish label presence without entry-point and watch-time context. Otherwise compliance statistics can improve while children's actual exposure worsens.\n\nAudit cost results show why weak metrics persist. Double coding 200 videos takes 120 coder-hours in the model. Adjudication adds 20 hours. Total cost is 7,000 invented units, or 35 units per video. Identifying each fully legible video costs about 137.3 units. Scraping label presence is cheaper. It is also the least informative measure. Cost should be borne by firms profiting from child attention, not by families or underfunded researchers. Child rights impact assessment offers a governance route for assigning that duty [12]. Independent auditors need access to campaign lists, disclosure settings and exposure aggregates. Without access, public research sees only the visible tip of sponsored content.\n\nThe framework also clarifies what not to conclude. Fully legible does not mean harmless. A child may understand sponsorship and still experience envy, pressure or disappointment. Parasocial trust can survive recognition [4]. Advertising literacy may increase brand memory even while reducing desire through selling-intent understanding [4]. Disclosure can therefore have mixed effects. It should not be used to legitimise unlimited commercial targeting of children. Age-appropriate design, limits on purchase prompts and presenter labour protections remain necessary. Legibility is a floor for honesty, not a ceiling for responsibility.\n\nConversely, failing one criterion does not prove intent to deceive. A creator may use a platform label correctly but lose persistence in excerpts. A brand may supply price data that a seller later changes. A spoken line may be removed by automated editing. The audit assigns repair points without attributing motive. That restraint matters sociologically and legally. Systems can produce misleading outcomes through distributed routines. Intent evidence belongs in enforcement investigations. Design audits should first locate failure and ownership. Repeated failure after notice then becomes a stronger governance signal.\n\nPractical repairs follow the chain. Brands should require disclosure before reveal in contracts and briefs. Creators should speak and display a plain sentence naming payment or obligation. Platforms should provide persistent in-frame labels that survive excerpts. Purchase prompts should display total payable price, including delivery and instalment totals. Recommendation systems should not strip sponsorship context from clips. Parents should receive co-viewing prompts that explain selling intent without shaming the child. Schools can teach advertising literacy using fictional examples rather than live shopping content. Each repair is observable in a repeat audit. None requires asking children to become miniature regulators.\n\nThe model can be extended without losing transparency. Future versions could add caption quality, language match, sound-off comprehension and comment-link disclosure. They could separate gifted products, paid posts and affiliate commissions. They could weight stages by developmental evidence instead of treating completion as all-or-nothing. They could also audit presenter protections in parallel. Earnings held in trust, hours worked, consent renewal and deletion rights belong in that companion chain. Divon and colleagues show why monetised childhood cannot be assessed from audience metrics alone [2]. Abidin similarly warns that calibrated amateurism can hide labour behind family intimacy [3]. A complete sociology of unboxing must count both sides of the camera.\n\nLimitations remain decisive. Invented counts cannot rank real platforms, brands or countries. Criteria need validation with children of different ages and abilities. Price completeness varies across jurisdictions and sellers. Persistence depends on technical systems that change quickly. Literature is drawn largely from experimental and qualitative studies in specific settings. Transfer to Brazilian Portuguese-speaking audiences requires local research, not assumption. The BNCC theme situates the article in school discussion of cultural industry and consumerism. It does not turn the composite into Brazilian evidence. That honesty is part of the method. The framework is ready for empirical testing, not a substitute for it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit disclosure legibility in child influencer unboxing across presence, timing, plain language, price anchors and repeat viewing. The method was a theoretical chain audit of a declared invented composite with 200 sponsored videos. The results show that 170 videos carry disclosure somewhere, but only 51 pass every legibility test. Completion is therefore 25.5 percent overall, 16 percent for younger-target content and 35 percent for older-target content. Price completeness is the largest single repair in the model, raising expected completion from 51 to 76.5 videos. A 60-unit headline price becomes a 90-unit payable total after instalments and delivery. Repeat and excerpt viewing can remove a brief opening warning while preserving the persuasive reveal.\n\nThe conclusion is that disclosure should be judged by completed legibility at the moment of wanting. Platforms, brands and adult channel managers should report the full chain, not label presence alone. Warnings should appear before reveal, be spoken and written plainly, show total price before purchase prompts and persist across excerpts. Younger audiences need stronger design, not smaller text. Families and schools can support advertising literacy, but they should not carry duties that belong to firms. Presenter children also need labour, privacy and earnings protections beyond viewer disclosure.\n\nThe original contribution is a new framework separating presence, timing, wording, price completeness and persistence. It turns distributed responsibility into countable repair points. Its invented numbers must not be quoted as real prevalence. Used honestly, the framework can guide ethical empirical audits and child rights impact assessment. Recognition alone does not end persuasion, as parasocial trust can survive a recalled warning [4]. Nor does a viewer label settle the presenter child's labour and privacy claims [2]. The box may open in seconds. Understanding who paid for the surprise should not arrive after the wanting has already been taught.\n\nA final audit rule concerns reporting discipline. Every published percentage should name its denominator in the same sentence. Eighty-five percent with any disclosure and 25.5 percent fully legible describe different objects. Mixing those denominators would manufacture reassurance. Reports should also separate video counts from exposure-weighted starts. One viral excerpt can outweigh dozens of compliant uploads that few children see. Age strata should remain visible rather than being averaged away. Price examples should state currency, date and seller whenever real data replace the composite. Persistence tests should include muted playback, cropped frames and excerpt entry. Those details sound technical, yet they decide whether a warning exists in lived viewing.\n\nResponsibility should be assigned before failure occurs. Brands can specify timing, wording and total price in campaign contracts. Adult channel managers can keep spoken disclosure in every edit and excerpt. Platforms can make persistent labels a default rather than a creator option. Regulators can require chain reporting instead of accepting label-presence statistics. Schools and families can teach children to ask who paid, who benefits and what the whole price is. None of these duties requires blaming the child presenter or the child viewer. Both children stand inside commercial systems designed by adults. Protecting them means changing defaults, contracts and metrics.\n\nThe framework therefore ends with a modest but demanding standard. Do not ask only whether a disclosure exists somewhere in the upload. Ask whether a child entering at the reveal, watching without sound, replaying a favourite moment or following a purchase prompt still encounters a clear commercial explanation and the full price. If the answer is no, the video is not fully legible, however tidy its compliance label appears. That standard preserves the pleasure of play without disguising salesmanship as friendship. It also gives sociology a concrete object: the small interface decisions through which cultural industry, family trust and childhood desire are joined. Counting that junction honestly is the first step toward governing it fairly for presenter and viewer alike."
+    }
+  ],
+  "slug": "child-influencer-unboxing-disclosure-timing-price-anchor-repeat-viewing-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite disclosure-legibility chain for 200 sponsored child influencer unboxing videos.",
+      "rows": [
+        [
+          "Stage",
+          "Videos entering",
+          "Videos retained",
+          "Videos lost",
+          "Conditional retention"
+        ],
+        [
+          "Disclosure present somewhere",
+          "200",
+          "170",
+          "30",
+          "85 percent"
+        ],
+        [
+          "Disclosure before product reveal",
+          "170",
+          "136",
+          "34",
+          "80 percent"
+        ],
+        [
+          "Spoken and written plain language",
+          "136",
+          "102",
+          "34",
+          "75 percent"
+        ],
+        [
+          "Full price before purchase prompt",
+          "102",
+          "68",
+          "34",
+          "66.7 percent"
+        ],
+        [
+          "Warning persists at excerpt or replay entry",
+          "68",
+          "51",
+          "17",
+          "75 percent"
+        ],
+        [
+          "Fully legible overall",
+          "200",
+          "51",
+          "149",
+          "25.5 percent completion"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real channel, brand, platform or child."
+    },
+    {
+      "caption": "Sensitivity, equity and price-anchor tests in the invented composite disclosure audit.",
+      "rows": [
+        [
+          "Scenario",
+          "Fully legible videos",
+          "Share of 200"
+        ],
+        [
+          "Base case",
+          "51",
+          "25.5 percent"
+        ],
+        [
+          "Repair disclosure presence only",
+          "60 expected",
+          "30 percent"
+        ],
+        [
+          "Repair timing only",
+          "63.8 expected",
+          "31.9 percent"
+        ],
+        [
+          "Repair plain wording only",
+          "68 expected",
+          "34 percent"
+        ],
+        [
+          "Repair full price only",
+          "76.5 expected",
+          "38.3 percent"
+        ],
+        [
+          "Repair persistence only",
+          "68 expected",
+          "34 percent"
+        ],
+        [
+          "Repair price and persistence",
+          "102",
+          "51 percent"
+        ],
+        [
+          "Younger-target videos",
+          "16 of 100",
+          "16 percent"
+        ],
+        [
+          "Older-target videos",
+          "35 of 100",
+          "35 percent"
+        ],
+        [
+          "Price anchor example",
+          "60 headline; 90 payable",
+          "Total is 1.5 times headline"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The Box Opened Before the Warning Was Read: Disclosure Timing, Price Anchors and Repeat Viewing in Child Influencer Unboxing"
+}
