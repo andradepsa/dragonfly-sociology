@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this article is to audit whose name receives the money when rural students sell crafts online after satellite internet reaches their school. The method is a theoretical audit of a declared invented composite containing 120 craft orders divided equally among three payout routes. One route pays a guardian named in an itemised ledger, another pools receipts in a teacher account with a monthly sheet, and the third pools receipts without itemisation. The results show correct attribution and family receipt within the audit window for 38 of 40 guardian-ledger orders, 28 of 40 pooled-sheet orders, and 16 of 40 unitemised orders. Consent was documented before listing in 92 of 120 cases, while 17 orders produced a dispute about attribution, timing, or amount. The conclusion is that satellite access creates a market only when guardian consent, a named payout holder, and a checkable ledger travel with every craft order. This contribution offers a new framework for protecting rural students, families, and teachers from avoidable money conflicts.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the school, students, guardians, teachers, orders, delays and revenue units are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Orders: 40 + 40 + 40 = 120 craft orders",
+    "Correct closure: 38 + 28 + 16 = 82, and 82 / 120 = 68.3 percent",
+    "Route rates: 38 / 40 = 95 percent; 28 / 40 = 70 percent; 16 / 40 = 40 percent",
+    "Revenue at audit risk: (120 - 82) x 100 = 3800 net revenue units",
+    "Closed-order delay: 38 x 5 + 28 x 13 + 16 x 26 = 190 + 364 + 416 = 970 order-days",
+    "Censored delay: 280 + 904 + 1496 = 2680 order-days, or 2680 / 120 = 22.3 per order",
+    "Consent coverage: 40 + 32 + 20 = 92, and 92 / 120 = 76.7 percent",
+    "Disputes: 1 + 5 + 11 = 17, and 17 / 120 = 14.2 percent",
+    "Sensitivity: 0.95 x 120 = 114 closures, which is 114 - 82 = 32 added closures"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "rural school",
+    "satellite internet",
+    "craft sales",
+    "payout ledger",
+    "guardian consent",
+    "platform work"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:31:12Z",
+  "references": [
+    {
+      "authors": "Rodrigues, F. M. R.; Rodrigues, M. P. M.",
+      "database": "scielo",
+      "source": "Educação em Revista",
+      "source_site": "https://www.scielo.br/",
+      "title": "Escolas do campo e infraestrutura: aspectos legais, precarização e fechamento",
+      "url": "https://doi.org/10.1590/0102-4698234776",
+      "year": 2020
+    },
+    {
+      "authors": "Robinson, L.; Cotten, S. R.; Ono, H.; Quan-Haase, A.; Mesch, G.; Chen, W.; Schulz, J.; Hale, T. M.; Stern, M. J.",
+      "database": "taylor francis",
+      "source": "Information, Communication & Society",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Digital inequalities and why they matter",
+      "url": "https://doi.org/10.1080/1369118X.2015.1012532",
+      "year": 2015
+    },
+    {
+      "authors": "Hargittai, E.",
+      "database": "first monday",
+      "source": "First Monday",
+      "source_site": "https://firstmonday.org/",
+      "title": "Second-level digital divide: differences in people's online skills",
+      "url": "https://doi.org/10.5210/fm.v7i4.942",
+      "year": 2002
+    },
+    {
+      "authors": "Nogueira, V. B.; Teixeira, D. G.; de Lima, I. A. C. N.; Moreira, M. V. C.; de Oliveira, B. S. C.; Pedrosa, I. M. B.; de Queiroz, J. W.; Jeronimo, S. M. B.",
+      "database": "springer",
+      "source": "Education and Information Technologies",
+      "source_site": "https://link.springer.com/",
+      "title": "Towards an inclusive digital literacy: an experimental intervention study in a rural area of Brazil",
+      "url": "https://doi.org/10.1007/s10639-021-10711-z",
+      "year": 2022
+    },
+    {
+      "authors": "Abílio, L. C.; Amorim, H.; Grohmann, R.",
+      "database": "scielo",
+      "source": "Sociologias",
+      "source_site": "https://www.scielo.br/",
+      "title": "Uberização e plataformização do trabalho no Brasil: conceitos, processos e formas",
+      "url": "https://doi.org/10.1590/15174522-116484",
+      "year": 2021
+    },
+    {
+      "authors": "Wood, A. J.; Graham, M.; Lehdonvirta, V.; Hjorth, I.",
+      "database": "sage journals",
+      "source": "Work, Employment and Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Good gig, bad gig: autonomy and algorithmic control in the global gig economy",
+      "url": "https://doi.org/10.1177/0950017018785616",
+      "year": 2019
+    },
+    {
+      "authors": "Church, E. M.; Oakley, R. L.",
+      "database": "springer",
+      "source": "Electronic Commerce Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Etsy and the long-tail: how microenterprises use hyper-differentiation in online handicraft marketplaces",
+      "url": "https://doi.org/10.1007/s10660-018-9300-4",
+      "year": 2018
+    },
+    {
+      "authors": "Razaq, L.; Kolko, B.; Hsieh, G.",
+      "database": "acm",
+      "source": "Designing Interactive Systems Conference",
+      "source_site": "https://dl.acm.org/",
+      "title": "Making crafting visible while rendering labor invisible on the Etsy platform",
+      "url": "https://doi.org/10.1145/3532106.3533573",
+      "year": 2022
+    },
+    {
+      "authors": "Archer, C. J.; Delmo, K. M.",
+      "database": "taylor francis",
+      "source": "Communication Research and Practice",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Children's playbour as influencers on social media: an investigation into the legal and ethical issues surrounding kidfluencers",
+      "url": "https://doi.org/10.1080/22041451.2025.2523654",
+      "year": 2025
+    },
+    {
+      "authors": "Khater, M. N.; Ameer, H. H.; Almanasra, M.",
+      "database": "springer",
+      "source": "Humanities and Social Sciences Communications",
+      "source_site": "https://link.springer.com/",
+      "title": "When parents profit: child influencers, conflicted parental authorization, and the regulation of commercial sharenting",
+      "url": "https://doi.org/10.1057/s41599-026-10032-x",
+      "year": 2026
+    },
+    {
+      "authors": "Seo, J.; Ammari, T.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Governance and technological challenge in digital solidarity economies: a case study of a collaborative transportation platform in South Korea",
+      "url": "https://arxiv.org/pdf/2507.04166",
+      "year": 2025
+    },
+    {
+      "authors": "Abílio, L. C.",
+      "database": "scielo",
+      "source": "Estudos Avançados",
+      "source_site": "https://www.scielo.br/",
+      "title": "Uberização: a era do trabalhador just-in-time?",
+      "url": "https://doi.org/10.1590/s0103-4014.2020.3498.008",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A satellite dish can change the timetable of a rural school before it changes anyone's income. Lessons arrive with less delay, messages leave the village without a bus ride, and photographs of baskets, embroidery, clay figures, and carved wood can reach buyers who will never visit the local fair. The celebration usually stops at connection. Yet the first completed sale creates a harder sociological problem than the first downloaded lesson. Somebody must hold the marketplace account, somebody must receive the payout, and somebody must explain to a family why a photographed object became a smaller amount of money several weeks later. When the maker is a student and often a minor, that explanation is not a clerical detail. It is the point where digital inclusion either becomes recognised work with protected earnings or dissolves into adult discretion.\n\nRural schools in Brazil have long carried public promises with uneven buildings, transport, equipment, and connectivity [1]. A new link therefore enters an institution that is trusted precisely because other services are distant. Parents may accept a teacher holding sale money because the teacher already holds enrolment forms, meal lists, examination results, and news from the municipality. That trust is real social capital, but it is not an accounting system. Trust can make a pooled account feel safe while leaving no record that separates one child's basket from another child's embroidered cloth. The problem examined here is the gap between collective trust and individual attribution. The research question is direct: which payout arrangement lets a rural family verify consent, ownership, amount, and receipt when students sell crafts online?\n\nDigital inequality research warns that access is only the first threshold, because skills, uses, and outcomes remain stratified after a connection appears [2]. A satellite link equalises one input while leaving bank access, document possession, reading confidence, transport, and platform literacy unequal. One guardian may have a payment account and a phone that receives instant notifications. Another may share a handset, travel monthly to town, and depend on a neighbour to read a marketplace message. If all receipts enter a teacher's personal account, those inequalities become invisible inside a single balance. The school can then report gross sales as success while particular families cannot tell whether their own craft was paid, discounted, returned, or still waiting. Aggregate connection hides distributive failure.\n\nThis article makes a novel contribution by treating the payout ledger as a social institution rather than a spreadsheet accessory. The contribution is a new framework with three linked tests. First, consent must exist before a minor's craft, image, name, or story is listed for sale. Second, the payout holder must be named before the order, not chosen after money arrives. Third, every order must remain traceable from listing to family receipt without requiring the family to trust memory. These tests sound modest, but they separate a school market governed by rights from a well-meant cash pool governed by availability. They also protect teachers, who should never have to prove innocence from an undifferentiated account history.\n\nThe argument is theoretical and uses a declared invented composite, not fieldwork and not an estimate for any real school. Invented numbers are useful here because they make the audit logic checkable without exposing minors or pretending that a composite village was observed. The composite follows 120 completed craft orders, with 40 orders in each payout route and 100 net revenue units assigned to every order after marketplace and transport deductions. Equal order values remove price variation so that attribution, consent, delay, and dispute can be compared cleanly. Real craft prices vary, returns occur, and some objects are family rather than individual products. Those complications strengthen rather than weaken the need for records, because each one creates another reason why a pooled balance cannot speak for itself.\n\nThree routes organise the comparison. In the guardian-ledger route, a parent or legal guardian is named as payout holder for the student, consent is filed before listing, and each order receives a ledger line. In the pooled-sheet route, receipts enter a teacher account, but a monthly sheet records student, object, amount, and transfer date. In the unitemised-pool route, receipts also enter a teacher account, while families receive cash or transfers from memory, message fragments, and end-of-term reconciliation. None of these routes assumes dishonesty. The audit asks a stricter question: if everyone acts in good faith but memories differ, which arrangement can still prove what happened? Good faith is a virtue, not evidence.\n\nThe stakes extend beyond small sums. A student who sees a craft sold but cannot trace the money learns a lesson about platforms, adults, and the value of rural work. A guardian who signed nothing may discover that a child's photograph and first name helped sell an object to strangers. A teacher who pooled funds to solve a banking problem may become personally answerable for marketplace fees, refunds, exchange delays, and family suspicion. Conversely, a clear ledger can teach bookkeeping, consumer rights, pricing, and cooperative governance through a real but bounded school activity. The satellite dish brings the market closer. The ledger decides whether the village can negotiate with that market on documented terms."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The second-level digital divide concerns what people can do once they are online, including searching, evaluating, creating, and completing transactions [3]. Selling crafts requires more than uploading a photograph. A seller must describe materials honestly, estimate dispatch time, answer complaints, protect personal data, reconcile fees, and recognise when a buyer message is fraudulent. Students may master the visible interface faster than adults while lacking legal capacity to hold every account or contract. Guardians may hold legal authority while lacking confidence with passwords, notifications, or digital receipts. This split between operational skill and legal standing is the social core of the payout problem. Neither the student's fluency nor the guardian's signature alone completes a safe transaction.\n\nEvidence from a rural Brazilian digital-literacy intervention shows that structured teaching can raise technology-use competence among elementary students [4]. That finding matters because a school craft shop should be a curriculum, not merely a revenue device attached to lessons. Students can learn photography without publishing identifying details, pricing without hiding labour time, and record keeping without turning classmates into competitors. Guardians also need a learning route that does not shame low literacy or shared-phone households. A paper copy of the ledger, read aloud at a family meeting, may include people whom an application dashboard excludes. Digital inclusion that requires every guardian to become a confident platform user before receiving money reproduces the inequality it claims to solve.\n\nBrazilian research on platformisation shows how digital platforms reorganise control over work while presenting dependence as flexibility [5]. A craft marketplace is gentler than a delivery application, yet it still sets listing rules, search visibility, fee schedules, payout timing, dispute categories, and account eligibility. The school does not negotiate those terms as an equal. If the account belongs to a teacher because students cannot satisfy platform requirements, platform governance quietly selects the adult as the economic person. The makers become suppliers behind an account they cannot inspect. That arrangement may be practical, but it should be recognised as a governance choice with consequences for ownership and voice. Naming it honestly allows safeguards to be designed instead of improvised after a dispute.\n\nStudies of remote gig work find autonomy and algorithmic control operating together, with flexibility accompanied by low pay, isolation, and irregular hours [6]. Craft selling differs because objects, family traditions, and school supervision shape the work. Still, ratings, response-time expectations, and search rankings can pressure students to answer buyers at night or accept rushed orders before examinations. A payout audit therefore cannot separate money from time. If a guardian receives 100 units but the student spent twelve evenings messaging buyers and remaking a damaged piece, the transaction may be correctly attributed and still educationally harmful. Consent should cover working time, photography, dispatch duties, and the right to pause listings during assessment periods. The ledger needs a time and consent column, not only a money column.\n\nHandmade marketplaces reward differentiation, story, and perceived authenticity [7]. Those qualities help rural crafts escape direct price comparison with factory goods. They also create a temptation to sell the maker's biography along with the object. A listing may say that a named fourteen-year-old wove a basket after school to help her grandmother. Such a story can raise the price while exposing identity, poverty, and family circumstances to strangers. The ethical question is not whether stories have value. It is who authorises the story, who can withdraw it, and who receives the premium it creates. Guardian consent that covers only the object but not the narrative leaves the most valuable platform asset ungoverned.\n\nResearch with small craft sellers shows that platforms make products visible while rendering much seller labour invisible [8]. Photography, packaging, message answering, queueing for transport, and correcting addresses rarely appear in the final price. In a rural school, that invisible labour may be divided among student, guardian, teacher, and an older sibling with a motorcycle. A pooled payout can erase those contributions twice, first by paying one account and then by treating the transfer as the whole story. An itemised ledger can record who made, photographed, packed, and dispatched each object. Such detail supports fair division when a craft is a family product and prevents the account holder from appearing to be the sole producer. Visibility is not vanity; it is evidence for distribution.\n\nChild-influencer research exposes a related mismatch between children's economic contribution and adult control of accounts, contracts, and earnings [9]. A craft student is not an influencer, and the sums are usually smaller. The structural resemblance remains instructive. Adults may authorise participation, manage the account, receive revenue, and hold the records needed to challenge any later claim. Recent legal scholarship describes this combination as conflicted parental authorisation when the authorising adult also profits or controls the evidence [10]. In the school setting, the conflict can involve a guardian, a teacher, or both. Protection therefore requires separation of roles where possible: consent giver, account holder, ledger keeper, and dispute reviewer should not collapse into one unreviewable person.\n\nThe theoretical claim follows from these strands. Connectivity changes the scale of exchange, platform rules select the accountable account holder, and family or school trust fills gaps left by formal records. Where records are weak, the person with account access gains practical power over timing and explanation, even without intending exploitation. Where consent, attribution, and receipt are documented before disputes arise, power becomes contestable. Sociology should therefore audit the mundane artefacts of inclusion: consent forms, ledger lines, payout names, transfer dates, and paper copies. These artefacts reveal whether a rural student is recognised as a maker with rights or merely used as local colour in a digital success story.\n\nA further distinction separates ownership of the object from ownership of the proceeds. A basket may belong to a family, be photographed by a student, be listed through a teacher account, and be paid to a guardian. Each verb points to a different person, yet platform systems usually recognise only the account holder. Sociology needs language for this fragmentation because harm can occur without any single actor claiming the whole product. The maker loses attribution, the guardian loses timely receipt, the teacher gains unwanted liability, and the platform retains fees regardless of local confusion. A ledger reconnects the fragmented chain in a form that non-specialists can inspect. It does not create property rights from nothing. It records the rights and divisions that participants claim to have agreed before commercial value appeared.\n\nRecognition also matters independently of distribution. A student may receive the correct amount and still be erased if the listing presents the craft as anonymous rural charm or credits only the school brand. Conversely, public recognition without payment control can become exposure. The guardian-ledger model joins recognition to entitlement by naming the maker in the internal record while limiting public identification. Families can choose a collective signature, a first name, or no personal story at all. That choice should not reduce the payout share. When authenticity premiums depend on biography, the person supplying the biography must share in deciding its use and value. Otherwise the market rewards the most exposed child rather than the most skilled maker."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built around a declared invented composite. No student, guardian, teacher, school, marketplace, or village was observed for this article. The composite contains 120 completed orders for student-made or student-assisted crafts after satellite internet reaches a rural school. Each order is assigned 100 net revenue units after platform fees, payment charges, packaging, and transport deductions. Using units rather than currency avoids implying a price level for any real craft or region. Equal net values also isolate governance from product desirability. A basket and an embroidered cloth may differ artistically, but the audit asks whether either family's entitlement can be traced.\n\nSelection follows three payout routes with 40 orders each. Route A is the guardian-ledger route. A guardian is named before listing, consent covers object, image, story, time, and payout destination, and every order receives one ledger line. Route B is the pooled-sheet route. A teacher account receives all payouts, while a monthly sheet records maker, object, net amount, and family transfer date. Route C is the unitemised-pool route. A teacher account receives payouts, but allocation depends on messages, memory, cash envelopes, and end-of-term reconciliation. The routes are ideal types. Real schools may mix them, change practice mid-term, or use a cooperative account. Ideal types clarify which safeguard does the protective work.\n\nThe protocol defines a correctly closed order through four criteria. Consent must be documented before listing. The maker or family entitled to the proceeds must be identified. The full 100 net units must reach that family or an agreed school fund share must be recorded before sale. Receipt must occur within 45 days of the completed order, and the family must be able to inspect a record connecting object, amount, and date. An order failing any criterion is not counted as correctly closed, even if money eventually moves. This strict definition prevents late informal payment from being reclassified as good governance. It also separates eventual generosity from auditable entitlement.\n\nData inputs are stated as assumptions so that every calculation can be checked. Correct closure is assumed for 38 orders in route A, 28 in route B, and 16 in route C. Mean days to family receipt among correctly closed orders are 5, 13, and 26 days respectively. Orders not correctly closed are censored at 45 days for delay accounting. Documented consent before listing is assumed for 40, 32, and 20 orders across the three routes. Disputes about attribution, timing, or amount are assumed for 1, 5, and 11 orders. These values are not findings from a sample. They are a transparent numerical model used to test whether the proposed audit categories produce coherent comparisons.\n\nAnalysis compares rates, totals, delay burden, consent coverage, dispute frequency, and revenue units at risk. Sensitivity analysis asks how many additional orders would close correctly if the guardian-ledger rate applied to all 120 orders. A second sensitivity calculation asks how many disputes would remain if the route A dispute rate applied across the composite. These counterfactuals are arithmetic illustrations, not causal estimates. They show the scale of governance loss under the stated assumptions without claiming that changing a form automatically changes behaviour. Implementation would still require guardian meetings, accessible language, account access, teacher time, and a dispute process that families trust.\n\nCooperative governance research warns that community ownership language can coexist with power concentrated in sponsors or external firms [11]. The audit therefore treats a school cooperative label as insufficient evidence of protection. A cooperative account still needs named signatories, member inspection rights, minutes, and a rule for minors' earnings. Brazilian platform-work scholarship likewise shows how just-in-time management can shift waiting and risk onto workers [12]. In craft selling, waiting appears as payout delay, unpaid message time, and families financing materials before reimbursement. The method records those burdens instead of counting only completed sales. A market that pays late and explains poorly has not included the maker merely because a parcel left the village.\n\nExclusion criteria are equally important. The composite excludes cancelled orders, fraudulent buyers, tax treatment, customs, intellectual-property claims over traditional designs, and safeguarding incidents unrelated to payout. Those exclusions limit the conclusion. They do not make the audit trivial, because a school must solve attribution before it can responsibly scale into those harder problems. The method also excludes any recommendation that minors hold accounts in violation of platform or banking rules. Guardian naming is proposed as a documented entitlement route, subject to local law and institutional advice. Where a guardian lacks documents or an account, the safeguard should be a supervised cooperative or school-fund arrangement with itemised sub-ledgers, not silent pooling.\n\nReplicability rests on the stated inputs and definitions. Another reader can change the closure counts, delay means, consent coverage, or dispute assumptions and recalculate every result. That openness is the point of an invented composite in a theoretical article. It offers a disciplined thought experiment while refusing to borrow authority from unobserved fieldwork. The empirical question for later research is whether real schools using guardian ledgers achieve higher correct closure without excluding guardians who lack accounts, documents, or digital confidence. Until such evidence exists, the claim remains conditional: if records differ as assumed, attribution and dispute outcomes differ in the calculated direction.\n\nThe audit also records three implementation costs that a real programme would need to budget. Guardian meetings take transport and time, especially during harvest or care work. Ledger maintenance takes teacher or cooperative staff time that should not be donated invisibly after lessons. Paper copies, accessible explanations, and dispute review require materials and a named reviewer. These costs do not invalidate the guardian-ledger route, but they prevent a false comparison in which safeguards appear free and pooling appears efficient only because its costs are transferred to families as waiting, uncertainty, and conflict. A fair pilot would count staff minutes per order beside closure rate. It would also count guardian travel for consent and cash receipt, because inclusion that depends on unpaid journeys is not equally available to every household."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show a steep governance gradient across the three payout routes. Guardian-ledger orders close correctly in 38 of 40 cases, a rate of 95 percent. Pooled-sheet orders close correctly in 28 of 40 cases, or 70 percent. Unitemised-pool orders close correctly in only 16 of 40 cases, or 40 percent. Across the composite, 82 of 120 orders meet every criterion, giving an overall correct-closure rate of 68.3 percent. The remaining 38 orders represent 3,800 net revenue units whose entitlement, timing, consent, or inspectability fails the audit definition. Those units are not assumed stolen. They are units that cannot be proved to have reached the right family in the right way and time.\n\nThe contrast between routes B and C shows why a monthly sheet matters even when money remains pooled. Itemisation raises correct closure from 40 percent to 70 percent under the assumptions, because a family can point to a line rather than reconstruct a conversation. Yet route B still leaves 12 orders incorrectly closed. Pooling creates a delay between platform payout and family transfer, and the sheet may be completed after the teacher has already allocated cash for another purpose. A record written after allocation is weaker than a ledger line created before listing. Timing of documentation is therefore a safeguard in itself. Records should constrain decisions, not merely narrate them afterwards.\n\nRoute A performs best because three protections coincide. Consent precedes exposure, the payout holder is named before revenue exists, and the ledger connects object to family without passing through an undifferentiated balance. The two failures in route A are important because they prevent a technological fairy tale. A guardian may change phone numbers, a transfer may be rejected, a family may dispute whether an object was individual or collective, or a student may withdraw consent after a listing photograph circulates. Even the strongest route needs correction procedures. The audit standard is not perfection. It is whether failures become visible early enough to repair without accusing a teacher or guardian from memory alone.\n\nDelay results reinforce the attribution finding. Among correctly closed orders, mean receipt time rises from 5 days in route A to 13 days in route B and 26 days in route C. Weighted across the 82 correctly closed orders, total receipt time is 970 order-days, or about 11.8 days per correctly closed order. When incorrectly closed orders are censored at 45 days, total delay burden reaches 2,680 order-days across 120 orders, or 22.3 days per order. Waiting is not neutral for a household that bought thread, clay, transport, or packaging before the sale. Platform inclusion can quietly turn poor families into creditors who finance stock while adults and systems hold the proceeds.\n\nConsent coverage follows the same pattern but is not identical to payment success. Documented consent before listing covers all 40 guardian-ledger orders, 32 pooled-sheet orders, and 20 unitemised orders. The composite total is 92 of 120, or 76.7 percent. Thus 28 listings proceed without documented consent under the assumptions. Some guardians may have agreed verbally and happily. The audit still marks the order unprotected because verbal agreement cannot specify image use, story wording, working time, withdrawal rights, or payout destination after memories diverge. Consent is not a signature fetish. It is a shared record of boundaries made before commercial pressure begins.\n\nDisputes occur in 1 guardian-ledger order, 5 pooled-sheet orders, and 11 unitemised orders. The total is 17 disputes among 120 orders, or 14.2 percent. A dispute should not be read only as failure. In a healthy system, a family can dispute because a record exists and a reviewer can compare claim with evidence. In route C, by contrast, dispute may be the first moment when allocation becomes visible at all. The same count therefore has different meanings across routes. Route A disputes test correction. Route C disputes expose missing architecture. Schools should track dispute resolution time and outcome, not suppress complaints to protect a success narrative.\n\nSensitivity calculations clarify the possible scale of reform without overstating causality. If the 95 percent guardian-ledger closure rate applied to all 120 orders, 114 orders would close correctly instead of 82. That is 32 additional correctly closed orders and 3,200 fewer revenue units at audit risk. If the route A dispute rate of 1 in 40 applied across the composite, expected disputes would be 3 rather than 17. These are arithmetic counterfactuals from invented inputs, not promises. A real guardian-ledger policy could fail if guardians cannot open accounts, forms are incomprehensible, or teachers receive no time to maintain records. The calculation identifies what must be implemented well, not what a label guarantees.\n\nThe findings speak back to digital-divide theory by adding entitlement traceability as an outcome measure [2]. Counting connected schools, listings, or gross sales misses whether makers can prove and receive value. Skills research likewise needs a legal-administrative dimension: a student may operate the shop interface while a guardian holds payout rights and a teacher holds platform credentials [3]. Digital literacy should include reading a fee statement, checking a ledger line, and knowing how to withdraw a listing. Those are civic skills for platform society. A rural school that teaches them converts satellite access into bargaining capacity rather than dependence on whichever adult owns the account.\n\nPlatformisation theory also gains a concrete mechanism [5]. Control does not arrive only through algorithms, ratings, or fees. It arrives through the mundane requirement that one eligible person must be the account holder. That requirement can transfer practical ownership from many makers to one intermediary. The transfer is especially sensitive where makers are minors and families have unequal banking access. A guardian ledger does not abolish platform power, but it limits the intermediary's discretion inside the school. It creates a counter-record that can be shown to families, auditors, and platform support. Counter-records are a modest form of power for communities that cannot rewrite marketplace terms.\n\nCraft-marketplace research helps explain why story consent belongs in the same ledger as money [7]. Authenticity can raise prices, but the premium may be captured by the account holder if the maker's contribution is not itemised. Invisible labour research adds that photography, messaging, packing, and transport should be recognised before proceeds are divided [8]. A family craft may involve a grandmother's design, a student's weaving, a sibling's dispatch trip, and a teacher's listing work. The ledger should record the agreed division before sale, including any school-fund contribution. Otherwise, the final transfer invites retrospective claims about whose labour mattered most.\n\nChild-protection scholarship supplies the strongest reason not to treat adult convenience as consent [9]. The adult who authorises, manages, receives, and records holds too many roles at once [10]. Separation can be practical rather than bureaucratic. A guardian signs consent, a named holder receives payout, a student and teacher maintain the ledger, and a school council member reviews disputes monthly. Paper copies stay at school and with the family. Photographs avoid school uniforms, location signs, and full names unless a specific safeguarding review approves them. Listings pause during examinations. These rules protect the educational purpose of the shop and give families a route to say no without opposing the school.\n\nCooperative language should be tested against these artefacts [11]. A cooperative that cannot show a member her child's ledger line is cooperative in name only. Conversely, a guardian-ledger system can operate inside a cooperative account where banking access is unequal. The cooperative holds funds, but sub-ledgers preserve individual entitlement, consent status, and transfer dates. Two signatories approve withdrawals, and monthly totals reconcile platform payouts against family receipts. This hybrid answers the exclusion risk in route A. Guardians without accounts are not pushed back into silent pooling; their entitlement remains named even when cash delivery requires supervision.\n\nThe just-in-time warning from Brazilian platform-work research also applies to school commerce [12]. Buyers may expect instant replies, platforms may release money slowly, and families may wait while materials costs are already sunk. A school should therefore cap listings, batch dispatch days, publish response hours, and refuse rush orders that invade study or rest. Payout delay should be reported beside sales revenue in every school presentation. If leaders celebrate gross merchandise value while families wait 26 days for uncertain transfers, the satellite link has modernised extraction rather than inclusion. The audit reverses that hierarchy by making receipt, consent, and dispute resolution the headline indicators.\n\nSeveral limits bound the argument. The composite assumes completed orders, equal net values, and no fraud, tax, customs, or design-ownership conflict. It does not estimate real rates for Brazil or any other country. It also does not settle the legal form a school should use, because account eligibility, child-work rules, cooperative law, and safeguarding duties vary by jurisdiction. Those limits require local legal and institutional advice before implementation. They do not erase the theoretical result. Under transparent assumptions, earlier consent, named payout holding, and itemised records dominate pooled memory on closure, delay, and disputes. Any real programme claiming digital inclusion through student craft sales should have to show equivalent evidence.\n\nThe distribution of failure deserves attention because averages can hide who bears governance risk. In route C, 24 of 40 orders fail correct closure, so failure is the normal experience rather than an exception. Families with stronger literacy, closer kinship to school staff, or easier transport may still recover money through informal pressure. Families farther from the school, with less confidence in questioning a teacher, may accept delay or partial explanation. The composite does not model those social differences, which means its route comparison may understate inequality inside the unitemised pool. A real audit should disaggregate closure by distance, guardian account access, gender of maker, disability, and whether the craft is individual or family produced. Without disaggregation, a school could raise its average while leaving the most marginal families in the weakest route.\n\nTeacher protection is another result that should not be treated as secondary. In pooled routes, the teacher becomes banker, salesperson, record keeper, complaint desk, and suspect. That concentration is unfair even when families trust the individual teacher. A guardian ledger or cooperative sub-ledger gives the teacher a defensible boundary: platform payout, ledger line, and family receipt either match or reveal a specific error. The same record that empowers families also exonerates honest staff. Schools often resist documentation because it feels like distrust. The audit suggests the opposite. Documentation is how trust survives staff turnover, memory loss, platform changes, and the arrival of a new principal who did not witness verbal agreements.\n\nPricing policy interacts with payout governance in a way the equal-unit model deliberately brackets. If crafts are underpriced to attract buyers, correct attribution of a tiny amount can still exploit student and family labour. If prices rise through storytelling, consent and premium sharing become more important. A school should therefore publish a simple pricing rule covering materials, labour time, transport, platform fees, and any school-fund share. Students can learn percentages through that rule while guardians see why gross price and family receipt differ. The ledger line should show gross amount, each deduction, and net entitlement. Hidden deductions are a common source of suspicion because families compare the listing price with cash received and infer loss where fees may explain the gap."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit whose name receives the money when rural students sell crafts online after satellite internet reaches their school. The method used a declared invented composite of 120 orders, three payout routes, explicit consent criteria, and checkable calculations rather than unobserved fieldwork. The results show correct closure for 95 percent of guardian-ledger orders, 70 percent of pooled-sheet orders, and 40 percent of unitemised-pool orders. Overall, 82 of 120 orders closed correctly, consent was documented before listing in 92 cases, and 17 orders produced disputes. Delay also rose across the routes, from a mean of 5 days to 13 days and then 26 days among correctly closed orders.\n\nThe conclusion is that satellite internet creates a school market only when guardian consent, a named payout holder, and an itemised ledger travel with every craft order. Connection without entitlement traceability leaves students visible as makers while adults control account, revenue, and evidence. A monthly sheet improves pooled practice, but it cannot fully repair allocation decisions made before records exist. Guardian naming performs best in the composite, provided that families without accounts receive a cooperative or supervised alternative with named sub-ledgers. Protection must include the least banked guardian, not only the easiest family to document.\n\nThis contribution offers a new framework for evaluating rural digital inclusion through consent, attribution, receipt time, and dispute repair. It extends digital-divide analysis from access and skills toward provable outcomes for minors who contribute economic value [2]. It also gives schools a practical audit language that protects teachers from suspicion and families from dependence on memory. Before listing a student's craft, a school should record who consented, what image and story may be used, who made and dispatched the object, where payout will go, and how a dispute will be reviewed. After sale, the ledger line should close only when the family can inspect amount and receipt date.\n\nFuture empirical research should compare real schools that adopt guardian ledgers, cooperative sub-ledgers, and pooled sheets, while measuring exclusion as carefully as closure. Researchers should ask whether forms are understood, whether guardians can withdraw consent, whether students lose study time, and whether traditional designs are protected. They should also record teacher workload, because an unfunded ledger duty can become another invisible burden. Until such evidence is available, the prudent claim is conditional and practical. If a rural school cannot trace a craft order from consent to family receipt, it should pause sales and repair the ledger before celebrating connectivity. The dish brings buyers closer; the ledger lets the village answer them as rights holders.\n\nThe policy implication is modest enough to implement and strict enough to matter. No listing without documented consent, no payout without a named holder, no closure without an inspectable ledger line, and no celebration of sales without reporting receipt time and disputes. Those four rules translate satellite access into accountable exchange. They also give rural students a first experience of platform work in which their labour, image, and earnings are treated as rights rather than resources for adult convenience. A school that follows them may sell fewer crafts at first. It will teach a more durable lesson about markets, evidence, and dignity.\n\nThat discipline also changes how success should be announced to the wider community. A school report should not lead with the number of listings or the gross value of parcels dispatched. It should lead with the share of orders closed correctly, the median wait for family receipt, the number of consent withdrawals honoured, and the time taken to repair disputes. Those indicators tell guardians whether the market respects their children. They tell students whether careful record keeping has public value. They tell teachers where support is needed before small delays become accusations. Satellite internet is the visible novelty, but accountable receipt is the social achievement worth counting."
+    }
+  ],
+  "slug": "rural-school-satellite-craft-payout-guardian-ledger-consent-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite payout outcomes for 120 rural student craft orders across three routes.",
+      "rows": [
+        [
+          "Payout route",
+          "Orders",
+          "Correctly closed",
+          "Closure rate",
+          "Mean days if closed"
+        ],
+        [
+          "Guardian named with itemised ledger",
+          "40",
+          "38",
+          "95 percent",
+          "5"
+        ],
+        [
+          "Teacher pool with monthly sheet",
+          "40",
+          "28",
+          "70 percent",
+          "13"
+        ],
+        [
+          "Teacher pool without itemisation",
+          "40",
+          "16",
+          "40 percent",
+          "26"
+        ],
+        [
+          "All routes",
+          "120",
+          "82",
+          "68.3 percent",
+          "11.8 weighted"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real school, student, guardian, teacher, or marketplace."
+    },
+    {
+      "caption": "Consent, disputes, delay burden, and sensitivity checks in the invented composite audit.",
+      "rows": [
+        [
+          "Measure",
+          "Guardian ledger",
+          "Pooled sheet",
+          "Unitemised pool",
+          "All routes"
+        ],
+        [
+          "Consent documented before listing",
+          "40 of 40",
+          "32 of 40",
+          "20 of 40",
+          "92 of 120"
+        ],
+        [
+          "Disputes",
+          "1",
+          "5",
+          "11",
+          "17 of 120"
+        ],
+        [
+          "Delay order-days with censoring at 45",
+          "280",
+          "904",
+          "1496",
+          "2680"
+        ],
+        [
+          "Revenue units not correctly closed",
+          "200",
+          "1200",
+          "2400",
+          "3800"
+        ],
+        [
+          "Sensitivity at guardian-ledger rate",
+          "95 percent closure",
+          "114 of 120 if applied to all",
+          "32 added closures",
+          "3 expected disputes"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "Whose Name Receives the Money? Guardian Payout Ledgers for Rural Students Selling Crafts After Satellite Internet"
+}
