@@ -1,0 +1,273 @@
+{
+  "abstract": "The objective of this article is to audit what three months of sickness cost an informal market vendor beyond the income that stops. The method is a theoretical audit of a declared invented composite with twelve absent weeks, a weekly pitch fee, a possible substitute worker and two hundred regular clients. The results show that shuttering the stall while paying to retain the pitch creates a cash gap of 6,240 units after savings, against 3,520 units when a substitute trades from week five. Client loss also differs sharply, leaving 80 regulars after closure and 144 after substitution, so recovery takes about twelve weeks in one case and six in the other. Sensitivity tests show that even a low-margin substitute can remain worthwhile when client trust is preserved, while fee waivers and partial sick benefits each close a different part of the gap. The conclusion is that sickness protection for informal workers must defend three assets at once: household income, the trading place and the client route that makes return possible.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the vendor, market, family, substitute, clients, counts, delays and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Baseline weekly net: 2,400 - 1,440 - 120 - 80 = 760 units",
+    "Forgone net income: 12 x 760 = 9,120 units",
+    "Shuttered cash gap: 7,200 + 1,440 - 2,400 = 6,240 units",
+    "Substitute weekly net: 1,800 - 1,080 - 120 - 80 - 300 = 220 units",
+    "Substitute episode stall cash: 8 x 220 - 4 x 120 = 1,280 units",
+    "Client retention: 200 - 120 = 80 shuttered; 200 - 40 - 16 = 144 with substitute",
+    "Return net: 80 x 4.80 - 200 = 184 units; 144 x 4.80 - 200 = 491.20 units",
+    "Recovery debt: 0.5 x 576 x 12 = 3,456 units; 0.5 x 268.80 x 5.6 = 752.64 units",
+    "Break-even substitute sales: 500 / 0.40 = 1,250 units, which is 52.1 percent of 2,400"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "informal worker",
+    "sickness absence",
+    "market pitch retention",
+    "substitute labour",
+    "client route decay",
+    "social protection"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T06:54:31Z",
+  "references": [
+    {
+      "authors": "OECD; International Labour Organization",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Tackling Vulnerability in the Informal Economy",
+      "url": "https://doi.org/10.1787/939b7bcd-en",
+      "year": 2019
+    },
+    {
+      "authors": "Bonnet, F.; Vanek, J.; Chen, M. A.",
+      "database": "wiego",
+      "source": "WIEGO and International Labour Organization",
+      "source_site": "https://www.wiego.org/",
+      "title": "Women and Men in the Informal Economy: A Statistical Brief",
+      "url": "https://www.wiego.org/research-library-publications/women-and-men-informal-economy-statistical-brief/",
+      "year": 2019
+    },
+    {
+      "authors": "Chen, M. A.",
+      "database": "wiego",
+      "source": "WIEGO Working Paper No. 1",
+      "source_site": "https://www.wiego.org/",
+      "title": "The Informal Economy: Definitions, Theories and Policies",
+      "url": "http://www.wiego.org/wp-content/uploads/2019/09/Chen_WIEGO_WP1.pdf",
+      "year": 2012
+    },
+    {
+      "authors": "Kalleberg, A. L.",
+      "database": "sage journals",
+      "source": "American Sociological Review",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Precarious Work, Insecure Workers: Employment Relations in Transition",
+      "url": "https://doi.org/10.1177/000312240907400101",
+      "year": 2009
+    },
+    {
+      "authors": "Fernandes, R. C. P.",
+      "database": "scielo",
+      "source": "Cadernos de Saude Publica",
+      "source_site": "https://www.scielo.br/",
+      "title": "The multidimensional construct of precarious work, the future of work, and workers' health",
+      "url": "https://doi.org/10.1590/0102-311XEN100522",
+      "year": 2023
+    },
+    {
+      "authors": "Dias, E. C.; Oliveira, R. P.; Machado, J. H.; Minayo-Gomez, C.; Perez, M. A. G.; Hoefel, M. G. L.; Santana, V. S.",
+      "database": "scielo",
+      "source": "Cadernos de Saude Publica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Employment conditions and health inequities: a case study of Brazil",
+      "url": "https://doi.org/10.1590/S0102-311X2011001200016",
+      "year": 2011
+    },
+    {
+      "authors": "Williams, C. C.; Lansky, M. A.",
+      "database": "wiley",
+      "source": "International Labour Review",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Informal employment in developed and developing economies: Perspectives and policy responses",
+      "url": "https://doi.org/10.1111/j.1564-913X.2013.00196.x",
+      "year": 2013
+    },
+    {
+      "authors": "Granovetter, M. S.",
+      "database": "jstor",
+      "source": "American Journal of Sociology",
+      "source_site": "https://www.jstor.org/",
+      "title": "The Strength of Weak Ties",
+      "url": "https://doi.org/10.1086/225469",
+      "year": 1973
+    },
+    {
+      "authors": "Hennington, E. A.",
+      "database": "scielo",
+      "source": "Saude em Debate",
+      "source_site": "https://www.scielo.br/",
+      "title": "Care work on the health agenda: Invisibility, overload, and strain on female workers",
+      "url": "https://doi.org/10.1590/2358-28982025E210430I",
+      "year": 2025
+    },
+    {
+      "authors": "Busso, M.; Camacho, J.; Messina, J.; Montenegro, G.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://journals.plos.org/",
+      "title": "Social protection and informality in Latin America during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1371/journal.pone.0259050",
+      "year": 2021
+    },
+    {
+      "authors": "Almeida, W. S.; Szwarcwald, C. L.; Malta, D. C.; et al.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Epidemiologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Changes in Brazilians' socioeconomic and health conditions during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1590/1980-549720200105",
+      "year": 2020
+    },
+    {
+      "authors": "International Labour Organization",
+      "database": "ilo",
+      "source": "International Labour Organization",
+      "source_site": "https://www.ilo.org/",
+      "title": "World Social Protection Report 2020-22: Social protection at the crossroads - in pursuit of a better future",
+      "url": "https://www.ilo.org/publications/flagship-reports/world-social-protection-report-2020-22-social-protection-crossroads-%E2%80%93",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A market stall looks simple from the aisle. Crates arrive before dawn, prices are called aloud, and regulars stop without checking a sign. The simplicity hides a fragile bundle of assets. One asset is the vendor's body, which lifts, stands and remembers. Another asset is the pitch, a few square metres held by habit, fee and neighbourly recognition. A third asset is the client route, built from repeated greetings, small credit, remembered preferences and trust. Sickness attacks all three assets at different speeds. Income stops at once. The pitch fee continues weekly. Clients drift away gradually, then settle into new routines elsewhere.\n\nThe problem addressed here is that sickness among informal workers is usually counted only as lost earnings. That count is necessary, but it is incomplete. A vendor who returns after three months does not simply resume the old week. The stall may have been reassigned. The best corner may belong to someone else. Regulars may have learned another stall, another price and another face. Recovery therefore has a second price after the illness itself. This article makes that second price visible and auditable.\n\nInformality is not a small residual category. Joint OECD and ILO work describes vulnerability in the informal economy as a combined problem of low income, occupational risk and weak protection [1]. Statistical work by Bonnet, Vanek and Chen likewise treats informal employment as a large share of world work without work-based social protection [2]. Chen's conceptual account stresses that informal workers are linked to formal firms, formal rules and urban markets rather than sealed outside them [3]. A market pitch is exactly such a link. It is informal in protection, yet governed by fees, timetables, inspectors, suppliers and customers.\n\nThe contribution of this article is a stall-level audit protocol. It separates four ledgers that are often merged into one sad total. The first ledger is forgone net income during absence. The second ledger is the retention cost of keeping the pitch while earning nothing. The third ledger is substitute labour, including its wage, its lower sales and its protective effect on clients. The fourth ledger is route decay, meaning the loss of regular clients and the rebuilding time after return. Separating the ledgers matters because each one suggests a different remedy.\n\nA sick benefit answers the first ledger. A pitch-fee waiver or protected absence rule answers the second. A recognised substitute arrangement answers the third. A return plan, client communication and gradual reopening answer the fourth. If policy sees only lost income, it will design only one instrument. The vendor, however, faces four clocks running at once. Household bills run weekly. The pitch fee runs weekly. Client habits decay weekly. The body recovers on its own slower timetable.\n\nThe case used here is an invented composite, declared as such. It is not a real vendor, market, family or municipality. Its numbers are round, transparent and chosen so that every step can be checked by hand. The composite vendor sells food goods at a weekly market pitch. Before illness, weekly sales are 2,400 units. Stock costs 1,440 units, the pitch fee is 120 units and transport is 80 units. Weekly net income is therefore 760 units. The vendor then becomes sick for twelve weeks, roughly three months, with no sick pay and no social security benefit.\n\nTwo strategies are compared. In the shuttered strategy, the stall stays closed for twelve weeks while the family pays the pitch fee to retain the place. In the substitute strategy, the first four weeks are also closed, because a trusted substitute must be found, briefed and accepted by neighbours. From week five to week twelve, a substitute trades at lower sales and receives a weekly wage. Both strategies protect the pitch. They differ in cash flow, client retention and recovery time. A third possibility, abandoning the pitch, is discussed as a boundary case rather than modelled in full.\n\nThe research question is precise. How much of the cost of sickness is income loss, how much is asset defence, and how much is delayed recovery after the vendor returns? The answer is developed through arithmetic, sensitivity tests and sociological interpretation. Numbers alone cannot capture shame, fear or family conflict. Yet numbers can prevent a common error. That error is treating return to work as the end of the episode. For an informal vendor, return is often the start of a second, quieter episode of rebuilding.\n\nThis framing also speaks to school sociology under skill EM13CHS402. Students are asked to analyse work and income indicators across spaces and times. Indicators become more truthful when they include place, clientele and time to recovery. A monthly income figure can hide a lost pitch. An employment status can hide a vanished route. The audit below shows how one household episode connects stratification, inequality and social mobility. It also shows why protection must arrive before assets dissolve, not after.\n\nA further reason to separate the ledgers is moral clarity. Families often describe the episode afterwards as bad luck, debt or personal failure. Those words hide the institutional choices that shaped the loss. A market rule decided whether absence kept the pitch. A benefit rule decided whether sickness brought any income. A neighbourhood norm decided whether a substitute was trusted. A client habit decided how fast the route dissolved. Sociology should name those decision points. Naming them turns private misfortune into a set of arrangements that can be redesigned.\n\nThe vendor in the composite is deliberately ordinary. No rare skill, large capital or dramatic biography is required. Ordinary competence is exactly what unprotected absence puts at risk. A route built over years can decay in twelve weeks. A pitch held by weekly payment can vanish after a short arrears. The speed of loss is the inequality mechanism. Formal workers usually receive time to recover inside an institution. Informal workers must buy that time while their assets keep charging rent."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Precarious work theory gives the first lens. Kalleberg defines precarious work through uncertainty, unpredictability and risk from the worker's point of view [4]. The composite vendor fits that definition even in a good week. Sales depend on weather, prices, health, transport and the mood of a market morning. No employer absorbs a bad week. No contract converts sickness into paid leave. Risk is therefore privatised inside the household. When illness arrives, the family becomes insurer, nurse, debt manager and business continuity team at the same time.\n\nFernandes argues that precarious work is multidimensional, joining unstable relations, inadequate income and insufficient rights or protection [5]. That multidimensional view is essential here. The vendor's problem is not only a low weekly net of 760 units. It is also the absence of a right to be absent. A formal employee may hold a post while sick. The informal vendor must purchase absence by paying the pitch fee without trading. Presence is the normal proof of entitlement. Absence must be explained, paid for and socially defended.\n\nBrazilian research on employment conditions and health inequities shows how informal workers often lack social insurance and other benefits [6]. Dias and co-authors connect that lack to wider inequalities in health and work. Their account warns against treating informality as a personal preference alone. Many workers enter informal trade because formal jobs are scarce, distant, rigid or poorly paid. Once inside, they build real skill and real clientele. The tragedy of sickness is that it can erase accumulated competence without any formal dismissal ever occurring.\n\nWilliams and Lansky review competing explanations of informal employment and the policy responses attached to them [7]. Their discussion is useful because it resists a single story. Informality can be survival, evasion, exclusion, entrepreneurship or a mixture of all four. The composite vendor is neither a romantic entrepreneur nor a passive victim. The vendor has built a route, negotiated a pitch and learned prices. Those achievements are genuine. They are also uninsured. Policy that only urges formalisation may miss the immediate need to protect assets during a health shock.\n\nSocial capital theory gives the second lens. Granovetter's classic argument shows how weak ties carry information and opportunity between social circles [8]. A market route is made of many weak ties repeated until they feel strong. The vendor knows who buys greens on Saturday, who needs credit until payday and who prefers unripe fruit. Each tie is small. Together they form a dependable weekly flow. When the stall closes, those ties do not wait politely. Clients form new weak ties with neighbouring stalls. Return then requires winning back attention, not merely reopening a shutter.\n\nThe pitch itself is also social capital made spatial. A good pitch sits where feet already pass. Neighbours watch the stall during a short absence. Suppliers know where to deliver. Clients navigate by landmarks rather than addresses. Losing the pitch therefore means losing a position inside a living map. Paying 120 units a week while sick can look irrational in a cash ledger. In a spatial ledger, it may be the cheapest way to preserve years of accumulated location value.\n\nCare theory gives the third lens. Hennington discusses care work as invisible, overloaded and strained, especially for women workers [9]. In the composite household, care is not an external service. A partner or adult child cooks, accompanies clinic visits, answers messages and negotiates with creditors. That same person may also be asked to find a substitute or mind the stall. Care time and business rescue time compete directly. Any audit that counts money but not care hours will understate the household cost. It will also misread why a substitute is not found in week one.\n\nSocial protection research gives the fourth lens. Busso and co-authors show that emergency transfers in Latin America often replaced only part of lost labour income for informal households [10]. Their findings underline a timing problem. Help that arrives late, covers little or excludes the non-poor informal worker may still leave asset loss untouched. A vendor slightly above a poverty line can fall quickly when sales stop and fees continue. Eligibility rules based on pre-shock income may miss the speed of that fall.\n\nBrazilian pandemic evidence points in the same direction. Almeida and co-authors report that informal workers were heavily affected by job and income loss during COVID-19 [11]. A pandemic is not the same as one vendor's illness. Still, the mechanism is instructive. When work depends on daily presence, absence converts immediately into income absence. There is no payroll buffer. The household feels the shock in the same week that the body fails.\n\nThe ILO's world social protection report frames income security during sickness as part of a wider rights-based floor [12]. That framing matters for the audit. A pitch-fee waiver alone is not social protection. A small cash transfer alone is not enough either. The vendor needs income, place and route defended together. Rights language also changes the moral reading of the episode. The vendor is not asking for charity after failing to plan. The vendor is claiming protection against a predictable life risk that formal systems already recognise.\n\nThree concepts organise the analysis that follows. Asset defence means spending money or effort to stop a productive asset from disappearing during absence. Route decay means the weekly loss of regular clients when the familiar stall is closed or unfamiliar. Recovery debt means the extra weeks after return during which income remains below baseline while clients are rebuilt. These concepts are simple enough for classroom use. They are also precise enough to be challenged, recalculated and adapted to other trades.\n\nStratification theory adds a final warning about cumulative advantage and disadvantage. Households with savings, kin nearby and association membership can defend assets during absence. Households without those resources lose income, place and clientele together. The same illness therefore produces different class trajectories. One vendor returns to a waiting route. Another returns to debt and a worse corner. Later income data will show a gap between them. Without the episode audit, that gap may be misread as effort, talent or entrepreneurial spirit alone [1][2].\n\nTime is also a stratifying resource. Waiting for a benefit decision, a clinic appointment or a substitute consumes the very weeks in which clients drift. Delay is not neutral administration. Delay is a transfer of cost from institutions to the sick household. Fast, modest help can outperform slow, larger help when assets decay weekly. That timing principle follows directly from route decay. It should guide benefit design, market rules and association emergency practice alike."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite. No human participants were involved. No interviews, records or personal data were used. Every count, price, delay and cost is an assumption stated in the text. The purpose is not to estimate Brazil, a city or a market. The purpose is to build a transparent mechanism that readers can test with other numbers. A composite is useful when the mechanism matters more than the identity of any one case.\n\nThe baseline week is fixed first. Sales equal 2,400 units. Stock costs 60 percent of sales, which is 1,440 units. The pitch fee is 120 units. Transport is 80 units. Net income is 2,400 minus 1,440 minus 120 minus 80, giving 760 units. Household essentials are set at 600 units per week. That leaves a normal weekly margin of 160 units above essentials. Savings at the start of illness are 2,400 units. Those savings equal a little over three weeks of net income. They are plausible for a careful household and still far below a twelve-week shock.\n\nThe illness lasts twelve weeks. The vendor cannot trade, lift crates or stand through a market morning. No sick benefit is received. No employer exists to grant leave. The pitch fee remains due each week if the place is to be retained. Neighbours will tolerate a short closure, but an unpaid empty pitch can be reassigned. The audit therefore treats retention payment as asset defence, not as waste. Whether real markets enforce such a rule varies. The composite states the rule openly so that its effect can be isolated.\n\nStrategy A is shuttered retention. The stall closes for all twelve weeks. The family pays 120 units weekly, totalling 1,440 units. Sales, stock purchases and transport fall to zero. Household essentials still cost 600 units weekly, totalling 7,200 units. Cash need before savings is therefore 8,640 units. Savings cover 2,400 units. The remaining cash gap is 6,240 units, to be met by family help, supplier credit, informal loans or arrears. The audit does not price loan interest in the base case. Interest would widen the gap and is tested qualitatively later.\n\nStrategy B is delayed substitution. Weeks one to four match Strategy A, because trust cannot be improvised instantly. A substitute then trades in weeks five to twelve. Substitute sales reach 75 percent of baseline, or 1,800 units weekly. Stock remains 60 percent of sales, or 1,080 units. Pitch and transport remain 120 and 80 units. The substitute receives 300 units weekly. Weekly net to the household is 1,800 minus 1,080 minus 120 minus 80 minus 300, giving 220 units. Over eight weeks that net totals 1,760 units. After the first four retention payments of 480 units, stall cash over the episode is 1,280 units.\n\nClient route decay is modelled with simple weekly losses. The vendor begins with 200 regular clients. A closed stall loses 10 regulars per week to other stalls. A substitute stall loses only 2 regulars per week, because the place remains active and recognisable. Strategy A therefore loses 120 regulars and retains 80. Strategy B loses 40 regulars in four closed weeks and 16 more in eight substitute weeks. It retains 144 regulars. These rates are assumptions, not measurements. Sensitivity discussion asks what happens if decay is faster or slower.\n\nReturn income is derived from gross margin per regular. Baseline gross margin is sales minus stock, or 960 units. Divided by 200 regulars, margin per regular is 4.80 units weekly. Fixed pitch and transport costs are 200 units. Strategy A return net is 80 times 4.80 minus 200, giving 184 units. Strategy B return net is 144 times 4.80 minus 200, giving 491.20 units. Baseline net remains 760 units. The weekly shortfall at return is therefore 576 units after closure and 268.80 units after substitution.\n\nRebuilding is assumed to recover 10 regulars per week. Strategy A must recover 120 regulars, requiring twelve weeks. Strategy B must recover 56 regulars, requiring 5.6 weeks, read as about six weeks. Recovery debt is approximated as a triangle. Shortfall falls linearly from its return value to zero. Cumulative recovery loss is one half of initial shortfall multiplied by rebuilding weeks. That gives 3,456 units for Strategy A and 752.64 units for Strategy B. The triangle is a teaching approximation, stated openly.\n\nFour checks guard the arithmetic. First, every total can be recomputed from weekly inputs. Second, cash gap and economic cost are kept separate. Third, sensitivity tests vary substitute sales, substitute wage and policy support. Fourth, boundary cases ask when substitution fails. A substitute who steals stock, frightens clients or demands too much wage can destroy value. The audit therefore does not claim that substitution always helps. It identifies the conditions under which it helps and the thresholds where it stops helping.\n\nThe main limitation is deliberate simplicity. Prices, client counts and decay rates are fixed rather than stochastic. Illness severity, treatment cost and care hours are not monetised. Gender, race, age and disability may change every parameter in real life. The composite should therefore be read as a mechanism map. Its value lies in showing which questions a real survey, market association or social protection office should ask before the next vendor falls sick.\n\nTwo accounting rules prevent double counting. First, pitch fees during substitute weeks are trading costs, not extra household outlay. Second, essentials are household consumption, not business loss, even though they drive the cash gap. Forgone income measures what the business would have contributed. Cash gap measures what the family must find. Recovery debt measures the post-return shortfall against baseline. Keeping those definitions apart allows each number to answer a different question without inflating the others.\n\nA reader adapting the protocol should begin with five local facts. Those facts are weekly sales, stock share, pitch fee, regular client count and substitute availability. The reader should then state absence length, savings, essentials and any benefit received. Only after those inputs are fixed should decay rates be assumed. This order matters because invented decay can otherwise smuggle in the conclusion. Transparent inputs let critics change one assumption and watch the result move.\n\nThe procedure follows five steps with explicit criteria at each step. Step one fixes the baseline week from sales, stock, fee and transport. Step two states absence length, savings and essentials before any strategy is compared. Step three applies the same twelve-week window to shuttered retention and delayed substitution. Step four converts client loss into return income through margin per regular. Step five tests sensitivity, boundary cases and policy combinations. Selection of assumptions is therefore visible, and exclusion of interest, treatment cost and care hours is declared rather than hidden. This protocol follows the multidimensional warning that income, rights and protection must be analysed together [5]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that forgone income is large but not the whole story. Twelve weeks at 760 units equal 9,120 units of net income that never arrives [1]. Household essentials over the same period equal 7,200 units. Even a household with 2,400 units saved faces a deep cash hole. In Strategy A, retention payments add 1,440 units to that hole. The cash gap after savings is 6,240 units. That gap equals 8.2 weeks of baseline net income. A family can bridge it only by borrowing, selling something, cutting essentials or receiving help.\n\nStrategy B reduces the cash gap to 3,520 units. The improvement is 2,720 units. It comes from 1,760 units of substitute-period net plus 960 units of retention fees no longer paid without trading. Wait, the retention fee is still paid in substitute weeks. It is simply covered inside trading costs rather than paid from household cash. The distinction matters for presentation. Asset defence does not disappear under substitution. It becomes financed by ongoing sales instead of by savings and debt.\n\nThe substitute's weekly net of 220 units looks modest beside baseline net of 760 units. Judged only as income replacement, it replaces 28.9 percent of normal net. That seems weak. Judged as asset defence, it is much stronger. The stall remains visible, neighbours keep the pitch warm and clients keep their habit. The largest gain appears after return, not during absence. This is the central audit insight. A substitute is partly a worker and partly a guardian of trust.\n\nClient retention shows the difference clearly. Strategy A returns with 80 of 200 regulars, or 40 percent. Strategy B returns with 144 regulars, or 72 percent. The gap is 64 regulars. At 4.80 units of weekly gross margin each, those 64 regulars represent 307.20 units of weekly margin at return. That is why return net differs by the same amount, from 184 to 491.20 units. Route decay is therefore not a soft social detail. It is a measurable income asset with a weekly price.\n\nRecovery debt widens the contrast further. Strategy A needs twelve rebuilding weeks and loses about 3,456 units during recovery. Strategy B needs about six rebuilding weeks and loses about 752.64 units. The recovery difference is 2,703.36 units. It is almost as large as the cash-gap difference during illness. An evaluation ending at the return date would miss roughly half of the benefit of substitution. Follow-up must therefore extend beyond reopening. The episode ends when income and clientele are restored, not when the shutter first lifts.\n\nTotal economic cost can now be stated carefully. For Strategy A, forgone net is 9,120 units, retention is 1,440 units and recovery loss is 3,456 units. The total is 14,016 units against a healthy baseline. For Strategy B, absence shortfall is 9,120 minus 1,280 units of stall cash, giving 7,840 units. Adding recovery loss of 752.64 gives 8,592.64 units. Substitution saves 5,423.36 units in total economic cost. That saving equals about 7.1 weeks of baseline net income.\n\nThese totals should not be confused with cash debt. Economic cost includes income that never existed. Cash gap measures money the household must find during illness. Both matter, but for different decisions. A lender cares about cash gap and repayment capacity. A social protection office should care about both. A market association deciding a fee waiver should care about retention cost and route decay. Mixing the ledgers produces either panic or complacency.\n\nSensitivity test one lowers substitute sales to 60 percent of baseline. Sales become 1,440 units and stock becomes 864 units. After pitch, transport and a 300-unit wage, weekly net is only 76 units. Over eight weeks, net totals 608 units. After four retention payments, stall cash is 128 units. Cash help is then small. Client protection may still justify substitution if decay stays at 2 regulars weekly. The decision therefore depends on whether the substitute preserves trust, not only on weekly profit.\n\nSensitivity test two raises the substitute wage to 450 units while sales stay at 75 percent. Weekly net falls to 70 units. Eight weeks produce 560 units, leaving stall cash of 80 units after early retention. Again, cash nearly vanishes while route protection may remain. A family substitute working for less may look cheaper. That cheapness often hides unpaid care, lost schooling or another job forgone [9]. The audit should name who pays when the wage is low. Otherwise, protection for one worker is built on invisible sacrifice by another.\n\nBreak-even arithmetic clarifies the threshold. With stock at 60 percent of sales, gross margin is 40 percent of sales. Fixed trading costs plus substitute wage equal 500 units. Break-even sales are 500 divided by 0.40, giving 1,250 units. That is 52.1 percent of baseline sales. Below that level, substitution loses cash each week. It may still be rational as paid asset defence. The household would be buying client retention at a known weekly price. Naming that price is better than pretending the stall is profitable.\n\nBoundary case one is pitch abandonment. Stopping retention payments saves 1,440 units during illness. The saving is real and may be unavoidable. Yet return may require a worse pitch, a new fee, a waiting list or a different market. Sales at a weaker location could fall permanently. If baseline sales dropped by only 10 percent after return, weekly gross margin would fall by 96 units. Over fifteen weeks, that loss exceeds the retention saving. Abandonment is therefore a loan taken against future location value.\n\nBoundary case two is a harmful substitute. Dishonesty, poor hygiene, rude service or price confusion can accelerate route decay beyond closure. Clients may forgive a closed stall with a clear notice. They may not forgive being cheated by a stranger using a trusted name. Substitution requires trust, briefing, stock control and neighbour recognition. Kinship can supply trust but may also blur wage and authority. A market association roster of vetted substitutes could reduce search time from four weeks to one.\n\nFaster substitution has large value. If a trusted substitute started in week two instead of week five, three closed weeks would become trading weeks. Cash would improve by three times 220 units plus three retention payments avoided as household outlay. Client loss would fall by 24 regulars, because each converted week saves 8 regulars. Return net would rise by 115.20 units weekly. Preparedness before illness is therefore worth more than improvisation after diagnosis. A simple emergency contact list is a form of social protection.\n\nPolicy test one is a pitch-fee waiver during certified sickness. In Strategy A it saves the full 1,440 retention units. The cash gap falls from 6,240 to 4,800 units. In Strategy B it improves trading net during substitute weeks and removes early retention outlay. A waiver is cheap compared with total episode cost. It also signals that the market recognises sickness as a legitimate absence. The risk is false claims and pitch speculation. A time limit, medical note and neighbour confirmation could limit abuse without heavy bureaucracy.\n\nPolicy test two is a sick benefit replacing half of baseline net income. Half of 760 units is 380 units weekly. Over twelve weeks, the benefit totals 4,560 units. Combined with shuttered retention, the cash gap falls from 6,240 to 1,680 units. Combined with substitution, the cash gap could disappear and leave a small buffer. Yet benefit alone does not stop route decay if the stall stays closed. Cash protection and asset protection remain complements, not substitutes [10][12].\n\nPolicy test three combines three modest instruments. A fee waiver protects place. A partial sick benefit protects essentials. A recognised substitute roster protects clientele. None needs to be generous alone. Together they attack each ledger at its own speed. This combination fits the multidimensional account of precarious work [5]. It also fits evidence that informal workers lack insurance precisely where shocks bite hardest [6][11].\n\nEquity effects deserve explicit attention. A vendor with adult children nearby can find a substitute faster. A vendor without kin, with a disability or with care duties for others may not. Women vendors may face both market work and unpaid care at home [9]. Older vendors may have loyal clients but slower physical recovery. Migrant vendors may lack documents for benefits or association membership. Equal rules can therefore produce unequal protection. Audit questions should ask who can actually use each instrument.\n\nThe audit also reframes social mobility. A stall route is a small ladder built from reputation. Sickness can push a household down that ladder without any change in effort or talent. Debt taken during illness may claim the first months of recovered income. Supplier credit may become more expensive. Children may leave school to help. Mobility indicators measured years later will record the outcome but not the mechanism. The mechanism is asset decay during unprotected absence.\n\nFor classroom use, students can rerun the audit with local prices. They can change pitch fees, client counts, decay rates and benefit levels. They should state every assumption and separate cash from economic cost. They should also interview no one without consent and invent no real person's story. The exercise teaches indicators as lived mechanisms rather than bare percentages. It connects work, income, stratification and inequality in one traceable episode [2][7].\n\nSeveral objections should be answered. First, the composite is invented, so its totals prove nothing about prevalence. That objection is correct and accepted. The audit proves a mechanism under stated assumptions. Prevalence requires survey and administrative evidence from real markets. Second, client decay rates are assumed. Sensitivity reasoning shows which conclusions survive weaker substitution. Third, care hours and treatment costs are excluded. Including them would raise total cost and strengthen the protection argument.\n\nThe strongest conclusion is therefore conditional but firm. When absence is unprotected, sickness costs more than lost income. It taxes place, clientele and recovery time. A substitute who merely keeps the stall recognisable can save thousands of units. Public or associational protection should defend income, pitch and route together. That conclusion follows from the arithmetic and from the sociology of precarious, relational work [3][4][8]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit what three months of sickness cost an informal market vendor beyond stopped income. The method used a declared invented composite with twelve absent weeks, a pitch fee, a possible substitute and two hundred regular clients. The results show a cash gap of 6,240 units after savings under shuttered retention. With a substitute from week five, the cash gap falls to 3,520 units. Client retention rises from 80 to 144 regulars. Recovery time falls from about twelve weeks to about six weeks.\n\nThe conclusion is that income, place and clientele must be protected together. A sick benefit defends household essentials. A pitch-fee waiver defends trading place. A recognised substitute defends the client route and shortens recovery debt. Any one instrument alone leaves another ledger exposed. Together, modest instruments can prevent a health shock from becoming a lasting fall in stratification.\n\nThe contribution is a replicable audit protocol for informal work episodes. It separates forgone income, retention cost, substitute labour and route decay. It also separates cash gap from total economic cost. Readers can replace every assumption with local evidence and rerun the arithmetic. Future research should measure real decay rates, substitute search time and recovery paths in markets. It should also record care hours, debt terms and who inside the household absorbs each cost.\n\nA stall is small, but the sociology inside it is not. Weak ties become income, a pitch becomes security and absence becomes a bill. Protecting informal workers during sickness means protecting the assets their work has already built [1][12]. Return to work should mean return to a livelihood, not return to an empty place and a vanished route.\n\nThe empty pitch is therefore a sociological object, not merely a vacant space. It records a rule about absence, a price for continuity and a race between recovery and decay. Counting only lost wages misses that record. Counting income, retention, substitution and route decay together makes protection design practical. It also gives students and associations a shared arithmetic for arguing about fairness before the next illness arrives.\n\nThis article offers a novel contribution and a new framework for reading sickness absence in informal trade. The framework is deliberately modest in its mathematics and ambitious in its accounting. It asks who pays for absence, which assets decay while payment is arranged and how long recovery really lasts. Those questions travel well beyond one market stall. They apply to street vendors, repairers, hairdressers, drivers and home-based producers whose livelihood depends on place and reputation. In each trade, the names of the assets change. The underlying problem remains unprotected absence inside a relational economy.\n\nThe practical test is simple to state. Before illness, can the worker name a substitute, a fee rule and a benefit route? During illness, can the household defend essentials without surrendering place or clientele? After illness, is recovery measured until income returns, rather than until work resumes? If any answer is no, protection is incomplete. The audit gives associations, municipalities and students a way to locate that incompleteness precisely. It also gives the returning vendor a fairer story. Slow recovery is not laziness after sickness. It is often the predictable rebuilding of a route that nobody protected while the body healed [4][8]."
+    }
+  ],
+  "slug": "informal-worker-sick-stall-pitch-retention-substitute-route-decay-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite cash and client outcomes for twelve weeks of sickness absence.",
+      "rows": [
+        [
+          "Measure",
+          "Shuttered retention",
+          "Substitute from week five",
+          "Difference"
+        ],
+        [
+          "Cash need before savings",
+          "8,640 units",
+          "5,920 units",
+          "2,720 units lower"
+        ],
+        [
+          "Cash gap after 2,400 savings",
+          "6,240 units",
+          "3,520 units",
+          "2,720 units lower"
+        ],
+        [
+          "Regular clients retained",
+          "80 of 200",
+          "144 of 200",
+          "64 more regulars"
+        ],
+        [
+          "Return weekly net income",
+          "184 units",
+          "491.20 units",
+          "307.20 units higher"
+        ],
+        [
+          "Rebuilding time",
+          "12 weeks",
+          "about 6 weeks",
+          "about 6 weeks shorter"
+        ],
+        [
+          "Total economic cost",
+          "14,016 units",
+          "8,592.64 units",
+          "5,423.36 units lower"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real vendor, market, family or municipality."
+    },
+    {
+      "caption": "Sensitivity and policy tests in the invented composite sickness audit.",
+      "rows": [
+        [
+          "Scenario",
+          "Weekly stall net",
+          "Episode stall cash",
+          "Reading"
+        ],
+        [
+          "Substitute sales 75 percent, wage 300",
+          "220 units",
+          "1,280 units",
+          "Cash help plus route defence"
+        ],
+        [
+          "Substitute sales 60 percent, wage 300",
+          "76 units",
+          "128 units",
+          "Small cash, route defence remains"
+        ],
+        [
+          "Substitute sales 75 percent, wage 450",
+          "70 units",
+          "80 units",
+          "Wage absorbs most margin"
+        ],
+        [
+          "Break-even substitute sales",
+          "0 units at 1,250 sales",
+          "not applicable",
+          "52.1 percent of baseline sales"
+        ],
+        [
+          "Pitch-fee waiver, shuttered",
+          "not applicable",
+          "saves 1,440 units",
+          "Cash gap falls to 4,800 units"
+        ],
+        [
+          "Sick benefit at half net income",
+          "380 units benefit",
+          "4,560 units total",
+          "Cash gap falls to 1,680 units shuttered"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The Empty Pitch Still Charges Rent: Sickness, Substitute Labour and Client Route Decay for an Informal Market Vendor"
+}
