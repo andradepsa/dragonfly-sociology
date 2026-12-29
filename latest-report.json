@@ -1,95 +1,20 @@
 {
-  "approved": [
-    {
-      "slug": "community-health-workers-door-knocking-campaigns-trust-marginalised-streets",
-      "title": "Community Health Workers: Door-Knocking Campaigns, Trust, Marginalised Streets",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "Focusing on community health workers, door-knocking campaigns, trust and marginalised streets, this study asks how daily arrangements distribute vulnerability and conflict. The objective is to explain how risk shifting shapes access to space, exposure to conflict, and claims to belonging among community health workers. The approach is comparative synthesis: academic sources, neighbourhood statistics and practitioner accounts were coded for mechanism, timing and voice. Analysis follows community health workers across thresholds, asking when status signalling hardens and when correcting privately interrupts it. Findings indicate that belonging is honoured in speech while risk shifting quietly allocates advantage to already recognised groups. Counter-cases show that redesigned defaults reduce reliance on exceptional persistence, fluency, connections or unpaid coordination work. Therefore the article contributes to health, illness and the body by joining sick role, evidence and a mechanism-based explanation. Future research should follow community health workers longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers belonging, curiosity and the politics of money allocation. Such attention matters because community health workers experience policy through routines, not abstract rules alone.",
-      "keywords": [
-        "community health workers",
-        "door-knocking campaigns",
-        "trust",
-        "marginalised streets",
-        "clinical uncertainty"
-      ],
-      "code": "7mS1wSfcTsOs",
-      "republished": true
-    },
-    {
-      "slug": "community-supported-agriculture-vegetable-boxes-sharing-harvest-risk",
-      "title": "Community Supported Agriculture: Vegetable Boxes, Sharing Harvest Risk",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "review",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "The subject here is community supported agriculture, vegetable boxes and sharing harvest risk, approached through rural depopulation and the organisation of poultry sheds. Its aim is to trace concrete improvisation in poultry sheds, showing why security accumulates for some poultry farmers and not others. Using a comparative review method, the analysis synthesises published studies, oral histories and documented cases chosen by explicit criteria. Contrasting settings are compared, turning points traced, and counter-cases tested where predictable scheduling weakened expected patterns. Findings indicate that safety is honoured in speech while concrete improvisation silently allocates advantage to already recognised groups. Visibility proves double-edged: being noticed brings help and recognition to some, surveillance and sanction to others. The conclusion is that reform must redesign defaults, resource everyday work, and audit outcomes by group. Future research should follow poultry farmers longitudinally, tracing how early encounters shape later claims and confidence. The discussion also considers care, fear and the politics of legal protection allocation. Such attention matters because poultry farmers experience policy through routines, not abstract rules alone.",
-      "keywords": [
-        "community supported agriculture",
-        "vegetable boxes",
-        "sharing harvest risk",
-        "food regimes"
-      ],
-      "code": "cajATGXMdVSW",
-      "republished": true
-    },
-    {
-      "slug": "corridor-friendships-locker-territories-belonging-secondary-schools",
-      "title": "Corridor Friendships: Locker Territories, Belonging, Secondary Schools",
-      "discipline": "Sociology",
-      "bncc": "",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-21T18:55:00Z",
-      "published_long": "21 December 2026, 18:55 UTC (GMT)",
-      "abstract": "Focusing on corridor friendships, locker territories, belonging and secondary schools, this study asks how ordinary arrangements distribute pride and conflict. The goal is to explain these arrangements without reducing outcomes to individual character, effort or cultural disposition alone. Methodologically, it reviews scholarship and field observations, selecting material that describes process in secondary corridors rather than outcomes alone. Negative cases receive particular attention, especially arrangements where outreach visits changed defaults for secondary pupils. Analysis found feedback loops: early recognition builds contacts and confidence, while early stigma depletes time, trust and voice. A central finding concerns thresholds, after which labels applied to secondary pupils shape later encounters with professional bodies. The conclusion links hidden curriculum with institutional design, contributing a novel and testable account of how gatekeeping operates. Implications follow for scholars, practitioners and policymakers concerned with autonomy in commonplace institutional life. The discussion also considers autonomy, dependence and the politics of institutional backing allocation. Such attention matters because secondary pupils experience policy through routines, not abstract rules alone. Comparison with examination halls underlines that context changes what habit formation does to people.",
-      "keywords": [
-        "corridor friendships",
-        "locker territories",
-        "belonging",
-        "secondary schools",
-        "curricular knowledge"
-      ],
-      "code": "xHAuTzW8KNJq",
-      "republished": true
-    }
-  ],
+  "approved": [],
   "rejected": [
     {
-      "file": "racialization-border-towns-in-texas-through-language-and-naming.json",
+      "file": "solar-panels-on-social-housing-roofs.json",
       "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+        "content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 0, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
       ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: racialization-border-towns-in-texas-through-language-and-naming | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/10 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[3]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "residential-segregation-university-campuses-in-nairobi-through-translation.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'populism-fishing-ports-in-iceland-through-religious-life' title 'Populism among Fishing Ports in Iceland Through Religious Life: Readings, Contexts and Critique' (title word overlap 45%/29%, must be under 40%; shared words: ['among', 'contexts', 'critique', 'readings', 'through']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: residential-segregation-university-campuses-in-nairobi-through-translation | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'populism-fishing-ports-in-iceland-through-religious-life' title 'Populism among Fishing Ports in Iceland Through Religious Life: Readings, Contexts and Critique' (title word overlap 45%/29%, must be under 40%; shared words: ['among', 'contexts', 'critique', 'readings', 'through']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: solar-panels-on-social-housing-roofs | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 100/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 0, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
     }
   ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 247042,
+  "batch_inbox_bytes": 45603,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-7mS1wSfcTsOs",
-    "Dragonfly-cajATGXMdVSW",
-    "Dragonfly-xHAuTzW8KNJq"
-  ]
+  "code_check": []
 }
