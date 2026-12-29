@@ -1,0 +1,277 @@
+{
+  "abstract": "A bricklayer's son who becomes a doctor is often told as proof that social mobility is open to everyone. This article audits that story by restoring the people whom celebration usually leaves outside the frame. The objective is to test what one medical degree can and cannot show about mobility when siblings, cousins, neighbours and a city cohort are counted. The method is a declared composite denominator audit, with invented counts, explicit inclusion rules and checkable arithmetic rather than fieldwork. Results show a steep ladder. The focal son is 1 of 1, or 100 percent, while doctors are 1 of 4 siblings, 1 of 16 kin, 8 of 400 neighbourhood manual-origin peers and 240 of 20,000 city manual-origin peers, or 1.2 percent. Professional-origin peers reach 450 of 5,000, or 9.0 percent, giving a rate ratio of 7.5 and an odds ratio of 8.14. The conclusion is that the degree proves possibility, not equal probability. Sibling and cousin comparisons preserve admiration for the climb while refusing to convert one biography into a mobility rate.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, inclusion rules, definitions and arithmetic are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the bricklayer, doctor, siblings, cousins, neighbourhood and city cohorts are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Doctor rate = doctors / people in frame; city manual-origin rate = 240 / 20000 = 0.012 = 1.2 percent",
+    "Sibling rate = 1 / 4 = 0.25 = 25 percent; kin rate = 1 / 16 = 0.0625 = 6.25 percent",
+    "Headline inflation = 100 percent / 1.2 percent = 83.3",
+    "Origin rate ratio = 9.0 percent / 1.2 percent = 7.5",
+    "Odds ratio = (450 / 4550) / (240 / 19760) = 0.09890 / 0.01215 = 8.14",
+    "Expected kin doctors at city manual rate = 16 x 0.012 = 0.192; observed / expected = 1 / 0.192 = 5.2",
+    "Poisson teaching approximation: P(at least 1) = 1 - exp(-0.192) = 0.175 = 17.5 percent",
+    "Expected neighbourhood doctors = 400 x 0.012 = 4.8; observed / expected = 8 / 4.8 = 1.67"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "social mobility",
+    "bricklayer son doctor",
+    "sibling and cousin comparison",
+    "medical students",
+    "cultural capital",
+    "denominator audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T17:40:21Z",
+  "references": [
+    {
+      "authors": "Torche, F.",
+      "database": "annual reviews",
+      "source": "Annual Review of Sociology",
+      "source_site": "https://www.annualreviews.org/",
+      "title": "Intergenerational Mobility and Inequality: The Latin American Case",
+      "url": "https://doi.org/10.1146/annurev-soc-071811-145521",
+      "year": 2014
+    },
+    {
+      "authors": "Ribeiro, C. A. C.",
+      "database": "scielo",
+      "source": "Sociologia & Antropologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Occupational and Income Intergenerational Mobility in Brazil Between the 1990s and 2000s",
+      "url": "https://doi.org/10.1590/2238-38752017v717",
+      "year": 2017
+    },
+    {
+      "authors": "Souza, P. G. A.; Porto, A. C. C. A.; Souza, A.; Silva, A. G.; Borges, F. T.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Educacao Medica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Socio-Economic and Racial Profile of Medical Students from a Public University in Rio de Janeiro, Brazil",
+      "url": "https://doi.org/10.1590/1981-5271v44.3-20190111.ING",
+      "year": 2020
+    },
+    {
+      "authors": "Chetty, R.; Hendren, N.; Kline, P.; Saez, E.",
+      "database": "oxford academic",
+      "source": "The Quarterly Journal of Economics",
+      "source_site": "https://academic.oup.com/",
+      "title": "Where Is the Land of Opportunity? The Geography of Intergenerational Mobility in the United States",
+      "url": "https://doi.org/10.1093/qje/qju022",
+      "year": 2014
+    },
+    {
+      "authors": "Chetty, R.; Jackson, M. O.; Kuchler, T.; Stroebel, J.; et al.",
+      "database": "nature",
+      "source": "Nature",
+      "source_site": "https://www.nature.com/",
+      "title": "Social Capital I: Measurement and Associations with Economic Mobility",
+      "url": "https://doi.org/10.1038/s41586-022-04996-4",
+      "year": 2022
+    },
+    {
+      "authors": "DiMaggio, P.",
+      "database": "sage journals",
+      "source": "American Sociological Review",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Cultural Capital and School Success: The Impact of Status Culture Participation on the Grades of U.S. High School Students",
+      "url": "https://doi.org/10.2307/2094962",
+      "year": 1982
+    },
+    {
+      "authors": "Halliday, T. J.; Mazumder, B.",
+      "database": "wiley",
+      "source": "Health Economics",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "An Analysis of Sibling Correlations in Health Using Latent Variable Models",
+      "url": "https://doi.org/10.1002/hec.3483",
+      "year": 2017
+    },
+    {
+      "authors": "Bjorklund, A.; Jantti, M.; Solon, G.",
+      "database": "crossref",
+      "source": "National Bureau of Economic Research Working Paper 12985",
+      "source_site": "https://www.nber.org/",
+      "title": "Nature and Nurture in the Intergenerational Transmission of Socioeconomic Status: Evidence from Swedish Children and Their Biological and Rearing Parents",
+      "url": "https://doi.org/10.3386/w12985",
+      "year": 2007
+    },
+    {
+      "authors": "Leite, T. H.; Cunha, M. S.",
+      "database": "springer",
+      "source": "Social Indicators Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Intergenerational Educational Mobility in Brazil: Trends and Patterns",
+      "url": "https://doi.org/10.1007/s11205-024-03387-8",
+      "year": 2024
+    },
+    {
+      "authors": "Baraldi, L. G.; Conde, W. L.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Epidemiologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Parent's Social Status and Children's Nutrition Influence on the University Entrance of Young Adults in the Last Two Decades in Brazil",
+      "url": "https://doi.org/10.1590/1809-4503201400060010",
+      "year": 2014
+    },
+    {
+      "authors": "Figueiredo, A. M.; Lima, K. C.; Massuda, A.; Azevedo, G. D.",
+      "database": "scielo",
+      "source": "Ciencia & Saude Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Policies for Expanding Access to Higher Education and Changing the Profile of Medical Graduates in Brazil: A Cross-Sectional Study",
+      "url": "https://doi.org/10.1590/1413-81232022279.07092022EN",
+      "year": 2022
+    },
+    {
+      "authors": "Nishida, W.; Kupek, E.; Zanelatto, C.; Bastos, J. L.",
+      "database": "scielo",
+      "source": "Cadernos de Saude Publica",
+      "source_site": "https://www.scielo.br/",
+      "title": "Intergenerational Educational Mobility, Discrimination, and Hypertension in Adults from Southern Brazil",
+      "url": "https://doi.org/10.1590/0102-311X00026419",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is a bricklayer's son who graduates in medicine. Neighbours repeat the story at birthdays, church doors and school gates. A father mixed mortar, carried blocks and repaired other people's walls. His son now wears a white coat and signs prescriptions. The contrast is real, moving and easy to narrate. It also invites a statistical mistake. One visible success is treated as if it measured the openness of the whole ladder [1].\n\nSocial mobility research begins by separating a biography from a transition rate. A biography follows one person across time. A rate asks how many people from a defined origin reached a defined destination. Latin American mobility studies stress that high inequality can coexist with striking individual climbs [1]. Brazilian occupational and income mobility likewise changed across decades without becoming simple or uniform [2]. The existence of climbers therefore settles a narrower question than public celebration usually asks.\n\nMedicine sharpens the problem because entry is unusually selective. Brazilian medical students have historically come disproportionately from wealthier families, private schools and highly educated parents [3]. A manual worker's child inside that lecture hall is thus both ordinary as a student and exceptional as a social statistic. Calling him proof that anyone can arrive hides the filters before admission. Calling him a mere exception can also erase years of study, sacrifice and family strategy. The audit proposed here avoids both distortions.\n\nThe central problem is the missing denominator. Who else started near the same place? The focal doctor had three siblings in the composite household used below. He also had twelve cousins of similar age. Beyond kin stood classmates, street peers, neighbourhood peers and a much larger city cohort. Each wider frame changes the percentage attached to the same white coat. None of those frames makes the degree smaller. They make the inference honest.\n\nThis article asks three linked questions. First, how does the doctor share change as the comparison frame widens from person to siblings, cousins, neighbourhood and city? Second, what do sibling and cousin pathways reveal that a single success story conceals about shared resources and unequal turning points? Third, how large is the origin gap when manual-origin and professional-origin peers are placed side by side? These questions turn admiration into measurement without turning measurement into coldness.\n\nThe contribution is a novel sibling and cousin counterfactual audit for a familiar mobility story. It is original in its denominator ladder, not in claiming new field data. Every count is invented, declared and internally checkable. That limitation is deliberate. A transparent composite can expose the logic of inference before any survey is funded. It can also show which real records a serious follow-up would need to collect.\n\nA counterfactual here does not mean imagining the doctor without talent. It means asking what the same family story would look like if the camera had started with another child. One sibling became a nursing technician. Another left university after two years. The youngest works in logistics after a technical course. Their outcomes are not failures beside medicine. They are evidence about how one household distributes money, time, information, encouragement and risk among several children.\n\nCousins widen the lens without losing family resemblance. They shared grandparents, holidays, surnames and some neighbourhood institutions. They did not share the same kitchen table, parental timetable or daily supervision. Comparing siblings with cousins therefore separates household concentration from broader kin resources. It also prevents a common rhetorical trick. Families are praised as united when one child succeeds, then treated as separate households when others do not.\n\nThe article proceeds through theory, method, results and a restrained conclusion. It keeps the bricklayer, the doctor, the siblings and the cousins in view throughout. Numbers are attached to named frames rather than floating as percentages. The aim is not to decide whether effort matters. Effort plainly matters in examinations, applications and persistence. The aim is to stop effort from being used as a substitute for counting everyone who also tried, waited, paid, cared or stopped.\n\nReaders should keep one distinction in mind from the start. Possibility answers whether a route exists. Probability answers how often people from an origin complete that route. Equality of opportunity concerns whether origin still predicts completion after relevant differences are considered. A single doctor establishes possibility beyond doubt. He cannot, by himself, establish probability or equality. That sentence is the audit in miniature, and the rest of the article earns it with arithmetic.\n\nThe story also matters for how schools speak to children of manual workers. Telling pupils that a bricklayer's son became a doctor can widen imagination. Telling them that his success proves the system is fair can quietly blame those who meet closed doors. Inspiration and indictment are different speech acts. A denominator audit lets a teacher offer the first without smuggling in the second. It names both the open door and the crowded corridor before it.\n\nA further reason to audit the story is that families remember turning points unevenly. The successful application becomes a dated, photographed event. The years when money was diverted from repairs, celebrations or another child's course leave fewer souvenirs. A sister's night shifts and a brother's overtime may be remembered as ordinary duty rather than educational investment. Sociology should not reproduce that archival bias. It should ask which contributions were recorded because they ended in a title, and which were absorbed into the background because they kept the household alive [1].\n\nThe bricklayer himself also deserves a more exact place in the account. He is not merely the low origin against which the son's height is measured. Building work contains measurement, sequencing, materials knowledge, negotiation with clients and judgement about risk. Those competences may have modelled persistence and practical numeracy at home. Treating manual work as an empty starting point flatters the destination and insults the origin. Mobility analysis can recognise skill in both generations while still asking why rewards and security differ so sharply between them."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Intergenerational mobility can be described through origins, destinations and the association between them. Origins may be parental occupation, income, schooling or neighbourhood. Destinations may be the child's occupation, earnings, credentials or status. Absolute mobility counts how many people move. Relative mobility asks whether origin still predicts destination when the overall structure changes. Confusing those ideas makes expansion look like fairness even when relative chances remain unequal [1][2].\n\nGeography adds another layer to origin. Chetty and coauthors showed that upward mobility varied sharply across places in the United States [4]. Their work matters here as a methodological warning, not as a Brazilian estimate. A neighbourhood is not just an address. It bundles school quality, transport, safety, peer expectations, local employers and information about examinations. Two children with equally devoted parents may face different daily costs for reaching the same library, preparatory course or hospital internship.\n\nSocial capital research extends that warning to relationships. Chetty and coauthors linked economic connectedness across class lines with upward mobility [5]. A bricklayer may know engineers, clients, union delegates, teachers and former employers. Those ties can supply advice, documents, a quiet room or news of a scholarship. Yet access to such ties is uneven. The composite family below therefore treats contacts as resources to be counted, not as moral qualities possessed by successful households alone.\n\nCultural capital explains why identical examination rules can reward unequal preparation. DiMaggio linked participation in status culture with school success among American high-school students [6]. The point is not that medicine requires opera or gallery manners. It is that schools recognise certain vocabularies, study routines, confidence with officials and ways of asking for help. A child may acquire those codes from a teacher, an older sibling, a church youth group or a preparatory course. Another child may meet them first inside the examination hall.\n\nSibling comparison is a classic way to see shared background. Halliday and Mazumder found substantial sibling correlations in health and socioeconomic outcomes [7]. Siblings share parents, housing, neighbourhood and many shocks. They do not share identical birth order, health, gender expectations, teachers, friendships or timing. When one sibling becomes a doctor and another leaves university, the gap cannot be attributed only to family origin. Nor can it be attributed only to individual merit. Timing and allocation inside the household become visible.\n\nResearch on biological and rearing parents further separates inheritance from upbringing. Björklund, Jäntti and Solon used Swedish data to study nature and nurture in socioeconomic transmission [8]. This article borrows only the caution. Resemblance among kin does not identify one mechanism. Cousins may resemble each other through grandparents, place, school catchment, religion, race, surname networks or shared exposure to labour-market change. An audit should list rival channels instead of baptising the first plausible story as cause.\n\nMedicine is a destination with unusually visible gates. Applicants need strong secondary schooling, examination preparation, application fees, transport and years without full earnings. Students then need books, housing, food, instruments and time for unpaid clinical routines. Families support those costs directly or absorb the absence of a wage. A household with four children cannot always finance four long, uncertain attempts. Concentration on one promising child may be rational, loving and unequal at the same time.\n\nThat concentration creates a sibling externality. The doctor's preparatory course may have consumed money that could have paid a sister's bus fares. His quiet study room may have displaced a brother's sleep before early shifts. Conversely, his later income may pay a niece's school fees or a parent's medicine. Mobility inside a family is therefore not a set of independent races. It is a sequence of transfers, sacrifices and repayments across time.\n\nCousins help estimate whether the household was uniquely resourceful or part of a wider kin pattern. If many cousins entered university, grandparents, aunts, uncles or a local school may have supplied a common bridge. If only the focal household produced graduates, parental allocation or a particular mentor may matter more. Neither pattern proves causation. Both patterns discipline speculation. They show where interviews and records should look next.\n\nSelection bias sits at the centre of the theory. Success stories select on the destination and then reason backwards to origin. That reversal makes rare outcomes look typical among people who share the origin. It also overstates whatever trait the storyteller notices in the winner. Persistence, faith, intelligence and parental sacrifice may all be present. They may also be present among siblings and cousins who reached different destinations. Without those comparisons, virtue becomes an explanation manufactured by sampling.\n\nBase rates supply the corrective. A rare destination can produce many inspiring cases in a large city while remaining rare for each origin group. Two hundred and forty manual-origin doctors sound like a crowd. Divided by twenty thousand manual-origin peers, they are 1.2 percent. Both statements describe the same composite count. Public argument often chooses the numerator when it wants hope and the denominator when it wants alarm. The audit reports both together, every time.\n\nRelative chances require a comparison origin as well. Professional-origin children may enter medicine through parental knowledge, private schooling, legacy familiarity and freedom from paid work. Their higher rate does not mean each such student lacked effort. It means effort was applied on a shorter, better-lit path. Sociology should be able to hold those truths simultaneously. Individual desert and structural advantage are not mutually exclusive explanations competing for one chair.\n\nThe theoretical expectation is therefore a falling doctor share as frames widen. The focal person must show 100 percent by construction. Siblings should show a lower share unless medicine runs through the household. Cousins should usually dilute the share further. Neighbourhood and city frames should approach the origin-specific base rate. A professional-origin frame should sit above the manual-origin city rate if origin still structures access. The composite numbers below were built to test that logic transparently, not to estimate Brazil.\n\nStatus attainment models often move from parental position through education to occupational destination. That chain is useful, but each link contains institutions that can widen or narrow the path. Primary school sorting, secondary track placement, examination coaching, university admission and professional licensing all filter the cohort again. A child who survives one filter faces a different comparison group at the next. Reporting only the final survivor hides cumulative selection. The denominator ladder compresses those filters into frames, while the pathway table restores some of the intermediate losses.\n\nGender and birth order can also shape which sibling receives concentrated support. An eldest daughter may be expected to care, earn or marry earlier, while a younger son is protected for examinations. The composite does not assign those roles, but real sibling research must examine them. Otherwise family strategy sounds like a neutral optimisation problem. In lived households, love, duty, prejudice and scarcity are braided together. A fair audit names that braid instead of presenting allocation as simple recognition of talent [7][8]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared composite denominator audit. No family was interviewed and no registry was consulted for the counts. The bricklayer, doctor, siblings, cousins, neighbourhood and city cohorts are invented teaching constructions. Their purpose is to make every inference traceable. A reader can recompute each percentage from the stated numerator and denominator. That checkability is the evidence offered here, alongside published mobility research used for concepts and context.\n\nThe focal case is one son of a bricklayer who completed medicine. The sibling frame includes him and his three siblings, giving four children raised in the same household. The kin frame adds twelve first cousins in a similar age band, giving sixteen people. Cousins are counted once, whether they lived nearby or visited mainly on holidays. Half-siblings, step-siblings and cousins by marriage are excluded to keep the rule simple. A real study would need to defend that boundary rather than inherit it silently.\n\nThe neighbourhood frame contains 400 manual-origin peers from the same broad birth cohort. Manual origin means at least one parent worked mainly in construction, cleaning, driving, warehousing, domestic service, street commerce or similar manual and routine work. The city manual-origin frame contains 20,000 such peers. The city professional-origin frame contains 5,000 peers whose parents worked mainly as doctors, lawyers, engineers, senior managers, university teachers or comparable professionals. Mixed-origin households are excluded from both city frames in this simplified model.\n\nDestination means completed medical degree by the audit date. Entering medical school without graduating does not count as doctor. Working in nursing, dentistry, pharmacy, physiotherapy or another health occupation does not count either. Those exclusions are narrow by design because the public story celebrates a doctor. They should not be read as a hierarchy of worth. A broader mobility audit would count several destinations and avoid treating medicine as the only respectable summit.\n\nThe sibling and cousin pathway table records university entry, university completion, medicine completion and at least one serious medicine application. A serious application means sitting the entrance examination or unified selection process with medicine as a stated choice. Casual statements of childhood ambition do not count. Preparatory-course years are recorded for the focal doctor and summarised for kin groups. Paid-work burden is described qualitatively because invented hours would add false precision without improving the denominator lesson.\n\nBrazilian educational mobility research shows why cohort and region must be specified in real work [9]. Parental status has also been linked with university entrance across Brazilian survey years [10]. Those studies warn against treating one city cohort as the country. The composite therefore names its frames as local and hypothetical. It does not borrow their estimates. It borrows their discipline about origin, timing and comparison.\n\nFive calculations organise the analysis. First, each frame's doctor rate equals doctors divided by people in that frame. Second, the headline inflation factor divides the focal 100 percent by the city manual-origin rate. Third, the origin rate ratio divides the professional-origin rate by the manual-origin rate. Fourth, the odds ratio compares odds rather than probabilities. Fifth, expected counts multiply a frame size by the city manual-origin rate to show what the base rate alone would predict.\n\nA Poisson calculation is used only as a teaching approximation for the kin frame. It asks how surprising at least one doctor among sixteen kin would be if each person independently carried the city manual-origin probability. Independence is false for siblings and cousins. Shared schools, money and information create correlation. The calculation is retained because its failure is instructive. It shows how a neat probability can hide the very family clustering sociology wants to study.\n\nInclusion rules were fixed before interpreting the ladder. The focal doctor appears in every wider manual-origin frame, so frames are nested rather than independent samples. Neighbourhood peers include the sixteen kin. City manual-origin peers include the neighbourhood four hundred. Professional-origin peers are a separate comparison frame and do not contain the focal family. These overlaps mean percentages should be read as successive reframings, not as separate experiments.\n\nSensitivity checks vary the city counts within round limits. If manual-origin doctors were 300 rather than 240, the rate would rise from 1.2 to 1.5 percent. If professional-origin doctors were 400 rather than 450, their rate would fall from 9.0 to 8.0 percent. The rate ratio would then be 8.0 divided by 1.5, or about 5.33. The qualitative gap would remain large. If both changes moved the other way, the ratio would widen further. The audit's lesson does not depend on one exact invented count.\n\nEthical rules are simple because the people are composite. No real patient, student, parent or neighbourhood is described. Race, gender and religion are not assigned to the focal family. That omission limits realism, since Brazilian mobility is structured by those forces as well. It also avoids attaching invented outcomes to protected identities for decorative effect. A real follow-up would need consent, secure records and a design capable of analysing intersectional pathways without exposing small kin groups.\n\nThe analysis compares frames in a fixed order. It starts with the celebrated person, then siblings, then cousins, then neighbourhood, then city origins. Pathway evidence is examined after the ladder, so outcomes do not float free of denominators. Rival explanations are considered before the conclusion. The final judgement separates possibility, probability and equality of opportunity. That sequence mirrors the correction a careful listener should make when hearing the story in public.\n\nTwo additional checks guard against arithmetic theatre. First, every percentage in the tables can be reproduced from integer counts without hidden rounding. Rates such as 6.25 percent and 31.25 percent are exact fractions of sixteen. Second, ratios are reported with both component rates nearby. A ratio without its rates can make a tiny absolute difference look enormous or a large one look modest. Here the absolute origin gap is 7.8 percentage points, from 1.2 to 9.0 percent. Relative and absolute measures answer different public questions, so the article keeps both in view.\n\nThe composite also avoids pretending that one admission route explains the focal case. No quota, scholarship or private preparatory scholarship is assigned to the doctor. That restraint matters because invented detail can quietly become an argument. If he were labelled a quota entrant, readers might debate policy instead of denominators. If he were labelled a full-fee private student, readers might debate family income instead. Leaving the route unspecified forces attention onto frame selection, while the discussion still notes that real research must record route explicitly [11]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The denominator ladder delivers the first result immediately. The focal son is one doctor among one celebrated person, or 100 percent. Among four siblings, one doctor gives 25 percent. Among sixteen siblings and cousins, one doctor gives 6.25 percent. Among four hundred neighbourhood manual-origin peers, eight doctors give 2.0 percent. Among twenty thousand city manual-origin peers, 240 doctors give 1.2 percent. The white coat never changes. The inference changes completely.\n\nHeadline inflation makes the selection effect vivid. Dividing 100 percent by 1.2 percent gives about 83.3. A story that starts after success therefore presents a rate more than eighty times the composite city base rate. Even the sibling frame inflates the base rate by about 20.8 times, since 25 divided by 1.2 equals 20.83. The kin frame inflates it by about 5.2 times. These factors do not accuse storytellers of lying. They measure what outcome-based sampling does to perception.\n\nThe professional-origin comparison supplies the relative mobility result. Professional-origin peers produce 450 doctors among 5,000 people, or 9.0 percent. Manual-origin peers produce 240 among 20,000, or 1.2 percent. The rate ratio is 9.0 divided by 1.2, exactly 7.5. In plain language, the composite professional-origin child is seven and a half times as likely to complete medicine. That gap survives the sensitivity checks described in the approach.\n\nOdds sharpen the same contrast slightly. Manual-origin odds are 240 divided by 19,760, about 0.01215. Professional-origin odds are 450 divided by 4,550, about 0.09890. Their ratio is about 8.14. Odds ratios often sound larger than rate ratios when outcomes are not extremely rare in the advantaged group. Reporting both prevents a technical measure from becoming a rhetorical amplifier. The safer public sentence uses the 7.5 rate ratio and names both percentages.\n\nExpected counts show why one doctor in the kin frame is noteworthy but not miraculous. At the city manual-origin rate of 1.2 percent, sixteen kin would be expected to contain 0.192 doctors. Observing one is about 5.2 times that expectation. Under a false independence assumption, the Poisson chance of at least one would be about 17.5 percent. Families are not independent draws, however. Shared encouragement, a helpful teacher or one sibling's example can cluster outcomes. The correct reading is that kinship concentrated resources or luck in a way worth investigating.\n\nThe neighbourhood frame also sits above the city manual-origin rate. Four hundred peers at 1.2 percent would be expected to produce 4.8 doctors. The composite neighbourhood produces eight, which is 1.67 times expectation. That excess could reflect a strong public school, a preparatory-course scholarship scheme, a church network or simple invented variation. Place-based mobility research warns that such local bundles matter [4]. Social connectedness offers one possible channel, not a proven cause [5].\n\nSibling pathways complicate any simple merit story. Two of the four siblings entered university and both completed a degree. One completed medicine after three serious applications and two preparatory-course years. The other completed nursing and later specialised while working hospital shifts. A third sibling entered university, left after two years for paid work and did not return. The fourth completed a technical logistics course and supervises a small warehouse team. One household thus produced two graduates, one doctor, one interrupted degree and one technical route.\n\nThose pathways show concentration and spillover at once. The doctor received the longest protected study period. His nursing sister supplied anatomy notes, hospital vocabulary and confidence around white coats. His logistics brother covered some household bills during the final preparatory year. The sibling who left university cared for their mother after surgery. Counting only the doctor converts a family production system into a solo performance. Counting siblings restores the supporting labour without denying his examinations or endurance.\n\nCousin pathways widen the picture again. Four of twelve cousins entered university and three completed degrees. None completed medicine, although two made serious medicine applications. One cousin became a public-school teacher, one an accountant and one a social worker. Others worked in retail, construction, transport, beauty services and municipal administration. The kin group was therefore not devoid of education. It produced five graduates among sixteen people when siblings and cousins are combined, or 31.25 percent.\n\nThat graduate share matters because medicine can monopolise the definition of mobility. Five of sixteen kin completing university is a substantial educational climb from manual origins. Yet only one of those five graduates became a doctor. A story focused solely on medicine misses four other credentialled routes. It also misses skilled non-degree work that may bring income, autonomy or security. Occupational mobility research in Brazil similarly requires more than one destination category to describe change [2].\n\nApplication counts reveal another hidden denominator. Among sixteen kin, three people made at least one serious medicine application. One succeeded, so the kin applicant success share was about 33.3 percent. Among siblings, only the focal son applied seriously to medicine. Among cousins, two applied and neither entered. Public celebration usually starts after admission, erasing unsuccessful applicants. Their examination fees, travel, preparatory months and disappointment are part of the social cost of producing one doctor.\n\nBrazilian access policies form part of the real-world background to such pathways. Figueiredo and coauthors found that quota beneficiaries were more likely to be non-white, from small municipalities and from public high schools among medical graduates [11]. That finding does not explain the composite family. It shows that institutional rules can alter who reaches graduation. A denominator audit should therefore record admission route in real research. Without that field, policy effects are misread as purely family effort or purely individual talent.\n\nHealth and discrimination also travel with educational mobility. Nishida and coauthors linked intergenerational educational mobility, discrimination and hypertension in southern Brazil [12]. Their work cautions against treating a degree as a clean escape from origin. A doctor from a manual household may still face accent, race, address or surname discrimination. He may also carry family debts, care duties and survivor guilt. Destination status and lived security are related, but they are not identical measures.\n\nSeveral rival explanations could produce the composite ladder. The focal son may have unusual academic aptitude or examination temperament. His parents may have allocated resources with exceptional foresight. A teacher may have intervened at the decisive moment. Admission policy may have opened a seat that earlier cohorts could not reach. Chance may have placed him just above a cutoff while a cousin fell just below. The audit cannot rank those mechanisms. It can stop any one of them from claiming the whole result without comparative evidence.\n\nThe strongest objection is that invented numbers cannot prove anything about Brazil. That objection is correct if proof means estimating a national rate. It is weaker if the claim is logical and pedagogical. The ladder proves that percentages depend on frames, that outcome selection inflates rates and that sibling evidence changes interpretation. Those are arithmetic and design truths. Published studies supply the empirical context for mobility, medicine and family background [1][3][9]. The composite supplies a controlled example in which every count can be inspected.\n\nA second objection says denominators discourage poor children. The opposite can happen when denominators are paired with routes. A pupil who hears only that one bricklayer's son succeeded may conclude that failure would be personal shame. A pupil who sees siblings, cousins, applicants and policies can ask practical questions. Which preparatory course is affordable? Who can lend books? What quota or scholarship applies? Which teacher writes references? Honest odds can direct effort toward supports rather than toward magical thinking.\n\nPolicy implications follow from the frames rather than from sentiment. Schools should track applicants as well as entrants, including unsuccessful medicine candidates from manual origins. Universities should report completion by origin, admission route and need to work. Municipalities should map preparatory-course access, transport time and quiet study space by neighbourhood. Families should not have to choose one child as the sole vessel for collective hope. Each recommendation targets a denominator that celebration normally hides.\n\nThe audit also changes how journalists should write the story. A responsible profile can still open with mortar, blocks and a white coat. It should then name siblings, cousins, applications, admission route and the relevant base rate when available. It should ask who paid, who cared, who waited and who changed course. It should avoid the sentence that one success proves equal opportunity. That sentence is not a tribute. It is an inference error wearing ceremonial clothes.\n\nBy the end of the ladder, admiration becomes more precise. The doctor climbed from a 1.2 percent composite origin rate into a selective profession. His household produced another graduate and absorbed real sacrifices. His kin produced five graduates and three serious medicine applicants. His neighbourhood outperformed the city manual-origin expectation. Professional-origin peers still completed medicine at 7.5 times the manual-origin rate. All those statements can be true together, and together they are the finding."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a bricklayer's son who became a doctor. The objective was not to diminish the degree or to romanticise the denominator. It was to separate possibility from probability and probability from equality of opportunity. The method was a declared composite denominator audit with nested frames, explicit inclusion rules and checkable arithmetic. Siblings, cousins, neighbourhood peers and city cohorts supplied the comparisons that celebration usually omits.\n\nResults show a steep and instructive ladder. The focal doctor represents 100 percent of the celebrated case, 25 percent of four siblings and 6.25 percent of sixteen kin. He belongs to a neighbourhood frame with eight doctors among four hundred manual-origin peers, or 2.0 percent. The city manual-origin rate is 240 among 20,000, or 1.2 percent. Professional-origin peers reach 450 among 5,000, or 9.0 percent. The rate ratio is 7.5 and the odds ratio is about 8.14.\n\nSibling and cousin pathways deepen the conclusion. Five of sixteen kin completed university, while only one completed medicine. Three kin made serious medicine applications, so two unsuccessful attempts belong in the record. A nursing sister, a logistics brother and a sibling who left university helped sustain the household that produced the doctor. Their routes are not footnotes to mobility. They are part of its mechanism, cost and meaning.\n\nThe conclusion is therefore double. One bricklayer's son becoming a doctor proves that the route exists and that family strategy, teaching, policy and persistence can open it. It does not prove that manual-origin and professional-origin children face equal chances. In the composite city, they plainly do not. A fair society should be judged by whether that origin gap narrows across cohorts, not by whether it can produce a moving exception.\n\nFuture real research should follow applicants, siblings and cousins with consent and secure records. It should record admission route, paid work, care duties, preparatory access, race, gender, school type and completion. It should compare neighbourhoods without turning small kin groups into identifiable exhibits. Until then, the denominator audit offers a disciplined way to hear the story. Honour the doctor. Count the siblings. Remember the cousins. Then ask what would make his route less exceptional.\n\nThe same discipline should govern praise inside schools and families. A teacher can tell manual workers' children that medicine is possible without implying that every child who misses a place lacked character. A parent can celebrate one graduate without ranking the other children's worth by title. A journalist can write a vivid profile and still include the applicant pool. A policymaker can applaud exceptional climbs while funding the ordinary supports that make climbs less exceptional. None of those acts requires less warmth. They require more complete counting.\n\nThere is also a lesson for the doctor's own generation of kin. His success can become a bridge if income, information and confidence flow back toward siblings, cousins and neighbours. It can become a wall if the story is used to scold those who took other routes. Mobility is not finished at graduation. It continues in who receives help with fees, who is introduced to mentors, whose children hear that university is imaginable and whose work is treated with respect. The sibling and cousin frame therefore remains relevant after the ceremony ends.\n\nFinally, the audit returns the bricklayer to the centre without turning him into a symbol only. His labour built rooms in which other families lived, studied and recovered. His household built the conditions in which one son could study medicine and other children could pursue nursing, logistics and interrupted or completed degrees. Counting denominators does not reduce that achievement. It shows its true scale, its shared authorship and the unequal city around it. That is the honest tribute, and it is also the sociological point [1][2]."
+    }
+  ],
+  "slug": "bricklayer-son-doctor-sibling-cousin-counterfactual-denominator-audit-sociology",
+  "tables": [
+    {
+      "caption": "Denominator ladder for one composite bricklayer's son who completed medicine. All counts are invented and declared; frames are nested for manual-origin groups.",
+      "rows": [
+        [
+          "Frame",
+          "People",
+          "Doctors",
+          "Doctor rate",
+          "Multiple of city manual rate"
+        ],
+        [
+          "Focal celebrated son",
+          "1",
+          "1",
+          "100%",
+          "83.3"
+        ],
+        [
+          "Siblings including focal son",
+          "4",
+          "1",
+          "25%",
+          "20.8"
+        ],
+        [
+          "Siblings and cousins",
+          "16",
+          "1",
+          "6.25%",
+          "5.2"
+        ],
+        [
+          "Neighbourhood manual-origin peers",
+          "400",
+          "8",
+          "2.0%",
+          "1.67"
+        ],
+        [
+          "City manual-origin peers",
+          "20000",
+          "240",
+          "1.2%",
+          "1.0"
+        ],
+        [
+          "City professional-origin peers",
+          "5000",
+          "450",
+          "9.0%",
+          "7.5"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared composite counts in the text; no real family, school or city cohort was observed."
+    },
+    {
+      "caption": "Sibling and cousin pathways in the declared composite kin group. A serious medicine application means sitting selection with medicine as a stated choice.",
+      "rows": [
+        [
+          "Group",
+          "People",
+          "Entered university",
+          "Completed degree",
+          "Serious medicine applications",
+          "Completed medicine"
+        ],
+        [
+          "Siblings",
+          "4",
+          "2",
+          "2",
+          "1",
+          "1"
+        ],
+        [
+          "Cousins",
+          "12",
+          "4",
+          "3",
+          "2",
+          "0"
+        ],
+        [
+          "All kin",
+          "16",
+          "6",
+          "5",
+          "3",
+          "1"
+        ],
+        [
+          "Kin graduate share",
+          "16",
+          "37.5% entered",
+          "31.25% completed",
+          "18.75% applied",
+          "6.25% doctors"
+        ]
+      ],
+      "source": "Author's invented composite pathway counts, stated in the text for checking; no real kin group was studied."
+    }
+  ],
+  "title": "One Bricklayer's Son Became a Doctor: A Sibling and Cousin Denominator Audit of Social Mobility"
+}
