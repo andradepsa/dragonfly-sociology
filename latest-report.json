@@ -1,58 +1,169 @@
 {
   "approved": [
     {
-      "slug": "shared-sauna-session-booking-heat-etiquette-cleaning-sociology",
-      "title": "Heat, towels and turn-taking: booking and etiquette in the shared neighbourhood sauna",
+      "slug": "tandem-bicycle-club-pilot-stoker-pairing-maintenance-sociology",
+      "title": "Pedalling in pairs: pilot and stoker pairing, trust and maintenance in the tandem club",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T13:21:00Z",
-      "published_long": "28 December 2026, 13:21 UTC (GMT)",
-      "abstract": "Objective: This study examines how a shared neighbourhood sauna should allocate bench space in the hot room so that the group can keep bathing restorative, clean and open to newcomers. The title terms heat towels turn-taking booking etiquette shared frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 90 potential participants and 60 bench places per evening sauna session compared four regimes over 300 runs each: walk-in only; full advance booking; capped booking plus host; and cap, host, timers and checklist. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with bathers completing a session/evening rising from 60.0 to 60.0 and disputes falling from 2.63 to 0.49. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for sauna users, especially older bathers and low-income neighbours for whom the sauna is affordable warmth. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
+      "published_at": "2026-12-28T15:35:00Z",
+      "published_long": "28 December 2026, 15:35 UTC (GMT)",
+      "abstract": "Objective: This study examines how a tandem cycling club for blind and sighted riders should allocate tandem bicycles and trusted riding pairs so that the group can match pairs safely while sharing power, decisions and upkeep. The title terms pedalling pairs pilot stoker pairing trust frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 84 potential participants and 56 tandem places per Saturday club ride compared four regimes over 300 runs each: coordinator assigns pairs; preference pairing only; pairing plus call-out protocol; and pairing, protocol and standby pool. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with riders completing the ride/session rising from 56.0 to 56.0 and disputes falling from 2.33 to 0.43. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for pilots and stokers, especially blind stokers whose Saturday depends entirely on someone else showing up. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
       "keywords": [
-        "shared sauna",
-        "booking systems",
-        "etiquette",
-        "neighbourhood commons",
-        "wellbeing",
-        "cleaning rota"
+        "tandem cycling",
+        "visual impairment",
+        "pairing",
+        "trust",
+        "inclusive sport",
+        "maintenance"
       ],
-      "code": "mNADY03cR0Wr"
+      "code": "Hd9YGcGzDkTa"
     },
     {
-      "slug": "soup-kitchen-volunteer-shift-choice-dignity-handover-sociology",
-      "title": "Serving with choice: volunteer shifts, dignity and handover in the community soup kitchen",
+      "slug": "urban-orchard-harvest-rota-gleaning-fruit-share-sociology",
+      "title": "Whose fruit is it? Harvest rotas, gleaning and sharing in the urban orchard",
       "discipline": "Sociology",
       "bncc": "",
       "article_type": "research",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-28T14:28:00Z",
-      "published_long": "28 December 2026, 14:28 UTC (GMT)",
-      "abstract": "Objective: This study examines how a community soup kitchen should allocate hot meals, seats and serving time so that the group can feed everyone promptly while protecting guest dignity and choice. The title terms serving with choice volunteer shifts dignity frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 220 potential participants and 160 meal places per evening meal service compared four regimes over 300 runs each: queue and single menu; choice menu only; choice plus table service; and choice, table service and handover sheet. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with guests served with choice/service rising from 160.0 to 160.0 and disputes falling from 2.42 to 0.44. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for volunteers and guests, especially guests whose religious, medical or cultural needs are invisible in a single menu. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
+      "published_at": "2026-12-28T17:49:00Z",
+      "published_long": "28 December 2026, 17:49 UTC (GMT)",
+      "abstract": "Objective: This study examines how a community urban orchard should allocate ripe fruit and harvest labour so that the group can share fruit widely while keeping trees pruned, watered and loved. The title terms whose fruit harvest rotas gleaning sharing frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 120 potential participants and 80 harvest places per harvest morning compared four regimes over 300 runs each: open access, no rules; harvest calendar only; calendar plus gleaning mornings; and calendar, gleaning and labour shares. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with households receiving fruit/morning rising from 80.0 to 80.0 and disputes falling from 2.77 to 0.51. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for orchard volunteers and neighbours, especially neighbours without gardens, money for fresh fruit or confidence to join a group. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
       "keywords": [
-        "soup kitchen",
-        "food charity",
-        "dignity",
-        "volunteer shifts",
-        "choice",
-        "food insecurity"
+        "urban orchard",
+        "community orcharding",
+        "gleaning",
+        "harvest rota",
+        "food sharing",
+        "commoning"
       ],
-      "code": "47UDXK2LYvXq"
+      "code": "jYiV6l6SlTxm"
+    },
+    {
+      "slug": "volunteer-driver-clinic-trip-dispatch-mileage-backup-sociology",
+      "title": "Getting to the clinic: dispatch, mileage and backup in the volunteer driver service",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T18:56:00Z",
+      "published_long": "28 December 2026, 18:56 UTC (GMT)",
+      "abstract": "Objective: This study examines how a volunteer driver service for clinic trips should allocate driver time, cars and appointment slots so that the group can get every passenger to care on time without exhausting drivers. The title terms getting clinic dispatch mileage backup volunteer frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 140 potential participants and 96 trip places per weekday dispatch round compared four regimes over 300 runs each: drivers choose own trips; dispatch board only; board plus prompt mileage; and board, mileage and backup pool. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with passengers arriving on time/round rising from 96.0 to 96.0 and disputes falling from 2.49 to 0.44. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for passengers and volunteer drivers, especially rural older passengers whose treatment depends on a neighbour's car and goodwill. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
+      "keywords": [
+        "volunteer drivers",
+        "medical transport",
+        "older adults",
+        "dispatch",
+        "access to care",
+        "rural communities"
+      ],
+      "code": "eshrWdLsJpE6"
+    },
+    {
+      "slug": "workplace-microwave-queue-lunch-peak-cleaning-norm-sociology",
+      "title": "Twelve-oh-five at the microwave: lunch queues, smells and cleaning norms at work",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-28T19:03:00Z",
+      "published_long": "28 December 2026, 19:03 UTC (GMT)",
+      "abstract": "Objective: This study examines how a shared workplace kitchen should allocate microwave time and a clean kitchen at lunch so that the group can heat lunch quickly without smell wars, queue rage or a filthy kitchen. The title terms twelve-oh-five microwave lunch queues smells cleaning frame a practical problem of fairness under scarcity. Method: A Monte Carlo simulation of 160 potential participants and 100 microwave slots per lunch peak compared four regimes over 300 runs each: unwritten norms only; staggered windows only; windows plus queue tokens; and windows, tokens and cleaning kit. Result: The fullest regime produced the best access, shortest waiting, fewest disputes and smallest newcomer gap, with workers heating lunch in break/peak rising from 100.0 to 100.0 and disputes falling from 2.87 to 0.53. Evidence from sensitivity checks showed the ranking survived higher demand and larger newcomer shares. Conclusion: Legible allocation, visible reciprocity and protected newcomer access therefore contribute a transferable framework for office workers, especially junior staff and cleaners who absorb the mess and the queue-jumping of others. The framework also specifies maintenance labour, exception handling and weekly monitoring of the four outcomes.",
+      "keywords": [
+        "workplace kitchen",
+        "microwave queue",
+        "lunch break",
+        "office norms",
+        "commensality",
+        "cleaning"
+      ],
+      "code": "oTL9qBsXe1q6"
     }
   ],
-  "rejected": [],
+  "rejected": [
+    {
+      "file": "care-home-cooks-menu-choices-and-resident-autonomy.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'firefighters-second-jobs-and-fatigue-across-rotating-rosters' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
+        "repeated series theme: title starts with 'care home' like 2 already published in this discipline ['care-home-residents-mealtime-seating-friendships-institutional-life', 'care-home-activity-coordinators-manufacturing-cheer']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: care-home-cooks-menu-choices-and-resident-autonomy | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'firefighters-second-jobs-and-fatigue-across-rotating-rosters' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. repeated series theme: title starts with 'care home' like 2 already published in this discipline ['care-home-residents-mealtime-seating-friendships-institutional-life', 'care-home-activity-coordinators-manufacturing-cheer']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "childhood-vaccination-hesitancy-in-parent-online-groups.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 0, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: childhood-vaccination-hesitancy-in-parent-online-groups | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/9 references count on this theme (theme 0, synonym/acronym 2, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "cinema-subtitling-access-for-deaf-audiences.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: cinema-subtitling-access-for-deaf-audiences | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text; broken sentence(s) detected (grammar template error like 'is a during' or plural subject with 'is'); rewrite the broken sentence(s) in correct English)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sociology-globalisation-stratification-university-classrooms-comparison-and-synthesis-1014.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-globalisation-stratification-university-classrooms-comparison-and-synthesis-1014 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sociology-identity-stratification-university-classrooms-observation-and-reflection-1012.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-identity-stratification-university-classrooms-observation-and-reflection-1012 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "sociology-migration-stratification-university-classrooms-observation-and-reflection-1013.json",
+      "reasons": [
+        "content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-migration-stratification-university-classrooms-observation-and-reflection-1013 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 95/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 1, synonym/acronym 0, discipline base 1 max 2, generic repeated []); replace off-topic references ['[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "telephone-tree-elderly-check-in-escalation-volunteer-sociology.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: telephone-tree-elderly-check-in-escalation-volunteer-sociology | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/8 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[3]', '[5]', '[6]', '[7]', '[8]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "volunteer-fire-brigade-recruitment-in-shrinking-villages.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)",
+        "abstract too similar to published 'firefighters-second-jobs-and-fatigue-across-rotating-rosters' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: volunteer-fire-brigade-recruitment-in-shrinking-villages | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'firefighters-second-jobs-and-fatigue-across-rotating-rosters' (abstract similarity 0.52, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "warehouse-forklift-training-and-language-barriers-on-floors.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: warehouse-forklift-training-and-language-barriers-on-floors | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 87961,
+  "batch_inbox_bytes": 605042,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-mNADY03cR0Wr",
-    "Dragonfly-47UDXK2LYvXq"
+    "Dragonfly-Hd9YGcGzDkTa",
+    "Dragonfly-jYiV6l6SlTxm",
+    "Dragonfly-eshrWdLsJpE6",
+    "Dragonfly-oTL9qBsXe1q6"
   ]
 }
