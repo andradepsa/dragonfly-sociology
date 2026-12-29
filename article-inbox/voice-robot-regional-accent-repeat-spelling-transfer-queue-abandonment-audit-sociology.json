@@ -1,0 +1,282 @@
+{
+  "abstract": "The objective of this article is to audit how a voice robot that misunderstands a regional accent distributes repetition, spelling, queue waiting and abandonment between speaker groups. The method is a theoretical burden audit of a declared invented composite with 800 callers, split equally between mainstream-accent and regional-accent groups facing the same routine service task. The results show robot containment of 97.5 percent for mainstream callers and 80.0 percent for regional callers, while final resolution reaches 99.5 percent against 92.0 percent. Unresolved cases number 2 against 32, a ratio of sixteen to one. Measured burden time totals 180 minutes for the mainstream group and 1,200 minutes for the regional group, or 0.45 against 3.0 minutes per caller. Regional callers also supply 80 of 90 human transfers, concentrating frustrated and difficult work on remaining attendants. Sensitivity tests show that recognition parity repairs outcome, time and dignity together, whereas queue improvement alone rescues callers after unequal taxation. The conclusion is that voice automation should be judged by group-specific resolution, burden minutes, abandonment and attendant difficulty, not by average containment alone. The original contribution is a stage-by-stage audit framework that follows callers from first misrecognition to final disappearance or resolution.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the firm, robot, callers, attendants, accent groups, counts, waits and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "First-attempt success: 360 / 400 = 90 percent against 240 / 400 = 60 percent",
+    "Robot containment: (360 + 30) / 400 = 97.5 percent against (240 + 80) / 400 = 80 percent",
+    "Average containment: (390 + 320) / 800 = 710 / 800 = 88.8 percent",
+    "Final resolution: (390 + 8) / 400 = 99.5 percent against (320 + 48) / 400 = 92 percent",
+    "Unresolved ratio: 32 / 2 = 16, so regional unresolved need is sixteen times higher",
+    "Repeat burden: 40 x 1.5 = 60 minutes against 160 x 1.5 = 240 minutes",
+    "Queue exposure: 10 x 12 = 120 minutes against 80 x 12 = 960 minutes",
+    "Total burden per caller: 180 / 400 = 0.45 minutes against 1200 / 400 = 3.0 minutes",
+    "Attendant extra handling: 90 transfers x 3 extra minutes = 270 minutes; context passing saves 90 x 2 = 180 minutes"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "voice robot",
+    "regional accent",
+    "speech recognition",
+    "call centre",
+    "transfer queue",
+    "abandonment"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T02:18:45Z",
+  "references": [
+    {
+      "authors": "Wang, L.; Huang, N.; Hong, Y.; Liu, L.; Guo, X.; Chen, G.",
+      "database": "wiley",
+      "source": "Production and Operations Management",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Voice-based AI in call center customer service: a natural field experiment",
+      "url": "https://doi.org/10.1111/poms.13953",
+      "year": 2023
+    },
+    {
+      "authors": "Koenecke, A.; Nam, A.; Lake, E.; Nudell, J.; Quartey, M.; Mengesha, Z.; Toups, C.; Rickford, J. R.; Jurafsky, D.; Goel, S.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://www.pnas.org/",
+      "title": "Racial disparities in automated speech recognition",
+      "url": "https://doi.org/10.1073/pnas.1915768117",
+      "year": 2020
+    },
+    {
+      "authors": "Feng, S.; Halpern, B. M.; Kudina, O.; Scharenborg, O.",
+      "database": "elsevier",
+      "source": "Computer Speech and Language",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Towards inclusive automatic speech recognition",
+      "url": "https://doi.org/10.1016/j.csl.2023.101567",
+      "year": 2024
+    },
+    {
+      "authors": "Lippi-Green, R.",
+      "database": "cambridge university press",
+      "source": "Language in Society",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Accent, standard language ideology, and discriminatory pretext in the courts",
+      "url": "https://doi.org/10.1017/S0047404500017826",
+      "year": 1994
+    },
+    {
+      "authors": "Prinos, K.; Patwari, N.; Power, C. A.",
+      "database": "acm digital library",
+      "source": "Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency",
+      "source_site": "https://dl.acm.org/",
+      "title": "Speaking of accent: a content analysis of accent misconceptions in ASR research",
+      "url": "https://doi.org/10.1145/3630106.3658969",
+      "year": 2024
+    },
+    {
+      "authors": "Candido Junior, A.; Casanova, E.; Soares, A.; de Oliveira, F. S.; Oliveira, L.; Fernandes Junior, R. C.; da Silva, D. P. P.; Fayet, F. G.; Carlotto, B. B.; Gris, L. R. S.; Aluisio, S. M.",
+      "database": "springer",
+      "source": "Language Resources and Evaluation",
+      "source_site": "https://link.springer.com/",
+      "title": "CORAA ASR: a large corpus of spontaneous and prepared speech manually validated for speech recognition in Brazilian Portuguese",
+      "url": "https://doi.org/10.1007/s10579-022-09621-4",
+      "year": 2023
+    },
+    {
+      "authors": "Moynihan, D.; Herd, P.; Harvey, H.",
+      "database": "oxford academic",
+      "source": "Journal of Public Administration Research and Theory",
+      "source_site": "https://academic.oup.com/",
+      "title": "Administrative burden: learning, psychological, and compliance costs in citizen-state interactions",
+      "url": "https://doi.org/10.1093/jopart/muu009",
+      "year": 2015
+    },
+    {
+      "authors": "Giles, H.; Taylor, D. M.; Bourhis, R.",
+      "database": "cambridge university press",
+      "source": "Language in Society",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Towards a theory of interpersonal accommodation through language: some Canadian data",
+      "url": "https://doi.org/10.1017/S0047404500000701",
+      "year": 1973
+    },
+    {
+      "authors": "Lai, L. F.; van Hell, J. G.; Lipski, J.",
+      "database": "duke university press",
+      "source": "American Speech",
+      "source_site": "https://www.dukeupress.edu/",
+      "title": "Dialect bias in automatic speech recognition: analysis of Appalachian English",
+      "url": "https://doi.org/10.1215/00031283-11466494",
+      "year": 2025
+    },
+    {
+      "authors": "Ferrari, S. C.; Morabito, R.",
+      "database": "scielo",
+      "source": "Gestao e Producao",
+      "source_site": "https://www.scielo.br/",
+      "title": "Application of queueing models with abandonment for call center congestion analysis",
+      "url": "https://doi.org/10.1590/0104-530X3765-20",
+      "year": 2020
+    },
+    {
+      "authors": "Jenkins, S.; Delbridge, R.; Roberts, A.",
+      "database": "sage journals",
+      "source": "Work, Employment and Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Emotional management in a mass customised call centre: examining skill and knowledgeability in interactive service work",
+      "url": "https://doi.org/10.1177/0950017010371665",
+      "year": 2010
+    },
+    {
+      "authors": "Tezcan, T.; Behzad, B.",
+      "database": "informs",
+      "source": "Manufacturing and Service Operations Management",
+      "source_site": "https://pubsonline.informs.org/",
+      "title": "Robust design and control of call centers with flexible interactive voice response systems",
+      "url": "https://doi.org/10.1287/msom.1120.0378",
+      "year": 2012
+    },
+    {
+      "authors": "Hargittai, E.",
+      "database": "first monday",
+      "source": "First Monday",
+      "source_site": "https://firstmonday.org/",
+      "title": "Second-level digital divide: differences in people's online skills",
+      "url": "https://doi.org/10.5210/fm.v7i4.942",
+      "year": 2002
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A caller says her name once, clearly, in the accent of the place where she grew up. The voice robot pauses, apologises in a polished standard voice, and asks her to repeat it. She repeats it more slowly. The robot hears a different name, asks her to spell it, and then sends her to a queue for a human attendant. Nothing dramatic has happened, and that is precisely the sociological problem examined here. A routine service encounter has quietly sorted callers by how closely their speech matches the voices the system was built to expect. The caller has supplied extra time, extra patience and a small act of self-correction before her actual request has even begun. Voice-based artificial intelligence in call centres can reduce complaints in some settings, yet speech-recognition failure increases demand for human service and complaints [1]. The failure is therefore not a private misunderstanding between one person and one machine. It is an organisational event with a distribution, a cost and a queue attached to it.\n\nThe problem is that firms usually report the average success of the robot, not the unequal path taken by different speakers. A dashboard may announce that most calls were contained without a human attendant. That single percentage can hide who had to repeat, who had to spell, who waited longest and who gave up. Automated speech recognition has shown substantial performance disparities between speaker groups in controlled research [2]. When such a system becomes the front door of a bank, a clinic, a utility or a public service, a transcription gap becomes an access gap. The caller is not formally refused. She is delayed, tired and sometimes lost from the count altogether. Exclusion by friction is harder to see than exclusion by rule, because every individual step looks reasonable. Repeating a name sounds reasonable. Spelling it sounds reasonable. Waiting for an attendant sounds reasonable. The audit question is who is repeatedly asked to do these reasonable things.\n\nThis article studies a telemarketing and customer-service attendant replaced by a voice robot that does not understand a regional accent. The scene is familiar in Brazil and in many other countries where a standardised service voice meets a linguistically diverse population. The robot may be courteous, tireless and cheap to run at scale. It may answer at midnight and never lose its temper. Those virtues are real, and the argument here is not that every voice robot should be removed. The argument is that automation changes where the work of understanding is done. A human attendant once did much of that work by listening, guessing from context and repairing misunderstanding inside the conversation. A poorly matched robot transfers that work to the caller, who must slow down, repeat, spell, simplify and wait. When the transfer falls unevenly on regional speakers, efficiency for the firm can coexist with a new burden for an identifiable part of the public.\n\nThe central question is therefore distributive rather than merely technical. How much extra repetition, spelling, queue exposure and abandonment does a regional-accent group bear in a declared invented composite, compared with a mainstream-accent group facing the same robot and the same service task? A second question follows for the remaining human workers. When the robot keeps the easy calls and passes on the frustrated ones, what happens to the attendant who inherits a queue concentrated with failure? A third question concerns measurement. Which indicators would reveal the burden early enough for managers, regulators or workers to act? These questions connect technology, work and social relations, because the robot reorganises all three at once. It changes the caller's relation to the firm, the attendant's relation to the caller, and the manager's relation to both through numbers that may flatter the system.\n\nThe original contribution of this article is a burden audit that follows the caller past the moment of recognition failure. Much discussion stops at word error rate, as if a misheard word were the whole injury. Here the unit of analysis is the whole service path: first attempt, repair attempt, transfer, queue, abandonment or resolution. That wider path shows why a modest-looking recognition gap can become a large gap in unresolved need. It also shows why some popular remedies disappoint. An early escape to a human helps only if enough attendants staff the queue. A shorter queue helps, yet it does not repair the dignity cost of being asked to spell one's own name to a machine. Better recognition helps most, but it must be tested on the accents actually served, not only on the voices easiest to collect.\n\nThe article proceeds as a theoretical audit rather than a field study. Every count in the composite is invented, declared as invented, and chosen so that readers can check the arithmetic with a pencil. No real caller, firm, attendant or region is estimated. The value of the exercise lies in the structure it exposes and in the measurements it recommends for real services. If a real firm collected the same stages by accent group, with consent and privacy protection, it could replace the invented numbers with observed ones. Until then, the composite serves as a warning against averages. A robot that works for most people may still work systematically worse for the people whose speech marks them as coming from somewhere else. That difference is a social fact before it is a software defect, and it deserves to be counted as one."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Speech recognition is often described as if it listened to language in general. In practice it listens through training data, acoustic models and expectations about likely words. Feng and colleagues show that bias can affect gender, age, regional accents and non-native accents, and that only part of it is explained by pronunciation differences [3]. This matters because a service robot inherits those expectations before the first caller speaks. The caller experiences the result as a personal failure to be clear. The organisation experiences it as a technical rate. Sociology asks a different question: whose ordinary speech was treated as the normal input, and whose was treated as noise? Once that question is asked, accent stops being a decorative trait of the caller. It becomes part of the infrastructure of access, as real as a bus route, a form or a locked door.\n\nStandard language ideology helps explain why the burden feels natural to those who design the system. Lippi-Green argues that accent discrimination is sustained by the belief that one standard variety is simply correct, while other varieties are deviations to be corrected [4]. A robot built around that belief does not need hostile intent in order to discriminate in effect. It only needs a narrow idea of clarity. The caller who repeats herself is then framed as cooperating, while the system that failed to hear her is framed as neutral. That framing reverses responsibility. In a human conversation, listeners share the work of understanding and usually know that unfamiliar accents require attention. In the automated encounter, the listener is software, and its limits are presented back to the speaker as instructions. Please repeat. Please spell. Please wait. The polite voice of the machine can therefore carry an impolite social message about whose speech counts.\n\nResearch on accent in speech recognition warns against treating accent as something only some people have. Prinos, Patwari and Power find misconceptions in which accent is viewed as a property of the speaker alone, rather than a relation between speaker and listener [5]. That warning is central to this audit. Every caller has an accent, including the caller the robot understands instantly. The mainstream speaker is not accentless; she is merely close to the model's expectation. Naming only the regional group as accented makes the standard invisible and turns a design choice into a personal trait. A fair audit must therefore compare paths, not label one path as normal and the other as difficult. It must also ask who chose the training voices, who tested the system, and which communities were absent from both decisions. Absence at the design stage becomes delay at the service stage.\n\nThe Brazilian Portuguese context makes the data question concrete. Candido Junior and colleagues built CORAA ASR, a large corpus of spontaneous and prepared speech for Brazilian Portuguese, drawing on projects from places including Recife and Minas Gerais [6]. Their work shows that regional speech can be collected, validated and used to improve recognition. It also shows, by implication, that representation is a decision requiring effort and money. A firm that buys a generic voice robot without asking which Brazilian accents were tested has made a decision too, even if nobody signed a document saying so. The relevant comparison is not between a perfect human and a flawed machine. Human attendants also misunderstand, discriminate and rush. The comparison is between accountable arrangements: who can notice the failure, who can repair it, and who pays when repair is slow.\n\nAdministrative burden theory gives a vocabulary for that payment. Moynihan, Herd and Harvey distinguish learning costs, compliance costs and psychological costs in interactions with institutions [7]. Although their setting is citizen and state, the three costs travel well to automated customer service. Learning costs appear when callers must discover which words the robot accepts. Compliance costs appear as repetition, spelling, waiting and calling again. Psychological costs appear as embarrassment, anger or the feeling that one's own name is somehow wrong. A firm may count only the minutes it saves. The caller pays in all three currencies. When those payments are concentrated by accent, burden becomes a mechanism of inequality rather than a random inconvenience. The audit therefore treats minutes, abandonment and dignity as connected outcomes, not as separate complaints to be handled by different departments.\n\nCommunication accommodation adds a further layer, because speakers adjust to listeners. Giles, Taylor and Bourhis showed that perceived effort to accommodate shapes how speakers are evaluated and how listeners respond [8]. Callers to a robot accommodate constantly: they slow down, raise their volume, choose simpler words and sometimes imitate the standard accent they think the machine wants. That effort is labour, even when it lasts only ninety seconds. It can also fail, because accommodation to an imagined standard is not the same as being understood. Worse, successful accommodation may teach the firm the wrong lesson. If regional callers eventually get through by changing how they speak, the dashboard records success and the burden disappears from view. The system then appears inclusive precisely because excluded speakers did extra work to pass through it. An audit must count the work, not only the arrival.\n\nDialect bias research also shows that errors are patterned, not random. Lai, van Hell and Lipski found higher phoneme error rates for Southern Appalachian speech and linked many errors to a regional vowel shift [9]. The specific sounds differ in Brazil, but the principle is general. A robot may repeatedly mishear the same vowel, the same place name or the same family name. Repetition then becomes predictable for a whole community. Predictability changes the moral and managerial status of the failure. A random glitch calls for maintenance. A patterned failure calls for redesign, disclosure and remedy. It also raises a question about names. Names carry family, region, religion and migration history. Asking a caller to spell her name once is ordinary. Building a system that routinely cannot hear names from one region is a statement about which identities the service expected to meet.\n\nFinally, the remaining human attendant belongs inside the theory, not outside it. Automation does not simply remove work; it concentrates the hardest interactions in the human queue. Attendants receive callers who have already repeated themselves, waited and perhaps decided that the firm does not respect them. Their job becomes repair of both the service problem and the relationship. If managers judge them by the same handling-time target used before automation, they punish the very workers absorbing the robot's failures. A sociological account must therefore hold two truths together. The robot can injure callers by unequal recognition, and it can injure attendants by unequal allocation of difficulty. The remedy is not nostalgia for the old call centre, which had its own scripts, targets and humiliations. The remedy is an automation design that measures burden on both sides of the headset and staffs the human escape route as a real service, not as a punishment queue."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical burden audit of a declared invented composite. The composite contains 800 callers who need the same simple service: confirming identity by name and completing a routine request. Exactly 400 callers are assigned to a mainstream-accent group and 400 to a regional-accent group. These labels are analytical devices, not descriptions of any real population. Every caller meets the same robot, the same script and the same queue rules. The only difference is how the robot responds to their speech. This deliberate simplification isolates the mechanism of interest. Real services also vary by age, disability, noise, phone quality, literacy, urgency and prior experience. Those factors matter, and a real audit should measure them. Here they are held constant so that the arithmetic of accent burden can be seen without distraction.\n\nThe service path has four stages. First, the robot tries to understand the caller's name and request. Second, callers who are not understood must repeat and spell, an episode assumed to take ninety seconds. Third, callers still unresolved are transferred to a human queue with an assumed twelve-minute wait exposure. Fourth, some transferred callers abandon before reaching an attendant, while the rest are resolved by the attendant. A caller counts as resolved if the robot completes the request at either attempt or if she survives the queue and the attendant completes it. A caller counts as unresolved if she abandons. This definition is intentionally strict. It does not count a later callback, a visit to a shop or help from a relative as success, because those are extra work imposed after failure. Real evaluations should track such detours separately rather than letting them disguise the original loss.\n\nThe invented first-attempt success rates are 90 percent for the mainstream group and 60 percent for the regional group. Thus 360 mainstream callers and 240 regional callers pass immediately. The remaining 40 mainstream and 160 regional callers enter the repeat-and-spell stage. Repair succeeds for 30 of the 40 mainstream callers and for 80 of the 160 regional callers. Robot resolution therefore reaches 390 mainstream callers and 320 regional callers. Transfers to the human queue number 10 mainstream and 80 regional callers. In the queue, 2 mainstream and 32 regional callers abandon. Attendants resolve the remaining 8 mainstream and 48 regional callers. Final resolution is 398 of 400 mainstream callers and 368 of 400 regional callers. These numbers are not estimates. They are a transparent scenario whose consequences can be checked stage by stage.\n\nThree families of indicators are calculated from the scenario. The first is outcome inequality: robot containment, final resolution, unresolved counts and their ratios. The second is time burden: repeat-and-spell minutes, queue-exposure minutes, total burden minutes and burden per caller. The third is worker concentration: the share of transfers coming from the regional group, the extra handling time assumed for transferred calls, and the saving if context were passed to the attendant. Queue models with abandonment are well established in call-centre analysis, because waiting and impatience jointly determine who is served [10]. The present audit borrows that insight without pretending to estimate a real queue. It asks a simpler question with social content: when abandonment is allowed to happen, whose need disappears from the firm's success rate?\n\nThe attendant side of the composite uses two further assumptions. A transferred call is assumed to need nine minutes of human handling rather than a six-minute target, because the caller must retell the story and the attendant must calm the interaction. The difference is three extra minutes for each of the 90 transfers. If the robot passed a usable transcript, the failed name variants and the reason for transfer, two of those three minutes could be saved. Research on emotional management in call centres shows that attendants do skilled work beyond the script, especially when customers arrive distressed [11]. The composite therefore refuses to treat the human queue as a free overflow pipe. Every transfer carries caller time, attendant time and emotional repair. A design that saves robot minutes by creating human minutes has moved cost, not abolished it.\n\nSensitivity tests then vary one remedy at a time. The first test gives the regional group the same recognition path as the mainstream group, representing successful inclusive redesign. The second halves queue abandonment while leaving recognition unchanged, representing better staffing or callback. The third offers immediate human escape after the first failure, without adding attendants, to test whether choice alone solves the problem. The fourth replaces spoken spelling with a keypad or code confirmation for half of the regional transfers. Flexible interactive voice response design already recognises that some customers cannot be handled by automation and must reach agents [12]. The sensitivity tests extend that recognition by asking which remedy reduces unresolved need, which merely moves waiting, and which protects dignity. A remedy can improve the average while leaving the ratio of harm almost untouched.\n\nSeveral limits must be stated plainly. The composite does not prove that any real robot has these rates. It does not identify which Brazilian accent is affected, because regional speech varies within every region and across class, race, age and setting. It does not model callers who avoid the service altogether after hearing about the robot. That avoidance may be the largest hidden cost in real life. Digital inequality research has long warned that access is not only a matter of connection, but also of skill, support and successful use [13]. The same warning applies to voice access. A telephone line can be formally open to everyone while remaining practically easier for some speakers. The audit protocol is explicit: the sample is the 800 invented callers, the selection criteria hold task and script constant, the data are the stage counts stated above, and the analysis compares each stage between groups before any remedy is tested. The audit is therefore a measurement proposal disguised as arithmetic. Its numbers are invented; its questions are meant to be asked with real data."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the firm's favourite number conceals the injury. Robot containment across both groups is 710 resolved calls out of 800, or 88.8 percent. Presented alone, that figure sounds like a successful automation programme. Split by group, containment is 97.5 percent for mainstream callers and 80.0 percent for regional callers. The gap is 17.5 percentage points before the human queue even begins. More importantly, the regional group supplies 80 of the 90 transfers, although it is only half of the caller population. A manager who sees only the average will ask how to raise containment from 88.8 to 92 percent. A manager who sees the split will ask why one half of the public produces almost nine tenths of the failure traffic. Those are different managerial questions, and only the second one leads toward inclusion. This is consistent with evidence that recognition failure pushes callers toward human service [1].\n\nFinal resolution looks reassuring until the unresolved remainder is compared. Mainstream callers resolve 398 of 400 cases, or 99.5 percent. Regional callers resolve 368 of 400, or 92.0 percent. The difference is 7.5 percentage points, which some dashboards might treat as tolerable. Yet unresolved cases number 2 against 32, a ratio of sixteen to one. Ratios matter when the remainder represents people who still need the service. Thirty-two unresolved regional callers must call again, travel, ask for help or go without. Two unresolved mainstream callers face the same choices, but the burden is not socially equivalent because it is not equally likely. Equality of formal access has produced inequality of completed access. That is the core finding of the composite, and it follows directly from compounding small disadvantages across stages. Patterned group bias in recognition makes such compounding a predictable risk, not a surprise [3].\n\nTime burden shows the same compounding in minutes. Repeat-and-spell episodes cost the mainstream group 40 times 1.5 minutes, or 60 minutes in total. They cost the regional group 160 times 1.5 minutes, or 240 minutes. Queue exposure, at twelve minutes per transfer, adds 120 mainstream minutes and 960 regional minutes. Total measured burden is therefore 180 minutes for the mainstream group and 1,200 minutes for the regional group. Per caller, that is 0.45 minutes against 3.0 minutes. The regional caller bears about six and two thirds times the measured time burden, before any callback or second attempt is counted. These minutes are not a metaphor. They are taken from work breaks, childcare, bus journeys and prepaid phone credit. A firm that saves attendant minutes by spending caller minutes has improved its own ledger by worsening someone else's day. In burden terms, compliance and psychological costs have been transferred to the caller [7].\n\nAbandonment is the point where delay becomes disappearance. Of 10 mainstream transfers, 2 abandon, a rate of 20 percent. Of 80 regional transfers, 32 abandon, a rate of 40 percent. The higher rate is an assumption of the composite, justified by the longer prior friction those callers have endured. They arrive at the queue already having repeated and spelled. Their patience has been spent by the robot before the queue begins to spend it again. This sequence matters for interpretation. If abandonment were recorded only as queue behaviour, regional callers might appear less patient or less committed. The audit shows the opposite reading: the system consumed their patience earlier and then blamed the empty chair. Any real evaluation should therefore record the whole path before labelling a caller as having given up. Queue abandonment models likewise treat waiting and patience as joint determinants of who is served [10].\n\nThe attendant inherits this history in concentrated form. Ninety transfers reach or attempt to reach the human queue, and 80 of them come from the regional group. The attendant's work is thus not a random sample of service demand. It is the residue of recognition failure, enriched with frustration and repetition. At nine minutes per transferred call against a six-minute target, the 90 transfers require 270 extra handling minutes. If managers keep the old target, attendants must rush precisely the callers who most need unhurried repair. If attendants protect the caller by taking time, their individual metrics suffer. Automation has then created a moral trap at the human end of the system. Passing context to the attendant would save an assumed two minutes per transfer, or 180 minutes, and would spare callers a third retelling. Context passing is not a technical luxury; it is respect for both parties.\n\nThe strongest remedy in the sensitivity tests is recognition parity. If regional callers followed the mainstream path, first-attempt success would rise from 240 to 360 of 400. Repeat episodes would fall from 160 to 40, saving 180 burden minutes at that stage alone. Transfers would fall from 80 to 10, queue exposure from 960 to 120 minutes, and unresolved cases from 32 to 2. Total regional burden would fall from 1,200 to 180 minutes, matching the mainstream group. This test shows why inclusive training and testing are not cosmetic fairness work. They are the only remedy that repairs outcome, time and dignity together. A firm that cannot achieve parity should say so openly, publish group rates, and fund the human route accordingly. Silence plus a good average is the worst combination.\n\nBetter queue management helps, but it does not equalise. If abandonment proportions halve while recognition stays unchanged, regional abandonment falls from 32 to 16 and mainstream abandonment from 2 to 1. Final regional resolution rises to 384 of 400, or 96.0 percent. That is a real improvement for sixteen people in the composite. Yet unresolved cases remain sixteen times higher in the regional group, and repeat-and-spell burden is unchanged. Callback systems, honest wait estimates and enough attendants are therefore necessary but insufficient. They rescue people after the robot has already taxed them. A service can become kinder in its queue while remaining unequal at its door. Managers should welcome the rescue and still fix the door. Otherwise the firm learns to manage the symptoms of exclusion more efficiently without reducing exclusion itself.\n\nImmediate human escape, offered without extra staffing, performs badly in the composite. If every first-attempt failure transfers at once, transfers rise from 90 to 200. Applying the same group abandonment rates gives 8 mainstream and 64 regional abandonments, far worse than the base case. The lesson is not that callers should be trapped with the robot. The lesson is that choice without capacity is a slogan. A visible human option must be staffed, and the robot must not punish callers for choosing it with a longer queue. Properly funded escape is a right of access, especially for urgent, complex or distressing cases. Unfunded escape merely moves the point of abandonment. Policy should therefore specify both the option and the staffing standard that makes the option real. Rights without capacity become another burden.\n\nAlternative confirmation channels offer a partial and dignified repair. Suppose half of the 80 regional transfers are avoided because callers can confirm identity by keypad, code or a secure link instead of spelling aloud. Transfers fall to 40, queue exposure falls from 960 to 480 minutes, and abandonment at 40 percent falls from 32 to 16. Resolution improves without requiring the caller to change her accent. This remedy respects a simple principle: when speech recognition is the weak link, do not force every proof through speech. Names, account numbers and addresses often have non-voice confirmations. Yet the remedy has limits. Keypads assume sight, dexterity and confidence with numbers. Links assume a smartphone, data and digital skill. Multimodal design must offer several doors, not replace one narrow door with another. The audit question remains the same for each door: who gets through, at what cost, and who disappears?\n\nMeasurement reform follows from these results. A responsible dashboard would report first-attempt success, repair success, transfer rate, queue abandonment and final resolution separately for relevant speaker groups. It would report burden minutes per caller and unresolved ratios, not only containment. It would track repeat contact within seven days, because an abandoned caller who calls again is not a new success story. It would also report attendant handling time for transferred calls separately from ordinary calls. Privacy protection is essential: accent group must never become a label attached to an individual record for marketing or suspicion. Aggregate audit with consent, community involvement and independent review is the appropriate model. The aim is to repair the system, not to profile the speaker. Data collected to prove inclusion must not become a new instrument of exclusion.\n\nThere is also a question of voice itself. The robot speaks in a standardised voice that many callers hear as educated, urban and authoritative. When that voice asks a regional caller to repeat herself, the hierarchy of accents is enacted in miniature. Offering regional synthetic voices may increase warmth, but it does not solve recognition failure. A familiar voice that still cannot hear the caller is decoration. Conversely, a standard voice paired with excellent regional recognition may serve callers well. The sociological priority is therefore intelligibility in both directions, with dignity preserved. Callers should not have to perform a different identity to obtain a routine service. Attendants should not have to absorb the anger produced by that performance. Firms should not be allowed to call the arrangement innovation while counting only the minutes they saved."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that a voice robot which misunderstands a regional accent does not merely make transcription errors. In the declared composite, it produces a sixteen-to-one ratio of unresolved need, about six and two thirds times the measured time burden, and a human queue in which almost nine tenths of transfers come from half the callers. Those results follow from ordinary stage-by-stage compounding, not from extreme assumptions. A 90 percent against 60 percent first-attempt gap becomes unequal repetition, unequal waiting and unequal disappearance. The average containment rate of 88.8 percent hides every one of those facts. Any evaluation that reports only the average is therefore incomplete in a way that systematically favours the firm.\n\nThe practical conclusion is a hierarchy of remedies. First, test and train recognition on the accents actually served, and publish group outcomes. Second, provide non-voice confirmation for names and numbers where speech is fragile. Third, staff the human escape route and pass context to attendants so callers do not retell their story. Fourth, use callback and honest queue information to reduce abandonment. Fifth, judge attendants by the difficulty automation sends them, not by targets designed for easier calls. None of these steps requires abandoning voice technology. Together they convert automation from a sorting machine into a service. The difference lies in whether the firm counts the caller's time and dignity as costs or treats them as free raw material.\n\nFor sociology, the case shows how inequality can be produced by politeness, probability and queue design. No official announces that regional speakers matter less. The robot apologises, the script offers another try, and the queue plays music. Yet the outcome is patterned. That pattern connects standard language ideology, administrative burden and the reorganisation of service work. It also gives students a concrete way to study technology without treating it as either magic or conspiracy. Follow the stages. Count who repeats. Count who waits. Count who vanishes. Ask who profits from the minutes saved and who pays the minutes spent. Those questions reveal the social structure inside a routine phone call.\n\nA caller should be able to say her name in her own accent and be heard. That sentence is simple, but building services that honour it requires data, staffing, measurement and humility. The invented composite in this article cannot tell any firm its real rates. It can tell every firm which rates to collect and why the average is not enough. When the next robot asks a caller to repeat herself, the important question is not whether she complies. It is how many people like her were asked, how long they waited, how many gave up, and what the organisation changed after learning the answer. Technology that cannot hear a region should not be allowed to govern access for that region until it learns, or until a real human door stands open beside it. The test is practical and repeatable in any service that records its stages honestly. Count the first attempt, the repair, the transfer, the wait and the disappearance, separately for the speakers the system finds hardest to hear. Publish the split beside the average, fund the remedy the split demands, and check again after the change. A robot that passes that test has earned its place at the front door. A robot that fails it is not a neutral tool awaiting minor tuning. It is a policy about whose voice belongs, written in software and enforced one repetition at a time."
+    }
+  ],
+  "slug": "voice-robot-regional-accent-repeat-spelling-transfer-queue-abandonment-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite service path for 400 mainstream-accent and 400 regional-accent callers facing the same voice robot.",
+      "rows": [
+        [
+          "Stage",
+          "Mainstream accent",
+          "Regional accent",
+          "Reading"
+        ],
+        [
+          "First attempt understood",
+          "360 of 400 (90 percent)",
+          "240 of 400 (60 percent)",
+          "Recognition gap opens"
+        ],
+        [
+          "Repeat and spell episodes",
+          "40",
+          "160",
+          "Four times as many"
+        ],
+        [
+          "Robot resolution",
+          "390 of 400 (97.5 percent)",
+          "320 of 400 (80 percent)",
+          "Containment gap 17.5 points"
+        ],
+        [
+          "Transferred to human queue",
+          "10",
+          "80",
+          "Regional share 88.9 percent"
+        ],
+        [
+          "Abandoned in queue",
+          "2",
+          "32",
+          "Unresolved ratio 16 to 1"
+        ],
+        [
+          "Final resolution",
+          "398 of 400 (99.5 percent)",
+          "368 of 400 (92 percent)",
+          "Gap 7.5 points"
+        ],
+        [
+          "Measured burden minutes",
+          "180",
+          "1200",
+          "0.45 against 3.0 per caller"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real firm, caller, attendant or region."
+    },
+    {
+      "caption": "Sensitivity tests for remedies in the invented composite voice-robot burden audit.",
+      "rows": [
+        [
+          "Scenario",
+          "Regional unresolved",
+          "Regional burden minutes",
+          "Interpretation"
+        ],
+        [
+          "Base case",
+          "32 of 400",
+          "1200",
+          "Unequal door and queue"
+        ],
+        [
+          "Recognition parity",
+          "2 of 400",
+          "180",
+          "Repairs outcome and dignity"
+        ],
+        [
+          "Queue abandonment halved",
+          "16 of 400",
+          "1200",
+          "Rescue after unequal taxation"
+        ],
+        [
+          "Immediate escape, no extra staff",
+          "64 of 400",
+          "Not counted",
+          "Choice without capacity fails"
+        ],
+        [
+          "Half of transfers avoided by code",
+          "16 of 400",
+          "720",
+          "Non-voice door helps partly"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "Please Repeat Your Name: Regional Accent, Voice Robots and the Unequal Queue After Failed Recognition"
+}
