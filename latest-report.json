@@ -1,12 +1,102 @@
 {
-  "approved": [],
-  "rejected": [],
+  "approved": [
+    {
+      "slug": "board-game-nights-rule-disputes-friendship-surviving-competitive-play",
+      "title": "Board Game Nights: Rule Disputes, Friendship surviving Competitive Play",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "The subject here is board game nights, rule disputes and friendship surviving competitive play, approached through weak ties and the organisation of cohousing courtyards. The objective is to explain how gatekeeping shapes access to language fluency, exposure to blame, and claims to fairness among board game nights. A structured review of studies concerning board game nights supplies the evidence base, supplemented by administrative records and policy tangible. Analysis follows board game nights across thresholds, asking when anticipatory compliance hardens and when sharing meals interrupts it. Results show that detachment depends on timing, documentation, brokerage and confident self-presentation as much as official eligibility. A core finding concerns thresholds, after which labels applied to board game nights shape later interactions with family networks. In conclusion, studying board game nights exposes how societies allocate recognition through commonplace arrangements that appear merely applied. Attention to voice, timing and criteria gives the argument practical reach beyond cohousing courtyards. The discussion also considers reliability, gratitude and the politics of contacts allocation. Such attention matters because board game nights experience policy through routines, not abstract rules alone.",
+      "keywords": [
+        "board game nights",
+        "rule disputes",
+        "friendship surviving competitive play",
+        "belonging cues"
+      ],
+      "code": "qYBwZ0AeAWHX",
+      "republished": true
+    },
+    {
+      "slug": "border-officers-discretionary-questions-sorting-suspicious-travellers",
+      "title": "Border Officers: Discretionary Questions, Sorting, Suspicious Travellers",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "theoretical",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T18:55:00Z",
+      "published_long": "21 December 2026, 18:55 UTC (GMT)",
+      "abstract": "This article examines border officers, discretionary questions, sorting and suspicious travellers as connected features of migration and borders. The purpose is to connect diaspora networks with telling stories, clarifying how physical strength becomes security under waiting lists. Using a comparative review method, the analysis synthesises published studies, survey responses and documented cases chosen by explicit criteria. Analysis follows border officers across thresholds, asking when practical improvisation hardens and when telling stories interrupts it. Results reveal that security depends on timing, documentation, brokerage and confident self-presentation as much as official eligibility. A principal finding concerns thresholds, after which labels applied to border officers shape later interactions with neighbourhood groups. The conclusion links diaspora networks with institutional design, contributing a novel and testable account of how everyday repair operates. Implications follow for scholars, practitioners and policymakers concerned with care in ordinary institutional life. The discussion also considers freedom, attention and the politics of legal protection allocation. Such attention matters because border officers experience policy through routines, not abstract rules alone. Comparison with registry offices underlines that context changes what practical improvisation does to people.",
+      "keywords": [
+        "border officers",
+        "discretionary questions",
+        "sorting",
+        "suspicious travellers",
+        "diaspora networks"
+      ],
+      "code": "OjsCQobVjFml",
+      "republished": true
+    },
+    {
+      "slug": "brazil-domestic-workers-rights-intimacy",
+      "title": "Domestic Workers, Intimacy and Rights in Brazilian Households",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-21T12:00:00Z",
+      "published_long": "21 December 2026, 12:00 UTC (GMT)",
+      "abstract": "Under the heading Domestic Workers, Intimacy and Rights in Brazilian Households, this article examines paid care inside unequal intimate relations among domestic workers, employers and unions. The aim is to trace affection language masking hierarchy within middle-class homes and labor courts and show why outcomes are patterned, not merely personal. The approach is a comparative review and analysis of sociological studies, organized around quilombos, demarcation, and democratic backsliding. Findings across sources indicate that formal rights against informal dependence emerges from rules and classifications as much as from beliefs. The illustrative case of a worker called part of the family without a contract condenses processes that statistics alone would flatten. A central finding concerns thresholds, after which affection language masking hierarchy becomes self-confirming for those involved. The study also identifies counter-cases where domestic workers, employers and unions interrupt the pattern by changing defaults, voice, or exit options. Consequently, the article contributes an account joining militias, informal work, and lived inequality. Keywords such as domestic work and rights mark a problem that is organizational, cultural, and material at once.",
+      "keywords": [
+        "domestic work",
+        "rights",
+        "Brazil",
+        "households"
+      ],
+      "code": "gYBRKkbFHpzB",
+      "republished": true
+    }
+  ],
+  "rejected": [
+    {
+      "file": "childcare-ground-floor-homes-in-naples-within-families.json",
+      "reasons": [
+        "Theoretical Background must cite at least 2 distinct recognized scientific sources beyond BNCC (it cites [3, 4, 5, 6, 3, 4, 5]; recognized among them: ['OpenAlex']); cite recognized reference(s) [1]=OpenAlex, [2]=OpenAlex, [3]=OpenAlex, [4]=OpenAlex, [5]=OpenAlex, [6]=OpenAlex, [7]=OpenAlex, [8]=OpenAlex, [9]=OpenAlex, [10]=Cambridge University Press inside Theoretical Background itself, from at least 2 different sources",
+        "content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)",
+        "theme already published or too similar to published 'nationalism-sauna-societies-in-finland-in-therapeutic-settings' title 'Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions' (title word overlap 45%/28%, must be under 40%; shared words: ['among', 'directions', 'dynamics', 'future', 'origins']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: childcare-ground-floor-homes-in-naples-within-families | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. Theoretical Background must cite at least 2 distinct recognized scientific sources beyond BNCC (it cites [3, 4, 5, 6, 3, 4, 5]; recognized among them: ['OpenAlex']); cite recognized reference(s) [1]=OpenAlex, [2]=OpenAlex, [3]=OpenAlex, [4]=OpenAlex, [5]=OpenAlex, [6]=OpenAlex, [7]=OpenAlex, [8]=OpenAlex, [9]=OpenAlex, [10]=Cambridge University Press inside Theoretical Background itself, from at least 2 different sources\n2. content quality 96/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/10 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n3. theme already published or too similar to published 'nationalism-sauna-societies-in-finland-in-therapeutic-settings' title 'Nationalism among Sauna Societies in Finland In Therapeutic Settings: Origins, Dynamics and Future Directions' (title word overlap 45%/28%, must be under 40%; shared words: ['among', 'directions', 'dynamics', 'future', 'origins']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "international-migration-wrestling-akharas-in-lahore-under-conditions-of-scarcity.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: international-migration-wrestling-akharas-in-lahore-under-conditions-of-scarcity | discipline: Sociology | article_type: research\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 1/10 references count on this theme (theme 1, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    },
+    {
+      "file": "mayoral-powers-and-accountability-in-city-regions.json",
+      "reasons": [
+        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)"
+      ],
+      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: mayoral-powers-and-accountability-in-city-regions | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 0/9 references count on this theme (theme 0, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[3]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]'] with references about the exact theme and cite each in the text)\n=== END OF CORRECTION REPORT ==="
+    }
+  ],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 0,
+  "batch_inbox_bytes": 294417,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": []
+  "code_check": [
+    "Dragonfly-qYBwZ0AeAWHX",
+    "Dragonfly-OjsCQobVjFml",
+    "Dragonfly-gYBRKkbFHpzB"
+  ]
 }
