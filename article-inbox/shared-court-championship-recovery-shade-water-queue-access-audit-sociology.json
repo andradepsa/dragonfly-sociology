@@ -1,0 +1,290 @@
+{
+  "abstract": "The objective of this article is to audit recovery access when public and private school teams share one court in an inter-school championship. The method is a theoretical recovery audit of a declared invented composite with eight teams, ninety-six players and sixteen thirty-minute intervals between matches. Shade, seated rest, water queues, refill completion, toilet waiting and midday fixture slots are counted separately for each group. The results show equal playing time beside unequal recovery: private-school players average twenty-four shaded minutes per interval, public-school players nine, while refill completion reaches 91.7 percent against 58.3 percent. A recovery parity index built from four resources reaches only 0.43. The contribution is a new approach that treats shade, water and queues as part of championship fairness, not as comfort outside the contest. The conclusion is that sharing a court does not by itself equalise the conditions under which young bodies recover, compete again and meet the other school as equals. Two canopies, two extra water stations, chairs and a published shade rotation would cost 900 invented units and lift public refill completion to a projected 87.5 percent. Organisers should therefore audit the interval, not only the match.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the championship, schools, teams, players, counts, waits and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Player-intervals per group: 48 players x 2 intervals = 96 player-intervals",
+    "Shaded player-minutes: 96 x 24 = 2304 private and 96 x 9 = 864 public, a gap of 1440",
+    "Refill completion: 88 / 96 = 91.7 percent private and 56 / 96 = 58.3 percent public",
+    "Recovery parity index: (0.375 + 0.455 + 0.636 + 0.25) / 4 = 0.43 approximately",
+    "Water queue capacity: 2 points x 600 seconds / 30 seconds = 40 refills in ten minutes",
+    "Peak shortfall: 48 players - 40 refills = 8 players still waiting after ten minutes",
+    "Repaired water capacity: 4 points x 600 seconds / 30 seconds = 80 refills in ten minutes",
+    "Combined repair cost: 480 + 240 + 180 = 900 units, and 900 / 96 = 9.375 units per player"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "shared court",
+    "recovery access",
+    "shade and heat",
+    "water queue",
+    "physical activity",
+    "sporting capital"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T12:58:57Z",
+  "references": [
+    {
+      "authors": "Rezende, L. F. M.; Azeredo, C. M.; Silva, K. S.; Claro, R. M.; França-Junior, I.; Peres, M. F. T.",
+      "database": "plos one",
+      "source": "PLOS ONE",
+      "source_site": "https://journals.plos.org/",
+      "title": "The role of school environment in physical activity among Brazilian adolescents",
+      "url": "https://doi.org/10.1371/journal.pone.0131342",
+      "year": 2015
+    },
+    {
+      "authors": "Pettigrew, T. F.; Tropp, L. R.",
+      "database": "pubmed",
+      "source": "Journal of Personality and Social Psychology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "A meta-analytic test of intergroup contact theory",
+      "url": "https://doi.org/10.1037/0022-3514.90.5.751",
+      "year": 2006
+    },
+    {
+      "authors": "Hobson, M. R.; Sandford, R.; Stirrup, J.; Wiltshire, G.",
+      "database": "taylor francis",
+      "source": "Sport, Education and Society",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Social class and the cultivation of capital: undergraduate PE students socialisation in sport and physical activity",
+      "url": "https://doi.org/10.1080/13573322.2022.2146084",
+      "year": 2024
+    },
+    {
+      "authors": "Van Assche, J.; Swart, H.; Schmid, K.; Dhont, K.; Al Ramiah, A.; Christ, O.; Kauff, M.; Rothmann, S.; Savelkoul, M.; Tausch, N.; Wölfer, R.; Zahreddine, S.; Saleem, M.; Hewstone, M.",
+      "database": "pubmed",
+      "source": "American Psychologist",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Intergroup contact is reliably associated with reduced prejudice, even in the face of group threat and discrimination",
+      "url": "https://doi.org/10.1037/amp0001144",
+      "year": 2023
+    },
+    {
+      "authors": "Chapman, G.; Cock, S.; Swain, S.",
+      "database": "springer",
+      "source": "International Journal of the Sociology of Leisure",
+      "source_site": "https://link.springer.com/",
+      "title": "A matter of distinction? A case study examining the development of a sporting habitus amongst male sixth-form pupils in a private school in the United Kingdom",
+      "url": "https://doi.org/10.1007/s41978-023-00149-7",
+      "year": 2024
+    },
+    {
+      "authors": "Lanza, K.; Alcazar, M.; Durand, C. P.; Salvo, D.; Villa, U.; Kohl, H. W.",
+      "database": "pubmed",
+      "source": "Journal of Physical Activity and Health",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Heat-resilient schoolyards: relations between temperature, shade, and physical activity of children during recess",
+      "url": "https://doi.org/10.1123/jpah.2022-0405",
+      "year": 2023
+    },
+    {
+      "authors": "Bergeron, M. F.; Devore, C.; Rice, S. G.",
+      "database": "pubmed",
+      "source": "Pediatrics",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Policy statement: climatic heat stress and exercising children and adolescents",
+      "url": "https://doi.org/10.1542/peds.2011-1664",
+      "year": 2011
+    },
+    {
+      "authors": "Kenney, E. L.; Gortmaker, S. L.; Cohen, J. F. W.; Rimm, E. B.; Cradock, A. L.",
+      "database": "elsevier",
+      "source": "Journal of Adolescent Health",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Limited school drinking water access for youth",
+      "url": "https://doi.org/10.1016/j.jadohealth.2016.03.010",
+      "year": 2016
+    },
+    {
+      "authors": "Rafaeli, A.; Barron, G.; Haber, K.",
+      "database": "sage journals",
+      "source": "Journal of Service Research",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The effects of queue structure on attitudes",
+      "url": "https://doi.org/10.1177/109467002237492",
+      "year": 2002
+    },
+    {
+      "authors": "Benthroldo, R. S.; Paravidino, V. B.; Cunha, D. B.; Mediano, M. F. F.; Sichieri, R.; Marques, E. S.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Epidemiologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Environment modification at school to promote physical activity among adolescents: a cluster randomized controlled trial",
+      "url": "https://doi.org/10.1590/1980-549720220019",
+      "year": 2022
+    },
+    {
+      "authors": "Papaoikonomou, G.; Apergi, K.; Malisova, O.",
+      "database": "pubmed",
+      "source": "Children",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Children, adolescents and urine hydration indices: a systematic literature review on athletes and non-athletes",
+      "url": "https://doi.org/10.3390/children12020171",
+      "year": 2025
+    },
+    {
+      "authors": "Smallcombe, J. W.; Topham, T. H.; Brown, H. A.; Tiong, M.; Clark, B.; Broderick, C.; Chalmers, S.; Orchard, J.; Mavros, Y.; Périard, J. D.; Jay, O.",
+      "database": "bmj",
+      "source": "British Journal of Sports Medicine",
+      "source_site": "https://www.bmj.com/",
+      "title": "Thermoregulation and dehydration in children and youth exercising in extreme heat compared with adults",
+      "url": "https://doi.org/10.1136/bjsports-2025-109832",
+      "year": 2025
+    },
+    {
+      "authors": "Cooper, A. Y.; Altman, E.; Hecht, C. E.; Bruce, J.; Patel, A. I.",
+      "database": "cambridge university press",
+      "source": "Public Health Nutrition",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Stories of success: a qualitative examination of contributors to excellence in school drinking water access",
+      "url": "https://doi.org/10.1017/S1368980019003975",
+      "year": 2020
+    },
+    {
+      "authors": "Onufrak, S. J.; Park, S.; Wilking, C.",
+      "database": "pubmed",
+      "source": "Preventing Chronic Disease",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Student-reported school drinking fountain availability by youth characteristics and state plumbing codes",
+      "url": "https://doi.org/10.5888/pcd11.130314",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "Two school teams walk onto the same uncovered court at midday. The lines are identical for both sides. The ball, the referee and the clock treat them as equals. Thirty minutes earlier, however, one squad rested under a canopy with cold water and chairs. The other squad stood in the sun beside a drinking fountain. That earlier half hour is the problem examined here.\n\nSchool sport is often defended as a meeting place between social worlds. A championship can put a private-school class and a public-school class inside one set of rules. Yet the meeting begins before the first whistle. It includes the bus that arrives early, the cooler carried from home, the bench already occupied and the queue at the tap. Research on Brazilian schools links sports courts and other facilities to participation in physical education and leisure activity [1]. A court therefore matters, but a court alone does not describe the whole facility.\n\nThe question of this article is precise. When public and private teams share a court, do they also share the conditions of recovery between matches? Recovery here means shade, a seat, drinking water, a toilet and enough unhurried minutes to use them. These goods look minor beside tactics or talent. For a teenager playing a third match under strong sun, they are part of the contest itself.\n\nContact between groups can reduce prejudice, especially under favourable conditions [2]. Equal status inside the encounter is one of those conditions. A fixture may create formal equality on the court while informal inequality governs the sideline. One team then meets the other as a rested opponent. The other arrives at the same line already tired, thirsty and visibly less provided for. The social lesson of the day may contradict the sporting lesson.\n\nClass also travels through objects that look purely practical. Studies of sport socialisation show how family, school and neighbourhood resources accumulate as capital before a young person enters a new field [3]. A canopy, a cooler, spare bottles, folding chairs and a private bus are such resources. None of them breaks a rule. Together, they convert money and organisation into cooler skin, shorter queues and calmer preparation.\n\nThis article makes a contribution by moving the audit from playing time to interval time. Its new approach counts recovery resources per player and per interval, then combines them into a parity index. The approach is deliberately simple enough for a school organiser to repeat with a notebook. It asks who sat, who waited, who drank and who stood in the sun. It also prices a modest repair instead of stopping at complaint.\n\nThe evidence base is a declared invented composite, not fieldwork. Eight teams, four from public schools and four from private schools, each bring twelve players. Every team plays three matches and has two recovery intervals of thirty minutes. The composite is built to expose mechanisms and to make every calculation checkable. It estimates nothing about any real school, city or championship.\n\nThree claims organise the argument. First, formal sharing can hide material separation at the edge of the court. Second, queues are social institutions, because waiting time is distributed by arrival, equipment and confidence as much as by need. Third, the cheapest fairness reforms may sit outside the match: shade, water points, chairs, fixture timing and a published rotation. A championship that audits only goals and minutes will miss all three.\n\nConsider the geography of the sideline in slow motion. The fixed awning covers one long bench near the scorer's table. A tree at the far corner shades a narrow strip that moves as the sun climbs. The fountain stands beside the toilets, away from both benches. Every recovery resource therefore has a location, and location rewards whoever arrives first or knows the ground. A visiting public-school team discovers the layout while already thirsty. A private-school team with staff who scouted the venue parks its canopy beside the awning. The map of comfort is drawn before any player touches the ball.\n\nSpectators read that map as well. Parents film from the shaded side because the light is kinder there. Younger siblings drift toward the coolers and the chairs. The public-school bench, by contrast, gathers along a sunlit wall where bags lean against hot concrete. Photographs of the day will show one group relaxed and the other squinting. Such images quietly certify which school belongs in the space and which school is merely visiting it.\n\nNone of this requires a villain. The organiser may sincerely want integration between schools. The referee may apply every rule with care. The private-school coach may share water when asked. Yet a system that relies on asking places the burden on the group with less. A teenager must decide whether thirst is worth the embarrassment of begging from opponents. Many will simply endure, then play the next match a step slower. Endurance then masquerades as a difference in fitness or desire.\n\nThe audit proposed here refuses that masquerade. It separates what players bring as skill from what institutions supply as recovery. It also separates three kinds of remedy that public debate often confuses. Capacity remedies add shade, seats and water points. Allocation remedies rotate scarce comfort by a published rule. Scheduling remedies move matches away from the hottest hours. Each remedy has a different cost, a different owner and a different failure mode."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The sociology of school sport begins with a tension between inclusion and reproduction. Schools can widen access to games that families could not buy privately. They can also reproduce class advantage through facilities, coaching, transport and time. Brazilian evidence shows that the presence of courts and activity spaces is associated with greater participation [1]. The same literature warns that facilities are unevenly distributed before any championship begins. A shared venue temporarily pools one facility, yet each school still imports its own supporting equipment.\n\nIntergroup contact theory gives the shared championship a second meaning. Pettigrew and Tropp found that contact typically reduces prejudice across many studies [2]. Later synthesis work reports that contact remains associated with lower prejudice even under threat or discrimination [4]. Those findings do not imply that any encounter is automatically equal. Allport's classic conditions include equal status, common goals, cooperation and institutional support. A knockout match supplies a common rulebook but also a winner, a loser and unequal benches.\n\nEqual status is therefore a design problem, not a slogan. If one squad has shade and the other queues for water, status is written on the body. Sweat, sunburn and exhaustion become visible markers of school type. Spectators may read those markers as effort or weakness. Players may read them as belonging or intrusion. The interval can thus teach hierarchy while the match teaches fair play.\n\nBourdieu's language of capital helps name the imported advantage. Economic capital buys canopies, coolers, chairs, bottles and transport. Social capital supplies parents or staff who arrive early and claim space. Cultural capital knows how tournaments run, where to register, whom to ask and how to negotiate a better slot. Hobson and colleagues show how class shapes the cultivation of capital through sport socialisation [3]. Chapman and colleagues likewise describe a sporting habitus formed inside a private school [5]. The point is not that private-school players are individually unfair. The point is that institutions equip them differently before effort begins.\n\nHeat turns that equipment gap into a physiological gap. Children seek shade more as temperature rises, and activity patterns change in hot schoolyards [6]. Paediatric guidance identifies poor hydration, excessive exertion and insufficient recovery between repeated bouts as modifiable risks [7]. A championship with three matches in one day is exactly a repeated-bout setting. Shade and water are therefore safety infrastructure, not hospitality.\n\nWater access research adds a warning about nominal provision. A school may possess a fountain while students still face distance, poor pressure, queues or distaste [8]. Counting fixtures is weaker than counting completed drinks. The same distinction applies at a tournament. Two taps on a plan can still produce an eight-minute wait when four teams finish together. Access must be measured at the moment of demand, not from an inventory taken in an empty yard.\n\nQueues also carry moral meaning. Rafaeli, Barron and Haber show that queue structure shapes feelings of justice even without objective inequality [9]. A single visible line promises order, while scattered access points can look arbitrary. At a school court, one team may bypass the fountain with a cooler. Another team watches that bypass while standing in the sun. The wait then feels like a public ranking, not merely a delay.\n\nEnvironmental change at school is not automatically effective, however. A Brazilian cluster trial that painted courts and supplied equipment did not raise adolescent physical activity [10]. That caution matters here. Adding objects without changing allocation rules may leave the same group in the sun. A canopy placed where early arrivals already gather can deepen the advantage it was meant to repair. Design must therefore join hardware to rotation, timing and responsibility.\n\nThe theoretical claim follows from these strands. Recovery access is where contact conditions, class capital, heat risk and queue justice meet. It is measurable in minutes and completed refills. It is also governable by organisers who cannot equalise family income or school budgets. They can equalise the interval. That limited but real power is the subject of the audit.\n\nA further strand comes from the sociology of waiting. Waiting is never only lost time; it is a public signal of whose time counts. In clinics, offices and transport systems, priority queues announce rank. At a school championship, the fountain queue performs the same announcement in miniature. Players who bypass it with coolers display provision. Players who stand in it display need. The display is repeated after every match, so a small delay becomes a ritual of classification.\n\nEmbodiment links these rituals to performance. Thirst, heat and tired legs are felt privately, but their causes are organised publicly. A player who starts the third match dehydrated may misread a pass or lose a sprint. Coaches may then substitute that player and confirm a judgement about ability. Selection decisions made under unequal recovery can harden into reputations. The audit therefore protects not only health but also the fairness of talent judgement.\n\nGender and race can intensify the pattern, even though the composite does not model them. Girls may face longer toilet queues and fewer private places to change. Black students may be watched more closely when they gather near equipment that is not theirs. Students with disabilities may find that the only shaded bench is reached by steps. A serious field version of this audit would record such differences carefully and with consent. The two-block composite is a starting grid, not a complete sociology of the sideline.\n\nInstitutional support, the fourth contact condition, is where organisers hold real power. They cannot rewrite family income before Saturday. They can decide that shade belongs to the event, that water points serve players first and that midday slots rotate. Such decisions convert contact from a hope into a designed encounter. They also give referees and teachers a rule to enforce when early arrivals claim more than their share."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite. No real championship was observed and no student was interviewed. The composite contains eight teams with twelve players each, giving ninety-six players. Four teams come from public schools and four from private schools. Each team plays three matches, so the day contains twelve matches and twenty-four team-match slots. Between matches, each team has two recovery intervals of thirty minutes.\n\nThe venue is one uncovered court with twenty-four shaded bench seats under a fixed awning. It has one drinking fountain, one tap, two toilets and no changing room. Private-school teams arrive by bus forty-five minutes before their first match. They bring two canopies, folding chairs, coolers and filled bottles. Public-school teams arrive fifteen minutes before playing, mostly on foot or by ordinary bus. They bring personal bottles, some already empty, and no canopy or chairs.\n\nThe unit of analysis is the player-interval. One player resting between two matches contributes one unit. Each group has forty-eight players and two intervals per player, hence ninety-six player-intervals. The whole composite has 192 player-intervals. This denominator prevents a common distortion. A team with more substitutes or longer breaks would otherwise look better served without any player actually receiving more recovery.\n\nFive indicators are recorded for each group. Shaded minutes measure time under awning, canopy or tree cover. Seated minutes measure time sitting on a bench, chair or step. Water waiting time is the median minutes from joining a queue to finishing a refill. Refill completion counts player-intervals ending with a filled bottle before the next match. Toilet waiting time is the median queue for the two toilets. Fixture timing adds a sixth indicator: team-match slots scheduled between eleven and fourteen hours.\n\nThe composite values are assumptions chosen for arithmetic transparency. Private-school players average twenty-four shaded minutes and twenty-two seated minutes per interval. Public-school players average nine shaded minutes and ten seated minutes. Median water waiting is two minutes against eight minutes. Refill completion is eighty-eight of ninety-six player-intervals against fifty-six of ninety-six. Median toilet waiting is three minutes against seven minutes. Seven of twelve public team-match slots fall at midday, against five of twelve private slots.\n\nHydration literature supports counting completion rather than intention. A systematic review found frequent dehydration among child and adolescent athletes despite existing guidance [11]. Recent heat research also shows that young people exercising in extreme heat face dehydration risk when fluid replacement lags behind sweat loss [12]. The audit therefore treats a filled bottle before the next match as a concrete outcome. Advice to drink more is not counted as access.\n\nA recovery parity index summarises four ratios. Shade parity divides the lower group mean by the higher group mean. Seated parity and refill parity follow the same rule. Water parity divides the shorter median wait by the longer median wait, so equality still gives one. The index is the unweighted mean of the four ratios. Equal weights are a declared normative choice, not a physiological law. Organisers could weight water more heavily in hotter conditions, provided they publish the weights before play.\n\nQueue capacity is tested separately. The fountain and tap each complete one refill in thirty seconds, including bottle handling. In a ten-minute peak after two matches end together, capacity is forty refills. Demand is forty-eight players from four teams, before spectators or officials join. The shortfall is eight refills, and the last player finishes after twelve minutes if everyone stays. Coolers let many private-school players leave this queue, which shortens it for others while also displaying unequal provision.\n\nThree repair scenarios are compared. The first adds two rented canopies and twenty-four folding chairs. The second adds two water stations and staggers match endings by ten minutes. The third combines both repairs with a published shade rotation and a named interval marshal. Costs are invented units, chosen to show relative scale rather than market prices. Projected outcomes are labelled as projections throughout. Sensitivity checks ask whether one repair alone can produce parity, or whether shade without water merely moves the bottleneck.\n\nThree safeguards keep the composite honest. First, every invented value is stated before it is used, so a reader can change one assumption and recompute the result. Second, ratios always divide the lower value by the higher value, which keeps parity between zero and one. Third, projections are separated from base-case counts in both tables. A projection is a planning estimate under stated repairs, never a disguised observation.\n\nThe audit can be repeated in a real championship with modest tools. Two observers with stopwatches can sample shade and seating every five minutes. A third observer can time water queues and count completed refills by team colour. Fixture timing comes from the published draw. Temperature can be recorded with a simple shaded thermometer at court level. No wearable device, blood test or questionnaire is required for the basic version.\n\nSampling rules matter more than expensive instruments. Observers should record every team in the same five-minute windows. They should count a player as shaded only when head and torso are out of direct sun. Seated means weight supported by bench, chair or step, not leaning on a wall. A refill counts only when the bottle leaves the tap filled. These definitions are plain enough for student volunteers to apply consistently after brief training.\n\nMissing data needs a rule before the day begins. If a team leaves the venue between matches, its interval is recorded as off-site rather than treated as perfect recovery. If a player is injured, that player-interval is flagged and reported separately. If rain interrupts play, shade indicators pause while water and toilet queues continue. Publishing these rules in advance prevents organisers from choosing the denominator that flatters the event."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that equal court time coexists with sharply unequal recovery. Each group receives twelve team-match slots and ninety-six player-intervals. Yet private-school players accumulate 2,304 shaded player-minutes across the day. Public-school players accumulate 864 shaded player-minutes. The gap is 1,440 player-minutes, or twenty-four hours of shade for one player. Per interval, the difference is fifteen minutes inside a thirty-minute break. Half the recovery period is therefore distributed by school type.\n\nSeated rest tells a similar story. Private-school players average twenty-two seated minutes, public-school players ten minutes. Standing is not neutral after running in heat. It keeps weight on tired legs and often means standing in the sun, because the shaded benches are already taken. The two disadvantages compound. A player who cannot sit is also the player most exposed to glare, heat and the feeling of being a guest at someone else's event.\n\nWater access widens the gap further. Median waiting is two minutes for private-school players and eight minutes for public-school players. Eight minutes consumes more than a quarter of the interval. It also competes with toilet queues, tactical talk and the walk back to the court. Refill completion reaches 88 of 96 private player-intervals, or 91.7 percent. Public completion reaches 56 of 96, or 58.3 percent. Thirty-two more public player-intervals end without a filled bottle.\n\nThese numbers should not be read as a claim about real schools. They are a composite built to test what an audit would reveal if such a pattern appeared. The mechanism, however, is realistic in structure. Early arrival claims the fixed awning. Imported canopies create private shade beside public scarcity. Coolers remove one group from the fountain queue. Fixture timing then places more public matches in the hottest hours. No single decision needs discriminatory intent for the pattern to emerge.\n\nThe recovery parity index condenses the pattern into one governable number. Shade parity is 9 divided by 24, or 0.375. Seated parity is 10 divided by 22, or about 0.455. Refill parity is 58.3 divided by 91.7, or about 0.636. Water-wait parity is 2 divided by 8, or 0.25. Their mean is approximately 0.43. A value of one would mean parity on all four resources. The index is low mainly because waiting time is the most unequal resource.\n\nQueue arithmetic explains why goodwill cannot solve the water problem. Two water points completing one refill every thirty seconds serve forty players in ten minutes. Four teams leaving the court create demand from forty-eight players. Even perfect manners leave eight players unserved at the ten-minute mark. The last refill ends after twelve minutes. Research on school water access similarly distinguishes installed fixtures from usable access [8]. Cooper and colleagues show that successful school water cultures need champions, policy and coordination, not only hardware [13].\n\nOnufrak, Park and Wilking found that reported fountain availability varied with plumbing-code ratios and student characteristics [14]. The championship analogue is direct. A ratio written for an ordinary school day may fail during tournament peaks. Organisers should size water provision for simultaneous demand. They should also count completed refills by team, because an average can hide the group that always waits longest.\n\nFixture timing is the quietest inequality in the composite. Seven of twelve public team-match slots fall between eleven and fourteen hours. Five of twelve private slots fall in the same window. The difference is only two slots, yet those slots concentrate heat exposure and shorten effective recovery. A draw that looks random can still burden one group. Publishing the midday count by school type would make the burden visible before the day begins. Rotating midday slots across rounds is cheaper than any equipment.\n\nThe contact implications are uncomfortable. A championship is supposed to let groups meet under shared rules. Contact research gives reason to value that meeting [2][4]. But equal status is weakened when one side visibly rests and the other visibly queues. The losing team may attribute defeat to talent while ignoring recovery. The winning team may learn that its comfort is normal. Both lessons reproduce hierarchy inside an event advertised as integration.\n\nClass capital explains why the pattern is stable without explicit exclusion. Hobson and colleagues trace how sport socialisation accumulates capital across family, school and neighbourhood fields [3]. Chapman and colleagues show a private-school sporting habitus supported by rich provision [5]. At the shared court, that provision becomes shade, seating and cold water. The public-school players bring effort and skill, but fewer objects that convert money into rest. Formal equality of rules cannot cancel unequal equipment for recovery.\n\nRepair begins with shade that belongs to the event, not to a school. Two rented canopies cost 480 invented units in the composite. Twenty-four folding chairs cost 180 units. Placed on the public side of the court and governed by rotation, they raise projected public shade from nine to twenty-one minutes per interval. Private shade stays at twenty-four minutes. Shade parity rises from 0.375 to 0.875. The remaining gap reflects cooler access and earlier arrival, not a shortage of covered seats.\n\nWater repair is equally concrete. Two extra water stations cost 240 invented units. Four water points then serve eighty refills in ten minutes, above the forty-eight-player peak demand. Staggering match endings by ten minutes spreads demand further. Projected public median waiting falls from eight minutes to three minutes. Projected public refill completion rises from 56 to 84 of 96 player-intervals, or 87.5 percent. Private completion remains 91.7 percent, so refill parity reaches about 0.95.\n\nThe combined package costs 900 invented units. Divided by ninety-six players, that is 9.375 units per player. Divided by 192 player-intervals, it is about 4.69 units per interval. The relevant comparison is not with zero spending. It is with the money already spent on transport, uniforms, trophies and officials. A championship that can fund a podium can usually fund shade and water. If it cannot, fixture timing and rotation still cost nothing.\n\nSensitivity analysis prevents a single-object solution. Canopies alone improve shade and seating but leave the eight-minute water queue untouched. Water stations alone shorten queues but leave players standing in the sun. Chairs without shade create seated heat exposure. Rotation without extra capacity merely shares scarcity more fairly, which is better than capture but still leaves everyone under-served. The Brazilian trial caution applies here: environmental objects need an allocation rule and a responsible person [10].\n\nA named interval marshal is therefore part of the design. This official publishes the shade rotation, protects water points for players between matches and records refill completion by team. The role mirrors the champions identified in successful school water cultures [13]. It also changes the moral meaning of the queue. Waiting becomes a managed common problem rather than a sign of which school arrived with less.\n\nSeveral limits must stay explicit. The composite invents every count, cost and projection. It does not measure temperature, sweat loss, illness or performance. It treats public and private as two blocks, hiding differences by gender, race, disability, age and distance travelled. A real audit should disaggregate where privacy allows and should never publish a child's health data. It should also ask players what recovery means to them, because adults may count shade while teenagers value privacy, food or a place to charge a phone.\n\nThe contribution is nevertheless practical. Organisers already count matches, minutes and goals. They can count shaded minutes, seated minutes, water waiting and refill completion with the same seriousness. The new approach turns vague fairness talk into four ratios and one index. It also separates three remedies that are often confused: add capacity, rotate scarcity and reschedule heat. A shared court becomes genuinely shared only when the interval is shared as well.\n\nA second sensitivity test concerns arrival time. Suppose public teams also arrive forty-five minutes early but bring no canopy or cooler. They would claim part of the fixed awning, raising shaded minutes. The water queue would remain, because early arrival does not create another tap. Suppose instead that private teams arrive late but keep their equipment. Their canopy and cooler would still protect them, while the awning might pass to public players. Equipment, in other words, is more portable than punctuality. Policy should therefore supply equipment at the venue rather than merely urging everyone to arrive earlier.\n\nTransport deserves the same scrutiny. A private bus is also a shaded, seated waiting room with storage. Players can leave bags, change shoes and rest between matches inside it. Public-school players who arrive on foot carry everything and guard it in the sun. The bus thus functions as mobile recovery infrastructure. Counting only the court perimeter understates the gap. A field audit should ask where each squad actually spends the interval, including vehicles, classrooms and nearby shops.\n\nFood follows a similar logic, although the composite does not price it. A cooler holds fruit, sandwiches and cold drinks beside the bench. A player without money may skip eating between matches or queue at a distant snack bar. Energy for the third match then reflects purchasing power as much as preparation. Organisers who provide water but ignore food solve only part of the recovery problem. A basic fruit and bread table, funded as event infrastructure, would belong in the same fairness budget.\n\nThe order of repairs matters when money is short. Water stations come first, because dehydration is a health risk and queues consume the interval. Shade comes second, because heat multiplies every other burden. Chairs come third, valuable but less urgent than drink and cover. Rotation and fixture timing cost nothing and should begin immediately, even before purchases arrive. This ordering gives a small organiser a sequence rather than an all-or-nothing demand.\n\nThere is also a reputational return that organisers may underestimate. Parents notice whether their children stood in the sun without water. Teachers notice whether the draw always places their school at midday. A published recovery audit signals that the event respects every visiting team. That signal can sustain entries in the following year, especially from public schools that might otherwise withdraw. Fair intervals are therefore not charity; they are part of keeping the championship itself alive."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit recovery access in a shared school championship, and the composite results answer that objective directly. Public and private teams received the same court, the same match count and the same thirty-minute intervals. They did not receive the same shade, seating, water queue or refill completion. Private-school players averaged twenty-four shaded minutes per interval, public-school players nine. Refill completion was 91.7 percent against 58.3 percent. The recovery parity index reached only 0.43.\n\nThe method matters because it counts the interval as part of the contest. Player-intervals give a fair denominator. Shade, seated rest, water waiting and refill completion name resources that organisers can actually govern. Queue capacity arithmetic shows when scarcity is structural rather than behavioural. Contact theory explains why visible inequality at the sideline can undermine equal status on the court [2][4]. Class-capital research explains how imported equipment converts prior advantage into rest [3].\n\nThe conclusion is not that shared championships should stop. It is that sharing must be designed beyond the lines of the court. Two canopies, two water stations, chairs, staggered endings and a published shade rotation cost 900 invented units in the composite. That package lifts projected public refill completion to 87.5 percent and shade to twenty-one minutes. Fixture rotation away from midday costs nothing and should accompany every material repair.\n\nA fair championship therefore audits the interval, not only the match. It asks who sat in shade, who queued for water and who returned to play with a filled bottle. When those answers are equal, the shared court finally means what its rules promise.\n\nThree practical rules follow for any school that hosts a shared championship. First, publish the recovery plan with the fixture list, naming shade areas, water points and the interval marshal. Second, count shaded minutes, seated minutes, water waiting and refill completion by team, then report the parity index beside the final standings. Third, rotate midday slots and shaded benches by rule, so that early arrival and imported equipment cannot quietly capture comfort.\n\nThese rules are modest enough for a schoolyard and strong enough to change the meaning of the day. They treat recovery as part of fairness, heat as a design constraint and queues as a distribution of dignity. They also give public-school players a reason to believe that the shared court was built for them as well. That belief is the social prize behind the sporting one.\n\nFuture work should replace the invented composite with observed championships in different climates and school systems. Observers should record gender, race, disability and travel distance where consent and privacy allow. Players themselves should judge which recovery goods matter most. Until then, the audit offers a transparent starting point: count the interval, publish the ratios and repair the largest gap first.\n\nThe wider lesson reaches beyond one championship day. Schools often celebrate shared spaces while leaving the supporting conditions to private provision. A library shared without transport, a laboratory shared without materials and a court shared without shade all repeat the same pattern. Access to the headline facility is only the first layer of equality. The layers beneath it decide who can use the facility well, repeatedly and without humiliation. Recovery access names those layers for school sport. Counting them is a small administrative act with a large moral return, because it makes an invisible subsidy visible and therefore governable."
+    }
+  ],
+  "slug": "shared-court-championship-recovery-shade-water-queue-access-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite recovery access per thirty-minute interval in a shared school championship.",
+      "rows": [
+        [
+          "Indicator",
+          "Private-school teams",
+          "Public-school teams",
+          "Parity ratio"
+        ],
+        [
+          "Player-intervals",
+          "96",
+          "96",
+          "1.00"
+        ],
+        [
+          "Shaded minutes per interval",
+          "24",
+          "9",
+          "0.375"
+        ],
+        [
+          "Seated minutes per interval",
+          "22",
+          "10",
+          "0.455"
+        ],
+        [
+          "Median water wait in minutes",
+          "2",
+          "8",
+          "0.25"
+        ],
+        [
+          "Refill completion",
+          "88 of 96, 91.7 percent",
+          "56 of 96, 58.3 percent",
+          "0.636"
+        ],
+        [
+          "Median toilet wait in minutes",
+          "3",
+          "7",
+          "0.429"
+        ],
+        [
+          "Midday team-match slots",
+          "5 of 12",
+          "7 of 12",
+          "not in index"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real school, team, player or championship."
+    },
+    {
+      "caption": "Projected repair scenarios in the invented composite championship recovery audit.",
+      "rows": [
+        [
+          "Scenario",
+          "Cost in invented units",
+          "Public shade minutes",
+          "Public refill completion"
+        ],
+        [
+          "Base case",
+          "0",
+          "9",
+          "56 of 96, 58.3 percent"
+        ],
+        [
+          "Canopies and chairs only",
+          "660",
+          "21",
+          "56 of 96, 58.3 percent"
+        ],
+        [
+          "Water stations and stagger only",
+          "240",
+          "9",
+          "84 of 96, 87.5 percent"
+        ],
+        [
+          "Combined package with rotation",
+          "900",
+          "21",
+          "84 of 96, 87.5 percent"
+        ],
+        [
+          "Combined cost per player",
+          "9.375",
+          "96 players",
+          "192 player-intervals"
+        ]
+      ],
+      "source": "Invented composite stated in this article; costs and projections are assumptions for checking the audit logic."
+    }
+  ],
+  "title": "Same Court, Unequal Shade: Recovery, Water Queues and Access in a Shared School Championship"
+}
