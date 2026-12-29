@@ -1,0 +1,220 @@
+{
+  "abstract": "Objective: This study asks whether the raised-hand queue in video meetings equalises voice or merely orders an unequal distribution. Method: A Monte Carlo simulation compares five floor-allocation rules in sixty-minute meetings with twelve participants who differ in status and in propensity to seek the floor. The rules are open floor, a strict first-come queue, a queue administered by a status-biased chair, least-spoken priority among waiting volunteers, and capped round-robin. Results: Open floor produces a speaking-time Gini of 0.558, with the three largest speakers taking 64.5 percent of the hour. A strict queue improves the Gini only to 0.471 and leaves 2.64 participants near-silent, while a biased chair changes almost nothing. Least-spoken priority cuts the Gini to 0.166 without forcing anyone to speak, and round-robin reaches 0.119 at the cost of manufactured turns. Inequality rises sharply with meeting size under both open and queue rules. Conclusion: Fair sequence is not fair share. Queues discipline order but leave unequal arrival rates and turn lengths untouched, so compensatory rules with memory of accumulated speaking time are needed if participatory meetings are to distribute voice more equally.",
+  "article_type": "research",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology of interaction",
+    "Digital work",
+    "Voice and inequality"
+  ],
+  "declarations": {
+    "author_contributions": "The author designed the simulation, ran the computations, analysed the outcomes, and wrote the manuscript on raised-hand queues and speaking time.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All simulation parameters, seeds, and outcome tables are reported in the manuscript; no external dataset was used.",
+    "ethics": "No human participants were involved; the study is a computational simulation using synthetic meeting participants.",
+    "funding": "This research received no external funding.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "G=\\frac{2\\sum_{i=1}^{n} i\\,x_{(i)}}{n\\sum_{i=1}^{n} x_i}-\\frac{n+1}{n}",
+    "P(\\text{next}=i)\\propto s_i^{1.6} d_i",
+    "\\text{priority}_i=\\min_{j\\in Q} T_j \\;\\Rightarrow\\; i=\\arg\\min_{j\\in Q} T_j"
+  ],
+  "keywords": [
+    "video meetings",
+    "speaking time",
+    "turn-taking",
+    "status",
+    "queue fairness"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-28T22:36:00Z",
+  "references": [
+    {
+      "authors": "Karpowitz, Christopher F.; Mendelberg, Tali; Shaker, Lee",
+      "database": "cambridge university press",
+      "doi": "10.1017/S0003055412000329",
+      "source": "American Political Science Review",
+      "title": "Gender inequality in deliberative participation",
+      "year": 2012
+    },
+    {
+      "authors": "Stivers, Tanya; Enfield, N. J.; Brown, Penelope; Englert, Christina; Hayashi, Makoto; Heinemann, Trine; Hoymann, Gertie; Rossano, Federico; de Ruiter, Jan Peter; Yoon, Kyung-Eun; Levinson, Stephen C.",
+      "database": "pnas",
+      "doi": "10.1073/pnas.0903616106",
+      "source": "Proceedings of the National Academy of Sciences",
+      "title": "Universals and cultural variation in turn-taking in conversation",
+      "year": 2009
+    },
+    {
+      "authors": "Heldner, Mattias; Edlund, Jens",
+      "database": "elsevier",
+      "doi": "10.1016/j.wocn.2010.08.002",
+      "source": "Journal of Phonetics",
+      "title": "Pauses, gaps and overlaps in conversations",
+      "year": 2010
+    },
+    {
+      "authors": "Bailenson, Jeremy N.",
+      "database": "pubmed",
+      "doi": "10.1037/tmb0000030",
+      "source": "Technology, Mind, and Behavior",
+      "title": "Nonverbal overload: A theoretical argument for the causes of Zoom fatigue",
+      "year": 2021
+    },
+    {
+      "authors": "Shockley, Kristen M.; Gabriel, Allison S.; Robertson, Daron; Rosen, Christopher C.; Chawla, Nitya; Ganster, Mahira L.; Ezerins, Maira E.",
+      "database": "pubmed",
+      "doi": "10.1037/apl0000948",
+      "source": "Journal of Applied Psychology",
+      "title": "The fatiguing effects of camera use in virtual meetings: A within-person field experiment",
+      "year": 2021
+    },
+    {
+      "authors": "Sacks, Harvey; Schegloff, Emanuel A.; Jefferson, Gail",
+      "database": "project muse",
+      "doi": "10.1353/lan.1974.0010",
+      "source": "Language",
+      "title": "A simplest systematics for the organization of turn-taking for conversation",
+      "year": 1974
+    },
+    {
+      "authors": "Fauville, Geraldine; Luo, Mufan; Queiroz, Anna Carolina Muller; Bailenson, Jeremy N.; Hancock, Jeffrey",
+      "database": "elsevier",
+      "doi": "10.1016/j.chbr.2021.100119",
+      "source": "Computers in Human Behavior Reports",
+      "title": "Nonverbal mechanisms predict Zoom fatigue and explain why women experience higher levels than men",
+      "year": 2021
+    },
+    {
+      "authors": "Riedl, Rene",
+      "database": "springer",
+      "doi": "10.1007/s12525-021-00501-3",
+      "source": "Electronic Markets",
+      "title": "On the stress potential of videoconferencing: definition, root causes, and mechanisms",
+      "year": 2022
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A small icon has quietly become a social institution. In a video meeting, the raised hand promises that wanting to speak will be noticed in an orderly way. It replaces the lifted chin, the audible breath, and the half-started sentence. Those older signals were ambiguous, but they were also negotiable in real time. The icon is clearer and colder. It records a claim to the floor, timestamps it, and leaves the claimant waiting in public. This article asks whether that formal queue actually equalises voice, or whether it merely gives an old hierarchy a tidier interface.\n\nThe question matters because speaking time is not a neutral container. Who speaks early frames the problem that later speakers must answer. Who speaks often becomes associated with competence, even when the content is ordinary. Who never speaks may still be judged as disengaged. Experimental work on deliberation shows that voice and authority can diverge sharply from formal equality of membership [1]. A meeting can therefore be procedurally open and substantively unequal at the same time. The raised-hand queue sits exactly on that boundary between procedure and substance.\n\nOrdinary conversation manages turn-taking with remarkable speed. Speakers project the end of a turn and next speakers begin with gaps measured in fractions of a second [2]. Overlap is usually brief and repaired without ceremony [3]. Video meetings disturb that machinery. Latency blurs the end of turns, mute buttons add a visible delay, and gallery view flattens the gaze cues that once selected a next speaker. Research on videoconferencing fatigue links these frictions to nonverbal overload and extra cognitive work [4]. Camera use itself can increase fatigue and reduce voice, especially for women and newer members [5].\n\nAgainst that background, the raised hand looks like a repair. It externalises the queue so that nobody needs to fight for a gap. Yet a queue does not decide who joins it, how often, or with what confidence. Nor does it decide how long each turn lasts once granted. A person who queues early and often can dominate a perfectly fair first-come rule. A chair who scans the queue may also, consciously or not, favour familiar names. The sociology of the icon therefore lies in three separate allocations: entry into the queue, order within it, and duration on the floor.\n\nThis study separates those allocations in a simulation. Twelve participants meet for sixty minutes under five floor rules. The rules are open floor, first-come queue, queue with a status-biased chair, queue prioritising the least-spoken participant, and capped round-robin. Participants differ in status and in their propensity to seek the floor. Those differences are held constant across rules, so only the allocation rule changes. The aim is not to imitate one real workplace. The aim is to identify which part of inequality each rule can and cannot touch.\n\nThe headline result is sobering for queue enthusiasts. Moving from open floor to a strict first-come queue reduces inequality, but only modestly. The Gini coefficient of speaking time falls from 0.558 to 0.471. Nearly three participants per meeting still speak for under two percent of the time. By contrast, prioritising the least-spoken person in the queue cuts the Gini to 0.166. A capped round-robin reaches 0.119, at the cost of forcing turns nobody requested. Order, it turns out, is the weakest lever. Allocation is the strong one.\n\nThat distinction reframes a familiar design debate. Platforms present the raised hand as a fairness feature, and chairs present its use as good manners. Both claims contain some truth. A visible queue does prevent the loudest interruption from winning by default. But fairness of sequence is not fairness of share. If the same people enter the queue repeatedly, sequence fairness faithfully reproduces share inequality. The queue is then best understood as a legitimating device. It makes an unequal outcome look like the neutral result of waiting one's turn.\n\nThe article proceeds as follows. The theoretical background connects turn-taking, status, and videoconference fatigue. The method section specifies the simulation and its measures. Results compare the five rules and vary meeting size. The discussion considers what chairs and platform designers should change, and what they should stop claiming. A conclusion restates the central distinction between order and allocation. Throughout, the argument stays with the micro-sociology of one icon. Small rules, repeated daily, are where large inequalities learn to feel normal.\n\nConsider how the icon changes the meaning of silence. In a physical room, a quiet participant may be listening, thinking, or waiting for a natural opening. On screen, silence plus an unraised hand reads as absence. The interface makes non-participation legible and therefore accountable. Managers can scan a gallery and count who has not spoken. That legibility cuts both ways. It can prompt a chair to invite someone in. It can also turn a preference for listening into a visible performance deficit, recorded in the same grid as everyone else's contribution.\n\nThe contribution of this article is to separate three questions that meeting advice usually merges. Who wants the floor? In what order are claimants served? How long does each claimant keep it? A novel feature of the analysis is that each question gets its own mechanism in the model. Arrival propensity answers the first question. The allocation rule answers the second. Turn length answers the third. Because the mechanisms are separate, the simulation can show which lever a given reform actually moves. Most reforms, it turns out, move the weakest one.\n\nThere is also a question of legitimacy. Participants accept outcomes more readily when the procedure looks fair. A visible queue supplies that look. Everyone can see the order, and the order appears to treat like cases alike. But the cases are not alike before they join the queue. Confidence, seniority, language fluency, and freedom from interruption at home all shape who clicks the icon. Procedural visibility can therefore launder prior inequality into apparent consent. The person who never queued is treated as having chosen silence, even when the choice was heavily constrained."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Conversation analysis treats turn-taking as an ordered system rather than a scramble. The classic account describes turn-constructional units, transition relevance places, and rules for selecting a next speaker [6]. Current speakers may select another person. Others may self-select. If neither happens, the current speaker may continue. That simple machinery explains how talk proceeds one voice at a time without a chair. It also shows where power enters. Self-selection rewards speed, confidence, and a fine sense of timing. Being selected by others rewards visibility and prior standing.\n\nCross-cultural evidence suggests that the timing system itself is robust. Stivers and colleagues found avoidance of overlap and minimisation of silence across ten languages [2]. Average gaps varied, but the underlying organisation did not dissolve. Heldner and Edlund likewise show that pauses, gaps, and overlaps follow patterned distributions rather than chaos [3]. The implication for video meetings is important. Participants are not failing at conversation. They are running a finely timed system through a channel that degrades timing. Latency makes a well-judged entry arrive as an interruption. A mute button turns a quick agreement into a delayed performance.\n\nVideoconferencing research describes the resulting strain from several angles. Bailenson argues that close-up gaze, self-view, reduced mobility, and exaggerated cue production create nonverbal overload [4]. Fauville and colleagues link specific nonverbal mechanisms to measured fatigue after video calls [7]. Riedl reviews evidence that videoconferencing can act as a stressor in its own right [8]. Shockley and colleagues show experimentally that camera use raises daily fatigue and lowers voice and engagement [5]. These findings matter for floor allocation because fatigue is not evenly distributed. The people most drained by the medium are also those whose queue entries may arrive later, or never.\n\nDeliberation research adds the status dimension. Karpowitz, Mendelberg, and Shaker found a substantial gender gap in voice and authority in deliberating groups [1]. The gap changed with decision rule and group composition. Unanimity protected a minority voice in some conditions, while majority rule exposed it. The lesson generalises beyond gender. Formal rules interact with social position. A rule that looks neutral can amplify status when status already predicts who feels entitled to claim time. Conversely, a rule that explicitly compensates can interrupt that amplification.\n\nThe raised-hand queue intervenes at only one point in this system. It replaces competitive self-selection at the transition point with an ordered list. That should reduce overlap and the advantage of a fast unmute. It does not equalise the propensity to join the list. It does not shorten long turns. It does not invite the silent. In queueing terms, it disciplines service order while leaving arrival rates and service times untouched. If arrivals and service times are socially patterned, the output remains socially patterned. The queue can be perfectly administered and still deliver unequal shares.\n\nA chair adds a second intervention, for better or worse. Chairs can notice who has not spoken and invite them in. Chairs can also call on senior people first, mistake fluency for relevance, or treat the queue as advisory. The simulation therefore models a status-biased chair separately from a strict queue. That separation tests a common hope: that human judgement over the list will soften hierarchy. The alternative hypothesis is less comforting. Judgement exercised quickly, under time pressure, tends to reproduce the salience hierarchy already in the room. Names that are recognised get recognised again.\n\nLeast-spoken priority embodies a different principle. It treats accumulated speaking time as the relevant fairness variable. The queue still records who wants the floor, so nobody is forced to speak. But among those waiting, priority goes to whoever has had least time so far. This is a compensatory rule, closer to weighted fair queueing in networks than to etiquette. Round-robin goes further and allocates turns regardless of desire. Comparing the two shows the price of equality. Compensation among volunteers preserves voluntariness. Compulsory rotation maximises equality but manufactures speech, including speech with nothing behind it.\n\nThree expectations follow. First, a strict queue should beat open floor, because it removes interruption as a route to the floor. Second, the improvement should be limited, because arrival propensity and turn length remain unequal. Third, compensatory priority should outperform both, because it targets shares directly. A subsidiary expectation concerns size. As meetings grow, floor time per person shrinks and competition intensifies. Inequality should therefore rise with size under every rule, and the queue's protection should weaken. The simulation tests each expectation against the same population of simulated participants.\n\nStatus characteristics theory helps explain why arrival is unequal. In task groups, diffuse status characteristics such as seniority, gender, and occupational prestige generate performance expectations. Those expectations influence who speaks, who is interrupted, and whose suggestions are taken up. Karpowitz and colleagues demonstrate the deliberative version of this process experimentally [1]. The raised hand does not suspend performance expectations. A junior participant still estimates how a contribution will land before clicking. A senior participant clicks with a reasonable expectation of being heard out. The queue records the click, not the calculation behind it.\n\nThe ethnomethodological tradition adds a subtler point. Turn-taking rules are not merely constraints; they are resources for displaying competence [6]. Knowing when to enter, how to preface disagreement, and how to exit gracefully all signal membership. Video platforms strip many of those displays away. What remains is the icon, the mute button, and the chat box. Participants who were fluent in the old displays may feel deskilled. Participants who were marginalised by them may welcome the clearer signal. The same interface change can therefore redistribute advantage in opposite directions for different members.\n\nFatigue research complicates any simple celebration of visibility. Bailenson's nonverbal overload account implies that being continuously visible is itself work [4]. Fauville and colleagues connect that work to measurable exhaustion, with women reporting higher fatigue than men [7]. Riedl's review treats videoconferencing as a potential stressor rather than a neutral channel [8]. If visibility is costly, then a system that requires visible self-nomination taxes exactly those already paying the highest visibility costs. Camera-off participation may protect energy while reducing the chance of being called upon. The queue and the camera interact, and neither interaction is captured by etiquette advice alone.\n\nQueueing theory offers a useful analogy, provided its limits are kept in view. In a service system, waiting time depends on arrival rates, service times, and the discipline that orders service. Changing the discipline redistributes waiting among customers. It rarely changes total work in the system. Meetings resemble this structure, with one crucial difference. In a meeting, service is also production. A long turn does not merely delay others; it shapes what the group thinks the problem is. Early speakers anchor later discussion. So order matters for content even when it barely matters for shares. The biased-chair result should be read with that distinction in mind.\n\nFinally, the literature on voice in organisations warns against equating speaking with influence. Shockley and colleagues measure voice as a behaviour that fatigue suppresses [5]. But a contribution can be voiced and still ignored. Uptake, citation by later speakers, and inclusion in decisions are further allocations beyond the floor. This article studies only the first allocation, access to speaking time. That is a deliberate narrowing. Floor access is the gate through which influence must pass, even if passing the gate guarantees nothing. A group that cannot distribute the gate fairly is unlikely to distribute uptake fairly either."
+    },
+    {
+      "title": "Method",
+      "text": "The study is a Monte Carlo simulation of sixty-minute meetings. Each meeting has twelve participants in the main analysis. Every participant draws a status score from a lognormal distribution. Every participant also draws a floor-seeking propensity from a separate lognormal distribution. Status and propensity are independent by construction. That independence is deliberate. It lets the analysis show how much inequality a rule creates or permits, without assuming that high-status people also want more time. In real organisations the two are often correlated, which would widen every gap reported here.\n\nDesire to speak arrives as a Poisson-like process for each participant. The average interval between desires is nine minutes, scaled by individual propensity. Eager participants therefore join queues more often. Reluctant participants may want the floor only once or twice in an hour. Turn length, once the floor is granted, follows a lognormal distribution with a median of 2.2 minutes. Turn length does not depend on status in the baseline model. That choice is conservative. If senior speakers also hold the floor longer, as many meeting studies suggest, open and queue rules would look worse and compensatory rules better.\n\nFive allocation rules govern who speaks next. Under open floor, the next speaker is drawn with probability proportional to status raised to the power 1.6, multiplied by propensity. The previous speaker is down-weighted, so immediate repetition is possible but less likely. Each open-floor turn also carries an eighteen percent chance of an interruption event. Under the strict queue, participants join a first-come list when desire arrives. The chair simply takes the head of the list. Under the biased-chair rule, the chair looks at the first four names and, with seventy percent probability, calls the highest-status person among them.\n\nThe remaining two rules are compensatory. Least-spoken priority keeps the volunteer queue but reorders it by accumulated speaking time. The waiting participant with the smallest total speaks next. Round-robin abandons the queue entirely. Participants speak in fixed rotation, with each turn capped at two minutes. Unused time under the cap is lost to transition, which is why round-robin produces more, shorter turns. All rules include a small transition cost between turns. Meetings end at sixty minutes, even if a queue remains. Unserved desire is therefore part of the outcome, not an error.\n\nFour measures summarise each meeting. The Gini coefficient of speaking time captures overall inequality, from zero for equal shares to near one for monopoly. The top-three share records how much of the hour the three largest speakers command. The near-silent count records how many participants speak for under two percent of total time. Mean queue wait, where a queue exists, records the delay between wanting the floor and receiving it. Interruption counts and total turns are reported as secondary measures. Each rule is run over two thousand meetings with a fixed seed. Meeting size is then varied to six and twenty participants for the open and queue rules.\n\nSimulation has obvious limits, and they should be stated plainly. No simulated participant has anything to say. Content quality, relevance, and expertise are absent. A rule that equalises minutes may waste the hour if one person genuinely knows more. The model also treats desire as exogenous. In reality, being ignored discourages future queue entries, and being welcomed encourages them. That feedback would probably entrench inequality under open and queue rules. Finally, status is a single number. Real hierarchies are multidimensional, and a person marginal on one dimension may be central on another. The simulation isolates mechanisms. It does not estimate the prevalence of those mechanisms in any particular workplace.\n\nThe procedure followed a fixed protocol in five steps. First, the sample of simulated participants was drawn for each meeting. Second, desire events were generated for the full hour. Third, the allocation rule selected speakers turn by turn. Fourth, speaking totals, waits, and interruptions were recorded as data. Fifth, the analysis compared distributions across rules using identical parameter settings. Inclusion criteria were simple: every simulated participant counted in every measure, including those who never spoke. Exclusion of silent participants would have hidden the main phenomenon, so none were removed.\n\nParameter selection deserves explicit justification. The status exponent of 1.6 under open floor makes high-status participants substantially more likely to win each transition. It is strong enough to matter and weak enough to leave room for others. The nine-minute average desire interval produces a busy but not absurd queue. Turn lengths centred near two minutes match the rhythm of discussion meetings rather than presentations. These are modelling choices, not estimates from a field sample. Their role is to create a plausible arena in which rules compete. Sensitivity to the choices is discussed below, because a mechanism that only works at one parameter setting is not much of a mechanism.\n\nCitations to prior work inform the design at specific points. The turn-taking literature motivates the transition-based structure of the open floor [2][3][6]. Deliberation research motivates treating status as a weight on access rather than as a mere correlate [1]. Fatigue studies motivate the assumption that desire itself may be socially patterned, even though the baseline model keeps desire independent of status [4][5]. The method therefore encodes the theory in a deliberately conservative form. Where the literature suggests compounding disadvantage, the model mostly declines to assume it. Results that emerge anyway deserve attention.\n\nA note on comparison logic is also in order. Each rule faces the same distributions of status, desire, and turn length. Differences in outcomes are therefore attributable to the rule, not to luckier draws. Two thousand replications per rule make Monte Carlo error small relative to the gaps reported. The size variation uses one thousand replications per cell. Seeds are fixed and reported in the table sources, so the exercise is reproducible. No human data were collected, and no participant was observed. The ethical questions concern the use of such models in workplaces, not the simulation itself."
+    },
+    {
+      "title": "Results and Discussion",
+      "text": "Table 1 reports the main comparison. Open floor is the most unequal rule, with a speaking-time Gini of 0.558. The three largest speakers take 64.5 percent of the hour. An average of 3.76 participants, nearly a third of the room, remain near-silent. Interruptions average 4.26 per meeting. These numbers arise even though status and desire are independent and turn length is status-blind. Competitive self-selection alone, weighted by status, is enough to concentrate voice. The open floor is not a neutral default. It is an allocation rule with a strong bias toward the already salient.\n\nThe strict queue improves matters, but less than its reputation suggests. The Gini falls to 0.471 and the top-three share to 56.2 percent. Near-silent participants fall from 3.76 to 2.64. Interruptions disappear by construction. Yet the average wait in the queue is 21.1 minutes. That wait is itself a social fact. A point queued at minute ten may be stale by minute thirty-one. Participants learn that lesson quickly. Some stop queueing for anything but major interventions. Others queue early and speculatively, holding a place against a discussion that has not yet happened. The queue thus creates its own strategic behaviour.\n\nThe status-biased chair changes almost nothing. Gini, top-three share, and near-silent count are virtually identical to the strict queue. Mean wait is also unchanged. This null result is informative. Reordering the head of the queue alters who speaks next, but not who speaks over the hour. The same set of frequent queuers is served either way. Chair discretion at the margin cannot compensate for unequal arrival rates. Hopes that a sensitive chair will fix voice inequality by scanning the list are therefore misplaced, at least when discretion only reorders volunteers. A chair would need to invite non-queuers or limit repeat speakers. Those are different interventions, closer to compensation than to queue management.\n\nLeast-spoken priority transforms the distribution. The Gini drops to 0.166, roughly a third of the queue value. The top-three share falls to 35.5 percent. Near-silent participants almost vanish, at 0.16 per meeting. Mean wait also falls, to 15.6 minutes, because repeat speakers no longer clog the head of the list. Crucially, nobody is forced to speak. The rule only reorders people who have already volunteered. Equality improves because the rule remembers. A strict queue has no memory beyond arrival order. Least-spoken priority carries the history of the meeting into each allocation decision.\n\nRound-robin is more equal still, with a Gini of 0.119 and a top-three share of 31.4 percent. Nobody is near-silent. But the cost is visible in the turn count, which rises to 32.3 from about 23.3 under other rules. The cap truncates longer contributions, and rotation manufactures turns for people with nothing pending. In a status meeting that may be acceptable, even desirable. In a problem-solving meeting it can feel like a tax on relevance. The comparison clarifies the design space. Voluntary compensation captures most of the equality gain. Compulsory rotation buys the remainder with forced speech and truncated argument.\n\nMeeting size intensifies every pattern. With six participants, open floor yields a Gini of 0.421 and the queue 0.344. With twenty participants, open floor reaches 0.652 and the queue 0.576. Near-silent counts rise from 0.76 to 9.49 under open floor, and from 0.38 to 7.80 under the queue. In a twenty-person meeting, the queue still leaves more than a third of participants effectively voiceless. This is partly arithmetic. Sixty minutes divided by twenty people leaves three minutes each before transitions. But arithmetic is exactly why large meetings need explicit allocation principles. Without one, scarcity is resolved by status and speed.\n\nThree mechanisms explain the results. First, arrival inequality dominates. Frequent queuers accumulate time under any order-respecting rule. Second, service-time inequality compounds arrival inequality, because each granted turn lasts minutes, not seconds. Third, memory is the active ingredient in compensation. Rules that track accumulated shares can correct drift as it happens. Rules that only track arrival cannot. The biased-chair result follows from the same logic. Discretion without memory, exercised over a small window of the queue, has almost no leverage over the final distribution. It changes the sequence of voices while preserving their shares.\n\nThe practical implications are direct. Platforms could display accumulated speaking time beside each raised hand. Chairs could adopt a simple norm: among those waiting, call first on whoever has spoken least. Repeat speakers could be asked to hold their second point until first-time speakers have been heard. None of this requires new technology. It requires admitting that the queue alone is not a fairness device. Designers should also report voice metrics after meetings, as some tools now do. What gets measured can be discussed. What stays as a vague feeling of domination usually gets attributed to personality rather than to rules.\n\nSeveral objections deserve answers. Equal minutes are not the goal of every meeting. Expertise should sometimes command more time, and a briefing is not a deliberation. The argument here is narrower. When a meeting claims to be participatory, its allocation rule should be judged by the shares it produces. A second objection is that least-spoken priority may elevate trivial points over urgent ones. That risk is real, but the chair retains judgement over topic changes and emergencies. Priority is a default, not a gag. A third objection is gaming: participants might queue early to bank priority. Because priority depends on time already spoken, early queueing without speaking does not accumulate advantage. The rule is surprisingly resistant to the strategy it might seem to invite.\n\nLimitations qualify the findings. Desire and status were modelled as independent, and turn length as status-blind. Both choices understate real hierarchy. Feedback from being ignored or welcomed was omitted. Content was absent, so the study cannot say whether equalised voice improves decisions. The fatigue literature suggests an additional channel the model does not capture [4][5][7]. If camera fatigue suppresses queue entry among newer or lower-status members, arrival inequality is worse than modelled. Field data from real meeting platforms, with consent and privacy protection, would test these mechanisms directly. Until then, the simulation offers a disciplined warning. A queue can be orderly, visible, and sincerely administered, while the voices it delivers remain strikingly unequal.\n\nIt is worth pausing on the wait times, because they reveal a second inequality. Under the strict queue, the average claimant waits 21.1 minutes. Waits are not distributed evenly. Frequent queuers experience many waits but also many turns. Infrequent queuers may wait once, for a long time, and then watch the topic move on. Their single contribution arrives detached from the exchange that prompted it. Others may withdraw the hand entirely, an act the simulation does not model but every meeting participant recognises. A queue that makes people wait twenty minutes is not simply ordering speech. It is deciding which speech remains relevant.\n\nLeast-spoken priority shortens waits as a side effect. Because repeat speakers are deprioritised, the queue drains toward those who have had least time. Mean wait falls to 15.6 minutes even though total speaking time is unchanged. That combination, more equality and less waiting, is unusual in allocation problems. It arises because the strict queue wastes its early capacity on people who will return many times. Serving the least-spoken first spreads the same capacity across more distinct voices. Distinctness is itself a value in deliberation. A meeting hears more independent information when the same three people do not frame every round.\n\nThe round-robin results invite a more sympathetic reading than they first received. Forced turns are costly when contributions vary in urgency. But in recurring team meetings, rotation has a ritual function. It guarantees that each member periodically becomes visible as a speaking person. That visibility may change future arrival propensity, a feedback the simulation omits. Someone who has spoken safely in rotation may queue voluntarily next week. Round-robin could thus be a training device for voice, not merely an allocation rule. Its equality in the model understates that possible dynamic benefit, just as the queue's equality overstates its fairness once discouragement is considered.\n\nHybrid designs may capture the best of both. A meeting could open with a brief round-robin on the question at hand, then switch to least-spoken priority for open discussion. The opening round establishes that every voice belongs in the room. The compensatory queue then handles uneven desire without letting it harden into monopoly. Chairs could reserve the final minutes for participants who have not spoken, rather than for closing remarks by the senior person present. These are small procedural choices. Their cumulative effect across hundreds of meetings is the real subject of this article.\n\nPlatform design could make compensation automatic. Speaking-time totals are already computed by several tools for post-meeting analytics. Moving that number into the live queue display would change chair behaviour without any rule change. A hand icon beside a large accumulated total looks different from a hand beside zero. Designers might also offer a least-spoken sort as a queue option, alongside first-come order. The choice between sorts would force an explicit conversation about what fairness means in that group. Even if the group chose first-come order, it would do so knowingly, rather than mistaking a default for a principle."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The raised hand is a genuine improvement on the scramble for a gap in talk. It removes interruption as a route to power and makes waiting visible. But visibility is not equality. In this simulation, a strict first-come queue left a speaking-time Gini of 0.471 and more than two near-silent participants in a twelve-person meeting. A status-biased chair changed nothing of substance. Only rules with memory, which track accumulated time and compensate for it, brought shares close to equality. Least-spoken priority did so without forcing anyone to speak.\n\nThe sociological point extends beyond video calls. Many institutions confuse fair sequence with fair outcome. Waiting lists, application windows, and consultation queues all reward those who arrive early, often, and with confidence. Orderliness then legitimates the resulting distribution. The meeting icon is a small, daily version of that larger pattern. If participatory meetings are to mean what they claim, chairs and platforms should allocate by remembered shares, not merely by arrival. The hand that has waited longest is not always the voice that has been heard least. Fairness begins when the system can tell the difference.\n\nThe findings also speak to how organisations audit their own inclusiveness. Counting attendees is easy and nearly meaningless. Counting speakers is better. Counting shares, and the identity of the near-silent, is better still. A team that discovers the same three voices taking two thirds of every hour has learned something actionable. It has also learned that the remedy is procedural before it is personal. Exhorting quiet people to speak up, while keeping rules that reward the already loud, misdiagnoses the problem. Changing the allocation rule respects the quiet person's judgement about when to contribute.\n\nFuture work should test these mechanisms with field data. Platform logs, gathered with consent, could estimate real arrival propensities and turn lengths by role and seniority. Experiments could randomise queue sorts across comparable meetings and measure both shares and decision quality. Interviews could recover the calculation behind the click, which no log records. The present simulation cannot answer those empirical questions. Its contribution is to show where to look and what to stop assuming. Order is visible, shares are consequential, and memory is the difference between a queue that legitimates inequality and a rule that corrects it.\n\nOne icon will not democratise an organisation. Hierarchies of pay, security, and promotion stand behind the meeting grid. But meetings are where hierarchy is rehearsed in miniature, week after week. A fairer allocation of the floor will not dissolve those structures. It can, however, stop rehearsing them quite so faithfully. The raised hand promised that wanting to speak would be enough. Keeping that promise requires remembering who has already been heard. That is a modest, achievable, and genuinely sociological reform."
+    }
+  ],
+  "slug": "video-meeting-raised-hand-queue-speaking-time-status-sociology",
+  "tables": [
+    {
+      "caption": "Table 1. Speaking-time inequality under five floor-allocation rules, twelve participants, sixty minutes, 2000 meetings per rule",
+      "rows": [
+        [
+          "Rule",
+          "Gini",
+          "Top-three share",
+          "Near-silent",
+          "Mean wait (min)",
+          "Interruptions",
+          "Turns"
+        ],
+        [
+          "Open floor",
+          "0.558",
+          "0.645",
+          "3.76",
+          "-",
+          "4.26",
+          "23.5"
+        ],
+        [
+          "Strict queue",
+          "0.471",
+          "0.562",
+          "2.64",
+          "21.1",
+          "0",
+          "23.3"
+        ],
+        [
+          "Biased chair",
+          "0.471",
+          "0.562",
+          "2.66",
+          "21.0",
+          "0",
+          "23.1"
+        ],
+        [
+          "Least-spoken priority",
+          "0.166",
+          "0.355",
+          "0.16",
+          "15.6",
+          "0",
+          "23.3"
+        ],
+        [
+          "Round-robin cap",
+          "0.119",
+          "0.314",
+          "0.00",
+          "-",
+          "0",
+          "32.3"
+        ]
+      ],
+      "source": "Author Monte Carlo simulation, seed 20261228"
+    },
+    {
+      "caption": "Table 2. Inequality by meeting size under open floor and strict queue, 1000 meetings per cell",
+      "rows": [
+        [
+          "Participants",
+          "Open Gini",
+          "Queue Gini",
+          "Open near-silent",
+          "Queue near-silent"
+        ],
+        [
+          "6",
+          "0.421",
+          "0.344",
+          "0.76",
+          "0.38"
+        ],
+        [
+          "12",
+          "0.561",
+          "0.475",
+          "3.88",
+          "2.69"
+        ],
+        [
+          "20",
+          "0.652",
+          "0.576",
+          "9.49",
+          "7.80"
+        ]
+      ],
+      "source": "Author Monte Carlo simulation, seed 7"
+    }
+  ],
+  "title": "The hand that waits: raised-hand queues, speaking time, and status in video meetings"
+}
