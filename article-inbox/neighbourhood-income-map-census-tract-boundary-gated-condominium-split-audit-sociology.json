@@ -1,0 +1,282 @@
+{
+  "abstract": "The objective of this article is to audit a neighbourhood income map in which the centre earns five times the periphery, asking how census tract boundaries around a gated condominium change the measured gap. The method is a theoretical boundary audit of a declared invented composite containing 10,000 households: a centre at mean income 10 units, an outer periphery at 2 units, and a boundary district where 400 condominium households at 20 units adjoin 1,600 settlement households at 2 units. The results show that merging the boundary district gives a middle mean of 5.6 units, while splitting at the wall reveals a tenfold gap, a median of 2 units, and 80 percent of households below 3 units. Shifting the boundary can hide every poor household or exclude half of them from a hypothetical programme, and averaging tract means raises the district figure to 11 units. The conclusion is that neighbourhood income maps should publish boundary rules, weights, medians, threshold shares and sensitivity counts. The original contribution is a hand checkable protocol that separates household inequality from polygon inequality in unequal cities.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the city, districts, condominium, settlement, households, incomes and programme are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Headline gap: 10 / 2 = 5, a fivefold centre to periphery ratio",
+    "Merged boundary mean: (400 x 20 + 1600 x 2) / 2000 = 11200 / 2000 = 5.6 units",
+    "Wall gap: 20 / 2 = 10, and condominium to centre: 20 / 10 = 2",
+    "Median contrast: mean / median = 5.6 / 2 = 2.8, with 1600 / 2000 = 80 percent below 3 units",
+    "Shift C mean: (200 x 20 + 1600 x 2) / 1800 = 7200 / 1800 = 4.0 units",
+    "Shift D mean: (400 x 20 + 800 x 2) / 1200 = 9600 / 1200 = 8.0 units",
+    "Tract average distortion: (20 + 2) / 2 = 11 units versus household weighted 5.6 units, a ratio of 1.96",
+    "Citywide mean: (20000 + 12000 + 11200) / 10000 = 43200 / 10000 = 4.32 units",
+    "Dissimilarity: merged D = 0; split D = 0.5 x (|1 - 0| + |0 - 1|) = 1"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "neighbourhood income map",
+    "census tract boundary",
+    "gated condominium",
+    "residential segregation",
+    "income inequality",
+    "modifiable areal unit problem"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:49:01Z",
+  "references": [
+    {
+      "authors": "Sousa Filho, J. F.; Pedeira, S.; Santos, G.; Guimarães, J.; Ferreira, A.; Alves, F.; Nascimento, G.; Paiva, A.; Andrade, R.; Góes, E.; Barreto, M.; Aquino, E.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos de População",
+      "source_site": "https://www.scielo.br/",
+      "title": "Racial and economic segregation in Brazil: a nationwide analysis of socioeconomic and socio-spatial inequalities",
+      "url": "https://doi.org/10.20947/S0102-3098a0247",
+      "year": 2023
+    },
+    {
+      "authors": "Araujo, A. S.; Barros, J.; Saraiva, M.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos Urbanos e Regionais",
+      "source_site": "https://www.scielo.br/",
+      "title": "Changes in segregation patterns in medium-sized cities in the state of São Paulo between 2000 and 2010",
+      "url": "https://doi.org/10.22296/2317-1529.rbeur.202421en",
+      "year": 2024
+    },
+    {
+      "authors": "Pasternak, S.; Bógus, L. M. M.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://www.scielo.br/",
+      "title": "Favela: the challenge of living in the São Paulo Metropolis",
+      "url": "https://doi.org/10.1590/2236-9996.2024-6019.e",
+      "year": 2024
+    },
+    {
+      "authors": "Massey, D. S.; Denton, N. A.",
+      "database": "oxford academic",
+      "source": "Social Forces",
+      "source_site": "https://academic.oup.com/",
+      "title": "The dimensions of residential segregation",
+      "url": "https://doi.org/10.1093/sf/67.2.281",
+      "year": 1988
+    },
+    {
+      "authors": "Reardon, S. F.; O'Sullivan, D.",
+      "database": "sage journals",
+      "source": "Sociological Methodology",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Measures of spatial segregation",
+      "url": "https://doi.org/10.1111/j.0081-1750.2004.00150.x",
+      "year": 2004
+    },
+    {
+      "authors": "Yao, J.; Wong, D. W. S.; Bailey, N.; Minton, J.",
+      "database": "wiley",
+      "source": "Tijdschrift voor Economische en Sociale Geografie",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Spatial segregation measures: a methodological review",
+      "url": "https://doi.org/10.1111/tesg.12305",
+      "year": 2019
+    },
+    {
+      "authors": "Iceland, J.; Wilkes, R.",
+      "database": "oxford academic",
+      "source": "Social Problems",
+      "source_site": "https://academic.oup.com/",
+      "title": "Does socioeconomic status matter? Race, class, and residential segregation",
+      "url": "https://doi.org/10.1525/sp.2006.53.2.248",
+      "year": 2006
+    },
+    {
+      "authors": "Reardon, S. F.; Bischoff, K.",
+      "database": "pubmed",
+      "source": "American Journal of Sociology",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Income inequality and income segregation",
+      "url": "https://doi.org/10.1086/657114",
+      "year": 2011
+    },
+    {
+      "authors": "Sampson, R. J.; Morenoff, J. D.; Gannon-Rowley, T.",
+      "database": "annual reviews",
+      "source": "Annual Review of Sociology",
+      "source_site": "https://www.annualreviews.org/",
+      "title": "Assessing neighborhood effects: social processes and new directions in research",
+      "url": "https://doi.org/10.1146/annurev.soc.28.110601.141114",
+      "year": 2002
+    },
+    {
+      "authors": "Galster, G. C.",
+      "database": "springer",
+      "source": "Neighbourhood Effects Research: New Perspectives",
+      "source_site": "https://link.springer.com/",
+      "title": "The mechanism(s) of neighbourhood effects: theory, evidence, and policy implications",
+      "url": "https://doi.org/10.1007/978-94-007-2309-2_2",
+      "year": 2012
+    },
+    {
+      "authors": "Sharkey, P.; Faber, J. W.",
+      "database": "annual reviews",
+      "source": "Annual Review of Sociology",
+      "source_site": "https://www.annualreviews.org/",
+      "title": "Where, when, why, and for whom do residential contexts matter? Moving away from the dichotomous understanding of neighborhood effects",
+      "url": "https://doi.org/10.1146/annurev-soc-071913-043350",
+      "year": 2014
+    },
+    {
+      "authors": "Chetty, R.; Hendren, N.; Kline, P.; Saez, E.",
+      "database": "oxford academic",
+      "source": "The Quarterly Journal of Economics",
+      "source_site": "https://academic.oup.com/",
+      "title": "Where is the land of opportunity? The geography of intergenerational mobility in the United States",
+      "url": "https://doi.org/10.1093/qje/qju022",
+      "year": 2014
+    },
+    {
+      "authors": "Diez Roux, A. V.",
+      "database": "europe pmc",
+      "source": "American Journal of Public Health",
+      "source_site": "https://europepmc.org/",
+      "title": "Investigating neighborhood and area effects on health",
+      "url": "https://doi.org/10.2105/AJPH.91.11.1783",
+      "year": 2001
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A neighbourhood income map often opens with a simple contrast. One central district earns five times the income of a peripheral district. The colours look decisive, and the ratio sounds like a settled fact about the city. Yet every colour rests on a boundary that somebody drew before any household was counted. A census tract can follow a wall, cross a wall, or gather both sides of that wall into one average. This article asks what happens to the fivefold contrast when the line moves and no resident moves at all. The problem is not arithmetic error in the ordinary sense. Each mean below is calculated correctly from its stated households. The problem is that correct means can describe different social objects while wearing the same neighbourhood label. Brazilian research using urban census tracts has shown strong racial and economic segregation across cities [1]. Studies of medium sized cities in that Brazilian state also find the highest and lowest income groups especially separated [2]. Metropolitan research describes a highly segregated metropolis, with poor residents concentrated in favelas [3]. Those findings make boundary choices more than a cartographic detail. Where rich and poor households live close together, a tract line can either expose adjacency or dissolve it into a middle colour.\n\nConsider a gated condominium standing beside a low income settlement. A wall, a gatehouse and a private road separate daily routines on the two sides. Children may attend different schools, use different transport and buy food in different shops. Domestic workers may cross the gate each morning and return across it each evening. Physical distance is tiny, but social distance can remain large. If one census tract contains both populations, the published tract mean sits between them. That middle value may correspond to almost nobody who actually lives there. If the tract boundary follows the wall, two sharply different means appear instead. Neither map invents households, and neither map changes a single income. Only the grouping rule changes. The research question is therefore precise: how much inequality can a boundary hide, reveal or manufacture in a neighbourhood income map? A second question follows for policy. When eligibility, investment or stigma attaches to a coloured area, who gains and who loses from each grouping? The audit developed here answers both questions with a declared invented composite, so every number can be checked by hand.\n\nThe composite is deliberately small enough to expose the mechanism without statistical fog. It contains 10,000 households in three parts of an invented Brazilian city. A central district has 2,000 households with mean income of 10 units. An outer periphery has 6,000 households with mean income of 2 units. Between them sits a boundary district of 2,000 households divided by a condominium wall. Inside the gate, 400 households have mean income of 20 units. Outside the gate, 1,600 households in an adjacent settlement have mean income of 2 units. One unit can be read as one monthly minimum wage, although the argument needs only ratios. The headline map compares centre and outer periphery and reports 10 divided by 2, a fivefold gap. That statement is true for those two aggregates. It is incomplete as a portrait of the whole city, because the richest households in the composite do not live in the centre. They live behind the wall, at twice the central mean and ten times the settlement mean. A map that merges the boundary district reports 5.6 units there and colours it as middle income. A map that splits at the wall reports 20 and 2, with no middle population at all.\n\nThis distinction matters because segregation is multidimensional rather than a single gap between two averages. Classic work separates evenness, exposure, concentration, centralisation and clustering as different dimensions of residential separation [4]. A boundary that merges unlike neighbours mainly damages the measurement of evenness and exposure. Residents appear mixed in the table while remaining separated by gates, prices and routines. Spatial measures were developed partly because aspatial indices ignore where groups sit relative to one another [5]. Reviews of spatial segregation measures stress that scale and areal units shape the resulting values [6]. The present audit extends that warning to the humble neighbourhood income map read by journalists, students and officials. Such maps rarely print their boundary rule beside the colour scale. Readers then treat a tract mean as if it were a discovered property of a place. The original contribution here is a boundary audit protocol that reports merged, split and shifted lines side by side. It also separates household weighted means from simple averages of tract means. Those two averages answer different questions, yet maps and headlines often exchange them silently.\n\nThree claims organise the argument. First, a merged tract can hide a tenfold internal gap behind a plausible middle mean. Second, small boundary shifts produce large changes in ratios, colours and eligibility counts without any social change. Third, a responsible map should publish boundary sensitivity as routinely as it publishes the mean itself. These claims are demonstrated, not merely asserted, through the composite calculations. Readers who distrust the invented numbers can replace them with census microdata and repeat every step. The protocol travels because its operations are ordinary: group, weight, compare, shift and recount. What changes across cities is the size of the hidden gap, not the logic of concealment. Where rich and poor areas are far apart, boundary placement matters less for the headline ratio. Where they touch across a wall, a road or a river, placement can decide the story. Brazilian metropolitan segregation often includes exactly that uncomfortable adjacency [1][3]. The wall inside the tract is therefore both a physical image and a methodological warning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Residential segregation theory begins by refusing to treat separation as one number. Massey and Denton distinguish five dimensions that can move in different directions [4]. Evenness asks whether groups are distributed across units in similar proportions. Exposure asks whether members of one group encounter members of another in their unit. Concentration concerns the physical space occupied by a group. Centralisation concerns distance from the urban centre. Clustering concerns whether minority areas adjoin one another. A merged condominium and settlement tract scores as mixed on evenness at tract scale. The same households score as separated at block scale, because the wall sorts them almost perfectly. Exposure inside the tract is likewise an artefact of the container. A settlement resident does not gain access to condominium amenities merely because a statistician placed both populations in one polygon. The theory thus predicts the audit result before any calculation begins. Change the unit, and at least two dimensions of segregation change with it. That prediction is not a defect of the dimensions. It is a reminder that each dimension is defined relative to a stated geography.\n\nSpatial segregation measures arose from dissatisfaction with containers that ignore adjacency. Reardon and O'Sullivan formalised measures that account for the spatial arrangement of populations [5]. Their work shows that two cities with identical tract compositions can differ once distance between tracts enters the measure. Yao and colleagues review how spatial formulations handle arrangement, scale and the modifiable areal unit problem [6]. The modifiable areal unit problem has two familiar faces. The scale effect appears when small units are aggregated into larger ones. The zoning effect appears when boundaries move while the number and size of units stay similar. The condominium case combines both faces in one street. Aggregation merges the two sides of the wall into a district. Zoning decides whether the wall itself becomes a tract edge. A neighbourhood income map usually hides both decisions behind a legend. The legend reports income classes, not the social sorting that the classes summarise. Theory therefore requires the mapmaker to disclose unit construction as part of the result. Without that disclosure, readers cannot know whether a middle colour means mixed living or averaged separation.\n\nIncome segregation has its own dynamics, distinct from racial segregation although often entangled with it. Iceland and Wilkes examine how socioeconomic status, race and class jointly structure residential separation [7]. Their analysis cautions against reading an income map as a complete map of social division. Two areas with similar mean income can differ sharply in racial composition, tenure and security. Conversely, an income boundary may coincide with a racial boundary that the income legend never names. Brazilian evidence makes that caution concrete, because racial and economic segregation are analysed together in national census tract data [1]. In the composite, no racial composition is assigned to either side of the wall. That omission is a declared simplification, not a claim that race is absent from real gated landscapes. The audit isolates the boundary mechanism by holding composition fixed. A field application should add race, tenure, household size and access to services. Each added variable can reveal another wall that income alone does not show. The mechanism, however, remains visible in the stripped down case. Averaging unlike neighbours manufactures moderation where the lived pattern is polarisation.\n\nReardon and Bischoff link rising income inequality to rising income segregation, especially segregation of affluence [8]. That finding matters for the condominium side of the wall. Wealthy households can purchase separation through gates, private services and controlled access. Their concentration may be small in population yet large in land, security spending and political influence. A tract mean weighted by households gives the 400 condominium households only one fifth of the boundary district weight. A land area map gives the condominium a much larger visual share. A simple average of tract means gives the condominium tract one half of the voice after a split. Each weighting answers a legitimate question, but they are not interchangeable. Population weighting describes the average household. Area weighting describes the average hectare. Tract weighting describes the average administrative unit. Confusing these averages can raise the reported boundary district income from 5.6 to 11 units, as shown later. The theory of affluence segregation therefore needs a companion theory of voice in the statistic. Who counts once, who counts by land, and who counts by polygon are political choices inside technical form.\n\nNeighbourhood effects research adds a second layer of caution. Sampson, Morenoff and Gannon-Rowley review how social processes, not mere composition, may connect place to outcomes [9]. Collective efficacy, institutional resources and informal control cannot be read from a mean income colour. Galster organises possible mechanisms into social interactive, environmental, geographical and institutional pathways [10]. A wall interrupts several pathways at once, even when the tract mean suggests one shared context. Settlement children may see condominium wealth daily without sharing its schools, clinics or leisure space. Proximity can then produce relative deprivation rather than opportunity. Sharkey and Faber argue for asking where, when, why and for whom residential contexts matter [11]. That question exposes the merged tract as a false context. The relevant context for a settlement household may be the settlement plus the labour market across the gate. The relevant context for a condominium household may be a private network extending far beyond the tract. One polygon contains two contexts with unequal reach. Treating them as one neighbourhood effect averages away the mechanism that theory asks us to find. Mobility maps show how strongly area labels can shape expectations about children and opportunity [12]. Health research likewise shows that area definitions decide what an area effect can mean [13].\n\nBrazilian urban studies supply the empirical setting that makes the composite recognisable. National analysis finds economic segregation tied to the segregation of the poorest households, especially Black families [1]. Medium sized cities in that state show rising segregation between 2000 and 2010 on spatial indices [2]. Metropolitan research describes favelas housing more than two million people in 2019 [3]. These are not stories of rich and poor living in separate worlds with empty land between them. They are stories of proximity organised by unequal rights to space. Gated developments, informal settlements, domestic labour and private security form one connected urban system. The wall is a social relation, not only a fence. It employs guards and cleaners, channels traffic, raises nearby land values and marks whose presence is treated as risk. A tract boundary that follows the wall at least names that relation in the geography of the data. A boundary that crosses it dissolves the relation into an average. Neither choice is neutral, because each teaches readers a different theory of the city. The first teaches separation amid proximity. The second teaches gradual variation across space. Only the first matches the lived arrangement in the composite.\n\nThe theoretical claim can now be stated compactly. A neighbourhood income mean is a joint product of household incomes and boundary rules. When within unit inequality is high, the boundary component can dominate the headline. Reporting the mean without within unit dispersion or boundary sensitivity is therefore incomplete. This incompleteness is not cured by adding more decimal places. It is cured by showing alternative groupings, medians, shares below thresholds and population weights. Those additions convert a coloured assertion into an auditable argument. They also respect the multidimensional character of segregation established in the literature [4][5][6]. The approach section turns that principle into a repeatable protocol with explicit criteria, steps and checks."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical boundary audit of a declared invented composite. No real city, tract, condominium, settlement or household is described. Every count and income is stated in the text, so readers can reproduce each result. The composite contains a centre of 2,000 households at mean income 10 units. It contains an outer periphery of 6,000 households at mean income 2 units. It contains a boundary district of 2,000 households split by a gate. Inside the gate, 400 households have mean income 20 units. Outside the gate, 1,600 households have mean income 2 units. For median calculations, each subgroup is treated as concentrated at its subgroup mean. That simplification is declared because it makes the median exact rather than estimated. Real microdata would spread incomes inside each subgroup and soften some contrasts. The audit asks whether the boundary mechanism survives even before such spreading is added. If it appears in the clean case, field data require the same sensitivity checks. The protocol has six steps: define units, compute weighted means, compare medians and threshold shares, shift boundaries, test eligibility rules, and report what changes.\n\nStep one defines four geographies over the same households. Geography A merges the whole boundary district into one tract. Geography B splits the district at the condominium wall. Geography C shifts the line so that half the condominium joins the settlement tract. Geography D shifts the line so that half the settlement joins the condominium tract. The centre and outer periphery remain unchanged in every geography. Holding those areas fixed isolates the boundary effect from any wider urban change. Step two computes household weighted means for every unit. The formula multiplies households by subgroup mean income, sums the products, and divides by total households. Step three computes medians and the share of households below 3 units. The threshold of 3 units separates the settlement mean of 2 from the merged mean of 5.6. It also sits below the centre mean of 10 and far below the condominium mean of 20. Colour classes follow the same logic: low below 3, middle from 3 to 10, high above 10. These classes are audit devices, not proposed official categories. Their purpose is to show when a boundary move changes the colour a reader sees.\n\nStep four measures segregation inside the boundary district with a dissimilarity index. The index compares the distribution of the 400 high income households with the 1,600 low income households. In the merged geography there is only one unit, so the index equals zero by construction. In the split geography each group occupies its own unit, so the index equals one. Those extremes are intentional teaching values. They prove that the index reports separation relative to the chosen units, not separation in lived space alone. Spatial measures would soften the contrast by using distance between units [5][6]. They would not remove the need to state the units. Step five applies a hypothetical eligibility rule for a district improvement programme. A unit qualifies when its mean income is below 6 units. The rule is invented to test leakage and exclusion under each geography. Leakage counts wealthy households inside a qualifying unit. Exclusion counts poor households inside a non qualifying unit. Step six repeats the headline ratios under each geography. Ratios include centre to periphery, condominium to settlement, and merged district to outer periphery. The audit records which statements remain true and which reverse or vanish.\n\nSeveral checks guard against arithmetic and interpretive error. Household totals must sum to 10,000 in every geography. Income totals must sum to 43,200 units in every geography. The centre contributes 20,000 units, the outer periphery contributes 12,000 units, and the boundary district contributes 11,200 units. Any geography that changes those totals has accidentally moved households or incomes. Percentages are checked against their stated denominators. Ratios are reported with both numerator and denominator visible at first use. Colour changes are counted only when a unit crosses the stated class thresholds. Eligibility counts are checked so that qualifying plus non qualifying households equal 2,000 in the boundary district. These checks follow the spirit of segregation measurement research, where index choice and unit choice must be explicit [4][5]. They also follow neighbourhood research advice to separate composition, context and mechanism [9][10]. The audit does not estimate causal effects, standard errors or significance levels. Its evidence is exact arithmetic over declared assumptions. That limitation is a strength for the narrow question asked here. If a boundary can hide a tenfold gap in exact arithmetic, sampling noise is not the main problem.\n\nThe selection of the composite follows three criteria. First, the headline fivefold centre to periphery gap matches the catalogue variant that motivates the article. Second, the boundary district contains a plausible adjacency of gated wealth and low income settlement. Third, the numbers divide cleanly, so disagreement can focus on interpretation rather than rounding. Clean numbers also expose a common rhetorical trick in map reading. A ratio such as fivefold feels like a discovery about social distance. In the composite it is only one ratio among several true ratios. The condominium to settlement ratio is tenfold. The condominium to centre ratio is twofold. The merged district to outer periphery ratio is 2.8. Each ratio selects different places and therefore tells a different story. The protocol forces the storyteller to name the selected places. It also forces disclosure of places omitted from the headline. In the fivefold headline, the richest and poorest neighbours in the city are both omitted. That omission is the gap the audit fills."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the merged tract mean. The condominium contributes 400 times 20, or 8,000 income units. The settlement contributes 1,600 times 2, or 3,200 income units. Together they contribute 11,200 units across 2,000 households. Division gives a merged mean of 5.6 units. On the audit colour scale, 5.6 is middle income. The map therefore paints the whole boundary district in a middle shade. No household subgroup in the district actually has mean income near 5.6. The condominium subgroup sits 14.4 units above the tract mean. The settlement subgroup sits 3.6 units below it. Assigning 5.6 to a settlement household overstates its subgroup mean by 180 percent. Assigning 5.6 to a condominium household understates its subgroup mean by 72 percent. Those errors are not sampling errors. They are representation errors created by grouping. A reader who treats the tract mean as a typical resident income is misled in both directions. The middle colour describes the average of a polarised place, not the experience of a middle class neighbourhood. This is the central finding, and it requires no advanced statistics to verify.\n\nThe split geography tells a different story with the same households. The condominium tract mean is 20 units, which falls in the high class. The settlement tract mean is 2 units, which falls in the low class. The ratio between them is tenfold. The condominium mean is twice the centre mean of 10 units. The settlement mean equals the outer periphery mean of 2 units. The city therefore contains its richest enclave outside the centre and its poorest settlement beside that enclave. A centre to periphery headline misses both facts. It reports a fivefold gap while a tenfold gap sits across one wall. Segregation theory predicts this instability when evenness is measured at different scales [4]. Spatial measures would register that the rich and poor units adjoin one another [5][6]. Adjacency is socially important, because domestic work, guarding, cleaning and deliveries cross the wall daily. The split map shows separation and proximity at the same time. The merged map shows neither. It replaces a relation of unequal adjacency with a fiction of moderate sameness. For a sociology of the city, that replacement is the most consequential cartographic act in the composite.\n\nMedians expose the merged mean even more sharply. Under the declared concentration assumption, 80 percent of boundary district households sit at 2 units. The remaining 20 percent sit at 20 units. The median household therefore has income of 2 units. The mean of 5.6 is 2.8 times the median. A map based on medians would colour the merged district as low income, not middle income. That colour would better represent the typical household while hiding the wealthy minority. Neither mean nor median alone is sufficient. The mean reveals total income resources in the district. The median reveals the position of the middle household. The share below 3 units reveals that 1,600 of 2,000 households, or 80 percent, live at the settlement level. Together, the three statistics describe polarisation honestly. Separately, each invites a different misreading. Income segregation research distinguishes segregation of poverty from segregation of affluence for related reasons [8]. The boundary district contains both forms in one polygon. Reporting only the mean collapses them into moderation. Reporting the triplet of mean, median and low income share keeps both forms visible.\n\nBoundary shifts produce intermediate fictions that are equally instructive. In geography C, half the condominium joins the settlement tract. That tract contains 200 households at 20 units and 1,600 households at 2 units. Its income total is 4,000 plus 3,200, or 7,200 units. Across 1,800 households, the mean is exactly 4.0 units. The remaining condominium tract contains 200 households at 20 units. The map now shows one middle tract and one high tract, with no low tract in the district. All 1,600 settlement households remain hidden inside a middle colour. In geography D, half the settlement joins the condominium tract. That tract contains 400 households at 20 units and 800 households at 2 units. Its total is 8,000 plus 1,600, or 9,600 units across 1,200 households. The mean is exactly 8.0 units, still middle on the audit scale. The remaining settlement tract has 800 households at 2 units and appears low. Geography D therefore reveals half the poor population and hides the other half. Small line movements decide which poor households become visible to the map reader.\n\nThe dissimilarity index dramatises the same point in segregation language. With one merged unit, high and low income households have identical distributions across units. The index is zero, suggesting perfect evenness inside the district. With the wall as boundary, the distributions do not overlap at all. The index is one, suggesting complete separation. No household moved between those two calculations. The index changed because the container changed. This result does not discredit dissimilarity indices, which remain useful when units are meaningful and disclosed [4]. It discredits undisclosed unit choices. Brazilian studies using census tracts must therefore be read with attention to tract size and placement [1][2]. A tract that follows a favela edge measures a different object from a tract that slices through it. Spatial indices reduce some container dependence by incorporating distance [5][6]. They still require choices about distance decay, scale and neighbourhood definition. The audit recommendation is not to abandon indices. It is to publish the geography behind the index and test at least one alternative geography. A segregation value without a boundary sensitivity note is an unfinished result.\n\nWeighting creates a second, quieter distortion after the split. The household weighted mean of the split district remains 5.6 units. The simple average of the two tract means is 20 plus 2, divided by 2, or 11 units. That tract average is 96 percent higher than the household average. It gives 400 wealthy households the same voice as 1,600 poor households. A journalist averaging published tract means in a spreadsheet can easily produce 11 units. A map legend can then describe the district as richer than the centre. The error is understandable because tract tables list one row per tract. Rows look equal even when populations differ fourfold. Population weighting is the correct default for statements about households. Tract weighting is correct only for statements about tracts as administrative objects. Area weighting would answer yet another question about land. The composite shows why the weighting rule belongs in every headline. Without it, a district can be middle income, low income or richer than the centre under three defensible calculations. The calculations are defensible only when their objects are named. Unnamed, they become competing facts about the same place.\n\nEligibility rules convert these measurement choices into money and services. Suppose a district improvement programme serves units with mean income below 6 units. Under the merged geography, the boundary district mean of 5.6 qualifies. All 2,000 households fall inside the eligible area, including 400 condominium households. Leakage is therefore 400 households, or 20 percent of the eligible population. If the programme spends 1 unit per eligible household, total spending is 2,000 units and 400 units reach the wealthy enclave. Under the split geography, only the settlement tract qualifies. Spending falls to 1,600 units, and leakage falls to zero in the composite. The saving of 400 units equals 25 percent of the settlement budget. Under geography C, the mixed tract mean of 4.0 qualifies and the remaining condominium tract does not. Eligible households number 1,800, including 200 wealthy households. Leakage is 200 households, and spending is 1,800 units. Under geography D, the mixed tract mean of 8.0 does not qualify, while the remaining settlement tract does. Only 800 poor households are eligible, and 800 poor households are excluded. The same programme thus leaks, saves or excludes depending only on the line.\n\nStigma runs in the opposite direction from leakage. A split map paints the settlement in the darkest low income shade. That visibility can support claims for sanitation, transport and school investment. It can also mark residents as a problem population in the eyes of employers, police or lenders. Research on neighbourhood effects warns that labels interact with institutions and expectations [9][10]. A merged middle colour may protect residents from some stigma while denying them targeted resources. Residents themselves may prefer different representations for different audiences. A community association might use the split map to demand services and the merged map to resist discriminatory policing. That strategic choice belongs to residents, not only to statisticians. The audit therefore recommends consultation before publishing fine grained poverty maps. Disclosure of boundary sensitivity should accompany that consultation. People depicted by a map deserve to know how easily its colours can change. They also deserve a say in whether visibility serves their claims. Measurement ethics and measurement accuracy point in the same direction here. Both require showing the line, the alternatives and the consequences.\n\nA practical reporting standard follows from the results. Every neighbourhood income map should print its unit definition and population range. It should report mean, median and share below a stated threshold for each unit or in a linked table. It should state whether averages are household weighted, tract weighted or area weighted. It should test one alternative boundary, ideally the boundary that follows a major social division such as a wall, river or highway. It should report how many households change colour or eligibility under that alternative. In the composite, moving from merged to split changes the colour of all 2,000 boundary households. Moving from merged to geography D changes eligibility for 1,200 households. Those counts are more informative than a footnote saying that boundaries matter. They quantify the stakes in households, the unit that policy ultimately serves. Journals and statistical agencies can require such sensitivity counts for segregation claims. Schools can teach students to ask for them whenever a map shows a dramatic ratio. The fivefold headline then becomes the start of inquiry rather than its conclusion."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit a neighbourhood income map whose centre earns five times its periphery. The method was a theoretical boundary audit of a declared invented composite with 10,000 households. The results show that the headline ratio can coexist with a hidden tenfold gap across a condominium wall. Merging 400 households at 20 units with 1,600 households at 2 units gives a middle mean of 5.6 units. Splitting at the wall reveals high and low tracts with no middle population between them. The merged median is 2 units, and 80 percent of district households sit below 3 units. Shifting the boundary can hide all poor households or exclude half of them from a hypothetical programme. Averaging tract means instead of households raises the district figure from 5.6 to 11 units. These findings confirm that boundary, weighting and summary choice are part of the measured object. They extend segregation theory by turning its warnings into a hand checkable protocol [4][5][6].\n\nThe conclusion for mapmakers is direct. Publish the boundary rule, the population weights, the median and the low income share beside every mean. Test at least one alternative line and count the households that change colour or eligibility. Name the places inside every ratio and the places omitted from the headline. Consult residents before fine grained poverty visibility exposes them to stigma or surveillance. These steps cost little compared with the programmes that maps can misdirect. In the composite, one boundary choice leaked 400 programme units to a wealthy enclave. Another choice excluded 800 poor households from the same programme. Real budgets are larger, and real boundaries are more numerous. The ethical burden of disclosure grows with those stakes. Brazilian census research already provides the empirical foundation for taking segregation seriously [1][2][3]. Boundary auditing helps readers take the geography of that research seriously as well.\n\nThe original contribution is a new framework for reading income maps as arguments rather than pictures. It separates household inequality from polygon inequality and forces both into the report. It also separates visibility from benefit, because a darker shade can bring resources or stigma. Future work should apply the protocol to real census tracts with microdata safeguards. That application should add race, tenure, household size, commuting and service access. It should compare tract, block and ego centred neighbourhood definitions. It should ask residents which representation serves their claims in each institutional setting. Such work would test how large the boundary effect is in particular Brazilian cities. The composite cannot answer that empirical question, and it does not pretend to do so. It proves the mechanism and supplies the accounting identities for the field test. A map that cannot survive a moved line should not govern money, stigma or theory. The wall inside the tract deserves to be drawn, discussed and decided in public.\n\nA final caution concerns the temptation to replace one dramatic ratio with another. The tenfold wall gap is not automatically the true headline, just as the fivefold centre gap was not false. Each ratio answers a named comparison between named places. Responsible sociology keeps those names attached to the numbers. It also keeps the boundary, the weights and the omitted places in view. Readers can then disagree about policy without disagreeing about arithmetic. That shared arithmetic is the modest but necessary foundation for democratic argument about unequal cities. Maps will continue to simplify, because simplification is their craft. Audited simplification, unlike silent simplification, tells citizens exactly what was left outside the line."
+    }
+  ],
+  "slug": "neighbourhood-income-map-census-tract-boundary-gated-condominium-split-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite households and income totals for the neighbourhood income map audit.",
+      "rows": [
+        [
+          "Area",
+          "Households",
+          "Mean income (units)",
+          "Income total (units)",
+          "Audit colour"
+        ],
+        [
+          "Centre",
+          "2000",
+          "10",
+          "20000",
+          "Middle"
+        ],
+        [
+          "Outer periphery",
+          "6000",
+          "2",
+          "12000",
+          "Low"
+        ],
+        [
+          "Gated condominium",
+          "400",
+          "20",
+          "8000",
+          "High"
+        ],
+        [
+          "Adjacent settlement",
+          "1600",
+          "2",
+          "3200",
+          "Low"
+        ],
+        [
+          "Boundary district merged",
+          "2000",
+          "5.6",
+          "11200",
+          "Middle"
+        ],
+        [
+          "Whole invented city",
+          "10000",
+          "4.32",
+          "43200",
+          "Middle"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real city, tract, condominium or settlement."
+    },
+    {
+      "caption": "Boundary sensitivity of the invented boundary district under four geographies.",
+      "rows": [
+        [
+          "Geography",
+          "Units shown",
+          "Means (units)",
+          "Poor households visible as low",
+          "Programme leakage or exclusion"
+        ],
+        [
+          "A merged tract",
+          "1 tract",
+          "5.6",
+          "0 of 1600",
+          "400 wealthy households eligible"
+        ],
+        [
+          "B split at wall",
+          "2 tracts",
+          "20 and 2",
+          "1600 of 1600",
+          "No leakage in composite"
+        ],
+        [
+          "C half condominium joins settlement",
+          "2 tracts",
+          "4.0 and 20",
+          "0 of 1600",
+          "200 wealthy households eligible"
+        ],
+        [
+          "D half settlement joins condominium",
+          "2 tracts",
+          "8.0 and 2",
+          "800 of 1600",
+          "800 poor households excluded"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The Wall Inside the Tract: Census Boundaries, Gated Condominiums and Neighbourhood Income Maps"
+}

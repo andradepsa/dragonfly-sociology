@@ -1,0 +1,287 @@
+{
+  "abstract": "The objective of this article is to audit how home-recorded lessons and evening student messages create hidden teacher work. The method is a transparent accounting analysis of a declared composite case with one invented teacher, one hundred and eighty students, twenty evenings, seven hundred and twenty messages, and eight recorded lessons. The results show that message handling requires two thousand four hundred and thirty minutes, although the mean is only about three point four minutes per message. Duplicate and logistics messages dominate counts, while individual feedback and urgent welfare cases consume most handling time. Lesson production requires two thousand one hundred and sixty minutes for four hundred finished video minutes. A deflection remedy for routine questions saves four hundred and fifty-nine teacher minutes under stated assumptions, but may shift searching costs to students. The conclusion is that schools should count work by category, publish reply windows by urgency, staff urgent routes separately, and credit or support remaining evening and production time.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "classification": [
+    "Teacher Workload",
+    "Digital Communication",
+    "Boundary Work",
+    "Technostress",
+    "Recorded Lessons"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All composite inputs and calculations are stated in the article; published sources used for context are cited in the reference list.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the teacher, students, messages and minutes in the worked example are composite and invented for audit purposes.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "T_{m}=\\sum_{c} n_{c}t_{c}=270(2)+180(1.5)+135(6)+90(4)+45(10)=2430",
+    "\\bar{t}=\\frac{T_{m}}{N}=\\frac{2430}{720}=3.375",
+    "s_{c}=\\frac{n_{c}t_{c}}{T_{m}}",
+    "W_{m}=\\frac{2430}{4\\times60}=10.125",
+    "P=8(90+60+75+45)=2160",
+    "R_{p}=\\frac{P}{400}=\\frac{2160}{400}=5.4",
+    "S_{d}=0.60(540)+0.50(270)=459",
+    "T_{combined}=2430+2160=4590"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "teacher workload",
+    "evening messages",
+    "recorded lessons",
+    "boundary work",
+    "technostress",
+    "digital communication"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T16:40:32Z",
+  "references": [
+    {
+      "authors": "Hershkovitz, A.; Abu Elhija, M.; Zedan, D.",
+      "database": "crossref",
+      "doi": "10.28945/4183",
+      "source": "Journal of Information Technology Education: Research",
+      "source_site": "https://www.crossref.org/",
+      "title": "WhatsApp is the Message: Out-of-Class Communication, Student-Teacher Relationship, and Classroom Environment",
+      "url": "https://doi.org/10.28945/4183",
+      "year": 2019
+    },
+    {
+      "authors": "Negrao, M. M. S.; Neuenfeldt, D. J.",
+      "database": "crossref",
+      "doi": "10.21527/2179-1309.2024.121.14557",
+      "source": "Revista Contexto e Educacao",
+      "source_site": "https://www.crossref.org/",
+      "title": "O uso do Whatsapp como recurso didatico-pedagogico nas escolas de educacao basica",
+      "url": "https://doi.org/10.21527/2179-1309.2024.121.14557",
+      "year": 2024
+    },
+    {
+      "authors": "Clark, S. C.",
+      "database": "sage",
+      "doi": "10.1177/0018726700536001",
+      "source": "Human Relations",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Work/Family Border Theory: A New Theory of Work/Family Balance",
+      "url": "https://doi.org/10.1177/0018726700536001",
+      "year": 2000
+    },
+    {
+      "authors": "Kreiner, G. E.; Hollensbe, E. C.; Sheep, M. L.",
+      "database": "crossref",
+      "doi": "10.5465/AMJ.2009.43669916",
+      "source": "Academy of Management Journal",
+      "source_site": "https://www.crossref.org/",
+      "title": "Balancing Borders and Bridges: Negotiating the Work-Home Interface via Boundary Work Tactics",
+      "url": "https://doi.org/10.5465/AMJ.2009.43669916",
+      "year": 2009
+    },
+    {
+      "authors": "Mazmanian, M.; Orlikowski, W. J.; Yates, J.",
+      "database": "openalex",
+      "doi": "10.1287/orsc.1120.0806",
+      "source": "Organization Science",
+      "source_site": "https://openalex.org/",
+      "title": "The Autonomy Paradox: The Implications of Mobile Email Devices for Knowledge Professionals",
+      "url": "https://doi.org/10.1287/orsc.1120.0806",
+      "year": 2013
+    },
+    {
+      "authors": "Tarafdar, M.; Tu, Q.; Ragu-Nathan, B. S.; Ragu-Nathan, T. S.",
+      "database": "taylor francis",
+      "doi": "10.2753/MIS0742-1222240109",
+      "source": "Journal of Management Information Systems",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Impact of Technostress on Role Stress and Productivity",
+      "url": "https://doi.org/10.2753/MIS0742-1222240109",
+      "year": 2007
+    },
+    {
+      "authors": "Ayyagari, R.; Grover, V.; Purvis, R.",
+      "database": "jstor",
+      "doi": "10.2307/41409963",
+      "source": "MIS Quarterly",
+      "source_site": "https://www.jstor.org/",
+      "title": "Technostress: Technological Antecedents and Implications",
+      "url": "https://doi.org/10.2307/41409963",
+      "year": 2011
+    },
+    {
+      "authors": "Siddiqui, S.; Arif, I.; Hinduja, P.",
+      "database": "sage",
+      "doi": "10.1177/20427530221107506",
+      "source": "E-Learning and Digital Media",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Technostress: A catalyst to leave the teaching profession",
+      "url": "https://doi.org/10.1177/20427530221107506",
+      "year": 2022
+    },
+    {
+      "authors": "Hilhamsyah, H.; Hidayati, D.; Imama, M. L.",
+      "database": "openalex",
+      "doi": "10.17977/um038v7i42024p195",
+      "source": "JKTP: Jurnal Kajian Teknologi Pendidikan",
+      "source_site": "https://openalex.org/",
+      "title": "Teacher Habits and Workload in the Digitalization of Education",
+      "url": "https://doi.org/10.17977/um038v7i42024p195",
+      "year": 2024
+    },
+    {
+      "authors": "Petrova, O.; Belyakova, I.",
+      "database": "openalex",
+      "doi": "10.13187/me.2024.2.261",
+      "source": "Mediaobrazovanie",
+      "source_site": "https://openalex.org/",
+      "title": "Messaging Apps in Teacher-Parent Digital Communication",
+      "url": "https://doi.org/10.13187/me.2024.2.261",
+      "year": 2024
+    },
+    {
+      "authors": "Castaman, A. S.; Ferreira, L. S.",
+      "database": "scielo",
+      "doi": "10.1590/2175-6236123513vs02",
+      "source": "Educacao e Realidade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Pedagogical Work Conditions: analysis of teachers' discourses",
+      "url": "https://doi.org/10.1590/2175-6236123513vs02",
+      "year": 2024
+    },
+    {
+      "authors": "Ragu-Nathan, T. S.; Tarafdar, M.; Ragu-Nathan, B. S.; Tu, Q.",
+      "database": "crossref",
+      "doi": "10.1287/isre.1070.0165",
+      "source": "Information Systems Research",
+      "source_site": "https://www.crossref.org/",
+      "title": "The Consequences of Technostress for End Users in Organizations: Conceptual Development and Empirical Validation",
+      "url": "https://doi.org/10.1287/isre.1070.0165",
+      "year": 2008
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A recorded lesson looks deceptively small in a school timetable. The file may run for fifty minutes, and the platform may display that duration beside a neat title. Yet the teacher who produced it at home also planned examples, checked a microphone, restarted a noisy take, edited pauses, added captions, uploaded the result, and answered students who could not open the link. Later that same evening, messages keep arriving about deadlines, exercises, grades, family circumstances, and anxiety before a test. The sociological problem is therefore not simply whether digital tools help teaching. The problem is how institutions count the work that digital teaching creates, and which parts of that work disappear when only the visible lesson is counted.\nOut-of-class communication can strengthen the relationship between students and teachers, because a short answer at the right moment may prevent confusion from hardening into withdrawal [1]. Brazilian studies of messaging applications in basic education likewise report pedagogical value, while also stressing planning and constant mediation by the teacher [2]. That combination matters for an audit. A benefit for students does not prove that the labour producing the benefit is small, fairly distributed, or recognised in workload rules. Conversely, a heavy evening inbox does not prove that every message should be answered immediately. The audit must separate educational value, total minutes, timing, urgency, and the institutional promise that created the expectation of a reply.\nThis article examines one declared composite case. A teacher records lessons at home and answers student messages until late evening, across four ordinary teaching weeks. Every person, class, message, and minute in the worked example is invented for audit purposes. The numbers are not presented as survey evidence about Brazilian teachers, nor as an estimate for any real school. Their purpose is narrower and more useful. They show how a claim such as 'the lesson takes fifty minutes' or 'each message takes only a few minutes' changes when production time, duplicate questions, individual feedback, and urgent cases are placed in the same ledger.\nThe central argument is that evening message work should be audited by category, not by a single average. In the composite case, seven hundred and twenty evening messages require two thousand four hundred and thirty handling minutes. The mean is therefore about three point four minutes per message. That mean sounds modest until its composition is inspected. Duplicate content questions and routine logistics form most messages, but individual feedback and urgent welfare cases consume a much larger share of time. A policy built only on the mean would treat a repeated deadline question and a distressed student's message as equivalent units. They are not equivalent pedagogically, ethically, or temporally.\nA second argument concerns production. Eight recorded lessons of fifty minutes each require two thousand one hundred and sixty production minutes in the composite ledger. The ratio is five point four production minutes for each minute of finished video. That ratio is not a universal law of recording. It is an auditable assumption that can be replaced by local time records. Its value lies in forcing a denominator question. When a school compares a recorded lesson with a classroom lesson, does it compare finished minutes with contact minutes, or total teacher minutes with total teacher minutes? The first comparison flatters digital production. The second comparison reveals where support, templates, captioning help, or timetable credit could change the result.\nA third argument concerns remedies. Duplicate questions invite a frequently asked questions page, a pinned announcement, or a short clarification video. Those tools can save teacher time, but they can also move searching costs onto students with weaker connectivity, lower reading confidence, or less help at home. Batching messages into two evening windows can protect family time, yet it may delay an urgent case unless a separate safeguarding route exists. Automation can acknowledge receipt, but an automatic acknowledgement is not an answer. Each remedy must therefore be audited for saved minutes, shifted minutes, delay, and unequal access.\nThe contribution of this article is a transparent accounting method for a familiar sociological scene. It connects boundary theory, technostress research, and studies of teacher communication to a set of checkable calculations. It does not claim that the composite teacher represents a population. It claims that any institution making workload promises should be able to reproduce the arithmetic, challenge the categories, and state which minutes are paid, credited, shared, or simply expected as goodwill. Where those minutes remain unnamed, flexibility for the institution can become permanent availability for the teacher.\nThe article proceeds in four steps. The theoretical background explains why home recording and evening messaging blur boundaries between work and domestic life. The approach defines the composite case, the message categories, and the equations. The development section works through the ledger, tests sensitivities, and evaluates remedies without treating time saved by the teacher as automatically saved by everyone. The conclusion proposes a minimum audit standard for schools that ask teachers to record at home and remain reachable after hours."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Work and family border theory treats domains as separated by borders that vary in permeability and flexibility [3]. A classroom door, a timetable, and a journey home once marked the end of many teaching encounters, even when marking travelled in a bag. A phone on the kitchen table weakens that border. The student message enters the room where dinner is cooked, children are helped, and rest is supposed to begin. The teacher may choose to answer, postpone, or ignore the notification. Each choice carries a social meaning, because silence can be read by a student as indifference and by the teacher as a failure of care.\nBoundary work research shows that people actively negotiate the interface between work and home through behavioural, temporal, physical, and communicative tactics [4]. A teacher might keep a separate device, silence notifications after nine, record in one corner of a bedroom, or tell classes when replies will come. Those tactics are not private preferences alone. They succeed or fail depending on whether managers, families, and students respect them. If a school advertises rapid replies while formally praising rest, the communicative tactic of the individual teacher is contradicted by the institution. The audit therefore asks who sets the boundary, who can cross it, and who pays when it is crossed.\nThe autonomy paradox adds a further tension. Mobile communication can increase a professional's control over where and when work is done, while also producing a norm of continual connectivity that reduces autonomy in practice [5]. Recording at home illustrates both sides. The teacher can record after a family obligation, pause for a delivery, and avoid a commute. The same flexibility can make midnight the only quiet recording hour. Answering messages from the sofa feels less formal than staying at school, yet the sofa becomes an unpaid annex of the classroom. Flexibility is real, and so is expansion.\nTechnostress research names several mechanisms behind that expansion. Techno-invasion describes the feeling that technology invades personal life, while techno-overload describes pressure to work faster and handle more information [6]. A stream of short messages creates both pressures at once. Each item is small, but the queue renews itself, and the teacher must decide repeatedly whether the next item can wait. Research on technological antecedents similarly links constant connectivity, interruptions, and information load to strain [7]. The relevant unit is thus not only minutes spent typing. It includes vigilance, task switching, and the difficulty of returning to rest after an emotionally demanding exchange.\nTeacher-specific evidence gives these mechanisms a professional setting. Studies of teachers during emergency remote teaching connect technostress with thoughts of leaving the profession, especially when digital demands arrive without matching support [8]. Work on digitalisation and teacher workload also warns that new tools can add administrative and communicative tasks even when they promise efficiency [9]. Messaging applications in teacher-parent communication can improve contact, but they also extend the audience beyond students to families who may expect immediate clarification [10]. The inbox is therefore a social relation, not a neutral pipe.\nBrazilian research on pedagogical work conditions helps situate the composite case. Teachers' discourses about their work repeatedly involve intensification, precariousness, and performativity, alongside commitment to students [11]. That combination explains why goodwill is an unreliable workload system. A committed teacher may answer at midnight precisely because a student is anxious. The institution then benefits from care that it did not schedule or fund. Over time, the exceptional answer becomes the expected answer, and the teacher who protects a boundary can appear less dedicated than the colleague who does not.\nThe consequences of technostress for end users have long been modelled through role overload, role conflict, satisfaction, and commitment [12]. In teaching, role conflict can arise between being a responsive mentor and being a present parent, partner, or patient recovering from illness. Role overload arises when recorded production, live teaching, marking, meetings, and messaging are added without removing older duties. A workload audit should therefore avoid asking only whether a teacher coped. Coping may hide the transfer of institutional costs into sleep, family attention, and health.\nSociology also asks how visibility shapes value. A finished video is visible, countable, and reusable. A prevented misunderstanding in a private message is almost invisible. A duplicate question answered forty times looks like responsiveness, while a clear announcement that prevents those questions may look like nothing happened. Institutions tend to reward visible outputs and rapid replies because both are easy to display. Preventive design, careful captions, and a well-written task brief receive less credit, although they reduce later demand. An audit that counts only outputs will systematically undervalue prevention.\nInequality runs through both sides of the screen. Students differ in connectivity, device quality, quiet space, language confidence, and adult support. A remedy that assumes every student can search a long frequently asked questions page may save teacher minutes by spending student minutes unevenly. Teachers also differ in housing, caring duties, health, and access to a quiet recording space. The same instruction to record at home is light for a teacher with a spare room and heavy for a teacher sharing one room with children. Equal rules can therefore produce unequal burdens.\nThese perspectives justify a category-based audit. Border theory identifies where work enters home life. Boundary work identifies tactics that might protect that border. The autonomy paradox warns that flexibility can expand availability. Technostress research explains why many small demands are not trivial. Teacher studies connect the inbox to commitment, intensification, and attrition risk. Together, they imply that minutes must be read with timing, urgency, control, and distribution. A ledger that reports only a weekly total would miss the sociological point."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a transparent accounting analysis of a declared composite case, consistent with treating digital communication demands as measurable teacher workload rather than private organisation [9][10]. No human participants were recruited, no messages were collected, and no school was observed. The composite teacher is responsible for one hundred and eighty students during four teaching weeks. Evening message handling occurs on twenty evenings, five per week. The teacher also produces eight recorded lessons during the same period. Each finished lesson lasts fifty minutes. These inputs were chosen to be ordinary enough to inspect and round enough to recompute by hand.\nEvening messages are divided into five mutually exclusive categories. Duplicate content questions repeat a point already explained in class or in the recorded lesson. Logistics messages ask about deadlines, links, rooms, or submission formats. Individual feedback messages require reading a student's work or explaining a personal error. Family and administrative messages concern absence, documents, meetings, or records. Urgent welfare messages involve distress, safety, or a circumstance that should not wait until the next school day. A real audit could refine these categories, but it should not merge urgent cases into routine traffic.\nThe composite counts are two hundred and seventy duplicate questions, one hundred and eighty logistics messages, one hundred and thirty-five feedback messages, ninety family or administrative messages, and forty-five urgent messages. The total is seven hundred and twenty messages. Average handling times are two minutes for duplicates, one point five minutes for logistics, six minutes for feedback, four minutes for administration, and ten minutes for urgent cases. Handling includes reading, deciding, replying, and any immediate record keeping. It excludes later meetings or referrals, so the urgent category remains conservative.\nRecording production is divided into preparation, recording, editing, and captioning or uploading. Each lesson requires ninety minutes of preparation, sixty minutes of recording, seventy-five minutes of editing, and forty-five minutes of captioning and uploading. The total is two hundred and seventy minutes per finished lesson. Eight lessons therefore require two thousand one hundred and sixty minutes. The finished video total is four hundred minutes. This separation prevents a common denominator error in which fifty visible minutes are compared with a full classroom period while production labour is treated as free.\nSeveral equations organise the audit. Total message time is the sum over categories of message count multiplied by handling time. Mean handling time is total message time divided by total messages. Category time share is category minutes divided by total minutes. Production ratio is production minutes divided by finished video minutes. Evening load per week is total message minutes divided by four weeks and converted to hours. Deflection saving is the avoided duplicate and logistics minutes under a stated remedy. Scaling checks multiply message volume when student numbers change while holding category mix constant.\nThe analysis uses three comparisons. First, message counts are compared with message minutes, because frequency and burden are different quantities. Second, finished video minutes are compared with production minutes, because output and labour are different quantities. Third, remedies are compared by teacher minutes saved, student minutes possibly added, delay created, and risks introduced. A remedy is not accepted merely because it reduces the teacher total. It must also preserve access for students who cannot easily search, read long text, or wait safely.\nSensitivity checks vary one assumption at a time. Student numbers move from one hundred and eighty to one hundred and twenty or two hundred and forty. Feedback handling time moves from six minutes to four or eight minutes. Duplicate deflection moves from sixty percent to thirty or eighty percent. Recording production moves from two hundred and seventy minutes per lesson to one hundred and eighty or three hundred and sixty. These checks show which conclusions depend on fragile inputs and which survive plausible variation.\nThe limits of the method are explicit. A composite case cannot estimate prevalence, causation, burnout, learning gains, or the effect of a remedy in a real school. Category averages hide variation within each category. Handling time excludes emotional recovery after difficult messages. Student time under remedies is modelled only as a warning, not measured. The method can nevertheless falsify careless accounting claims. If a claim fails under transparent arithmetic, it should not be rescued by vague references to flexibility or vocation.\nQuality control in this article is arithmetic and conceptual. Every total can be recomputed from stated inputs. Every category is defined before it is used. Every remedy states its assumed deflection rate. Published research supplies concepts and context, while invented numbers supply only the worked example. That separation is essential. The literature is not used to pretend that the composite counts were observed, and the composite counts are not used to prove what the literature already studied in real settings."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the distance between message frequency and message burden. Duplicate questions are thirty-seven point five percent of messages, because two hundred and seventy divided by seven hundred and twenty equals zero point three seven five. Logistics messages are twenty-five percent of the count. Together, routine categories form sixty-two point five percent of incoming evening traffic. A dashboard counting messages would therefore suggest that the inbox is mostly routine. That suggestion is true about frequency and misleading about time.\nDuplicate handling requires five hundred and forty minutes, from two hundred and seventy multiplied by two. Logistics handling requires two hundred and seventy minutes, from one hundred and eighty multiplied by one point five. Individual feedback requires eight hundred and ten minutes, from one hundred and thirty-five multiplied by six. Family and administrative handling requires three hundred and sixty minutes, from ninety multiplied by four. Urgent handling requires four hundred and fifty minutes, from forty-five multiplied by ten. The sum is two thousand four hundred and thirty minutes, or forty point five hours across four weeks.\nThe weekly evening load is ten point one two five hours, because forty point five divided by four equals ten point one two five. Across twenty evenings, the average is one hundred and twenty-one point five minutes per evening. That is slightly more than two hours of message handling after the ordinary teaching day. The figure excludes marking that is not triggered by a message, lesson preparation for live classes, meetings, and commuting. It also excludes the time spent noticing notifications and deciding not to answer yet. Even as a partial ledger, it is large enough to require timetable recognition.\nCategory shares reverse the impression created by counts. Feedback is only eighteen point seven five percent of messages, yet it consumes thirty-three point three percent of handling time. Urgent cases are six point two five percent of messages, yet they consume eighteen point five percent of handling time. Duplicates are the largest count category, but they consume twenty-two point two percent of time. Logistics consume eleven point one percent of time. Administration consumes fourteen point eight percent of time. The inbox is therefore routine by volume and relational by burden.\nThat reversal has policy consequences. A manager who samples messages by count may conclude that a template reply solves the problem. Templates help duplicates and logistics, which together consume eight hundred and ten minutes. They do not solve feedback or urgent welfare, which together consume one thousand two hundred and sixty minutes. A serious remedy must protect time for the categories where teacher judgement matters most. Otherwise, efficiency in routine traffic becomes an excuse to add more classes, more recordings, or a faster reply promise.\nThe mean handling time is three point three seven five minutes per message. That number is arithmetically correct and managerially dangerous. It compresses a one point five minute logistics reply and a ten minute urgent exchange into one planning unit. If a school budgets three point four minutes per expected message, it may still fund the total when volume is predicted correctly. It will not know whether the funded time must be available immediately, can be batched, or requires a safeguarding referral. Timing is a separate resource from total minutes.\nUrgency changes the meaning of delay. A duplicate question can often wait until a morning announcement without harm. A logistics question may become urgent only near a deadline. Feedback delayed by a day may still help revision. An urgent welfare message delayed overnight can become a safety failure. The audit therefore separates response-time promises by category. A single promise such as 'replies within two hours' forces the teacher to monitor routine traffic in order to catch rare urgent cases. A safer design routes urgent concerns through a staffed channel and lets routine messages wait for published windows.\nThe recording ledger shows a parallel denominator problem. Eight lessons produce four hundred finished minutes. Production requires two thousand one hundred and sixty minutes, or thirty-six hours across four weeks. Preparation contributes seven hundred and twenty minutes. Recording contributes four hundred and eighty minutes. Editing contributes six hundred minutes. Captioning and uploading contribute three hundred and sixty minutes. The finished file is the smallest part of the labour process, even though it is the only part students see.\nThe production ratio is five point four, because two thousand one hundred and sixty divided by four hundred equals five point four. Each finished minute therefore carries five point four production minutes in this composite case. That does not mean recording is wasteful. A reusable lesson can serve several classes, support absent students, and allow pausing or replaying difficult explanations [1]. Reuse changes the denominator over time. If the same eight lessons are used unchanged for three cohorts, production minutes per cohort fall to seven hundred and twenty. If content, links, or curriculum change each term, reuse is weaker and the ratio remains close to the first production cycle.\nReuse must be audited rather than assumed. A video that needs new captions, corrected examples, updated deadlines, or a different platform link still requires maintenance. A teacher may also answer more messages because students can pause and formulate precise questions. That is pedagogically welcome, but it links production to inbox demand. The recorded lesson does not simply replace classroom explanation. It can redistribute explanation into production before publication and clarification after publication.\nCombined evening and production time is four thousand five hundred and ninety minutes across four weeks. That equals seventy-six point five hours, or nineteen point one two five hours per week. This combined figure should not be read as total workload, because live teaching and ordinary marking are outside the ledger. Its purpose is to show the size of two often invisible additions. If a contract already contains preparation and communication allowances, the audit asks whether those allowances reach nineteen hours per week for these tasks alone. If they do not, the difference is being paid in domestic time.\nSensitivity to student numbers is linear under the stated category mix. With one hundred and twenty students, messages fall to four hundred and eighty and handling time falls to one thousand six hundred and twenty minutes. With two hundred and forty students, messages rise to nine hundred and sixty and handling time rises to three thousand two hundred and forty minutes. The weekly evening load moves from six point seven five hours to thirteen point five hours. Class size is therefore not only a classroom variable. It is also an inbox variable, because each additional student brings a probability of evening contact.\nSensitivity to feedback time is substantial. If feedback handling falls from six to four minutes, total message time falls by two hundred and seventy minutes to two thousand one hundred and sixty. If feedback handling rises to eight minutes, total time rises by two hundred and seventy minutes to two thousand seven hundred. The weekly load moves between nine and eleven point two five hours. A school that wants faster feedback without adding time must reduce class size, simplify feedback tasks, provide marking support, or accept a longer turnaround. Exhortation does not change the multiplication.\nDuplicate deflection offers the clearest saving. Suppose a pinned clarification and a searchable frequently asked questions page prevent sixty percent of duplicate questions and fifty percent of logistics messages. Avoided duplicate time is three hundred and twenty-four minutes, because sixty percent of five hundred and forty equals three hundred and twenty-four. Avoided logistics time is one hundred and thirty-five minutes, because fifty percent of two hundred and seventy equals one hundred and thirty-five. Total saving is four hundred and fifty-nine minutes, or eighteen point nine percent of evening handling time. Remaining handling time is one thousand nine hundred and seventy-one minutes.\nThat saving is meaningful but not transformative. It reduces weekly evening load from ten point one two five hours to about eight point two one hours. It does not touch feedback, administration, or urgent cases. It also depends on students finding and understanding the clarification. If deflection is only thirty percent for duplicates and twenty-five percent for logistics, saving falls to two hundred and twenty-nine point five minutes. If deflection reaches eighty percent and seventy percent, saving rises to six hundred and twenty-one minutes. The remedy should therefore be piloted with message counts, not announced as a guaranteed workload reduction.\nStudent-side costs must enter the same audit. Suppose four hundred and fifty students searches replace avoided messages, and each search takes three minutes. Student search time would be one thousand three hundred and fifty minutes, far above the teacher saving of four hundred and fifty-nine minutes. That scenario is not a prediction. It is a warning against counting only the salary-bearing side of the exchange. A short pinned answer in plain language may take thirty seconds to find. A long document with poor headings may take ten minutes and still fail. Design quality determines whether deflection is efficiency or cost shifting.\nEquity sharpens that warning. Students with stable connectivity and confident reading can use written clarification quickly. Students sharing a phone, using limited data, or reading in an additional language may need the teacher's short reply. Brazilian evidence on messaging in basic education emphasises mediation, which suggests that access to a channel is not the same as independent use of stored information [2]. A remedy that withdraws human replies before testing access can widen gaps while improving the teacher ledger. The ethical target is not maximum deflection. It is appropriate deflection with a visible human route for those who remain stuck.\nBatching is a second remedy. If routine messages are answered in two published windows, total handling minutes may stay similar, but fragmentation falls. The teacher gains longer uninterrupted periods for family life, recording, or rest. Students gain predictability if windows are honoured. The risk is deadline anxiety when a logistics question arrives just after a window closes. That risk can be reduced by clear task briefs, automatic receipt messages stating the next window, and a separate urgent route. Batching protects borders only when the institution publicly owns the delay.\nBoundary tactics research supports that institutional reading [4]. A teacher's private decision to silence a phone is fragile if students have been promised constant access. A school-level communicative tactic is stronger. It tells families when routine replies occur, which channel handles emergencies, and what information a message should contain. It also protects teachers from competitive availability, where the fastest responder sets the norm for everyone. Without a collective norm, boundary protection can be misread as lack of commitment.\nAutomation requires similar discipline. An automatic acknowledgement can confirm receipt and state the next reply window. A form can collect class, task, and deadline information before a logistics message reaches the teacher. A captioning tool can reduce production time if accuracy is checked. None of these tools should impersonate teacher judgement in feedback or welfare cases. Technostress research warns that tools introduced as help can become new demands when they require monitoring, correction, and constant updating [6][7]. The audit should count tool maintenance as work.\nProduction support is a fourth remedy. If editing and captioning support halves those two components, saving per lesson is sixty minutes, because seventy-five plus forty-five equals one hundred and twenty, and half is sixty. Across eight lessons, saving is four hundred and eighty minutes. Production time falls from two thousand one hundred and sixty to one thousand six hundred and eighty minutes. The production ratio falls from five point four to four point two. Support does not remove preparation or recording, but it targets technical tasks that may not require the subject teacher's full attention.\nTemplates can also reduce production time without reducing quality. A standard opening slide, naming convention, caption checklist, and upload form can prevent rework. The saving should be measured in avoided corrections, not assumed from the existence of a template. A poor template can force every lesson into the same shape and create extra editing. The sociological question is who controls the template and whether teachers can adapt it to subject, age group, and accessibility needs.\nWorkload credit is the most direct remedy when demand remains. If evening handling is ten point one two five hours per week, a credit of two hours recognises only about one fifth of it. A credit should be tied to student numbers, message categories, and reply promises. It should also be revisable when a new platform, larger class, or recording requirement changes demand. Research on teacher digital workload supports treating such additions as real work rather than personal organisation failure [9][10].\nThe audit also clarifies what should not be promised. A school should not promise immediate evening replies unless it staffs that promise. It should not require home recording without asking about space, equipment, connectivity, and caring duties. It should not evaluate teachers by reply speed without separating urgent from routine messages. It should not celebrate a reusable video library while ignoring maintenance and clarification. Each promise creates a queue, and each queue lands in somebody's evening.\nA minimum audit standard follows from the calculations. Schools should record message counts by category for a sample period, estimate handling time with teachers, and publish reply windows by urgency. They should record production minutes separately from finished video minutes. They should test deflection remedies for student access and time. They should state the workload credit or support attached to the remaining minutes. They should review the ledger when class size or platform rules change. That standard is modest, but it converts goodwill into a visible resource.\nThe composite case cannot prove that every teacher faces two evening hours of messages. It proves something more limited and harder to evade. Once categories and minutes are stated, the burden is arithmetic, not atmosphere. A critic can dispute the counts, propose lower handling times, or show stronger deflection. That dispute is progress, because it replaces vague praise for flexibility with quantities that can be checked. Sociology contributes by asking why the minutes were invisible, whose home absorbed them, and which students would pay if the remedy merely moved the cost."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit the hidden time inside home-recorded lessons and evening student messages. The method was a transparent accounting analysis of a declared composite case with invented people, messages, and minutes. The results show that seven hundred and twenty messages require two thousand four hundred and thirty handling minutes, while eight fifty-minute lessons require two thousand one hundred and sixty production minutes. Routine messages dominate counts, but feedback and urgent cases dominate burden. A single average therefore hides the categories that most need judgement, speed, and protection.\nThe conclusion is that flexibility must be counted before it is praised. Recording at home can help students revisit explanations, and evening replies can sustain trust [1][2]. Those benefits do not make the labour free. Border theory and boundary work research show why a phone in domestic space changes the meaning of availability [3][4]. The autonomy paradox and technostress literature show why small demands can expand into continual connectivity and strain [5][6]. Teacher studies connect that expansion to intensification, workload, and commitment under pressure [8][11].\nInstitutions should therefore publish category-based reply windows, staff urgent routes separately, credit or support remaining evening time, and count production minutes rather than finished minutes alone. Deflection tools should be tested for student access, not only teacher saving. Batching should be owned by the school, not left as a private act of teacher resistance. Automation should acknowledge and route, not impersonate care. When those conditions are met, digital teaching can remain a pedagogical resource without quietly converting the teacher's home into an unstaffed second shift."
+    }
+  ],
+  "slug": "home-recorded-lesson-teacher-evening-message-triage-duplicate-question-audit-sociology",
+  "tables": [
+    {
+      "caption": "Composite evening message ledger over twenty evenings, showing that routine categories dominate counts while feedback and urgent cases dominate handling time.",
+      "rows": [
+        [
+          "Category",
+          "Messages",
+          "Minutes each",
+          "Total minutes",
+          "Share of time"
+        ],
+        [
+          "Duplicate content questions",
+          "270",
+          "2",
+          "270 x 2 = 540",
+          "540/2430 = 22.2%"
+        ],
+        [
+          "Logistics",
+          "180",
+          "1.5",
+          "180 x 1.5 = 270",
+          "270/2430 = 11.1%"
+        ],
+        [
+          "Individual feedback",
+          "135",
+          "6",
+          "135 x 6 = 810",
+          "810/2430 = 33.3%"
+        ],
+        [
+          "Family and administration",
+          "90",
+          "4",
+          "90 x 4 = 360",
+          "360/2430 = 14.8%"
+        ],
+        [
+          "Urgent welfare",
+          "45",
+          "10",
+          "45 x 10 = 450",
+          "450/2430 = 18.5%"
+        ],
+        [
+          "Total",
+          "720",
+          "3.375 mean",
+          "2430",
+          "100%"
+        ]
+      ],
+      "source": "Composite worked example developed in this article; all students, messages and minutes are invented and declared as such."
+    },
+    {
+      "caption": "Audit sensitivities and remedies computed from the declared composite inputs, changing one assumption at a time.",
+      "rows": [
+        [
+          "Audit check",
+          "Assumption",
+          "Result"
+        ],
+        [
+          "Student numbers fall",
+          "120 students, same category mix",
+          "480 messages; 1620 minutes; 6.75 hours per week"
+        ],
+        [
+          "Student numbers rise",
+          "240 students, same category mix",
+          "960 messages; 3240 minutes; 13.5 hours per week"
+        ],
+        [
+          "Feedback time varies",
+          "4 or 8 minutes instead of 6",
+          "2160 or 2700 total minutes"
+        ],
+        [
+          "Routine deflection",
+          "60% duplicates and 50% logistics avoided",
+          "459 minutes saved; 1971 minutes remain"
+        ],
+        [
+          "Production support",
+          "Editing and captioning time halved",
+          "480 minutes saved across eight lessons"
+        ],
+        [
+          "Recording production",
+          "270 minutes per 50-minute lesson",
+          "2160 minutes; ratio 2160/400 = 5.4"
+        ]
+      ],
+      "source": "Computed in this article from the declared composite inputs; each row states its assumption so the arithmetic can be checked."
+    }
+  ],
+  "title": "The Lesson After the Lesson: Auditing Evening Messages and Home Recording Time"
+}
