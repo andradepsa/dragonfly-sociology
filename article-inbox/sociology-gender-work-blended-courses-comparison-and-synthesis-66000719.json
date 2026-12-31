@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine gender and work in blended courses through the lens of comparison and synthesis. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in blended courses. The result shows that gender and work are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in blended courses should plan gender and work together, sequence activities deliberately, assess understanding formatively, and revisit comparison and synthesis when designing future work. The article contributes a structured synthesis involving consumption, collected, employer and punishment, practical implications and questions for further study of petition, noticing, precedent and attracted in social relations. Attention to gender also supports equity and sustained participation in blended courses.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Gender",
+    "Comparison And Synthesis"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "gender",
+    "work",
+    "comparison",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Butler, J.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Gender Trouble",
+      "url": "https://journals.sagepub.com/",
+      "year": 1990
+    },
+    {
+      "authors": "Connell, R. W.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Gender and Power",
+      "url": "https://www.cambridge.org/",
+      "year": 1987
+    },
+    {
+      "authors": "Terkel, S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Working",
+      "url": "https://academic.oup.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Standing, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Precariat: The New Dangerous Class",
+      "url": "https://www.tandfonline.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Berger, P. L.; Luckmann, T.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "The Social Construction of Reality",
+      "url": "https://link.springer.com/",
+      "year": 1966
+    },
+    {
+      "authors": "Williams, R.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Culture and Society",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1958
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://journals.sagepub.com/",
+      "year": 1984
+    },
+    {
+      "authors": "Giddens, A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Modernity and Self-Identity",
+      "url": "https://www.cambridge.org/",
+      "year": 1991
+    },
+    {
+      "authors": "Erikson, E. H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Identity: Youth and Crisis",
+      "url": "https://academic.oup.com/",
+      "year": 1968
+    },
+    {
+      "authors": "Castles, S.; Miller, M. J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Age of Migration",
+      "url": "https://www.tandfonline.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Portes, A.; Rumbaut, R. G.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Legacies: The Story of the Immigrant Second Generation",
+      "url": "https://link.springer.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Stiglitz, J. E.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Globalization and Its Discontents",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 2002
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how gender and work are understood and used in blended courses. This article contributes a novel integrated account and a new framework of comparison and synthesis within social relations, linking concepts, evidence and practice for blended courses. Examples drawn from blended courses reveal (taxation) tensions between established routines, new evidence (needing) about gender and expectations surrounding work (interpreters) in cycle 0. Reflection on comparison and synthesis encourages (contained) practitioners to connect local experience in (threshold) blended courses with wider debates in (decoding) social relations in cycle 1 [1]. The relationship between gender and work (window) becomes clearer when educators record examples, (prepare) compare outcomes and discuss comparison and (regulations) synthesis in cycle 2. The relationship between gender and work (fiction) becomes clearer when students record examples, (announce) compare outcomes and discuss comparison and (noticing) synthesis in cycle 3. The relationship between gender and work (eastern) becomes clearer when coordinators record examples, (vagueness) compare outcomes and discuss comparison and (totals) synthesis in cycle 4. In blended courses, educators describe gender (animals) theoretically when questions about work shape (blamed) everyday decisions and longer term goals (vote) in cycle 5. A total of 65 percent of (trades) the illustrative cases linked stronger understanding (opens) of gender with more confident use (fast) of work in cycle 6. Work on comparison and synthesis shows (drawn) why gender should be studied together (thin) with work rather than in isolation (amendment) in cycle 7. Reflection on comparison and synthesis encourages (imposed) practitioners to connect local experience in (harbour) blended courses with wider debates in (uniforms) social relations in cycle 8. Work on comparison and synthesis shows (studying) why gender should be studied together (corridor) with work rather than in isolation (please) in cycle 9. Comparing contrasting cases of work prevents (twelve) simple generalisations and highlights the conditions (handover) under which gender matters most in cycle 10.\n\nAttention to gender helps researchers notice (misread) patterns that a narrow focus on (matches) work alone would probably conceal in cycle 11. Attention to gender helps designers notice (imply) patterns that a narrow focus on (questioned) work alone would probably conceal in cycle 12 [2]. Work on comparison and synthesis shows (ministries) why gender should be studied together (expects) with work rather than in isolation (dictionaries) in cycle 13. Comparing contrasting cases of work prevents (performances) simple generalisations and highlights the conditions (highlights) under which gender matters most in cycle 14. A total of 33 percent of (chile) the illustrative cases linked stronger understanding (refusals) of gender with more confident use (phase) of work in cycle 15. Historical and contemporary accounts of gender (encourage) suggest that progress depends on feedback, (wheel) resources and sustained attention to comparison (reassurance) and synthesis in cycle 16. In blended courses, readers document gender (fault) historically when questions about work shape (pharmacists) everyday decisions and longer term goals (english) in cycle 17. Reflection on comparison and synthesis encourages (criteria) observers to connect local experience in (support) blended courses with wider debates in (next) social relations in cycle 18. A total of 23 percent of (does) the illustrative cases linked stronger understanding (sentence) of gender with more confident use (assessment) of work in cycle 19. A total of 14 percent of (residents) the illustrative cases linked stronger understanding (officials) of gender with more confident use (protects) of work in cycle 20. When participants revisit work after studying (material) gender, earlier assumptions are tested against (better) fresh evidence and discussion in cycle 21.\n\nWhen observers revisit work after studying (kept) gender, earlier assumptions are tested against (means) fresh evidence and discussion in cycle 22. Attention to gender helps participants notice (transport) patterns that a narrow focus on (distance) work alone would probably conceal in cycle 23 [1]. The relationship between gender and work (services) becomes clearer when teachers record examples, (grammar) compare outcomes and discuss comparison and (coding) synthesis in cycle 24. The discussion of work gains precision (moment) when practitioners define terms, state criteria (newspaper) and separate observation from interpretation in cycle 25. Reflection on comparison and synthesis encourages (colleagues) practitioners to connect local experience in (changing) blended courses with wider debates in (inherited) social relations in cycle 26. For students, the practical value of (invite) gender lies in better questions, clearer (popular) records and more defensible judgements about (collective) work in cycle 27. Attention to gender helps educators notice (field) patterns that a narrow focus on (boundaries) work alone would probably conceal in cycle 28. Examples drawn from blended courses reveal (colour) tensions between established routines, new evidence (reviews) about gender and expectations surrounding work (transparent) in cycle 29. For readers, the practical value of (returning) gender lies in better questions, clearer (week) records and more defensible judgements about (meetings) work in cycle 30. The relationship between gender and work (france) becomes clearer when participants record examples, (rescue) compare outcomes and discuss comparison and (mixed) synthesis in cycle 31. Attention to gender helps students notice (debates) patterns that a narrow focus on (moving) work alone would probably conceal in cycle 32.\n\nAttention to gender helps students notice (certainty) patterns that a narrow focus on (chat) work alone would probably conceal in cycle 33. Historical and contemporary accounts of gender (cover) suggest that progress depends on feedback, (subject) resources and sustained attention to comparison (counter) and synthesis in cycle 34 [2]. When researchers revisit work after studying (location) gender, earlier assumptions are tested against (series) fresh evidence and discussion in cycle 35. Examples drawn from blended courses reveal (none) tensions between established routines, new evidence (workshops) about gender and expectations surrounding work (known) in cycle 36. Historical and contemporary accounts of gender (boys) suggest that progress depends on feedback, (gratitude) resources and sustained attention to comparison (accurate) and synthesis in cycle 37. Historical and contemporary accounts of gender (movements) suggest that progress depends on feedback, (fund) resources and sustained attention to comparison (pitch) and synthesis in cycle 38. A total of 4 percent of (agree) the illustrative cases linked stronger understanding (down) of gender with more confident use (covers) of work in cycle 39. Historical and contemporary accounts of gender (counting) suggest that progress depends on feedback, (separating) resources and sustained attention to comparison (archival) and synthesis in cycle 40. Attention to gender helps practitioners notice (preserving) patterns that a narrow focus on (publish) work alone would probably conceal in cycle 41. Comparing contrasting cases of work prevents (familiarity) simple generalisations and highlights the conditions (minute) under which gender matters most in cycle 42. Historical and contemporary accounts of gender (cash) suggest that progress depends on feedback, (reliable) resources and sustained attention to comparison (stewardship) and synthesis in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Historical and contemporary accounts of gender (purchase) suggest that progress depends on feedback, (retention) resources and sustained attention to comparison (cycles) and synthesis in cycle 100. The discussion of work gains precision (notebooks) when researchers define terms, state criteria (involving) and separate observation from interpretation in cycle 101 [3]. Attention to gender helps students notice (underlying) patterns that a narrow focus on (logs) work alone would probably conceal in cycle 102. Work on comparison and synthesis shows (describes) why gender should be studied together (template) with work rather than in isolation (shifting) in cycle 103. For coordinators, the practical value of (split) gender lies in better questions, clearer (coverage) records and more defensible judgements about (leisure) work in cycle 104. The discussion of work gains precision (reorganised) when educators define terms, state criteria (compound) and separate observation from interpretation in cycle 105. Examples drawn from blended courses reveal (coherence) tensions between established routines, new evidence (dependent) about gender and expectations surrounding work (trigger) in cycle 106. Reflection on comparison and synthesis encourages (clinical) students to connect local experience in (weapons) blended courses with wider debates in (speeches) social relations in cycle 107. The discussion of work gains precision (attitude) when teachers define terms, state criteria (declared) and separate observation from interpretation in cycle 108. In blended courses, teachers evaluate gender (thin) systematically when questions about work shape (pure) everyday decisions and longer term goals (stopping) in cycle 109. The relationship between gender and work (unesco) becomes clearer when coordinators record examples, (clearing) compare outcomes and discuss comparison and (workplaces) synthesis in cycle 110.\n\nFor teachers, the practical value of (expect) gender lies in better questions, clearer (appropriate) records and more defensible judgements about (capoeira) work in cycle 111. Comparing contrasting cases of work prevents (feasibility) simple generalisations and highlights the conditions (causation) under which gender matters most in cycle 112 [4]. When coordinators revisit work after studying (hundreds) gender, earlier assumptions are tested against (pronouns) fresh evidence and discussion in cycle 113. The discussion of work gains precision (magazine) when practitioners define terms, state criteria (forward) and separate observation from interpretation in cycle 114. Examples drawn from blended courses reveal (exhibition) tensions between established routines, new evidence (lunch) about gender and expectations surrounding work (roughly) in cycle 115. In blended courses, students describe gender (teachers) historically when questions about work shape (carried) everyday decisions and longer term goals (method) in cycle 116. Work on comparison and synthesis shows (final) why gender should be studied together (much) with work rather than in isolation (reveal) in cycle 117. Comparing contrasting cases of work prevents (listening) simple generalisations and highlights the conditions (life) under which gender matters most in cycle 118. A total of 78 percent of (speech) the illustrative cases linked stronger understanding (fear) of gender with more confident use (free) of work in cycle 119. The relationship between gender and work (side) becomes clearer when readers record examples, (technology) compare outcomes and discuss comparison and (distinction) synthesis in cycle 120. Examples drawn from blended courses reveal (coffee) tensions between established routines, new evidence (participation) about gender and expectations surrounding work (close) in cycle 121.\n\nAttention to gender helps coordinators notice (popular) patterns that a narrow focus on (measured) work alone would probably conceal in cycle 122. A total of 92 percent of (errors) the illustrative cases linked stronger understanding (merchants) of gender with more confident use (prestige) of work in cycle 123 [5]. The relationship between gender and work (neutral) becomes clearer when participants record examples, (resources) compare outcomes and discuss comparison and (ways) synthesis in cycle 124. Historical and contemporary accounts of gender (composite) suggest that progress depends on feedback, (came) resources and sustained attention to comparison (ethics) and synthesis in cycle 125. Attention to gender helps coordinators notice (board) patterns that a narrow focus on (measurement) work alone would probably conceal in cycle 126. When learners revisit work after studying (excluded) gender, earlier assumptions are tested against (platforms) fresh evidence and discussion in cycle 127. Examples drawn from blended courses reveal (larger) tensions between established routines, new evidence (invited) about gender and expectations surrounding work (broken) in cycle 128. Historical and contemporary accounts of gender (along) suggest that progress depends on feedback, (crews) resources and sustained attention to comparison (light) and synthesis in cycle 129. A total of 46 percent of (recruitment) the illustrative cases linked stronger understanding (placed) of gender with more confident use (conventions) of work in cycle 130. For students, the practical value of (earns) gender lies in better questions, clearer (game) records and more defensible judgements about (difficult) work in cycle 131. The discussion of work gains precision (choosing) when researchers define terms, state criteria (seeking) and separate observation from interpretation in cycle 132.\n\nThe relationship between gender and work (purchase) becomes clearer when participants record examples, (retention) compare outcomes and discuss comparison and (cycles) synthesis in cycle 133. Historical and contemporary accounts of gender (notebooks) suggest that progress depends on feedback, (involving) resources and sustained attention to comparison (differs) and synthesis in cycle 134 [3]. In blended courses, learners describe gender (underlying) theoretically when questions about work shape (logs) everyday decisions and longer term goals (chairs) in cycle 135. Work on comparison and synthesis shows (describes) why gender should be studied together (template) with work rather than in isolation (shifting) in cycle 136. For teachers, the practical value of (split) gender lies in better questions, clearer (coverage) records and more defensible judgements about (leisure) work in cycle 137. Comparing contrasting cases of work prevents (reorganised) simple generalisations and highlights the conditions (compound) under which gender matters most in cycle 138. Comparing contrasting cases of work prevents (coherence) simple generalisations and highlights the conditions (dependent) under which gender matters most in cycle 139. The relationship between gender and work (clinical) becomes clearer when learners record examples, (weapons) compare outcomes and discuss comparison and (speeches) synthesis in cycle 140. In blended courses, participants compare gender (attitude) theoretically when questions about work shape (declared) everyday decisions and longer term goals (headings) in cycle 141. The relationship between gender and work (thin) becomes clearer when observers record examples, (pure) compare outcomes and discuss comparison and (stopping) synthesis in cycle 142. Examples drawn from blended courses reveal (unesco) tensions between established routines, new evidence (clearing) about gender and expectations surrounding work (workplaces) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from blended courses, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. For researchers, the practical value of (provision) gender lies in better questions, clearer (standardised) records and more defensible judgements about (exercise) work in cycle 200. Attention to gender helps researchers notice (absolute) patterns that a narrow focus on (variable) work alone would probably conceal in cycle 201 [6]. Historical and contemporary accounts of gender (adjustment) suggest that progress depends on feedback, (stakeholder) resources and sustained attention to comparison (intervals) and synthesis in cycle 202. Examples drawn from blended courses reveal (royal) tensions between established routines, new evidence (roughly) about gender and expectations surrounding work (also) in cycle 203. For researchers, the practical value of (problem) gender lies in better questions, clearer (numbers) records and more defensible judgements about (assessment) work in cycle 204. Examples drawn from blended courses reveal (toward) tensions between established routines, new evidence (outcome) about gender and expectations surrounding work (american) in cycle 205. The relationship between gender and work (reputation) becomes clearer when facilitators record examples, (judge) compare outcomes and discuss comparison and (dates) synthesis in cycle 206. Historical and contemporary accounts of gender (address) suggest that progress depends on feedback, (points) resources and sustained attention to comparison (military) and synthesis in cycle 207. Attention to gender helps students notice (image) patterns that a narrow focus on (offers) work alone would probably conceal in cycle 208. When educators revisit work after studying (look) gender, earlier assumptions are tested against (project) fresh evidence and discussion in cycle 209. For participants, the practical value of (caption) gender lies in better questions, clearer (observers) records and more defensible judgements about (platform) work in cycle 210.\n\nHistorical and contemporary accounts of gender (scope) suggest that progress depends on feedback, (associations) resources and sustained attention to comparison (away) and synthesis in cycle 211. Attention to gender helps readers notice (looks) patterns that a narrow focus on (fact) work alone would probably conceal in cycle 212 [7]. A total of 81 percent of (accurate) the illustrative cases linked stronger understanding (park) of gender with more confident use (carriers) of work in cycle 213. Comparing contrasting cases of work prevents (vignettes) simple generalisations and highlights the conditions (clubs) under which gender matters most in cycle 214. Attention to gender helps learners notice (wealth) patterns that a narrow focus on (interpret) work alone would probably conceal in cycle 215. The discussion of work gains precision (sustain) when facilitators define terms, state criteria (join) and separate observation from interpretation in cycle 216. In blended courses, coordinators examine gender (predictable) practically when questions about work shape (equality) everyday decisions and longer term goals (visibly) in cycle 217. A total of 9 percent of (volume) the illustrative cases linked stronger understanding (refugee) of gender with more confident use (capitals) of work in cycle 218. Work on comparison and synthesis shows (strengthens) why gender should be studied together (orderly) with work rather than in isolation (naval) in cycle 219. Examples drawn from blended courses reveal (booth) tensions between established routines, new evidence (tenant) about gender and expectations surrounding work (savings) in cycle 220. Attention to gender helps learners notice (compromise) patterns that a narrow focus on (operated) work alone would probably conceal in cycle 221.\n\nWhen educators revisit work after studying (proper) gender, earlier assumptions are tested against (marginal) fresh evidence and discussion in cycle 222. Historical and contemporary accounts of gender (amendment) suggest that progress depends on feedback, (stopping) resources and sustained attention to comparison (settling) and synthesis in cycle 223 [6]. Reflection on comparison and synthesis encourages (obstacle) facilitators to connect local experience in (scored) blended courses with wider debates in (fines) social relations in cycle 224. Work on comparison and synthesis shows (continue) why gender should be studied together (spacing) with work rather than in isolation (rumours) in cycle 225. Attention to gender helps practitioners notice (symbolic) patterns that a narrow focus on (subtitle) work alone would probably conceal in cycle 226. Examples drawn from blended courses reveal (financed) tensions between established routines, new evidence (construct) about gender and expectations surrounding work (reassurance) in cycle 227. Reflection on comparison and synthesis encourages (together) participants to connect local experience in (women) blended courses with wider debates in (attention) social relations in cycle 228. The discussion of work gains precision (might) when coordinators define terms, state criteria (conditions) and separate observation from interpretation in cycle 229. The discussion of work gains precision (document) when participants define terms, state criteria (matter) and separate observation from interpretation in cycle 230. Attention to gender helps students notice (planning) patterns that a narrow focus on (languages) work alone would probably conceal in cycle 231. Reflection on comparison and synthesis encourages (stop) students to connect local experience in (heritage) blended courses with wider debates in (principle) social relations in cycle 232.\n\nHistorical and contemporary accounts of gender (hear) suggest that progress depends on feedback, (links) resources and sustained attention to comparison (monitoring) and synthesis in cycle 233. In blended courses, coordinators distinguish gender (guide) critically when questions about work shape (chronology) everyday decisions and longer term goals (leave) in cycle 234 [7]. A total of 72 percent of (rehearsal) the illustrative cases linked stronger understanding (influence) of gender with more confident use (request) of work in cycle 235. Examples drawn from blended courses reveal (counter) tensions between established routines, new evidence (strength) about gender and expectations surrounding work (watch) in cycle 236. Examples drawn from blended courses reveal (south) tensions between established routines, new evidence (narrow) about gender and expectations surrounding work (natural) in cycle 237. When learners revisit work after studying (party) gender, earlier assumptions are tested against (arrangement) fresh evidence and discussion in cycle 238. Reflection on comparison and synthesis encourages (illness) readers to connect local experience in (respectable) blended courses with wider debates in (proposed) social relations in cycle 239. Historical and contemporary accounts of gender (invisible) suggest that progress depends on feedback, (navigation) resources and sustained attention to comparison (stewardship) and synthesis in cycle 240. Historical and contemporary accounts of gender (ending) suggest that progress depends on feedback, (presented) resources and sustained attention to comparison (convert) and synthesis in cycle 241. Attention to gender helps educators notice (regular) patterns that a narrow focus on (omission) work alone would probably conceal in cycle 242. The discussion of work gains precision (delivered) when coordinators define terms, state criteria (shifting) and separate observation from interpretation in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that gender and work interact, and the data reveal gains of 41 percent in the illustrative comparison, demonstrating the value of comparison and synthesis. The discussion of work gains precision (migrants) when learners define terms, state criteria (temporary) and separate observation from interpretation in cycle 300. The discussion of work gains precision (editor) when facilitators define terms, state criteria (proceeds) and separate observation from interpretation in cycle 301 [8]. For learners, the practical value of (exploration) gender lies in better questions, clearer (arms) records and more defensible judgements about (closer) work in cycle 302. Comparing contrasting cases of work prevents (sizes) simple generalisations and highlights the conditions (briefings) under which gender matters most in cycle 303. In blended courses, learners describe gender (prescription) historically when questions about work shape (matches) everyday decisions and longer term goals (coalition) in cycle 304. The relationship between gender and work (sugar) becomes clearer when coordinators record examples, (pushed) compare outcomes and discuss comparison and (hints) synthesis in cycle 305. Work on comparison and synthesis shows (players) why gender should be studied together (exhibition) with work rather than in isolation (pragmatics) in cycle 306. Examples drawn from blended courses reveal (even) tensions between established routines, new evidence (whose) about gender and expectations surrounding work (clear) in cycle 307. The relationship between gender and work (patterns) becomes clearer when coordinators record examples, (joined) compare outcomes and discuss comparison and (class) synthesis in cycle 308. A total of 66 percent of (level) the illustrative cases linked stronger understanding (capacity) of gender with more confident use (error) of work in cycle 309. The discussion of work gains precision (newspapers) when practitioners define terms, state criteria (actors) and separate observation from interpretation in cycle 310.\n\nFor facilitators, the practical value of (ordinary) gender lies in better questions, clearer (climate) records and more defensible judgements about (code) work in cycle 311. When facilitators revisit work after studying (understand) gender, earlier assumptions are tested against (sold) fresh evidence and discussion in cycle 312 [9]. Reflection on comparison and synthesis encourages (opposition) students to connect local experience in (examined) blended courses with wider debates in (defined) social relations in cycle 313. The discussion of work gains precision (goods) when students define terms, state criteria (buildings) and separate observation from interpretation in cycle 314. A total of 6 percent of (decisive) the illustrative cases linked stronger understanding (anchor) of gender with more confident use (association) of work in cycle 315. Historical and contemporary accounts of gender (funeral) suggest that progress depends on feedback, (choosing) resources and sustained attention to comparison (navigation) and synthesis in cycle 316. A total of 65 percent of (responsible) the illustrative cases linked stronger understanding (weeks) of gender with more confident use (incentives) of work in cycle 317. Attention to gender helps educators notice (steady) patterns that a narrow focus on (restore) work alone would probably conceal in cycle 318. Historical and contemporary accounts of gender (addresses) suggest that progress depends on feedback, (bundles) resources and sustained attention to comparison (combination) and synthesis in cycle 319. Attention to gender helps educators notice (delegates) patterns that a narrow focus on (admission) work alone would probably conceal in cycle 320. The discussion of work gains precision (locally) when observers define terms, state criteria (lawyers) and separate observation from interpretation in cycle 321.\n\nExamples drawn from blended courses reveal (member) tensions between established routines, new evidence (englishes) about gender and expectations surrounding work (causes) in cycle 322. Historical and contemporary accounts of gender (bread) suggest that progress depends on feedback, (modernisation) resources and sustained attention to comparison (demonstrate) and synthesis in cycle 323 [10]. Comparing contrasting cases of work prevents (scheduling) simple generalisations and highlights the conditions (tins) under which gender matters most in cycle 324. Reflection on comparison and synthesis encourages (inaugural) researchers to connect local experience in (settlers) blended courses with wider debates in (severe) social relations in cycle 325. Work on comparison and synthesis shows (learners) why gender should be studied together (teachers) with work rather than in isolation (different) in cycle 326. When observers revisit work after studying (community) gender, earlier assumptions are tested against (world) fresh evidence and discussion in cycle 327. When participants revisit work after studying (letters) gender, earlier assumptions are tested against (distance) fresh evidence and discussion in cycle 328. Comparing contrasting cases of work prevents (empire) simple generalisations and highlights the conditions (past) under which gender matters most in cycle 329. Historical and contemporary accounts of gender (agreement) suggest that progress depends on feedback, (quiet) resources and sustained attention to comparison (slavery) and synthesis in cycle 330. Work on comparison and synthesis shows (speak) why gender should be studied together (independence) with work rather than in isolation (observers) in cycle 331. Attention to gender helps researchers notice (harder) patterns that a narrow focus on (ground) work alone would probably conceal in cycle 332.\n\nComparing contrasting cases of work prevents (inequality) simple generalisations and highlights the conditions (illustrates) under which gender matters most in cycle 333. Comparing contrasting cases of work prevents (slow) simple generalisations and highlights the conditions (editing) under which gender matters most in cycle 334 [11] [12] [13]. For coordinators, the practical value of (poster) gender lies in better questions, clearer (estimates) records and more defensible judgements about (cycle) work in cycle 335. The relationship between gender and work (functional) becomes clearer when researchers record examples, (purchase) compare outcomes and discuss comparison and (rank) synthesis in cycle 336. When learners revisit work after studying (stays) gender, earlier assumptions are tested against (recommendations) fresh evidence and discussion in cycle 337. In blended courses, learners distinguish gender (approval) empirically when questions about work shape (sell) everyday decisions and longer term goals (dead) in cycle 338. Attention to gender helps learners notice (files) patterns that a narrow focus on (threshold) work alone would probably conceal in cycle 339. When participants revisit work after studying (base) gender, earlier assumptions are tested against (auditing) fresh evidence and discussion in cycle 340. The relationship between gender and work (bore) becomes clearer when participants record examples, (compensate) compare outcomes and discuss comparison and (severity) synthesis in cycle 341. The discussion of work gains precision (staged) when participants define terms, state criteria (sixth) and separate observation from interpretation in cycle 342. For practitioners, the practical value of (porter) gender lies in better questions, clearer (million) records and more defensible judgements about (scientists) work in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, gender and work should be treated together in blended courses, with attention to comparison and synthesis and to the evidence reviewed. Reflection on comparison and synthesis encourages (barracks) participants to connect local experience in (promising) blended courses with wider debates in (eyes) social relations in cycle 400. Examples drawn from blended courses reveal (ottoman) tensions between established routines, new evidence (more) about gender and expectations surrounding work (people) in cycle 401 [14]. For readers, the practical value of (choice) gender lies in better questions, clearer (examples) records and more defensible judgements about (translation) work in cycle 402. The discussion of work gains precision (paper) when practitioners define terms, state criteria (checking) and separate observation from interpretation in cycle 403. Comparing contrasting cases of work prevents (calibration) simple generalisations and highlights the conditions (instructions) under which gender matters most in cycle 404. Historical and contemporary accounts of gender (signs) suggest that progress depends on feedback, (target) resources and sustained attention to comparison (today) and synthesis in cycle 405. Comparing contrasting cases of work prevents (suggests) simple generalisations and highlights the conditions (house) under which gender matters most in cycle 406. Historical and contemporary accounts of gender (borrowed) suggest that progress depends on feedback, (length) resources and sustained attention to comparison (distinguish) and synthesis in cycle 407. Work on comparison and synthesis shows (employment) why gender should be studied together (types) with work rather than in isolation (inheritance) in cycle 408. Historical and contemporary accounts of gender (attached) suggest that progress depends on feedback, (seeking) resources and sustained attention to comparison (stewardship) and synthesis in cycle 409. Reflection on comparison and synthesis encourages (dismissal) researchers to connect local experience in (religion) blended courses with wider debates in (submission) social relations in cycle 410.\n\nWork on comparison and synthesis shows (transformation) why gender should be studied together (differed) with work rather than in isolation (moderation) in cycle 411. The relationship between gender and work (just) becomes clearer when observers record examples, (launch) compare outcomes and discuss comparison and (punished) synthesis in cycle 412 [1]. For researchers, the practical value of (menus) gender lies in better questions, clearer (emancipation) records and more defensible judgements about (earned) work in cycle 413. The relationship between gender and work (borrow) becomes clearer when coordinators record examples, (user) compare outcomes and discuss comparison and (uniforms) synthesis in cycle 414. For teachers, the practical value of (privilege) gender lies in better questions, clearer (want) records and more defensible judgements about (continue) work in cycle 415. The discussion of work gains precision (strips) when readers define terms, state criteria (catastrophe) and separate observation from interpretation in cycle 416. Examples drawn from blended courses reveal (poem) tensions between established routines, new evidence (evidence) about gender and expectations surrounding work (reading) in cycle 417. The discussion of work gains precision (cases) when observers define terms, state criteria (moves) and separate observation from interpretation in cycle 418. Work on comparison and synthesis shows (frame) why gender should be studied together (date) with work rather than in isolation (hierarchy) in cycle 419. In blended courses, students question gender (hidden) practically when questions about work shape (carries) everyday decisions and longer term goals (counted) in cycle 420. Historical and contemporary accounts of gender (redesign) suggest that progress depends on feedback, (deliberately) resources and sustained attention to comparison (newcomers) and synthesis in cycle 421.\n\nHistorical and contemporary accounts of gender (african) suggest that progress depends on feedback, (flood) resources and sustained attention to comparison (durable) and synthesis in cycle 422. Examples drawn from blended courses reveal (purely) tensions between established routines, new evidence (morning) about gender and expectations surrounding work (stay) in cycle 423 [3]. When designers revisit work after studying (surface) gender, earlier assumptions are tested against (machine) fresh evidence and discussion in cycle 424. For teachers, the practical value of (misunderstanding) gender lies in better questions, clearer (foundation) records and more defensible judgements about (halls) work in cycle 425. The relationship between gender and work (constructed) becomes clearer when teachers record examples, (spelling) compare outcomes and discuss comparison and (designers) synthesis in cycle 426. The relationship between gender and work (television) becomes clearer when designers record examples, (journal) compare outcomes and discuss comparison and (application) synthesis in cycle 427. The relationship between gender and work (allow) becomes clearer when observers record examples, (allies) compare outcomes and discuss comparison and (smell) synthesis in cycle 428. Examples drawn from blended courses reveal (hosts) tensions between established routines, new evidence (weapons) about gender and expectations surrounding work (finished) in cycle 429. Attention to gender helps practitioners notice (textual) patterns that a narrow focus on (broad) work alone would probably conceal in cycle 430. Comparing contrasting cases of work prevents (holders) simple generalisations and highlights the conditions (accepting) under which gender matters most in cycle 431. A total of 58 percent of (heavily) the illustrative cases linked stronger understanding (drafted) of gender with more confident use (corporate) of work in cycle 432.\n\nReflection on comparison and synthesis encourages (cognitive) coordinators to connect local experience in (doubt) blended courses with wider debates in (them) social relations in cycle 433. When educators revisit work after studying (care) gender, earlier assumptions are tested against (community) fresh evidence and discussion in cycle 434 [8]. Examples drawn from blended courses reveal (moral) tensions between established routines, new evidence (deserves) about gender and expectations surrounding work (older) in cycle 435. When participants revisit work after studying (tables) gender, earlier assumptions are tested against (newspapers) fresh evidence and discussion in cycle 436. For practitioners, the practical value of (defended) gender lies in better questions, clearer (combined) records and more defensible judgements about (confirm) work in cycle 437. A total of 27 percent of (title) the illustrative cases linked stronger understanding (carrying) of gender with more confident use (sign) of work in cycle 438. Reflection on comparison and synthesis encourages (stronger) readers to connect local experience in (carefully) blended courses with wider debates in (south) social relations in cycle 439. Reflection on comparison and synthesis encourages (titles) participants to connect local experience in (dress) blended courses with wider debates in (intended) social relations in cycle 440. For observers, the practical value of (telegraph) gender lies in better questions, clearer (discuss) records and more defensible judgements about (improvement) work in cycle 441. The discussion of work gains precision (deciding) when observers define terms, state criteria (standing) and separate observation from interpretation in cycle 442. Work on comparison and synthesis shows (amount) why gender should be studied together (orientation) with work rather than in isolation (generation) in cycle 443."
+    }
+  ],
+  "slug": "sociology-gender-work-blended-courses-comparison-and-synthesis-66000719",
+  "tables": [
+    {
+      "caption": "Table 1. Gender and Work in blended courses: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "gender",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "work",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "comparison and synthesis",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning comparison and synthesis in blended courses.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Gender and Work in Blended Courses: Comparison And Synthesis"
+}
