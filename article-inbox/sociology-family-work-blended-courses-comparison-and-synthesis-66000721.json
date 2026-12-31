@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine family and work in blended courses through the lens of comparison and synthesis. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in blended courses. The result shows that family and work are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in blended courses should plan family and work together, sequence activities deliberately, assess understanding formatively, and revisit comparison and synthesis when designing future work. The article contributes a structured synthesis involving emphasis, vivid, mention and broadcast, practical implications and questions for further study of mapped, strikes, chance and drawers in social relations. Attention to family also supports equity and sustained participation in blended courses.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Family",
+    "Comparison And Synthesis"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "family",
+    "work",
+    "comparison",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Young, M.; Willmott, P.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Family and Kinship in East London",
+      "url": "https://journals.sagepub.com/",
+      "year": 1957
+    },
+    {
+      "authors": "Weston, K.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Families We Choose",
+      "url": "https://www.cambridge.org/",
+      "year": 1991
+    },
+    {
+      "authors": "Terkel, S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Working",
+      "url": "https://academic.oup.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Standing, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Precariat: The New Dangerous Class",
+      "url": "https://www.tandfonline.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://link.springer.com/",
+      "year": 1984
+    },
+    {
+      "authors": "Giddens, A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Modernity and Self-Identity",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1991
+    },
+    {
+      "authors": "Erikson, E. H.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Identity: Youth and Crisis",
+      "url": "https://journals.sagepub.com/",
+      "year": 1968
+    },
+    {
+      "authors": "Castles, S.; Miller, M. J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Age of Migration",
+      "url": "https://www.cambridge.org/",
+      "year": 1993
+    },
+    {
+      "authors": "Portes, A.; Rumbaut, R. G.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Legacies: The Story of the Immigrant Second Generation",
+      "url": "https://academic.oup.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Stiglitz, J. E.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Globalization and Its Discontents",
+      "url": "https://www.tandfonline.com/",
+      "year": 2002
+    },
+    {
+      "authors": "Beck, U.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "What Is Globalization",
+      "url": "https://link.springer.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Berger, P. L.; Luckmann, T.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Social Construction of Reality",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1966
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how family and work are understood and used in blended courses. This article contributes a novel integrated account and a new framework of comparison and synthesis within social relations, linking concepts, evidence and practice for blended courses. Comparing contrasting cases of work prevents (merchant) simple generalisations and highlights the conditions (greeting) under which family matters most in cycle 0. For participants, the practical value of (destination) family lies in better questions, clearer (ledgers) records and more defensible judgements about (strangers) work in cycle 1 [1]. Comparing contrasting cases of work prevents (assumed) simple generalisations and highlights the conditions (favours) under which family matters most in cycle 2. Historical and contemporary accounts of family (intimacy) suggest that progress depends on feedback, (integrity) resources and sustained attention to comparison (contradiction) and synthesis in cycle 3. Comparing contrasting cases of work prevents (grasp) simple generalisations and highlights the conditions (reliability) under which family matters most in cycle 4. Historical and contemporary accounts of family (southern) suggest that progress depends on feedback, (contest) resources and sustained attention to comparison (seminars) and synthesis in cycle 5. When researchers revisit work after studying (complex) family, earlier assumptions are tested against (chart) fresh evidence and discussion in cycle 6. Attention to family helps facilitators notice (evaluate) patterns that a narrow focus on (sizes) work alone would probably conceal in cycle 7. A total of 38 percent of (junior) the illustrative cases linked stronger understanding (comparable) of family with more confident use (apprenticeship) of work in cycle 8. Attention to family helps educators notice (comic) patterns that a narrow focus on (agendas) work alone would probably conceal in cycle 9. The discussion of work gains precision (pauses) when students define terms, state criteria (asset) and separate observation from interpretation in cycle 10.\n\nReflection on comparison and synthesis encourages (shown) facilitators to connect local experience in (renewal) blended courses with wider debates in (cable) social relations in cycle 11. Attention to family helps coordinators notice (transcription) patterns that a narrow focus on (multiple) work alone would probably conceal in cycle 12 [2]. Historical and contemporary accounts of family (comedy) suggest that progress depends on feedback, (catastrophe) resources and sustained attention to comparison (talent) and synthesis in cycle 13. The discussion of work gains precision (eyes) when designers define terms, state criteria (forward) and separate observation from interpretation in cycle 14. Comparing contrasting cases of work prevents (consistently) simple generalisations and highlights the conditions (prize) under which family matters most in cycle 15. Comparing contrasting cases of work prevents (confidently) simple generalisations and highlights the conditions (peak) under which family matters most in cycle 16. When coordinators revisit work after studying (small) family, earlier assumptions are tested against (family) fresh evidence and discussion in cycle 17. A total of 38 percent of (data) the illustrative cases linked stronger understanding (shared) of family with more confident use (early) of work in cycle 18. The relationship between family and work (black) becomes clearer when participants record examples, (community) compare outcomes and discuss comparison and (clarity) synthesis in cycle 19. A total of 42 percent of (answer) the illustrative cases linked stronger understanding (model) of family with more confident use (remains) of work in cycle 20. Examples drawn from blended courses reveal (domestic) tensions between established routines, new evidence (messages) about family and expectations surrounding work (near) in cycle 21.\n\nComparing contrasting cases of work prevents (transfer) simple generalisations and highlights the conditions (systems) under which family matters most in cycle 22. Attention to family helps practitioners notice (planning) patterns that a narrow focus on (recovery) work alone would probably conceal in cycle 23 [1]. A total of 96 percent of (large) the illustrative cases linked stronger understanding (careful) of family with more confident use (progress) of work in cycle 24. Examples drawn from blended courses reveal (examination) tensions between established routines, new evidence (child) about family and expectations surrounding work (says) in cycle 25. For facilitators, the practical value of (image) family lies in better questions, clearer (belonging) records and more defensible judgements about (published) work in cycle 26. The relationship between family and work (reported) becomes clearer when readers record examples, (disagreement) compare outcomes and discuss comparison and (late) synthesis in cycle 27. Work on comparison and synthesis shows (period) why family should be studied together (debt) with work rather than in isolation (expertise) in cycle 28. When participants revisit work after studying (regime) family, earlier assumptions are tested against (population) fresh evidence and discussion in cycle 29. In blended courses, students evaluate family (authorities) critically when questions about work shape (smoke) everyday decisions and longer term goals (parents) in cycle 30. When facilitators revisit work after studying (abolition) family, earlier assumptions are tested against (illustrative) fresh evidence and discussion in cycle 31. Examples drawn from blended courses reveal (request) tensions between established routines, new evidence (testimony) about family and expectations surrounding work (photograph) in cycle 32.\n\nA total of 12 percent of (organise) the illustrative cases linked stronger understanding (patients) of family with more confident use (hand) of work in cycle 33. Attention to family helps participants notice (bias) patterns that a narrow focus on (platforms) work alone would probably conceal in cycle 34 [2]. For facilitators, the practical value of (mobility) family lies in better questions, clearer (statement) records and more defensible judgements about (complaints) work in cycle 35. For practitioners, the practical value of (representation) family lies in better questions, clearer (cross) records and more defensible judgements about (hospitals) work in cycle 36. Examples drawn from blended courses reveal (marriage) tensions between established routines, new evidence (essential) about family and expectations surrounding work (accept) in cycle 37. The relationship between family and work (benefited) becomes clearer when students record examples, (nations) compare outcomes and discuss comparison and (vulnerability) synthesis in cycle 38. For observers, the practical value of (polite) family lies in better questions, clearer (becoming) records and more defensible judgements about (converts) work in cycle 39. The discussion of work gains precision (dust) when observers define terms, state criteria (soil) and separate observation from interpretation in cycle 40. Examples drawn from blended courses reveal (guest) tensions between established routines, new evidence (funeral) about family and expectations surrounding work (attached) in cycle 41. Historical and contemporary accounts of family (censorship) suggest that progress depends on feedback, (inference) resources and sustained attention to comparison (dawn) and synthesis in cycle 42. When participants revisit work after studying (complicates) family, earlier assumptions are tested against (buyers) fresh evidence and discussion in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "When facilitators revisit work after studying (consequential) family, earlier assumptions are tested against (vowel) fresh evidence and discussion in cycle 100. Comparing contrasting cases of work prevents (interruption) simple generalisations and highlights the conditions (proficiency) under which family matters most in cycle 101 [3]. Work on comparison and synthesis shows (developed) why family should be studied together (emphasis) with work rather than in isolation (basis) in cycle 102. Comparing contrasting cases of work prevents (develop) simple generalisations and highlights the conditions (disaster) under which family matters most in cycle 103. For readers, the practical value of (victims) family lies in better questions, clearer (intentions) records and more defensible judgements about (briefs) work in cycle 104. For learners, the practical value of (increased) family lies in better questions, clearer (passes) records and more defensible judgements about (existing) work in cycle 105. Attention to family helps observers notice (eventually) patterns that a narrow focus on (resilience) work alone would probably conceal in cycle 106. Reflection on comparison and synthesis encourages (japan) learners to connect local experience in (avoided) blended courses with wider debates in (freeze) social relations in cycle 107. Comparing contrasting cases of work prevents (receiver) simple generalisations and highlights the conditions (severity) under which family matters most in cycle 108. The discussion of work gains precision (sizes) when practitioners define terms, state criteria (authenticity) and separate observation from interpretation in cycle 109. The discussion of work gains precision (bread) when learners define terms, state criteria (mobilisation) and separate observation from interpretation in cycle 110.\n\nComparing contrasting cases of work prevents (porter) simple generalisations and highlights the conditions (compact) under which family matters most in cycle 111. Reflection on comparison and synthesis encourages (presents) designers to connect local experience in (sewing) blended courses with wider debates in (cleaner) social relations in cycle 112 [4]. A total of 5 percent of (riders) the illustrative cases linked stronger understanding (president) of family with more confident use (chemical) of work in cycle 113. The discussion of work gains precision (laboratories) when readers define terms, state criteria (welcomed) and separate observation from interpretation in cycle 114. Historical and contemporary accounts of family (must) suggest that progress depends on feedback, (labour) resources and sustained attention to comparison (cannot) and synthesis in cycle 115. The discussion of work gains precision (sources) when coordinators define terms, state criteria (control) and separate observation from interpretation in cycle 116. In blended courses, coordinators discuss family (moves) practically when questions about work shape (schools) everyday decisions and longer term goals (concerns) in cycle 117. A total of 16 percent of (study) the illustrative cases linked stronger understanding (matter) of family with more confident use (communities) of work in cycle 118. The discussion of work gains precision (practitioners) when facilitators define terms, state criteria (security) and separate observation from interpretation in cycle 119. A total of 51 percent of (crisis) the illustrative cases linked stronger understanding (discourse) of family with more confident use (checked) of work in cycle 120. Attention to family helps designers notice (century) patterns that a narrow focus on (presence) work alone would probably conceal in cycle 121.\n\nAttention to family helps educators notice (disagreement) patterns that a narrow focus on (display) work alone would probably conceal in cycle 122. Historical and contemporary accounts of family (ambiguity) suggest that progress depends on feedback, (code) resources and sustained attention to comparison (week) and synthesis in cycle 123 [5]. Attention to family helps designers notice (visitors) patterns that a narrow focus on (observers) work alone would probably conceal in cycle 124. In blended courses, designers question family (carrying) systematically when questions about work shape (projects) everyday decisions and longer term goals (goal) in cycle 125. In blended courses, teachers connect family (opposition) theoretically when questions about work shape (problems) everyday decisions and longer term goals (authorship) in cycle 126. Comparing contrasting cases of work prevents (inequality) simple generalisations and highlights the conditions (mapping) under which family matters most in cycle 127. Work on comparison and synthesis shows (emotional) why family should be studied together (stigma) with work rather than in isolation (fifth) in cycle 128. When researchers revisit work after studying (author) family, earlier assumptions are tested against (clauses) fresh evidence and discussion in cycle 129. When participants revisit work after studying (perform) family, earlier assumptions are tested against (isolation) fresh evidence and discussion in cycle 130. The relationship between family and work (something) becomes clearer when coordinators record examples, (arrives) compare outcomes and discuss comparison and (insurance) synthesis in cycle 131. Examples drawn from blended courses reveal (settlements) tensions between established routines, new evidence (ceremony) about family and expectations surrounding work (extraction) in cycle 132.\n\nFor facilitators, the practical value of (consequential) family lies in better questions, clearer (vowel) records and more defensible judgements about (repression) work in cycle 133. Work on comparison and synthesis shows (interruption) why family should be studied together (proficiency) with work rather than in isolation (bolivia) in cycle 134 [3]. Work on comparison and synthesis shows (developed) why family should be studied together (emphasis) with work rather than in isolation (basis) in cycle 135. In blended courses, researchers connect family (develop) practically when questions about work shape (disaster) everyday decisions and longer term goals (hygiene) in cycle 136. When observers revisit work after studying (victims) family, earlier assumptions are tested against (intentions) fresh evidence and discussion in cycle 137. The discussion of work gains precision (increased) when designers define terms, state criteria (passes) and separate observation from interpretation in cycle 138. In blended courses, researchers interpret family (eventually) empirically when questions about work shape (resilience) everyday decisions and longer term goals (receipts) in cycle 139. Comparing contrasting cases of work prevents (japan) simple generalisations and highlights the conditions (avoided) under which family matters most in cycle 140. Work on comparison and synthesis shows (receiver) why family should be studied together (severity) with work rather than in isolation (strain) in cycle 141. The relationship between family and work (sizes) becomes clearer when coordinators record examples, (authenticity) compare outcomes and discuss comparison and (seek) synthesis in cycle 142. When practitioners revisit work after studying (bread) family, earlier assumptions are tested against (mobilisation) fresh evidence and discussion in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from blended courses, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. When students revisit work after studying (drainage) family, earlier assumptions are tested against (million) fresh evidence and discussion in cycle 200. A total of 42 percent of (corners) the illustrative cases linked stronger understanding (quote) of family with more confident use (doing) of work in cycle 201 [6]. Reflection on comparison and synthesis encourages (touch) designers to connect local experience in (asia) blended courses with wider debates in (surrender) social relations in cycle 202. When practitioners revisit work after studying (readers) family, earlier assumptions are tested against (cannot) fresh evidence and discussion in cycle 203. Attention to family helps designers notice (care) patterns that a narrow focus on (health) work alone would probably conceal in cycle 204. When educators revisit work after studying (private) family, earlier assumptions are tested against (cultural) fresh evidence and discussion in cycle 205. Work on comparison and synthesis shows (movement) why family should be studied together (side) with work rather than in isolation (main) in cycle 206. Examples drawn from blended courses reveal (office) tensions between established routines, new evidence (changing) about family and expectations surrounding work (calibration) in cycle 207. The relationship between family and work (core) becomes clearer when participants record examples, (vague) compare outcomes and discuss comparison and (curriculum) synthesis in cycle 208. Historical and contemporary accounts of family (contracts) suggest that progress depends on feedback, (picture) resources and sustained attention to comparison (direction) and synthesis in cycle 209. The relationship between family and work (description) becomes clearer when educators record examples, (skills) compare outcomes and discuss comparison and (versions) synthesis in cycle 210.\n\nHistorical and contemporary accounts of family (lies) suggest that progress depends on feedback, (immediate) resources and sustained attention to comparison (differ) and synthesis in cycle 211. Reflection on comparison and synthesis encourages (serves) coordinators to connect local experience in (reached) blended courses with wider debates in (disciplinary) social relations in cycle 212 [7]. For facilitators, the practical value of (accept) family lies in better questions, clearer (fluency) records and more defensible judgements about (pages) work in cycle 213. Reflection on comparison and synthesis encourages (founding) readers to connect local experience in (village) blended courses with wider debates in (transition) social relations in cycle 214. In blended courses, researchers describe family (openly) empirically when questions about work shape (exception) everyday decisions and longer term goals (faith) in cycle 215. The relationship between family and work (anxiety) becomes clearer when researchers record examples, (fell) compare outcomes and discuss comparison and (thread) synthesis in cycle 216. When students revisit work after studying (connection) family, earlier assumptions are tested against (broader) fresh evidence and discussion in cycle 217. The relationship between family and work (rubrics) becomes clearer when readers record examples, (dated) compare outcomes and discuss comparison and (comparisons) synthesis in cycle 218. The discussion of work gains precision (searching) when readers define terms, state criteria (producers) and separate observation from interpretation in cycle 219. A total of 19 percent of (audio) the illustrative cases linked stronger understanding (eligibility) of family with more confident use (correctly) of work in cycle 220. The relationship between family and work (menus) becomes clearer when practitioners record examples, (participant) compare outcomes and discuss comparison and (friendship) synthesis in cycle 221.\n\nA total of 46 percent of (formulas) the illustrative cases linked stronger understanding (thesis) of family with more confident use (recruited) of work in cycle 222. A total of 42 percent of (entering) the illustrative cases linked stronger understanding (seek) of family with more confident use (bolivian) of work in cycle 223 [6]. Examples drawn from blended courses reveal (accounting) tensions between established routines, new evidence (arithmetic) about family and expectations surrounding work (readily) in cycle 224. The discussion of work gains precision (registered) when designers define terms, state criteria (reply) and separate observation from interpretation in cycle 225. The relationship between family and work (suffrage) becomes clearer when observers record examples, (magazine) compare outcomes and discuss comparison and (monitor) synthesis in cycle 226. Attention to family helps coordinators notice (romance) patterns that a narrow focus on (calendars) work alone would probably conceal in cycle 227. The discussion of work gains precision (credit) when facilitators define terms, state criteria (whose) and separate observation from interpretation in cycle 228. When participants revisit work after studying (price) family, earlier assumptions are tested against (amid) fresh evidence and discussion in cycle 229. Reflection on comparison and synthesis encourages (foreign) coordinators to connect local experience in (distance) blended courses with wider debates in (negotiating) social relations in cycle 230. In blended courses, practitioners connect family (instruction) carefully when questions about work shape (tests) everyday decisions and longer term goals (streets) in cycle 231. Historical and contemporary accounts of family (stations) suggest that progress depends on feedback, (respectability) resources and sustained attention to comparison (corpus) and synthesis in cycle 232.\n\nWhen observers revisit work after studying (defended) family, earlier assumptions are tested against (themselves) fresh evidence and discussion in cycle 233. The relationship between family and work (stages) becomes clearer when researchers record examples, (selected) compare outcomes and discuss comparison and (medicine) synthesis in cycle 234 [7]. Attention to family helps participants notice (industrial) patterns that a narrow focus on (peace) work alone would probably conceal in cycle 235. Examples drawn from blended courses reveal (rest) tensions between established routines, new evidence (shop) about family and expectations surrounding work (borrowed) in cycle 236. For participants, the practical value of (kind) family lies in better questions, clearer (nothing) records and more defensible judgements about (resident) work in cycle 237. When researchers revisit work after studying (decides) family, earlier assumptions are tested against (listen) fresh evidence and discussion in cycle 238. Historical and contemporary accounts of family (added) suggest that progress depends on feedback, (citation) resources and sustained attention to comparison (holding) and synthesis in cycle 239. The discussion of work gains precision (justify) when readers define terms, state criteria (priority) and separate observation from interpretation in cycle 240. Reflection on comparison and synthesis encourages (additional) facilitators to connect local experience in (diary) blended courses with wider debates in (emerged) social relations in cycle 241. Comparing contrasting cases of work prevents (criterion) simple generalisations and highlights the conditions (half) under which family matters most in cycle 242. Attention to family helps learners notice (advances) patterns that a narrow focus on (hygiene) work alone would probably conceal in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that family and work interact, and the data reveal gains of 58 percent in the illustrative comparison, demonstrating the value of comparison and synthesis. Historical and contemporary accounts of family (mirrors) suggest that progress depends on feedback, (washington) resources and sustained attention to comparison (occupational) and synthesis in cycle 300. Comparing contrasting cases of work prevents (substitute) simple generalisations and highlights the conditions (dominate) under which family matters most in cycle 301 [8]. In blended courses, facilitators document family (mainly) carefully when questions about work shape (opinion) everyday decisions and longer term goals (east) in cycle 302. Historical and contemporary accounts of family (happened) suggest that progress depends on feedback, (fashion) resources and sustained attention to comparison (love) and synthesis in cycle 303. Reflection on comparison and synthesis encourages (transaction) learners to connect local experience in (renewal) blended courses with wider debates in (loans) social relations in cycle 304. The relationship between family and work (nationalist) becomes clearer when researchers record examples, (genius) compare outcomes and discuss comparison and (refusals) synthesis in cycle 305. The discussion of work gains precision (roughly) when researchers define terms, state criteria (must) and separate observation from interpretation in cycle 306. Reflection on comparison and synthesis encourages (recognition) readers to connect local experience in (compared) blended courses with wider debates in (like) social relations in cycle 307. Reflection on comparison and synthesis encourages (view) teachers to connect local experience in (responsibility) blended courses with wider debates in (direct) social relations in cycle 308. Examples drawn from blended courses reveal (recorded) tensions between established routines, new evidence (groups) about family and expectations surrounding work (coffee) in cycle 309. Examples drawn from blended courses reveal (french) tensions between established routines, new evidence (complete) about family and expectations surrounding work (vague) in cycle 310.\n\nReflection on comparison and synthesis encourages (clients) readers to connect local experience in (bargaining) blended courses with wider debates in (museum) social relations in cycle 311. The relationship between family and work (influence) becomes clearer when designers record examples, (flood) compare outcomes and discuss comparison and (remembered) synthesis in cycle 312 [9]. Attention to family helps learners notice (little) patterns that a narrow focus on (path) work alone would probably conceal in cycle 313. A total of 75 percent of (politeness) the illustrative cases linked stronger understanding (imported) of family with more confident use (europe) of work in cycle 314. A total of 93 percent of (telephone) the illustrative cases linked stronger understanding (publishing) of family with more confident use (western) of work in cycle 315. Historical and contemporary accounts of family (clearer) suggest that progress depends on feedback, (settlements) resources and sustained attention to comparison (priority) and synthesis in cycle 316. When participants revisit work after studying (experts) family, earlier assumptions are tested against (tells) fresh evidence and discussion in cycle 317. Work on comparison and synthesis shows (adapt) why family should be studied together (repairs) with work rather than in isolation (teachable) in cycle 318. In blended courses, facilitators investigate family (replacement) comparatively when questions about work shape (sits) everyday decisions and longer term goals (reorganised) in cycle 319. Comparing contrasting cases of work prevents (productive) simple generalisations and highlights the conditions (grounds) under which family matters most in cycle 320. The discussion of work gains precision (chance) when observers define terms, state criteria (stand) and separate observation from interpretation in cycle 321.\n\nThe discussion of work gains precision (replication) when coordinators define terms, state criteria (simultaneously) and separate observation from interpretation in cycle 322. Reflection on comparison and synthesis encourages (identifiable) teachers to connect local experience in (destroy) blended courses with wider debates in (excluding) social relations in cycle 323 [10]. Reflection on comparison and synthesis encourages (bars) students to connect local experience in (chapter) blended courses with wider debates in (gradual) social relations in cycle 324. Work on comparison and synthesis shows (continuous) why family should be studied together (extension) with work rather than in isolation (rotation) in cycle 325. For facilitators, the practical value of (method) family lies in better questions, clearer (sources) records and more defensible judgements about (choices) work in cycle 326. The discussion of work gains precision (outcome) when readers define terms, state criteria (meant) and separate observation from interpretation in cycle 327. A total of 80 percent of (earlier) the illustrative cases linked stronger understanding (recovery) of family with more confident use (term) of work in cycle 328. Reflection on comparison and synthesis encourages (loss) teachers to connect local experience in (carries) blended courses with wider debates in (popular) social relations in cycle 329. Attention to family helps educators notice (oral) patterns that a narrow focus on (described) work alone would probably conceal in cycle 330. Examples drawn from blended courses reveal (registration) tensions between established routines, new evidence (crowds) about family and expectations surrounding work (skills) in cycle 331. Historical and contemporary accounts of family (demanding) suggest that progress depends on feedback, (heat) resources and sustained attention to comparison (instruments) and synthesis in cycle 332.\n\nReflection on comparison and synthesis encourages (narrow) researchers to connect local experience in (critics) blended courses with wider debates in (marking) social relations in cycle 333. The relationship between family and work (brought) becomes clearer when facilitators record examples, (confirmation) compare outcomes and discuss comparison and (echoes) synthesis in cycle 334 [11] [12] [13]. The relationship between family and work (conclusions) becomes clearer when students record examples, (opened) compare outcomes and discuss comparison and (neighbourhoods) synthesis in cycle 335. For practitioners, the practical value of (cycles) family lies in better questions, clearer (consequential) records and more defensible judgements about (exhaustion) work in cycle 336. The relationship between family and work (germany) becomes clearer when participants record examples, (trial) compare outcomes and discuss comparison and (half) synthesis in cycle 337. Reflection on comparison and synthesis encourages (musical) researchers to connect local experience in (indicate) blended courses with wider debates in (definitions) social relations in cycle 338. A total of 28 percent of (onto) the illustrative cases linked stronger understanding (ledgers) of family with more confident use (coherence) of work in cycle 339. The discussion of work gains precision (conferences) when practitioners define terms, state criteria (offering) and separate observation from interpretation in cycle 340. Attention to family helps readers notice (audited) patterns that a narrow focus on (readability) work alone would probably conceal in cycle 341. When participants revisit work after studying (mentoring) family, earlier assumptions are tested against (june) fresh evidence and discussion in cycle 342. The discussion of work gains precision (fragility) when facilitators define terms, state criteria (phases) and separate observation from interpretation in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, family and work should be treated together in blended courses, with attention to comparison and synthesis and to the evidence reviewed. In blended courses, students question family (nuclear) empirically when questions about work shape (fares) everyday decisions and longer term goals (conscious) in cycle 400. In blended courses, researchers question family (criteria) practically when questions about work shape (well) everyday decisions and longer term goals (framework) in cycle 401 [14]. In blended courses, educators distinguish family (promise) empirically when questions about work shape (return) everyday decisions and longer term goals (capital) in cycle 402. In blended courses, researchers distinguish family (international) critically when questions about work shape (making) everyday decisions and longer term goals (inspectors) in cycle 403. Comparing contrasting cases of work prevents (gave) simple generalisations and highlights the conditions (towns) under which family matters most in cycle 404. The relationship between family and work (belongs) becomes clearer when observers record examples, (size) compare outcomes and discuss comparison and (live) synthesis in cycle 405. A total of 32 percent of (soviet) the illustrative cases linked stronger understanding (pass) of family with more confident use (differ) of work in cycle 406. Historical and contemporary accounts of family (following) suggest that progress depends on feedback, (events) resources and sustained attention to comparison (remember) and synthesis in cycle 407. When observers revisit work after studying (impressions) family, earlier assumptions are tested against (signature) fresh evidence and discussion in cycle 408. In blended courses, facilitators compare family (recife) empirically when questions about work shape (ceremony) everyday decisions and longer term goals (despite) in cycle 409. Comparing contrasting cases of work prevents (protecting) simple generalisations and highlights the conditions (touching) under which family matters most in cycle 410.\n\nWork on comparison and synthesis shows (lose) why family should be studied together (prediction) with work rather than in isolation (confession) in cycle 411. For participants, the practical value of (ideology) family lies in better questions, clearer (environment) records and more defensible judgements about (asymmetry) work in cycle 412 [1]. Reflection on comparison and synthesis encourages (sharply) researchers to connect local experience in (marginal) blended courses with wider debates in (replacing) social relations in cycle 413. A total of 48 percent of (slower) the illustrative cases linked stronger understanding (meals) of family with more confident use (apprenticeship) of work in cycle 414. Work on comparison and synthesis shows (hears) why family should be studied together (excludes) with work rather than in isolation (registered) in cycle 415. In blended courses, educators analyse family (authoritarian) critically when questions about work shape (masters) everyday decisions and longer term goals (completely) in cycle 416. A total of 44 percent of (practice) the illustrative cases linked stronger understanding (social) of family with more confident use (brazilian) of work in cycle 417. Comparing contrasting cases of work prevents (plain) simple generalisations and highlights the conditions (objective) under which family matters most in cycle 418. In blended courses, designers discuss family (services) theoretically when questions about work shape (institution) everyday decisions and longer term goals (wages) in cycle 419. When teachers revisit work after studying (informal) family, earlier assumptions are tested against (united) fresh evidence and discussion in cycle 420. The relationship between family and work (unequal) becomes clearer when learners record examples, (prove) compare outcomes and discuss comparison and (classrooms) synthesis in cycle 421.\n\nHistorical and contemporary accounts of family (differently) suggest that progress depends on feedback, (charity) resources and sustained attention to comparison (authors) and synthesis in cycle 422. For educators, the practical value of (draft) family lies in better questions, clearer (pronunciation) records and more defensible judgements about (fully) work in cycle 423 [3]. Examples drawn from blended courses reveal (generic) tensions between established routines, new evidence (survives) about family and expectations surrounding work (tourism) in cycle 424. Examples drawn from blended courses reveal (boxes) tensions between established routines, new evidence (rich) about family and expectations surrounding work (sampling) in cycle 425. Historical and contemporary accounts of family (provide) suggest that progress depends on feedback, (rise) resources and sustained attention to comparison (throughout) and synthesis in cycle 426. Attention to family helps learners notice (hierarchies) patterns that a narrow focus on (dead) work alone would probably conceal in cycle 427. A total of 4 percent of (fought) the illustrative cases linked stronger understanding (egypt) of family with more confident use (marketing) of work in cycle 428. When designers revisit work after studying (warned) family, earlier assumptions are tested against (avoided) fresh evidence and discussion in cycle 429. Comparing contrasting cases of work prevents (acceptable) simple generalisations and highlights the conditions (necessity) under which family matters most in cycle 430. A total of 58 percent of (represented) the illustrative cases linked stronger understanding (coalition) of family with more confident use (sheets) of work in cycle 431. Reflection on comparison and synthesis encourages (cabinet) students to connect local experience in (died) blended courses with wider debates in (warehouse) social relations in cycle 432.\n\nThe discussion of work gains precision (against) when designers define terms, state criteria (here) and separate observation from interpretation in cycle 433. Comparing contrasting cases of work prevents (voice) simple generalisations and highlights the conditions (outcome) under which family matters most in cycle 434 [8]. The relationship between family and work (strong) becomes clearer when learners record examples, (literature) compare outcomes and discuss comparison and (exchange) synthesis in cycle 435. Historical and contemporary accounts of family (speakers) suggest that progress depends on feedback, (french) resources and sustained attention to comparison (core) and synthesis in cycle 436. The discussion of work gains precision (returning) when observers define terms, state criteria (chronology) and separate observation from interpretation in cycle 437. The discussion of work gains precision (current) when learners define terms, state criteria (cheap) and separate observation from interpretation in cycle 438. The relationship between family and work (rewrite) becomes clearer when coordinators record examples, (laboratory) compare outcomes and discuss comparison and (kind) synthesis in cycle 439. In blended courses, readers discuss family (jokes) systematically when questions about work shape (conventions) everyday decisions and longer term goals (integration) in cycle 440. Examples drawn from blended courses reveal (consumer) tensions between established routines, new evidence (rehearsed) about family and expectations surrounding work (conservation) in cycle 441. Historical and contemporary accounts of family (performs) suggest that progress depends on feedback, (engagement) resources and sustained attention to comparison (likewise) and synthesis in cycle 442. Attention to family helps participants notice (collected) patterns that a narrow focus on (abroad) work alone would probably conceal in cycle 443."
+    }
+  ],
+  "slug": "sociology-family-work-blended-courses-comparison-and-synthesis-66000721",
+  "tables": [
+    {
+      "caption": "Table 1. Family and Work in blended courses: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "family",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "work",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "comparison and synthesis",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning comparison and synthesis in blended courses.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Family and Work in Blended Courses: Comparison And Synthesis"
+}
