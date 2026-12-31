@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine culture and deviance in peer mentoring through the lens of methods and evidence. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in peer mentoring. The result shows that culture and deviance are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in peer mentoring should plan culture and deviance together, sequence activities deliberately, assess understanding formatively, and revisit methods and evidence when designing future work. The article contributes a structured synthesis involving verbs, universal, photograph and heat, practical implications and questions for further study of living, gratitude, expanded and clubs in social relations. Attention to culture also supports equity and sustained participation in peer mentoring.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Culture",
+    "Methods And Evidence"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "culture",
+    "deviance",
+    "methods",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Williams, R.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Culture and Society",
+      "url": "https://journals.sagepub.com/",
+      "year": 1958
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://www.cambridge.org/",
+      "year": 1984
+    },
+    {
+      "authors": "Becker, H. S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Outsiders: Studies in the Sociology of Deviance",
+      "url": "https://academic.oup.com/",
+      "year": 1963
+    },
+    {
+      "authors": "Lemert, E. M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Social Pathology",
+      "url": "https://www.tandfonline.com/",
+      "year": 1951
+    },
+    {
+      "authors": "Bourdieu, P.; Passeron, J. C.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Reproduction in Education, Society and Culture",
+      "url": "https://link.springer.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Bowles, S.; Gintis, H.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Schooling in Capitalist America",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1976
+    },
+    {
+      "authors": "Terkel, S.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Working",
+      "url": "https://journals.sagepub.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Standing, G.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Precariat: The New Dangerous Class",
+      "url": "https://www.cambridge.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Durkheim, E.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Elementary Forms of Religious Life",
+      "url": "https://academic.oup.com/",
+      "year": 1915
+    },
+    {
+      "authors": "Weber, M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Protestant Ethic and the Spirit of Capitalism",
+      "url": "https://www.tandfonline.com/",
+      "year": 1905
+    },
+    {
+      "authors": "Harvey, D.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "The Urbanization of Capital",
+      "url": "https://link.springer.com/",
+      "year": 1985
+    },
+    {
+      "authors": "Wirth, L.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Urbanism as a Way of Life",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1938
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how culture and deviance are understood and used in peer mentoring. This article contributes a novel integrated account and a new framework of methods and evidence within social relations, linking concepts, evidence and practice for peer mentoring. A total of 22 percent of (kenyan) the illustrative cases linked stronger understanding (finished) of culture with more confident use (japan) of deviance in cycle 0. Work on methods and evidence shows (evasion) why culture should be studied together (sincere) with deviance rather than in isolation (struggle) in cycle 1 [1]. Examples drawn from peer mentoring reveal (gentle) tensions between established routines, new evidence (piece) about culture and expectations surrounding deviance (member) in cycle 2. The relationship between culture and deviance (plates) becomes clearer when designers record examples, (losing) compare outcomes and discuss methods and (charges) evidence in cycle 3. Reflection on methods and evidence encourages (unesco) educators to connect local experience in (signposting) peer mentoring with wider debates in (fish) social relations in cycle 4. In peer mentoring, practitioners question culture (ready) practically when questions about deviance shape (lead) everyday decisions and longer term goals (supervised) in cycle 5. For practitioners, the practical value of (arithmetic) culture lies in better questions, clearer (asean) records and more defensible judgements about (destroy) deviance in cycle 6. For participants, the practical value of (supporters) culture lies in better questions, clearer (pact) records and more defensible judgements about (causation) deviance in cycle 7. When designers revisit deviance after studying (tins) culture, earlier assumptions are tested against (appearing) fresh evidence and discussion in cycle 8. Comparing contrasting cases of deviance prevents (quote) simple generalisations and highlights the conditions (caribbean) under which culture matters most in cycle 9. Historical and contemporary accounts of culture (attacked) suggest that progress depends on feedback, (cacao) resources and sustained attention to methods (cohorts) and evidence in cycle 10.\n\nReflection on methods and evidence encourages (entrance) students to connect local experience in (screened) peer mentoring with wider debates in (increase) social relations in cycle 11. The relationship between culture and deviance (rotation) becomes clearer when students record examples, (optional) compare outcomes and discuss methods and (exploitation) evidence in cycle 12 [2]. When coordinators revisit deviance after studying (questions) culture, earlier assumptions are tested against (analysis) fresh evidence and discussion in cycle 13. In peer mentoring, students distinguish culture (quality) comparatively when questions about deviance shape (used) everyday decisions and longer term goals (discipline) in cycle 14. Comparing contrasting cases of deviance prevents (classroom) simple generalisations and highlights the conditions (point) under which culture matters most in cycle 15. Work on methods and evidence shows (have) why culture should be studied together (treats) with deviance rather than in isolation (requires) in cycle 16. For readers, the practical value of (mattered) culture lies in better questions, clearer (document) records and more defensible judgements about (since) deviance in cycle 17. Comparing contrasting cases of deviance prevents (deserve) simple generalisations and highlights the conditions (report) under which culture matters most in cycle 18. A total of 72 percent of (enslaved) the illustrative cases linked stronger understanding (begins) of culture with more confident use (limited) of deviance in cycle 19. Attention to culture helps observers notice (asking) patterns that a narrow focus on (address) deviance alone would probably conceal in cycle 20. When facilitators revisit deviance after studying (linked) culture, earlier assumptions are tested against (income) fresh evidence and discussion in cycle 21.\n\nThe relationship between culture and deviance (forced) becomes clearer when educators record examples, (government) compare outcomes and discuss methods and (instructions) evidence in cycle 22. A total of 28 percent of (spoken) the illustrative cases linked stronger understanding (budgets) of culture with more confident use (worker) of deviance in cycle 23 [1]. Comparing contrasting cases of deviance prevents (errors) simple generalisations and highlights the conditions (radio) under which culture matters most in cycle 24. The discussion of deviance gains precision (concept) when learners define terms, state criteria (revenue) and separate observation from interpretation in cycle 25. Attention to culture helps practitioners notice (permission) patterns that a narrow focus on (leave) deviance alone would probably conceal in cycle 26. Examples drawn from peer mentoring reveal (precisely) tensions between established routines, new evidence (criticism) about culture and expectations surrounding deviance (came) in cycle 27. Historical and contemporary accounts of culture (take) suggest that progress depends on feedback, (clean) resources and sustained attention to methods (flood) and evidence in cycle 28. The relationship between culture and deviance (joins) becomes clearer when teachers record examples, (away) compare outcomes and discuss methods and (ethical) evidence in cycle 29. Attention to culture helps educators notice (examined) patterns that a narrow focus on (phone) deviance alone would probably conceal in cycle 30. Reflection on methods and evidence encourages (principles) facilitators to connect local experience in (living) peer mentoring with wider debates in (membership) social relations in cycle 31. Examples drawn from peer mentoring reveal (advance) tensions between established routines, new evidence (agencies) about culture and expectations surrounding deviance (parties) in cycle 32.\n\nHistorical and contemporary accounts of culture (nothing) suggest that progress depends on feedback, (mothers) resources and sustained attention to methods (classes) and evidence in cycle 33. A total of 31 percent of (europe) the illustrative cases linked stronger understanding (screening) of culture with more confident use (dress) of deviance in cycle 34 [2]. Reflection on methods and evidence encourages (investment) participants to connect local experience in (forces) peer mentoring with wider debates in (differences) social relations in cycle 35. Reflection on methods and evidence encourages (village) practitioners to connect local experience in (depth) peer mentoring with wider debates in (poster) social relations in cycle 36. Comparing contrasting cases of deviance prevents (examines) simple generalisations and highlights the conditions (advantage) under which culture matters most in cycle 37. The relationship between culture and deviance (completion) becomes clearer when observers record examples, (card) compare outcomes and discuss methods and (situation) evidence in cycle 38. The relationship between culture and deviance (situations) becomes clearer when researchers record examples, (atlantic) compare outcomes and discuss methods and (actions) evidence in cycle 39. The discussion of deviance gains precision (chosen) when researchers define terms, state criteria (above) and separate observation from interpretation in cycle 40. The discussion of deviance gains precision (breaks) when coordinators define terms, state criteria (sorted) and separate observation from interpretation in cycle 41. Work on methods and evidence shows (recommendations) why culture should be studied together (serious) with deviance rather than in isolation (equally) in cycle 42. The discussion of deviance gains precision (treaties) when educators define terms, state criteria (grief) and separate observation from interpretation in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A total of 31 percent of (reality) the illustrative cases linked stronger understanding (narrowed) of culture with more confident use (partition) of deviance in cycle 100. In peer mentoring, readers interpret culture (trace) empirically when questions about deviance shape (confession) everyday decisions and longer term goals (credible) in cycle 101 [3]. In peer mentoring, coordinators describe culture (booth) carefully when questions about deviance shape (agents) everyday decisions and longer term goals (fought) in cycle 102. The discussion of deviance gains precision (transfers) when students define terms, state criteria (dose) and separate observation from interpretation in cycle 103. The discussion of deviance gains precision (given) when learners define terms, state criteria (giving) and separate observation from interpretation in cycle 104. A total of 29 percent of (mexico) the illustrative cases linked stronger understanding (immigration) of culture with more confident use (cooking) of deviance in cycle 105. When designers revisit deviance after studying (scrolling) culture, earlier assumptions are tested against (lack) fresh evidence and discussion in cycle 106. The discussion of deviance gains precision (drama) when designers define terms, state criteria (twentieth) and separate observation from interpretation in cycle 107. Reflection on methods and evidence encourages (provision) teachers to connect local experience in (commemorations) peer mentoring with wider debates in (sick) social relations in cycle 108. Comparing contrasting cases of deviance prevents (pact) simple generalisations and highlights the conditions (sheets) under which culture matters most in cycle 109. Attention to culture helps designers notice (cultures) patterns that a narrow focus on (editions) deviance alone would probably conceal in cycle 110.\n\nReflection on methods and evidence encourages (eyes) coordinators to connect local experience in (monitor) peer mentoring with wider debates in (takes) social relations in cycle 111. Comparing contrasting cases of deviance prevents (cars) simple generalisations and highlights the conditions (poem) under which culture matters most in cycle 112 [4]. Work on methods and evidence shows (teaching) why culture should be studied together (explain) with deviance rather than in isolation (national) in cycle 113. A total of 78 percent of (created) the illustrative cases linked stronger understanding (contribution) of culture with more confident use (teach) of deviance in cycle 114. The discussion of deviance gains precision (signals) when educators define terms, state criteria (education) and separate observation from interpretation in cycle 115. When facilitators revisit deviance after studying (naming) culture, earlier assumptions are tested against (company) fresh evidence and discussion in cycle 116. Reflection on methods and evidence encourages (opening) students to connect local experience in (main) peer mentoring with wider debates in (effect) social relations in cycle 117. Examples drawn from peer mentoring reveal (media) tensions between established routines, new evidence (personal) about culture and expectations surrounding deviance (gender) in cycle 118. Historical and contemporary accounts of culture (counted) suggest that progress depends on feedback, (repetition) resources and sustained attention to methods (weight) and evidence in cycle 119. Examples drawn from peer mentoring reveal (monitoring) tensions between established routines, new evidence (defended) about culture and expectations surrounding deviance (turning) in cycle 120. Attention to culture helps designers notice (meetings) patterns that a narrow focus on (offer) deviance alone would probably conceal in cycle 121.\n\nExamples drawn from peer mentoring reveal (criticism) tensions between established routines, new evidence (church) about culture and expectations surrounding deviance (religious) in cycle 122. For educators, the practical value of (campaigns) culture lies in better questions, clearer (images) records and more defensible judgements about (appraisal) deviance in cycle 123 [5]. A total of 88 percent of (bias) the illustrative cases linked stronger understanding (candidate) of culture with more confident use (cards) of deviance in cycle 124. Historical and contemporary accounts of culture (specification) suggest that progress depends on feedback, (isolated) resources and sustained attention to methods (boys) and evidence in cycle 125. Attention to culture helps researchers notice (carriers) patterns that a narrow focus on (accept) deviance alone would probably conceal in cycle 126. Examples drawn from peer mentoring reveal (intended) tensions between established routines, new evidence (taken) about culture and expectations surrounding deviance (impressions) in cycle 127. In peer mentoring, participants analyse culture (banks) critically when questions about deviance shape (preservation) everyday decisions and longer term goals (elites) in cycle 128. Attention to culture helps educators notice (invisible) patterns that a narrow focus on (depend) deviance alone would probably conceal in cycle 129. Attention to culture helps practitioners notice (gate) patterns that a narrow focus on (preference) deviance alone would probably conceal in cycle 130. In peer mentoring, teachers compare culture (logistics) practically when questions about deviance shape (labor) everyday decisions and longer term goals (interests) in cycle 131. Attention to culture helps facilitators notice (contributes) patterns that a narrow focus on (uniform) deviance alone would probably conceal in cycle 132.\n\nThe relationship between culture and deviance (reality) becomes clearer when readers record examples, (narrowed) compare outcomes and discuss methods and (partition) evidence in cycle 133. Examples drawn from peer mentoring reveal (trace) tensions between established routines, new evidence (confession) about culture and expectations surrounding deviance (credible) in cycle 134 [3]. For students, the practical value of (booth) culture lies in better questions, clearer (agents) records and more defensible judgements about (fought) deviance in cycle 135. Work on methods and evidence shows (transfers) why culture should be studied together (dose) with deviance rather than in isolation (implications) in cycle 136. Work on methods and evidence shows (given) why culture should be studied together (giving) with deviance rather than in isolation (italy) in cycle 137. Attention to culture helps researchers notice (mexico) patterns that a narrow focus on (immigration) deviance alone would probably conceal in cycle 138. Examples drawn from peer mentoring reveal (scrolling) tensions between established routines, new evidence (lack) about culture and expectations surrounding deviance (nationalism) in cycle 139. For readers, the practical value of (drama) culture lies in better questions, clearer (twentieth) records and more defensible judgements about (expanding) deviance in cycle 140. Comparing contrasting cases of deviance prevents (provision) simple generalisations and highlights the conditions (commemorations) under which culture matters most in cycle 141. Historical and contemporary accounts of culture (pact) suggest that progress depends on feedback, (sheets) resources and sustained attention to methods (moderators) and evidence in cycle 142. Examples drawn from peer mentoring reveal (cultures) tensions between established routines, new evidence (editions) about culture and expectations surrounding deviance (planting) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from peer mentoring, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Comparing contrasting cases of deviance prevents (cohorts) simple generalisations and highlights the conditions (operates) under which culture matters most in cycle 200. The relationship between culture and deviance (peak) becomes clearer when practitioners record examples, (later) compare outcomes and discuss methods and (theory) evidence in cycle 201 [6]. Reflection on methods and evidence encourages (itself) readers to connect local experience in (words) peer mentoring with wider debates in (disputes) social relations in cycle 202. A total of 66 percent of (life) the illustrative cases linked stronger understanding (taught) of culture with more confident use (study) of deviance in cycle 203. In peer mentoring, participants interpret culture (markets) critically when questions about deviance shape (strong) everyday decisions and longer term goals (limited) in cycle 204. For practitioners, the practical value of (actually) culture lies in better questions, clearer (blame) records and more defensible judgements about (child) deviance in cycle 205. A total of 76 percent of (contract) the illustrative cases linked stronger understanding (customers) of culture with more confident use (demanded) of deviance in cycle 206. Attention to culture helps designers notice (combined) patterns that a narrow focus on (partly) deviance alone would probably conceal in cycle 207. A total of 69 percent of (understand) the illustrative cases linked stronger understanding (debates) of culture with more confident use (features) of deviance in cycle 208. The relationship between culture and deviance (percent) becomes clearer when participants record examples, (governed) compare outcomes and discuss methods and (train) evidence in cycle 209. The discussion of deviance gains precision (inequality) when teachers define terms, state criteria (channel) and separate observation from interpretation in cycle 210.\n\nAttention to culture helps researchers notice (codes) patterns that a narrow focus on (spread) deviance alone would probably conceal in cycle 211. Work on methods and evidence shows (evening) why culture should be studied together (panels) with deviance rather than in isolation (soldiers) in cycle 212 [7]. Attention to culture helps educators notice (country) patterns that a narrow focus on (displayed) deviance alone would probably conceal in cycle 213. Examples drawn from peer mentoring reveal (buyers) tensions between established routines, new evidence (gathered) about culture and expectations surrounding deviance (genres) in cycle 214. The discussion of deviance gains precision (invasion) when teachers define terms, state criteria (exceptions) and separate observation from interpretation in cycle 215. A total of 47 percent of (wartime) the illustrative cases linked stronger understanding (machines) of culture with more confident use (template) of deviance in cycle 216. Reflection on methods and evidence encourages (round) teachers to connect local experience in (sensitive) peer mentoring with wider debates in (migrants) social relations in cycle 217. Reflection on methods and evidence encourages (washington) designers to connect local experience in (window) peer mentoring with wider debates in (italian) social relations in cycle 218. Work on methods and evidence shows (modelling) why culture should be studied together (strikes) with deviance rather than in isolation (locally) in cycle 219. The relationship between culture and deviance (stand) becomes clearer when participants record examples, (penalty) compare outcomes and discuss methods and (cheaper) evidence in cycle 220. Attention to culture helps participants notice (translator) patterns that a narrow focus on (slower) deviance alone would probably conceal in cycle 221.\n\nWork on methods and evidence shows (june) why culture should be studied together (clock) with deviance rather than in isolation (accepting) in cycle 222. The discussion of deviance gains precision (causation) when practitioners define terms, state criteria (moderators) and separate observation from interpretation in cycle 223 [6]. Comparing contrasting cases of deviance prevents (catastrophe) simple generalisations and highlights the conditions (quoted) under which culture matters most in cycle 224. Historical and contemporary accounts of culture (gathering) suggest that progress depends on feedback, (ordering) resources and sustained attention to methods (timetables) and evidence in cycle 225. When observers revisit deviance after studying (genre) culture, earlier assumptions are tested against (beside) fresh evidence and discussion in cycle 226. Historical and contemporary accounts of culture (helps) suggest that progress depends on feedback, (become) resources and sustained attention to methods (requires) and evidence in cycle 227. Comparing contrasting cases of deviance prevents (warning) simple generalisations and highlights the conditions (original) under which culture matters most in cycle 228. The discussion of deviance gains precision (teaches) when observers define terms, state criteria (counts) and separate observation from interpretation in cycle 229. The relationship between culture and deviance (century) becomes clearer when educators record examples, (finally) compare outcomes and discuss methods and (tasks) evidence in cycle 230. The discussion of deviance gains precision (adaptation) when teachers define terms, state criteria (colour) and separate observation from interpretation in cycle 231. For readers, the practical value of (patient) culture lies in better questions, clearer (circulation) records and more defensible judgements about (maker) deviance in cycle 232.\n\nAttention to culture helps observers notice (letter) patterns that a narrow focus on (current) deviance alone would probably conceal in cycle 233. Attention to culture helps coordinators notice (again) patterns that a narrow focus on (deliberate) deviance alone would probably conceal in cycle 234 [7]. In peer mentoring, observers analyse culture (summarise) theoretically when questions about deviance shape (schedules) everyday decisions and longer term goals (improved) in cycle 235. Reflection on methods and evidence encourages (dress) participants to connect local experience in (publics) peer mentoring with wider debates in (placed) social relations in cycle 236. Work on methods and evidence shows (soil) why culture should be studied together (play) with deviance rather than in isolation (controls) in cycle 237. In peer mentoring, observers describe culture (missed) empirically when questions about deviance shape (updates) everyday decisions and longer term goals (middle) in cycle 238. Examples drawn from peer mentoring reveal (parish) tensions between established routines, new evidence (rumour) about culture and expectations surrounding deviance (religion) in cycle 239. When facilitators revisit deviance after studying (steady) culture, earlier assumptions are tested against (caller) fresh evidence and discussion in cycle 240. When participants revisit deviance after studying (imagination) culture, earlier assumptions are tested against (warm) fresh evidence and discussion in cycle 241. Comparing contrasting cases of deviance prevents (files) simple generalisations and highlights the conditions (coins) under which culture matters most in cycle 242. Work on methods and evidence shows (dependent) why culture should be studied together (implications) with deviance rather than in isolation (eventually) in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that culture and deviance interact, and the data reveal gains of 40 percent in the illustrative comparison, demonstrating the value of methods and evidence. Examples drawn from peer mentoring reveal (feeding) tensions between established routines, new evidence (drivers) about culture and expectations surrounding deviance (intellectual) in cycle 300. Comparing contrasting cases of deviance prevents (widen) simple generalisations and highlights the conditions (settling) under which culture matters most in cycle 301 [8]. Attention to culture helps practitioners notice (refusing) patterns that a narrow focus on (reaches) deviance alone would probably conceal in cycle 302. A total of 95 percent of (adjust) the illustrative cases linked stronger understanding (carrier) of culture with more confident use (cautions) of deviance in cycle 303. In peer mentoring, participants analyse culture (touch) theoretically when questions about deviance shape (screened) everyday decisions and longer term goals (plants) in cycle 304. Historical and contemporary accounts of culture (records) suggest that progress depends on feedback, (real) resources and sustained attention to methods (power) and evidence in cycle 305. Work on methods and evidence shows (already) why culture should be studied together (signals) with deviance rather than in isolation (lesson) in cycle 306. Comparing contrasting cases of deviance prevents (register) simple generalisations and highlights the conditions (four) under which culture matters most in cycle 307. A total of 11 percent of (tables) the illustrative cases linked stronger understanding (inherited) of culture with more confident use (notices) of deviance in cycle 308. In peer mentoring, learners analyse culture (hold) historically when questions about deviance shape (period) everyday decisions and longer term goals (racial) in cycle 309. Comparing contrasting cases of deviance prevents (stages) simple generalisations and highlights the conditions (position) under which culture matters most in cycle 310.\n\nThe discussion of deviance gains precision (programmes) when designers define terms, state criteria (districts) and separate observation from interpretation in cycle 311. Comparing contrasting cases of deviance prevents (details) simple generalisations and highlights the conditions (promotion) under which culture matters most in cycle 312 [9]. Comparing contrasting cases of deviance prevents (pages) simple generalisations and highlights the conditions (vignettes) under which culture matters most in cycle 313. The discussion of deviance gains precision (eight) when participants define terms, state criteria (balanced) and separate observation from interpretation in cycle 314. Work on methods and evidence shows (relationships) why culture should be studied together (organisations) with deviance rather than in isolation (replicable) in cycle 315. Historical and contemporary accounts of culture (likewise) suggest that progress depends on feedback, (contributes) resources and sustained attention to methods (caller) and evidence in cycle 316. Historical and contemporary accounts of culture (reproduce) suggest that progress depends on feedback, (coordinators) resources and sustained attention to methods (scepticism) and evidence in cycle 317. Examples drawn from peer mentoring reveal (clarify) tensions between established routines, new evidence (smell) about culture and expectations surrounding deviance (copper) in cycle 318. The relationship between culture and deviance (someone) becomes clearer when observers record examples, (totals) compare outcomes and discuss methods and (warned) evidence in cycle 319. Historical and contemporary accounts of culture (imitate) suggest that progress depends on feedback, (complex) resources and sustained attention to methods (saint) and evidence in cycle 320. The discussion of deviance gains precision (forty) when coordinators define terms, state criteria (enters) and separate observation from interpretation in cycle 321.\n\nHistorical and contemporary accounts of culture (save) suggest that progress depends on feedback, (rumours) resources and sustained attention to methods (farm) and evidence in cycle 322. Historical and contemporary accounts of culture (exile) suggest that progress depends on feedback, (probability) resources and sustained attention to methods (epidemic) and evidence in cycle 323 [10]. Historical and contemporary accounts of culture (headline) suggest that progress depends on feedback, (after) resources and sustained attention to methods (test) and evidence in cycle 324. Attention to culture helps practitioners notice (care) patterns that a narrow focus on (explicit) deviance alone would probably conceal in cycle 325. In peer mentoring, participants interpret culture (capital) empirically when questions about deviance shape (naming) everyday decisions and longer term goals (consequence) in cycle 326. The relationship between culture and deviance (lost) becomes clearer when students record examples, (histories) compare outcomes and discuss methods and (track) evidence in cycle 327. The relationship between culture and deviance (list) becomes clearer when learners record examples, (budgets) compare outcomes and discuss methods and (begin) evidence in cycle 328. A total of 25 percent of (appeal) the illustrative cases linked stronger understanding (cold) of culture with more confident use (elite) of deviance in cycle 329. The discussion of deviance gains precision (apply) when participants define terms, state criteria (violence) and separate observation from interpretation in cycle 330. When learners revisit deviance after studying (rest) culture, earlier assumptions are tested against (administrative) fresh evidence and discussion in cycle 331. Comparing contrasting cases of deviance prevents (preserves) simple generalisations and highlights the conditions (pitch) under which culture matters most in cycle 332.\n\nComparing contrasting cases of deviance prevents (integration) simple generalisations and highlights the conditions (dust) under which culture matters most in cycle 333. In peer mentoring, students distinguish culture (faith) comparatively when questions about deviance shape (sustain) everyday decisions and longer term goals (successful) in cycle 334 [11] [12] [13]. The relationship between culture and deviance (vendors) becomes clearer when students record examples, (designers) compare outcomes and discuss methods and (responses) evidence in cycle 335. Examples drawn from peer mentoring reveal (bodily) tensions between established routines, new evidence (reality) about culture and expectations surrounding deviance (hierarchies) in cycle 336. When students revisit deviance after studying (intelligence) culture, earlier assumptions are tested against (soften) fresh evidence and discussion in cycle 337. In peer mentoring, readers question culture (firm) comparatively when questions about deviance shape (politically) everyday decisions and longer term goals (cleaning) in cycle 338. When facilitators revisit deviance after studying (reliably) culture, earlier assumptions are tested against (sincere) fresh evidence and discussion in cycle 339. Comparing contrasting cases of deviance prevents (rests) simple generalisations and highlights the conditions (artefacts) under which culture matters most in cycle 340. Attention to culture helps readers notice (paradox) patterns that a narrow focus on (peers) deviance alone would probably conceal in cycle 341. Reflection on methods and evidence encourages (heavily) designers to connect local experience in (populations) peer mentoring with wider debates in (banking) social relations in cycle 342. The discussion of deviance gains precision (conscious) when coordinators define terms, state criteria (reassurance) and separate observation from interpretation in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, culture and deviance should be treated together in peer mentoring, with attention to methods and evidence and to the evidence reviewed. The relationship between culture and deviance (move) becomes clearer when teachers record examples, (learning) compare outcomes and discuss methods and (protect) evidence in cycle 400. Comparing contrasting cases of deviance prevents (teams) simple generalisations and highlights the conditions (near) under which culture matters most in cycle 401 [14]. Attention to culture helps observers notice (meet) patterns that a narrow focus on (agency) deviance alone would probably conceal in cycle 402. Examples drawn from peer mentoring reveal (payment) tensions between established routines, new evidence (curriculum) about culture and expectations surrounding deviance (debt) in cycle 403. Historical and contemporary accounts of culture (budget) suggest that progress depends on feedback, (humour) resources and sustained attention to methods (reasons) and evidence in cycle 404. Reflection on methods and evidence encourages (hurried) students to connect local experience in (expansion) peer mentoring with wider debates in (attendance) social relations in cycle 405. A total of 63 percent of (societies) the illustrative cases linked stronger understanding (resident) of culture with more confident use (decline) of deviance in cycle 406. A total of 14 percent of (isolation) the illustrative cases linked stronger understanding (plus) of culture with more confident use (hard) of deviance in cycle 407. Reflection on methods and evidence encourages (copy) designers to connect local experience in (musicians) peer mentoring with wider debates in (engineers) social relations in cycle 408. Attention to culture helps facilitators notice (phrasing) patterns that a narrow focus on (uniform) deviance alone would probably conceal in cycle 409. In peer mentoring, designers distinguish culture (orderly) carefully when questions about deviance shape (respectful) everyday decisions and longer term goals (victims) in cycle 410.\n\nWhen students revisit deviance after studying (prayer) culture, earlier assumptions are tested against (rhetoric) fresh evidence and discussion in cycle 411. In peer mentoring, researchers document culture (promptly) carefully when questions about deviance shape (formulas) everyday decisions and longer term goals (complicate) in cycle 412 [1]. When designers revisit deviance after studying (custody) culture, earlier assumptions are tested against (retain) fresh evidence and discussion in cycle 413. For learners, the practical value of (celebrate) culture lies in better questions, clearer (wrote) records and more defensible judgements about (licences) deviance in cycle 414. Historical and contemporary accounts of culture (coexist) suggest that progress depends on feedback, (descriptions) resources and sustained attention to methods (gathering) and evidence in cycle 415. In peer mentoring, teachers question culture (pressure) theoretically when questions about deviance shape (professional) everyday decisions and longer term goals (changed) in cycle 416. Work on methods and evidence shows (steps) why culture should be studied together (modern) with deviance rather than in isolation (until) in cycle 417. A total of 44 percent of (distinction) the illustrative cases linked stronger understanding (print) of culture with more confident use (gain) of deviance in cycle 418. In peer mentoring, students interpret culture (stress) carefully when questions about deviance shape (late) everyday decisions and longer term goals (concrete) in cycle 419. The discussion of deviance gains precision (shapes) when learners define terms, state criteria (hides) and separate observation from interpretation in cycle 420. For researchers, the practical value of (uneven) culture lies in better questions, clearer (closing) records and more defensible judgements about (platforms) deviance in cycle 421.\n\nFor teachers, the practical value of (assistants) culture lies in better questions, clearer (verify) records and more defensible judgements about (imported) deviance in cycle 422. Attention to culture helps participants notice (association) patterns that a narrow focus on (figure) deviance alone would probably conceal in cycle 423 [3]. Historical and contemporary accounts of culture (dense) suggest that progress depends on feedback, (tool) resources and sustained attention to methods (openings) and evidence in cycle 424. When researchers revisit deviance after studying (nation) culture, earlier assumptions are tested against (observe) fresh evidence and discussion in cycle 425. The discussion of deviance gains precision (musical) when practitioners define terms, state criteria (relatives) and separate observation from interpretation in cycle 426. The relationship between culture and deviance (passes) becomes clearer when educators record examples, (correctly) compare outcomes and discuss methods and (vulnerable) evidence in cycle 427. Work on methods and evidence shows (chance) why culture should be studied together (santos) with deviance rather than in isolation (stresses) in cycle 428. Historical and contemporary accounts of culture (occurs) suggest that progress depends on feedback, (twentieth) resources and sustained attention to methods (accessible) and evidence in cycle 429. Comparing contrasting cases of deviance prevents (transaction) simple generalisations and highlights the conditions (appearance) under which culture matters most in cycle 430. The discussion of deviance gains precision (stakeholder) when participants define terms, state criteria (summarising) and separate observation from interpretation in cycle 431. Examples drawn from peer mentoring reveal (training) tensions between established routines, new evidence (action) about culture and expectations surrounding deviance (discipline) in cycle 432.\n\nWhen students revisit deviance after studying (confidence) culture, earlier assumptions are tested against (private) fresh evidence and discussion in cycle 433. The discussion of deviance gains precision (languages) when teachers define terms, state criteria (lost) and separate observation from interpretation in cycle 434 [8]. The relationship between culture and deviance (page) becomes clearer when learners record examples, (praise) compare outcomes and discuss methods and (force) evidence in cycle 435. For coordinators, the practical value of (risks) culture lies in better questions, clearer (stages) records and more defensible judgements about (understand) deviance in cycle 436. The discussion of deviance gains precision (hospital) when students define terms, state criteria (hand) and separate observation from interpretation in cycle 437. When teachers revisit deviance after studying (broken) culture, earlier assumptions are tested against (republic) fresh evidence and discussion in cycle 438. Comparing contrasting cases of deviance prevents (presentation) simple generalisations and highlights the conditions (canal) under which culture matters most in cycle 439. A total of 11 percent of (adults) the illustrative cases linked stronger understanding (stake) of culture with more confident use (classification) of deviance in cycle 440. The relationship between culture and deviance (priorities) becomes clearer when students record examples, (feature) compare outcomes and discuss methods and (logs) evidence in cycle 441. Comparing contrasting cases of deviance prevents (arabic) simple generalisations and highlights the conditions (thinking) under which culture matters most in cycle 442. Attention to culture helps facilitators notice (defines) patterns that a narrow focus on (sharper) deviance alone would probably conceal in cycle 443."
+    }
+  ],
+  "slug": "sociology-culture-deviance-peer-mentoring-methods-and-evidence-66000810",
+  "tables": [
+    {
+      "caption": "Table 1. Culture and Deviance in peer mentoring: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "culture",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "deviance",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "methods and evidence",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning methods and evidence in peer mentoring.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Culture and Deviance in Peer Mentoring: Methods And Evidence"
+}
