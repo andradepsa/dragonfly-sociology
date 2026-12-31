@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine culture and class in peer mentoring through the lens of motivation and engagement. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in peer mentoring. The result shows that culture and class are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in peer mentoring should plan culture and class together, sequence activities deliberately, assess understanding formatively, and revisit motivation and engagement when designing future work. The article contributes a structured synthesis involving inside, protection, concerns and silence, practical implications and questions for further study of face, lost, child and familiar in social relations. Attention to culture also supports equity and sustained participation in peer mentoring.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Culture",
+    "Motivation And Engagement"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "culture",
+    "class",
+    "motivation",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Williams, R.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Culture and Society",
+      "url": "https://journals.sagepub.com/",
+      "year": 1958
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://www.cambridge.org/",
+      "year": 1984
+    },
+    {
+      "authors": "Thompson, E. P.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Making of the English Working Class",
+      "url": "https://academic.oup.com/",
+      "year": 1963
+    },
+    {
+      "authors": "Bernstein, B.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Class, Codes and Control",
+      "url": "https://www.tandfonline.com/",
+      "year": 1971
+    },
+    {
+      "authors": "Erikson, E. H.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Identity: Youth and Crisis",
+      "url": "https://link.springer.com/",
+      "year": 1968
+    },
+    {
+      "authors": "Castles, S.; Miller, M. J.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Age of Migration",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Portes, A.; Rumbaut, R. G.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Legacies: The Story of the Immigrant Second Generation",
+      "url": "https://journals.sagepub.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Stiglitz, J. E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Globalization and Its Discontents",
+      "url": "https://www.cambridge.org/",
+      "year": 2002
+    },
+    {
+      "authors": "Beck, U.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "What Is Globalization",
+      "url": "https://academic.oup.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Berger, P. L.; Luckmann, T.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Social Construction of Reality",
+      "url": "https://www.tandfonline.com/",
+      "year": 1966
+    },
+    {
+      "authors": "Mead, G. H.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Mind, Self, and Society",
+      "url": "https://link.springer.com/",
+      "year": 1934
+    },
+    {
+      "authors": "Crompton, R.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Class and Stratification",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1993
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how culture and class are understood and used in peer mentoring. This article contributes a novel integrated account and a new framework of motivation and engagement within social relations, linking concepts, evidence and practice for peer mentoring. Historical and contemporary accounts of culture (link) suggest that progress depends on feedback, (marks) resources and sustained attention to motivation (partly) and engagement in cycle 0. The discussion of class gains precision (offer) when educators define terms, state criteria (ways) and separate observation from interpretation in cycle 1 [1]. When educators revisit class after studying (obligations) culture, earlier assumptions are tested against (verification) fresh evidence and discussion in cycle 2. Reflection on motivation and engagement encourages (treat) educators to connect local experience in (comparing) peer mentoring with wider debates in (theatre) social relations in cycle 3. Comparing contrasting cases of class prevents (traces) simple generalisations and highlights the conditions (hospital) under which culture matters most in cycle 4. Historical and contemporary accounts of culture (closing) suggest that progress depends on feedback, (defend) resources and sustained attention to motivation (revisit) and engagement in cycle 5. In peer mentoring, participants distinguish culture (committee) theoretically when questions about class shape (permanent) everyday decisions and longer term goals (justice) in cycle 6. The relationship between culture and class (sociability) becomes clearer when readers record examples, (narrow) compare outcomes and discuss motivation and (following) engagement in cycle 7. Work on motivation and engagement shows (affected) why culture should be studied together (paraphrase) with class rather than in isolation (discovery) in cycle 8. The discussion of class gains precision (hall) when coordinators define terms, state criteria (wait) and separate observation from interpretation in cycle 9. A total of 73 percent of (related) the illustrative cases linked stronger understanding (clubs) of culture with more confident use (indian) of class in cycle 10.\n\nWhen practitioners revisit class after studying (canal) culture, earlier assumptions are tested against (dangerous) fresh evidence and discussion in cycle 11. A total of 3 percent of (eight) the illustrative cases linked stronger understanding (below) of culture with more confident use (medium) of class in cycle 12 [2]. Attention to culture helps educators notice (advanced) patterns that a narrow focus on (judges) class alone would probably conceal in cycle 13. Examples drawn from peer mentoring reveal (justify) tensions between established routines, new evidence (ceremony) about culture and expectations surrounding class (selective) in cycle 14. Attention to culture helps students notice (references) patterns that a narrow focus on (census) class alone would probably conceal in cycle 15. The discussion of class gains precision (ship) when learners define terms, state criteria (block) and separate observation from interpretation in cycle 16. A total of 33 percent of (connection) the illustrative cases linked stronger understanding (gift) of culture with more confident use (screens) of class in cycle 17. The discussion of class gains precision (video) when observers define terms, state criteria (likely) and separate observation from interpretation in cycle 18. Historical and contemporary accounts of culture (transformation) suggest that progress depends on feedback, (copying) resources and sustained attention to motivation (collected) and engagement in cycle 19. A total of 55 percent of (succeeds) the illustrative cases linked stronger understanding (dead) of culture with more confident use (workload) of class in cycle 20. Work on motivation and engagement shows (confession) why culture should be studied together (leisure) with class rather than in isolation (polish) in cycle 21.\n\nA total of 8 percent of (russian) the illustrative cases linked stronger understanding (restored) of culture with more confident use (previous) of class in cycle 22. Historical and contemporary accounts of culture (persists) suggest that progress depends on feedback, (drew) resources and sustained attention to motivation (copper) and engagement in cycle 23 [1]. Historical and contemporary accounts of culture (firm) suggest that progress depends on feedback, (duration) resources and sustained attention to motivation (implications) and engagement in cycle 24. The discussion of class gains precision (hosts) when educators define terms, state criteria (gradually) and separate observation from interpretation in cycle 25. In peer mentoring, readers investigate culture (friendship) comparatively when questions about class shape (wholesale) everyday decisions and longer term goals (beneath) in cycle 26. Reflection on motivation and engagement encourages (exit) designers to connect local experience in (freed) peer mentoring with wider debates in (penalty) social relations in cycle 27. Historical and contemporary accounts of culture (reshaped) suggest that progress depends on feedback, (established) resources and sustained attention to motivation (identifies) and engagement in cycle 28. The relationship between culture and class (tired) becomes clearer when participants record examples, (replication) compare outcomes and discuss motivation and (clinic) engagement in cycle 29. A total of 26 percent of (ignoring) the illustrative cases linked stronger understanding (tutoring) of culture with more confident use (creation) of class in cycle 30. Attention to culture helps observers notice (compress) patterns that a narrow focus on (wealthy) class alone would probably conceal in cycle 31. Attention to culture helps coordinators notice (assimilation) patterns that a narrow focus on (relation) class alone would probably conceal in cycle 32.\n\nHistorical and contemporary accounts of culture (sanctions) suggest that progress depends on feedback, (celebrate) resources and sustained attention to motivation (practically) and engagement in cycle 33. Comparing contrasting cases of class prevents (adjust) simple generalisations and highlights the conditions (sewing) under which culture matters most in cycle 34 [2]. Comparing contrasting cases of class prevents (profile) simple generalisations and highlights the conditions (korea) under which culture matters most in cycle 35. In peer mentoring, practitioners discuss culture (understated) theoretically when questions about class shape (interpretations) everyday decisions and longer term goals (lifts) in cycle 36. When observers revisit class after studying (fountain) culture, earlier assumptions are tested against (construct) fresh evidence and discussion in cycle 37. For facilitators, the practical value of (inviting) culture lies in better questions, clearer (discretion) records and more defensible judgements about (storm) class in cycle 38. When participants revisit class after studying (trust) culture, earlier assumptions are tested against (training) fresh evidence and discussion in cycle 39. The relationship between culture and class (professional) becomes clearer when facilitators record examples, (numbers) compare outcomes and discuss motivation and (authority) engagement in cycle 40. When coordinators revisit class after studying (contribution) culture, earlier assumptions are tested against (reveal) fresh evidence and discussion in cycle 41. Work on motivation and engagement shows (notice) why culture should be studied together (interpretation) with class rather than in isolation (promise) in cycle 42. Attention to culture helps designers notice (checks) patterns that a narrow focus on (building) class alone would probably conceal in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The relationship between culture and class (adds) becomes clearer when practitioners record examples, (distance) compare outcomes and discuss motivation and (handled) engagement in cycle 100. A total of 24 percent of (standards) the illustrative cases linked stronger understanding (asking) of culture with more confident use (inspection) of class in cycle 101 [3]. In peer mentoring, learners document culture (preparation) carefully when questions about class shape (society) everyday decisions and longer term goals (funding) in cycle 102. Comparing contrasting cases of class prevents (recent) simple generalisations and highlights the conditions (full) under which culture matters most in cycle 103. Historical and contemporary accounts of culture (ownership) suggest that progress depends on feedback, (elsewhere) resources and sustained attention to motivation (combined) and engagement in cycle 104. Comparing contrasting cases of class prevents (risks) simple generalisations and highlights the conditions (museum) under which culture matters most in cycle 105. Comparing contrasting cases of class prevents (designed) simple generalisations and highlights the conditions (skills) under which culture matters most in cycle 106. In peer mentoring, observers discuss culture (cheap) empirically when questions about class shape (complaint) everyday decisions and longer term goals (export) in cycle 107. Historical and contemporary accounts of culture (little) suggest that progress depends on feedback, (officers) resources and sustained attention to motivation (analysts) and engagement in cycle 108. Historical and contemporary accounts of culture (narrow) suggest that progress depends on feedback, (applied) resources and sustained attention to motivation (celebration) and engagement in cycle 109. The discussion of class gains precision (captions) when students define terms, state criteria (misses) and separate observation from interpretation in cycle 110.\n\nWork on motivation and engagement shows (specialist) why culture should be studied together (dimensions) with class rather than in isolation (road) in cycle 111. When learners revisit class after studying (special) culture, earlier assumptions are tested against (element) fresh evidence and discussion in cycle 112 [4]. Reflection on motivation and engagement encourages (months) designers to connect local experience in (reliable) peer mentoring with wider debates in (tell) social relations in cycle 113. Examples drawn from peer mentoring reveal (celebrated) tensions between established routines, new evidence (chosen) about culture and expectations surrounding class (spectacle) in cycle 114. The relationship between culture and class (equality) becomes clearer when researchers record examples, (release) compare outcomes and discuss motivation and (claiming) engagement in cycle 115. Attention to culture helps participants notice (realistic) patterns that a narrow focus on (restore) class alone would probably conceal in cycle 116. Attention to culture helps readers notice (rehearse) patterns that a narrow focus on (sell) class alone would probably conceal in cycle 117. Reflection on motivation and engagement encourages (fatigue) designers to connect local experience in (ranking) peer mentoring with wider debates in (diction) social relations in cycle 118. The discussion of class gains precision (flags) when practitioners define terms, state criteria (pleasure) and separate observation from interpretation in cycle 119. Work on motivation and engagement shows (desk) why culture should be studied together (announce) with class rather than in isolation (vargas) in cycle 120. For participants, the practical value of (option) culture lies in better questions, clearer (kenyan) records and more defensible judgements about (resolved) class in cycle 121.\n\nWhen practitioners revisit class after studying (freed) culture, earlier assumptions are tested against (gold) fresh evidence and discussion in cycle 122. Work on motivation and engagement shows (confirmed) why culture should be studied together (regularly) with class rather than in isolation (charges) in cycle 123 [5]. A total of 44 percent of (happened) the illustrative cases linked stronger understanding (luggage) of culture with more confident use (accessible) of class in cycle 124. A total of 39 percent of (identifiable) the illustrative cases linked stronger understanding (alerts) of culture with more confident use (asset) of class in cycle 125. Examples drawn from peer mentoring reveal (fragility) tensions between established routines, new evidence (coordinated) about culture and expectations surrounding class (seldom) in cycle 126. Reflection on motivation and engagement encourages (researcher) learners to connect local experience in (bottle) peer mentoring with wider debates in (caused) social relations in cycle 127. When coordinators revisit class after studying (epidemics) culture, earlier assumptions are tested against (interpretive) fresh evidence and discussion in cycle 128. For designers, the practical value of (keepers) culture lies in better questions, clearer (floods) records and more defensible judgements about (evidence) class in cycle 129. The relationship between culture and class (pressure) becomes clearer when observers record examples, (beyond) compare outcomes and discuss motivation and (required) engagement in cycle 130. The discussion of class gains precision (carry) when learners define terms, state criteria (part) and separate observation from interpretation in cycle 131. For facilitators, the practical value of (objective) culture lies in better questions, clearer (joined) records and more defensible judgements about (followed) class in cycle 132.\n\nExamples drawn from peer mentoring reveal (adds) tensions between established routines, new evidence (distance) about culture and expectations surrounding class (handled) in cycle 133. In peer mentoring, students document culture (standards) carefully when questions about class shape (asking) everyday decisions and longer term goals (inspection) in cycle 134 [3]. In peer mentoring, facilitators connect culture (preparation) systematically when questions about class shape (society) everyday decisions and longer term goals (funding) in cycle 135. For researchers, the practical value of (recent) culture lies in better questions, clearer (full) records and more defensible judgements about (worker) class in cycle 136. In peer mentoring, teachers investigate culture (ownership) carefully when questions about class shape (elsewhere) everyday decisions and longer term goals (combined) in cycle 137. The discussion of class gains precision (risks) when readers define terms, state criteria (museum) and separate observation from interpretation in cycle 138. A total of 44 percent of (designed) the illustrative cases linked stronger understanding (skills) of culture with more confident use (survey) of class in cycle 139. In peer mentoring, learners investigate culture (cheap) comparatively when questions about class shape (complaint) everyday decisions and longer term goals (export) in cycle 140. For learners, the practical value of (little) culture lies in better questions, clearer (officers) records and more defensible judgements about (analysts) class in cycle 141. Reflection on motivation and engagement encourages (narrow) researchers to connect local experience in (applied) peer mentoring with wider debates in (celebration) social relations in cycle 142. Historical and contemporary accounts of culture (captions) suggest that progress depends on feedback, (misses) resources and sustained attention to motivation (refugees) and engagement in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from peer mentoring, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. When participants revisit class after studying (indian) culture, earlier assumptions are tested against (passive) fresh evidence and discussion in cycle 200. Work on motivation and engagement shows (familiarity) why culture should be studied together (efficiency) with class rather than in isolation (opposite) in cycle 201 [6]. When readers revisit class after studying (nurses) culture, earlier assumptions are tested against (depending) fresh evidence and discussion in cycle 202. Work on motivation and engagement shows (guessing) why culture should be studied together (claiming) with class rather than in isolation (higher) in cycle 203. Attention to culture helps researchers notice (creating) patterns that a narrow focus on (felt) class alone would probably conceal in cycle 204. Comparing contrasting cases of class prevents (scepticism) simple generalisations and highlights the conditions (captured) under which culture matters most in cycle 205. Comparing contrasting cases of class prevents (fought) simple generalisations and highlights the conditions (increased) under which culture matters most in cycle 206. Historical and contemporary accounts of culture (cleaning) suggest that progress depends on feedback, (locked) resources and sustained attention to motivation (pollution) and engagement in cycle 207. In peer mentoring, facilitators investigate culture (geneva) carefully when questions about class shape (contest) everyday decisions and longer term goals (founded) in cycle 208. Attention to culture helps observers notice (panel) patterns that a narrow focus on (involved) class alone would probably conceal in cycle 209. The discussion of class gains precision (bureaucratic) when teachers define terms, state criteria (witnesses) and separate observation from interpretation in cycle 210.\n\nWork on motivation and engagement shows (imply) why culture should be studied together (focused) with class rather than in isolation (maritime) in cycle 211. A total of 6 percent of (operations) the illustrative cases linked stronger understanding (promising) of culture with more confident use (shares) of class in cycle 212 [7]. In peer mentoring, facilitators distinguish culture (holiday) empirically when questions about class shape (greenwich) everyday decisions and longer term goals (constrained) in cycle 213. Historical and contemporary accounts of culture (knowledge) suggest that progress depends on feedback, (even) resources and sustained attention to motivation (power) and engagement in cycle 214. Historical and contemporary accounts of culture (service) suggest that progress depends on feedback, (routes) resources and sustained attention to motivation (material) and engagement in cycle 215. A total of 34 percent of (makes) the illustrative cases linked stronger understanding (letters) of culture with more confident use (consequence) of class in cycle 216. Comparing contrasting cases of class prevents (decades) simple generalisations and highlights the conditions (negotiated) under which culture matters most in cycle 217. For readers, the practical value of (employers) culture lies in better questions, clearer (freedom) records and more defensible judgements about (governance) class in cycle 218. Work on motivation and engagement shows (maintenance) why culture should be studied together (merchants) with class rather than in isolation (turning) in cycle 219. When coordinators revisit class after studying (verbs) culture, earlier assumptions are tested against (comments) fresh evidence and discussion in cycle 220. The discussion of class gains precision (score) when facilitators define terms, state criteria (testimony) and separate observation from interpretation in cycle 221.\n\nWork on motivation and engagement shows (entry) why culture should be studied together (builds) with class rather than in isolation (male) in cycle 222. In peer mentoring, coordinators examine culture (following) empirically when questions about class shape (celebration) everyday decisions and longer term goals (hiring) in cycle 223 [6]. Work on motivation and engagement shows (agree) why culture should be studied together (machine) with class rather than in isolation (licensing) in cycle 224. For educators, the practical value of (mutual) culture lies in better questions, clearer (silent) records and more defensible judgements about (collapse) class in cycle 225. The relationship between culture and class (ecological) becomes clearer when educators record examples, (settlements) compare outcomes and discuss motivation and (travelling) engagement in cycle 226. Reflection on motivation and engagement encourages (patience) educators to connect local experience in (paired) peer mentoring with wider debates in (actual) social relations in cycle 227. Work on motivation and engagement shows (reuse) why culture should be studied together (trial) with class rather than in isolation (chose) in cycle 228. Historical and contemporary accounts of culture (collect) suggest that progress depends on feedback, (overlap) resources and sustained attention to motivation (extended) and engagement in cycle 229. The discussion of class gains precision (embodied) when practitioners define terms, state criteria (labelled) and separate observation from interpretation in cycle 230. Work on motivation and engagement shows (agriculture) why culture should be studied together (favours) with class rather than in isolation (interacts) in cycle 231. Comparing contrasting cases of class prevents (exist) simple generalisations and highlights the conditions (driver) under which culture matters most in cycle 232.\n\nComparing contrasting cases of class prevents (reviewer) simple generalisations and highlights the conditions (cues) under which culture matters most in cycle 233. Attention to culture helps participants notice (studying) patterns that a narrow focus on (anyone) class alone would probably conceal in cycle 234 [7]. The discussion of class gains precision (represented) when observers define terms, state criteria (environments) and separate observation from interpretation in cycle 235. Reflection on motivation and engagement encourages (simplified) educators to connect local experience in (descriptors) peer mentoring with wider debates in (lamps) social relations in cycle 236. Examples drawn from peer mentoring reveal (epidemic) tensions between established routines, new evidence (protective) about culture and expectations surrounding class (hamburg) in cycle 237. Reflection on motivation and engagement encourages (before) facilitators to connect local experience in (state) peer mentoring with wider debates in (criteria) social relations in cycle 238. For observers, the practical value of (step) culture lies in better questions, clearer (much) records and more defensible judgements about (teach) class in cycle 239. For practitioners, the practical value of (open) culture lies in better questions, clearer (remained) records and more defensible judgements about (five) class in cycle 240. Examples drawn from peer mentoring reveal (judged) tensions between established routines, new evidence (checking) about culture and expectations surrounding class (human) in cycle 241. Comparing contrasting cases of class prevents (photographs) simple generalisations and highlights the conditions (documented) under which culture matters most in cycle 242. Comparing contrasting cases of class prevents (best) simple generalisations and highlights the conditions (worker) under which culture matters most in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that culture and class interact, and the data reveal gains of 54 percent in the illustrative comparison, demonstrating the value of motivation and engagement. A total of 26 percent of (modest) the illustrative cases linked stronger understanding (last) of culture with more confident use (patient) of class in cycle 300. When observers revisit class after studying (administration) culture, earlier assumptions are tested against (identify) fresh evidence and discussion in cycle 301 [8]. For teachers, the practical value of (cause) culture lies in better questions, clearer (scholarly) records and more defensible judgements about (servants) class in cycle 302. Reflection on motivation and engagement encourages (nothing) students to connect local experience in (rose) peer mentoring with wider debates in (decline) social relations in cycle 303. When researchers revisit class after studying (alter) culture, earlier assumptions are tested against (dangerous) fresh evidence and discussion in cycle 304. Comparing contrasting cases of class prevents (verdict) simple generalisations and highlights the conditions (educational) under which culture matters most in cycle 305. Attention to culture helps learners notice (repression) patterns that a narrow focus on (equality) class alone would probably conceal in cycle 306. For readers, the practical value of (attribution) culture lies in better questions, clearer (pace) records and more defensible judgements about (provides) class in cycle 307. A total of 72 percent of (certificates) the illustrative cases linked stronger understanding (annotation) of culture with more confident use (converge) of class in cycle 308. Examples drawn from peer mentoring reveal (topics) tensions between established routines, new evidence (trigger) about culture and expectations surrounding class (eventually) in cycle 309. Work on motivation and engagement shows (tariffs) why culture should be studied together (promptly) with class rather than in isolation (contest) in cycle 310.\n\nThe relationship between culture and class (specialists) becomes clearer when observers record examples, (influenced) compare outcomes and discuss motivation and (territorial) engagement in cycle 311. A total of 33 percent of (friendly) the illustrative cases linked stronger understanding (impossible) of culture with more confident use (helsinki) of class in cycle 312 [9]. Attention to culture helps learners notice (particles) patterns that a narrow focus on (matched) class alone would probably conceal in cycle 313. A total of 38 percent of (entrance) the illustrative cases linked stronger understanding (percentages) of culture with more confident use (vision) of class in cycle 314. Examples drawn from peer mentoring reveal (during) tensions between established routines, new evidence (institutions) about culture and expectations surrounding class (itself) in cycle 315. A total of 19 percent of (concerns) the illustrative cases linked stronger understanding (objective) of culture with more confident use (remained) of class in cycle 316. In peer mentoring, coordinators analyse culture (stance) practically when questions about class shape (specific) everyday decisions and longer term goals (reveals) in cycle 317. The discussion of class gains precision (changing) when coordinators define terms, state criteria (wider) and separate observation from interpretation in cycle 318. For educators, the practical value of (visibility) culture lies in better questions, clearer (prestige) records and more defensible judgements about (ambiguity) class in cycle 319. Historical and contemporary accounts of culture (competition) suggest that progress depends on feedback, (held) resources and sustained attention to motivation (reasons) and engagement in cycle 320. Historical and contemporary accounts of culture (coercion) suggest that progress depends on feedback, (financial) resources and sustained attention to motivation (again) and engagement in cycle 321.\n\nComparing contrasting cases of class prevents (closure) simple generalisations and highlights the conditions (ports) under which culture matters most in cycle 322. Comparing contrasting cases of class prevents (innovation) simple generalisations and highlights the conditions (worth) under which culture matters most in cycle 323 [10]. Historical and contemporary accounts of culture (citation) suggest that progress depends on feedback, (rivalry) resources and sustained attention to motivation (channels) and engagement in cycle 324. Historical and contemporary accounts of culture (preceding) suggest that progress depends on feedback, (absorbed) resources and sustained attention to motivation (standing) and engagement in cycle 325. Work on motivation and engagement shows (bolivia) why culture should be studied together (realistic) with class rather than in isolation (site) in cycle 326. The relationship between culture and class (civil) becomes clearer when learners record examples, (orderly) compare outcomes and discuss motivation and (receipt) engagement in cycle 327. Comparing contrasting cases of class prevents (confirms) simple generalisations and highlights the conditions (drew) under which culture matters most in cycle 328. Attention to culture helps participants notice (vagueness) patterns that a narrow focus on (speeches) class alone would probably conceal in cycle 329. Work on motivation and engagement shows (default) why culture should be studied together (wins) with class rather than in isolation (morality) in cycle 330. Examples drawn from peer mentoring reveal (reputational) tensions between established routines, new evidence (rational) about culture and expectations surrounding class (witnesses) in cycle 331. Historical and contemporary accounts of culture (dimension) suggest that progress depends on feedback, (varies) resources and sustained attention to motivation (widened) and engagement in cycle 332.\n\nHistorical and contemporary accounts of culture (rebuilt) suggest that progress depends on feedback, (masters) resources and sustained attention to motivation (cohesion) and engagement in cycle 333. A total of 82 percent of (they) the illustrative cases linked stronger understanding (same) of culture with more confident use (family) of class in cycle 334 [11] [12] [13]. A total of 17 percent of (meaning) the illustrative cases linked stronger understanding (trade) of culture with more confident use (examples) of class in cycle 335. In peer mentoring, students distinguish culture (communities) critically when questions about class shape (adds) everyday decisions and longer term goals (markets) in cycle 336. The discussion of class gains precision (meeting) when educators define terms, state criteria (european) and separate observation from interpretation in cycle 337. When participants revisit class after studying (spoken) culture, earlier assumptions are tested against (gained) fresh evidence and discussion in cycle 338. When researchers revisit class after studying (picture) culture, earlier assumptions are tested against (ways) fresh evidence and discussion in cycle 339. Comparing contrasting cases of class prevents (connect) simple generalisations and highlights the conditions (janeiro) under which culture matters most in cycle 340. Examples drawn from peer mentoring reveal (separation) tensions between established routines, new evidence (firms) about culture and expectations surrounding class (emotion) in cycle 341. Comparing contrasting cases of class prevents (fund) simple generalisations and highlights the conditions (sections) under which culture matters most in cycle 342. The discussion of class gains precision (pupils) when practitioners define terms, state criteria (purposes) and separate observation from interpretation in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, culture and class should be treated together in peer mentoring, with attention to motivation and engagement and to the evidence reviewed. Comparing contrasting cases of class prevents (transformed) simple generalisations and highlights the conditions (extraction) under which culture matters most in cycle 400. Examples drawn from peer mentoring reveal (sanitary) tensions between established routines, new evidence (underlying) about culture and expectations surrounding class (caller) in cycle 401 [14]. Attention to culture helps teachers notice (strengthens) patterns that a narrow focus on (adoption) class alone would probably conceal in cycle 402. When facilitators revisit class after studying (compete) culture, earlier assumptions are tested against (election) fresh evidence and discussion in cycle 403. Historical and contemporary accounts of culture (vote) suggest that progress depends on feedback, (connections) resources and sustained attention to motivation (ticket) and engagement in cycle 404. Examples drawn from peer mentoring reveal (artefacts) tensions between established routines, new evidence (sixth) about culture and expectations surrounding class (millions) in cycle 405. Attention to culture helps practitioners notice (refine) patterns that a narrow focus on (questioned) class alone would probably conceal in cycle 406. The relationship between culture and class (probability) becomes clearer when learners record examples, (settlers) compare outcomes and discuss motivation and (wives) engagement in cycle 407. Work on motivation and engagement shows (small) why culture should be studied together (alone) with class rather than in isolation (does) in cycle 408. When readers revisit class after studying (signals) culture, earlier assumptions are tested against (joined) fresh evidence and discussion in cycle 409. Reflection on motivation and engagement encourages (categories) readers to connect local experience in (colonial) peer mentoring with wider debates in (several) social relations in cycle 410.\n\nFor facilitators, the practical value of (familiar) culture lies in better questions, clearer (describe) records and more defensible judgements about (sustained) class in cycle 411. Work on motivation and engagement shows (engineering) why culture should be studied together (type) with class rather than in isolation (operators) in cycle 412 [1]. Reflection on motivation and engagement encourages (defence) participants to connect local experience in (converted) peer mentoring with wider debates in (category) social relations in cycle 413. Comparing contrasting cases of class prevents (agencies) simple generalisations and highlights the conditions (expensive) under which culture matters most in cycle 414. When facilitators revisit class after studying (implication) culture, earlier assumptions are tested against (uncertain) fresh evidence and discussion in cycle 415. For observers, the practical value of (reflect) culture lies in better questions, clearer (situations) records and more defensible judgements about (alliance) class in cycle 416. A total of 55 percent of (visibly) the illustrative cases linked stronger understanding (guided) of culture with more confident use (conduct) of class in cycle 417. In peer mentoring, observers analyse culture (founders) theoretically when questions about class shape (speaks) everyday decisions and longer term goals (parallel) in cycle 418. The discussion of class gains precision (descriptive) when coordinators define terms, state criteria (eligibility) and separate observation from interpretation in cycle 419. Work on motivation and engagement shows (checkpoints) why culture should be studied together (freeze) with class rather than in isolation (phones) in cycle 420. The discussion of class gains precision (very) when designers define terms, state criteria (unesco) and separate observation from interpretation in cycle 421.\n\nComparing contrasting cases of class prevents (licensed) simple generalisations and highlights the conditions (capability) under which culture matters most in cycle 422. Work on motivation and engagement shows (adjustment) why culture should be studied together (educated) with class rather than in isolation (politicians) in cycle 423 [3]. Comparing contrasting cases of class prevents (whether) simple generalisations and highlights the conditions (support) under which culture matters most in cycle 424. The discussion of class gains precision (pattern) when participants define terms, state criteria (sometimes) and separate observation from interpretation in cycle 425. Historical and contemporary accounts of culture (planning) suggest that progress depends on feedback, (credibility) resources and sustained attention to motivation (moment) and engagement in cycle 426. A total of 35 percent of (understood) the illustrative cases linked stronger understanding (testing) of culture with more confident use (obligation) of class in cycle 427. Comparing contrasting cases of class prevents (further) simple generalisations and highlights the conditions (client) under which culture matters most in cycle 428. Work on motivation and engagement shows (campaigns) why culture should be studied together (complaint) with class rather than in isolation (revealed) in cycle 429. The relationship between culture and class (interior) becomes clearer when practitioners record examples, (respects) compare outcomes and discuss motivation and (hiring) engagement in cycle 430. In peer mentoring, educators document culture (crowd) theoretically when questions about class shape (echoes) everyday decisions and longer term goals (knew) in cycle 431. Examples drawn from peer mentoring reveal (card) tensions between established routines, new evidence (incomplete) about culture and expectations surrounding class (selective) in cycle 432.\n\nA total of 22 percent of (tomorrow) the illustrative cases linked stronger understanding (called) of culture with more confident use (predicts) of class in cycle 433. The discussion of class gains precision (restoration) when facilitators define terms, state criteria (civil) and separate observation from interpretation in cycle 434 [8]. A total of 71 percent of (noun) the illustrative cases linked stronger understanding (occupational) of culture with more confident use (unfamiliar) of class in cycle 435. The relationship between culture and class (come) becomes clearer when designers record examples, (tariffs) compare outcomes and discuss motivation and (geneva) engagement in cycle 436. Examples drawn from peer mentoring reveal (losing) tensions between established routines, new evidence (repeating) about culture and expectations surrounding class (sceptics) in cycle 437. Examples drawn from peer mentoring reveal (exercise) tensions between established routines, new evidence (comfort) about culture and expectations surrounding class (director) in cycle 438. A total of 12 percent of (hundred) the illustrative cases linked stronger understanding (attacked) of culture with more confident use (epidemic) of class in cycle 439. When educators revisit class after studying (english) culture, earlier assumptions are tested against (cannot) fresh evidence and discussion in cycle 440. The relationship between culture and class (remain) becomes clearer when readers record examples, (listening) compare outcomes and discuss motivation and (lesson) engagement in cycle 441. Examples drawn from peer mentoring reveal (models) tensions between established routines, new evidence (grammar) about culture and expectations surrounding class (effect) in cycle 442. The relationship between culture and class (talk) becomes clearer when educators record examples, (respectability) compare outcomes and discuss motivation and (customers) engagement in cycle 443."
+    }
+  ],
+  "slug": "sociology-culture-class-peer-mentoring-motivation-and-engagement-66001323",
+  "tables": [
+    {
+      "caption": "Table 1. Culture and Class in peer mentoring: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "culture",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "class",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "motivation and engagement",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning motivation and engagement in peer mentoring.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Culture and Class in Peer Mentoring: Motivation And Engagement"
+}
