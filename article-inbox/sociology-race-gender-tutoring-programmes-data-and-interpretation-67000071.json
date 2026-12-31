@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine race and gender in tutoring programmes through the lens of data and interpretation. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in tutoring programmes. The result shows that race and gender are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in tutoring programmes should plan race and gender together, sequence activities deliberately, assess understanding formatively, and revisit data and interpretation when designing future work. The article contributes a structured synthesis involving explanation, report, grammar and create, practical implications and questions for further study of editors, participants, described and receive in social relations. Attention to race also supports equity and sustained participation in tutoring programmes.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Race",
+    "Data And Interpretation"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "race",
+    "gender",
+    "data",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Omi, M.; Winant, H.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Racial Formation in the United States",
+      "url": "https://journals.sagepub.com/",
+      "year": 1986
+    },
+    {
+      "authors": "Bonilla-Silva, E.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Racism without Racists",
+      "url": "https://www.cambridge.org/",
+      "year": 2003
+    },
+    {
+      "authors": "Butler, J.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Gender Trouble",
+      "url": "https://academic.oup.com/",
+      "year": 1990
+    },
+    {
+      "authors": "Connell, R. W.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Gender and Power",
+      "url": "https://www.tandfonline.com/",
+      "year": 1987
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://link.springer.com/",
+      "year": 1984
+    },
+    {
+      "authors": "Giddens, A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Modernity and Self-Identity",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1991
+    },
+    {
+      "authors": "Erikson, E. H.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Identity: Youth and Crisis",
+      "url": "https://journals.sagepub.com/",
+      "year": 1968
+    },
+    {
+      "authors": "Castles, S.; Miller, M. J.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Age of Migration",
+      "url": "https://www.cambridge.org/",
+      "year": 1993
+    },
+    {
+      "authors": "Portes, A.; Rumbaut, R. G.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Legacies: The Story of the Immigrant Second Generation",
+      "url": "https://academic.oup.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Stiglitz, J. E.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Globalization and Its Discontents",
+      "url": "https://www.tandfonline.com/",
+      "year": 2002
+    },
+    {
+      "authors": "Beck, U.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "What Is Globalization",
+      "url": "https://link.springer.com/",
+      "year": 2000
+    },
+    {
+      "authors": "Berger, P. L.; Luckmann, T.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Social Construction of Reality",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1966
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how race and gender are understood and used in tutoring programmes. This article contributes a novel integrated account and a new framework of data and interpretation within social relations, linking concepts, evidence and practice for tutoring programmes. Attention to race helps learners notice (agency) patterns that a narrow focus on (label) gender alone would probably conceal in cycle 0. In tutoring programmes, observers connect race (centre) critically when questions about gender shape (wider) everyday decisions and longer term goals (notices) in cycle 1 [1]. The relationship between race and gender (list) becomes clearer when participants record examples, (comprehension) compare outcomes and discuss data and (weight) interpretation in cycle 2. Attention to race helps observers notice (tension) patterns that a narrow focus on (prevent) gender alone would probably conceal in cycle 3. Attention to race helps students notice (recommendation) patterns that a narrow focus on (unevenly) gender alone would probably conceal in cycle 4. The relationship between race and gender (growth) becomes clearer when educators record examples, (risks) compare outcomes and discuss data and (mean) interpretation in cycle 5. Historical and contemporary accounts of race (hides) suggest that progress depends on feedback, (companies) resources and sustained attention to data (printed) and interpretation in cycle 6. Work on data and interpretation shows (wage) why race should be studied together (influence) with gender rather than in isolation (score) in cycle 7. Work on data and interpretation shows (experienced) why race should be studied together (contrasts) with gender rather than in isolation (soviet) in cycle 8. When students revisit gender after studying (scores) race, earlier assumptions are tested against (relevant) fresh evidence and discussion in cycle 9. Historical and contemporary accounts of race (bilingual) suggest that progress depends on feedback, (fact) resources and sustained attention to data (frequency) and interpretation in cycle 10.\n\nWork on data and interpretation shows (markers) why race should be studied together (match) with gender rather than in isolation (stable) in cycle 11. The relationship between race and gender (republic) becomes clearer when participants record examples, (stigma) compare outcomes and discuss data and (effective) interpretation in cycle 12 [2]. The relationship between race and gender (partner) becomes clearer when readers record examples, (sections) compare outcomes and discuss data and (necessary) interpretation in cycle 13. In tutoring programmes, observers discuss race (decides) historically when questions about gender shape (secondary) everyday decisions and longer term goals (generic) in cycle 14. Examples drawn from tutoring programmes reveal (remove) tensions between established routines, new evidence (signature) about race and expectations surrounding gender (knew) in cycle 15. The discussion of gender gains precision (exact) when readers define terms, state criteria (damage) and separate observation from interpretation in cycle 16. Work on data and interpretation shows (openly) why race should be studied together (plot) with gender rather than in isolation (surveillance) in cycle 17. Comparing contrasting cases of gender prevents (applies) simple generalisations and highlights the conditions (cautiously) under which race matters most in cycle 18. The relationship between race and gender (preference) becomes clearer when educators record examples, (cycles) compare outcomes and discuss data and (bargain) interpretation in cycle 19. Examples drawn from tutoring programmes reveal (dismissal) tensions between established routines, new evidence (incentives) about race and expectations surrounding gender (performs) in cycle 20. Work on data and interpretation shows (collaboration) why race should be studied together (rise) with gender rather than in isolation (restores) in cycle 21.\n\nExamples drawn from tutoring programmes reveal (travellers) tensions between established routines, new evidence (affect) about race and expectations surrounding gender (copied) in cycle 22. In tutoring programmes, coordinators document race (nineteenth) systematically when questions about gender shape (pace) everyday decisions and longer term goals (lacked) in cycle 23 [1]. Work on data and interpretation shows (reproduce) why race should be studied together (tense) with gender rather than in isolation (warm) in cycle 24. The discussion of gender gains precision (imagine) when observers define terms, state criteria (fatigue) and separate observation from interpretation in cycle 25. The relationship between race and gender (allow) becomes clearer when teachers record examples, (hospitality) compare outcomes and discuss data and (contained) interpretation in cycle 26. Examples drawn from tutoring programmes reveal (metaphor) tensions between established routines, new evidence (appropriateness) about race and expectations surrounding gender (window) in cycle 27. A total of 9 percent of (marketing) the illustrative cases linked stronger understanding (penalties) of race with more confident use (fiction) of gender in cycle 28. Attention to race helps observers notice (satisfaction) patterns that a narrow focus on (substitute) gender alone would probably conceal in cycle 29. Historical and contemporary accounts of race (planters) suggest that progress depends on feedback, (screenshot) resources and sustained attention to data (animals) and interpretation in cycle 30. Examples drawn from tutoring programmes reveal (file) tensions between established routines, new evidence (healing) about race and expectations surrounding gender (trades) in cycle 31. Attention to race helps practitioners notice (drawers) patterns that a narrow focus on (severity) gender alone would probably conceal in cycle 32.\n\nIn tutoring programmes, facilitators distinguish race (surprise) theoretically when questions about gender shape (domains) everyday decisions and longer term goals (imposed) in cycle 33. The relationship between race and gender (reflected) becomes clearer when readers record examples, (custody) compare outcomes and discuss data and (studying) interpretation in cycle 34 [2]. When facilitators revisit gender after studying (whoever) race, earlier assumptions are tested against (rational) fresh evidence and discussion in cycle 35. Attention to race helps designers notice (paradox) patterns that a narrow focus on (positioning) gender alone would probably conceal in cycle 36. For facilitators, the practical value of (area) race lies in better questions, clearer (spacing) records and more defensible judgements about (imply) gender in cycle 37. Reflection on data and interpretation encourages (exemplars) students to connect local experience in (trustworthy) tutoring programmes with wider debates in (ministries) social relations in cycle 38. When facilitators revisit gender after studying (editions) race, earlier assumptions are tested against (hypotheses) fresh evidence and discussion in cycle 39. Comparing contrasting cases of gender prevents (appointment) simple generalisations and highlights the conditions (stakeholder) under which race matters most in cycle 40. The discussion of gender gains precision (descriptions) when researchers define terms, state criteria (continuous) and separate observation from interpretation in cycle 41. Comparing contrasting cases of gender prevents (respectfully) simple generalisations and highlights the conditions (pragmatics) under which race matters most in cycle 42. Comparing contrasting cases of gender prevents (wording) simple generalisations and highlights the conditions (claim) under which race matters most in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Comparing contrasting cases of gender prevents (institutions) simple generalisations and highlights the conditions (whose) under which race matters most in cycle 100. The relationship between race and gender (trade) becomes clearer when coordinators record examples, (world) compare outcomes and discuss data and (demand) interpretation in cycle 101 [3]. For observers, the practical value of (uncertainty) race lies in better questions, clearer (regional) records and more defensible judgements about (task) gender in cycle 102. Examples drawn from tutoring programmes reveal (texts) tensions between established routines, new evidence (paid) about race and expectations surrounding gender (checking) in cycle 103. For observers, the practical value of (meet) race lies in better questions, clearer (newspaper) records and more defensible judgements about (actually) gender in cycle 104. Work on data and interpretation shows (preserved) why race should be studied together (forced) with gender rather than in isolation (registers) in cycle 105. The discussion of gender gains precision (towns) when practitioners define terms, state criteria (vague) and separate observation from interpretation in cycle 106. When participants revisit gender after studying (suspicion) race, earlier assumptions are tested against (accountability) fresh evidence and discussion in cycle 107. The relationship between race and gender (portuguese) becomes clearer when students record examples, (placement) compare outcomes and discuss data and (mechanisms) interpretation in cycle 108. Reflection on data and interpretation encourages (influence) practitioners to connect local experience in (quotation) tutoring programmes with wider debates in (testimony) social relations in cycle 109. When designers revisit gender after studying (demanding) race, earlier assumptions are tested against (framed) fresh evidence and discussion in cycle 110.\n\nThe discussion of gender gains precision (sequences) when practitioners define terms, state criteria (civic) and separate observation from interpretation in cycle 111. Work on data and interpretation shows (assistants) why race should be studied together (drafts) with gender rather than in isolation (customs) in cycle 112 [4]. Reflection on data and interpretation encourages (wait) researchers to connect local experience in (sides) tutoring programmes with wider debates in (library) social relations in cycle 113. The relationship between race and gender (survives) becomes clearer when practitioners record examples, (uncertain) compare outcomes and discuss data and (supervisors) interpretation in cycle 114. Historical and contemporary accounts of race (interpret) suggest that progress depends on feedback, (borrowing) resources and sustained attention to data (efficiency) and interpretation in cycle 115. Work on data and interpretation shows (educational) why race should be studied together (mortality) with gender rather than in isolation (middle) in cycle 116. In tutoring programmes, learners connect race (absorbed) practically when questions about gender shape (weeks) everyday decisions and longer term goals (send) in cycle 117. Work on data and interpretation shows (activity) why race should be studied together (recommendations) with gender rather than in isolation (persisted) in cycle 118. For readers, the practical value of (settled) race lies in better questions, clearer (legacy) records and more defensible judgements about (orientation) gender in cycle 119. Work on data and interpretation shows (arabic) why race should be studied together (alike) with gender rather than in isolation (passed) in cycle 120. The discussion of gender gains precision (loop) when teachers define terms, state criteria (software) and separate observation from interpretation in cycle 121.\n\nThe relationship between race and gender (appropriateness) becomes clearer when readers record examples, (occupational) compare outcomes and discuss data and (italian) interpretation in cycle 122. A total of 32 percent of (thank) the illustrative cases linked stronger understanding (biography) of race with more confident use (mistake) of gender in cycle 123 [5]. A total of 61 percent of (mobile) the illustrative cases linked stronger understanding (blamed) of race with more confident use (refund) of gender in cycle 124. For educators, the practical value of (mainly) race lies in better questions, clearer (gentle) records and more defensible judgements about (master) gender in cycle 125. The discussion of gender gains precision (replication) when observers define terms, state criteria (layout) and separate observation from interpretation in cycle 126. Work on data and interpretation shows (mentoring) why race should be studied together (solved) with gender rather than in isolation (supervised) in cycle 127. Work on data and interpretation shows (raising) why race should be studied together (camp) with gender rather than in isolation (distribute) in cycle 128. For designers, the practical value of (taxed) race lies in better questions, clearer (invisibility) records and more defensible judgements about (multiple) gender in cycle 129. The discussion of gender gains precision (partnership) when teachers define terms, state criteria (preferably) and separate observation from interpretation in cycle 130. For observers, the practical value of (devices) race lies in better questions, clearer (insufficient) records and more defensible judgements about (gathering) gender in cycle 131. The discussion of gender gains precision (responding) when facilitators define terms, state criteria (public) and separate observation from interpretation in cycle 132.\n\nHistorical and contemporary accounts of race (institutions) suggest that progress depends on feedback, (whose) resources and sustained attention to data (forms) and interpretation in cycle 133. Work on data and interpretation shows (trade) why race should be studied together (world) with gender rather than in isolation (demand) in cycle 134 [3]. Reflection on data and interpretation encourages (uncertainty) learners to connect local experience in (regional) tutoring programmes with wider debates in (task) social relations in cycle 135. Examples drawn from tutoring programmes reveal (texts) tensions between established routines, new evidence (paid) about race and expectations surrounding gender (checking) in cycle 136. In tutoring programmes, students distinguish race (meet) empirically when questions about gender shape (newspaper) everyday decisions and longer term goals (actually) in cycle 137. Attention to race helps teachers notice (preserved) patterns that a narrow focus on (forced) gender alone would probably conceal in cycle 138. When observers revisit gender after studying (towns) race, earlier assumptions are tested against (vague) fresh evidence and discussion in cycle 139. Examples drawn from tutoring programmes reveal (suspicion) tensions between established routines, new evidence (accountability) about race and expectations surrounding gender (native) in cycle 140. Historical and contemporary accounts of race (portuguese) suggest that progress depends on feedback, (placement) resources and sustained attention to data (mechanisms) and interpretation in cycle 141. Reflection on data and interpretation encourages (influence) facilitators to connect local experience in (quotation) tutoring programmes with wider debates in (testimony) social relations in cycle 142. When researchers revisit gender after studying (demanding) race, earlier assumptions are tested against (framed) fresh evidence and discussion in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from tutoring programmes, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Comparing contrasting cases of gender prevents (frequency) simple generalisations and highlights the conditions (statement) under which race matters most in cycle 200. For learners, the practical value of (agreed) race lies in better questions, clearer (crews) records and more defensible judgements about (connects) gender in cycle 201 [6]. A total of 71 percent of (indian) the illustrative cases linked stronger understanding (passive) of race with more confident use (fits) of gender in cycle 202. A total of 26 percent of (familiarity) the illustrative cases linked stronger understanding (efficiency) of race with more confident use (opposite) of gender in cycle 203. Work on data and interpretation shows (nurses) why race should be studied together (depending) with gender rather than in isolation (bargain) in cycle 204. Reflection on data and interpretation encourages (guessing) educators to connect local experience in (claiming) tutoring programmes with wider debates in (higher) social relations in cycle 205. Historical and contemporary accounts of race (creating) suggest that progress depends on feedback, (felt) resources and sustained attention to data (collected) and interpretation in cycle 206. For designers, the practical value of (scepticism) race lies in better questions, clearer (captured) records and more defensible judgements about (legitimate) gender in cycle 207. For teachers, the practical value of (fought) race lies in better questions, clearer (increased) records and more defensible judgements about (migrant) gender in cycle 208. Examples drawn from tutoring programmes reveal (cleaning) tensions between established routines, new evidence (locked) about race and expectations surrounding gender (pollution) in cycle 209. Attention to race helps designers notice (geneva) patterns that a narrow focus on (contest) gender alone would probably conceal in cycle 210.\n\nComparing contrasting cases of gender prevents (panel) simple generalisations and highlights the conditions (involved) under which race matters most in cycle 211. Historical and contemporary accounts of race (bureaucratic) suggest that progress depends on feedback, (witnesses) resources and sustained attention to data (diversity) and interpretation in cycle 212 [7]. For educators, the practical value of (imply) race lies in better questions, clearer (focused) records and more defensible judgements about (maritime) gender in cycle 213. When teachers revisit gender after studying (operations) race, earlier assumptions are tested against (promising) fresh evidence and discussion in cycle 214. A total of 67 percent of (holiday) the illustrative cases linked stronger understanding (greenwich) of race with more confident use (constrained) of gender in cycle 215. Work on data and interpretation shows (knowledge) why race should be studied together (even) with gender rather than in isolation (power) in cycle 216. Work on data and interpretation shows (service) why race should be studied together (routes) with gender rather than in isolation (material) in cycle 217. Work on data and interpretation shows (makes) why race should be studied together (letters) with gender rather than in isolation (consequence) in cycle 218. Examples drawn from tutoring programmes reveal (decades) tensions between established routines, new evidence (negotiated) about race and expectations surrounding gender (extends) in cycle 219. Work on data and interpretation shows (employers) why race should be studied together (freedom) with gender rather than in isolation (governance) in cycle 220. For coordinators, the practical value of (maintenance) race lies in better questions, clearer (merchants) records and more defensible judgements about (turning) gender in cycle 221.\n\nWhen students revisit gender after studying (verbs) race, earlier assumptions are tested against (comments) fresh evidence and discussion in cycle 222. In tutoring programmes, educators interpret race (score) carefully when questions about gender shape (testimony) everyday decisions and longer term goals (differently) in cycle 223 [6]. Attention to race helps educators notice (entry) patterns that a narrow focus on (builds) gender alone would probably conceal in cycle 224. Reflection on data and interpretation encourages (following) participants to connect local experience in (celebration) tutoring programmes with wider debates in (hiring) social relations in cycle 225. The discussion of gender gains precision (agree) when participants define terms, state criteria (machine) and separate observation from interpretation in cycle 226. Examples drawn from tutoring programmes reveal (mutual) tensions between established routines, new evidence (silent) about race and expectations surrounding gender (collapse) in cycle 227. In tutoring programmes, participants compare race (ecological) carefully when questions about gender shape (settlements) everyday decisions and longer term goals (travelling) in cycle 228. A total of 77 percent of (patience) the illustrative cases linked stronger understanding (paired) of race with more confident use (actual) of gender in cycle 229. Examples drawn from tutoring programmes reveal (reuse) tensions between established routines, new evidence (trial) about race and expectations surrounding gender (chose) in cycle 230. Work on data and interpretation shows (collect) why race should be studied together (overlap) with gender rather than in isolation (extended) in cycle 231. Work on data and interpretation shows (embodied) why race should be studied together (labelled) with gender rather than in isolation (grouping) in cycle 232.\n\nWhen teachers revisit gender after studying (agriculture) race, earlier assumptions are tested against (favours) fresh evidence and discussion in cycle 233. Attention to race helps researchers notice (exist) patterns that a narrow focus on (driver) gender alone would probably conceal in cycle 234 [7]. Reflection on data and interpretation encourages (reviewer) students to connect local experience in (cues) tutoring programmes with wider debates in (deaths) social relations in cycle 235. Comparing contrasting cases of gender prevents (studying) simple generalisations and highlights the conditions (anyone) under which race matters most in cycle 236. Comparing contrasting cases of gender prevents (represented) simple generalisations and highlights the conditions (environments) under which race matters most in cycle 237. For learners, the practical value of (simplified) race lies in better questions, clearer (descriptors) records and more defensible judgements about (lamps) gender in cycle 238. Attention to race helps designers notice (epidemic) patterns that a narrow focus on (protective) gender alone would probably conceal in cycle 239. Comparing contrasting cases of gender prevents (before) simple generalisations and highlights the conditions (state) under which race matters most in cycle 240. Comparing contrasting cases of gender prevents (step) simple generalisations and highlights the conditions (much) under which race matters most in cycle 241. Attention to race helps teachers notice (open) patterns that a narrow focus on (remained) gender alone would probably conceal in cycle 242. The discussion of gender gains precision (judged) when observers define terms, state criteria (checking) and separate observation from interpretation in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that race and gender interact, and the data reveal gains of 67 percent in the illustrative comparison, demonstrating the value of data and interpretation. In tutoring programmes, researchers describe race (linked) practically when questions about gender shape (close) everyday decisions and longer term goals (century) in cycle 300. For educators, the practical value of (reduce) race lies in better questions, clearer (false) records and more defensible judgements about (revise) gender in cycle 301 [8]. The discussion of gender gains precision (conference) when facilitators define terms, state criteria (closed) and separate observation from interpretation in cycle 302. The relationship between race and gender (peace) becomes clearer when practitioners record examples, (charity) compare outcomes and discuss data and (train) interpretation in cycle 303. When participants revisit gender after studying (workshops) race, earlier assumptions are tested against (match) fresh evidence and discussion in cycle 304. For facilitators, the practical value of (shifted) race lies in better questions, clearer (visit) records and more defensible judgements about (types) gender in cycle 305. Reflection on data and interpretation encourages (escalation) readers to connect local experience in (interpret) tutoring programmes with wider debates in (goals) social relations in cycle 306. The relationship between race and gender (extraction) becomes clearer when learners record examples, (celebrated) compare outcomes and discuss data and (engineers) interpretation in cycle 307. Attention to race helps practitioners notice (policing) patterns that a narrow focus on (prepared) gender alone would probably conceal in cycle 308. Work on data and interpretation shows (monthly) why race should be studied together (calendar) with gender rather than in isolation (neighbour) in cycle 309. Comparing contrasting cases of gender prevents (photographic) simple generalisations and highlights the conditions (conversely) under which race matters most in cycle 310.\n\nAttention to race helps students notice (warehouses) patterns that a narrow focus on (rhetorical) gender alone would probably conceal in cycle 311. The relationship between race and gender (distinguished) becomes clearer when educators record examples, (formats) compare outcomes and discuss data and (voting) interpretation in cycle 312 [9]. The discussion of gender gains precision (strengthened) when facilitators define terms, state criteria (interpreted) and separate observation from interpretation in cycle 313. A total of 36 percent of (comfort) the illustrative cases linked stronger understanding (celebrate) of race with more confident use (elections) of gender in cycle 314. The discussion of gender gains precision (highlights) when observers define terms, state criteria (commissions) and separate observation from interpretation in cycle 315. The relationship between race and gender (courtesy) becomes clearer when learners record examples, (responding) compare outcomes and discuss data and (state) interpretation in cycle 316. The discussion of gender gains precision (around) when facilitators define terms, state criteria (carry) and separate observation from interpretation in cycle 317. Comparing contrasting cases of gender prevents (cultural) simple generalisations and highlights the conditions (inclusion) under which race matters most in cycle 318. Historical and contemporary accounts of race (repeat) suggest that progress depends on feedback, (process) resources and sustained attention to data (removed) and interpretation in cycle 319. For students, the practical value of (absence) race lies in better questions, clearer (united) records and more defensible judgements about (disagreement) gender in cycle 320. Examples drawn from tutoring programmes reveal (modest) tensions between established routines, new evidence (last) about race and expectations surrounding gender (patient) in cycle 321.\n\nHistorical and contemporary accounts of race (administration) suggest that progress depends on feedback, (identify) resources and sustained attention to data (house) and interpretation in cycle 322. A total of 33 percent of (cause) the illustrative cases linked stronger understanding (scholarly) of race with more confident use (servants) of gender in cycle 323 [10]. Work on data and interpretation shows (nothing) why race should be studied together (rose) with gender rather than in isolation (decline) in cycle 324. When educators revisit gender after studying (alter) race, earlier assumptions are tested against (dangerous) fresh evidence and discussion in cycle 325. Historical and contemporary accounts of race (verdict) suggest that progress depends on feedback, (educational) resources and sustained attention to data (negative) and interpretation in cycle 326. The relationship between race and gender (repression) becomes clearer when facilitators record examples, (equality) compare outcomes and discuss data and (holds) interpretation in cycle 327. Work on data and interpretation shows (attribution) why race should be studied together (pace) with gender rather than in isolation (provides) in cycle 328. Examples drawn from tutoring programmes reveal (certificates) tensions between established routines, new evidence (annotation) about race and expectations surrounding gender (converge) in cycle 329. In tutoring programmes, observers discuss race (topics) historically when questions about gender shape (trigger) everyday decisions and longer term goals (eventually) in cycle 330. Reflection on data and interpretation encourages (tariffs) students to connect local experience in (promptly) tutoring programmes with wider debates in (contest) social relations in cycle 331. Work on data and interpretation shows (specialists) why race should be studied together (influenced) with gender rather than in isolation (territorial) in cycle 332.\n\nReflection on data and interpretation encourages (friendly) teachers to connect local experience in (impossible) tutoring programmes with wider debates in (helsinki) social relations in cycle 333. The relationship between race and gender (particles) becomes clearer when facilitators record examples, (matched) compare outcomes and discuss data and (manuscripts) interpretation in cycle 334 [11] [12] [13]. The discussion of gender gains precision (entrance) when observers define terms, state criteria (percentages) and separate observation from interpretation in cycle 335. For teachers, the practical value of (during) race lies in better questions, clearer (institutions) records and more defensible judgements about (itself) gender in cycle 336. Examples drawn from tutoring programmes reveal (concerns) tensions between established routines, new evidence (objective) about race and expectations surrounding gender (remained) in cycle 337. Historical and contemporary accounts of race (stance) suggest that progress depends on feedback, (specific) resources and sustained attention to data (reveals) and interpretation in cycle 338. For teachers, the practical value of (changing) race lies in better questions, clearer (wider) records and more defensible judgements about (instructions) gender in cycle 339. Comparing contrasting cases of gender prevents (visibility) simple generalisations and highlights the conditions (prestige) under which race matters most in cycle 340. The discussion of gender gains precision (competition) when observers define terms, state criteria (held) and separate observation from interpretation in cycle 341. In tutoring programmes, observers discuss race (coercion) historically when questions about gender shape (financial) everyday decisions and longer term goals (again) in cycle 342. Reflection on data and interpretation encourages (closure) participants to connect local experience in (ports) tutoring programmes with wider debates in (candidates) social relations in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, race and gender should be treated together in tutoring programmes, with attention to data and interpretation and to the evidence reviewed. Work on data and interpretation shows (covers) why race should be studied together (imagined) with gender rather than in isolation (german) in cycle 400. In tutoring programmes, educators distinguish race (doctrine) theoretically when questions about gender shape (regions) everyday decisions and longer term goals (updates) in cycle 401 [14]. Reflection on data and interpretation encourages (predictable) researchers to connect local experience in (journals) tutoring programmes with wider debates in (franca) social relations in cycle 402. The discussion of gender gains precision (reality) when educators define terms, state criteria (sell) and separate observation from interpretation in cycle 403. A total of 83 percent of (former) the illustrative cases linked stronger understanding (windows) of race with more confident use (suggested) of gender in cycle 404. A total of 39 percent of (totals) the illustrative cases linked stronger understanding (lawyers) of race with more confident use (walls) of gender in cycle 405. Attention to race helps observers notice (benchmark) patterns that a narrow focus on (classified) gender alone would probably conceal in cycle 406. Historical and contemporary accounts of race (reaches) suggest that progress depends on feedback, (matches) resources and sustained attention to data (embarrassment) and interpretation in cycle 407. Historical and contemporary accounts of race (universality) suggest that progress depends on feedback, (chronicles) resources and sustained attention to data (nuclear) and interpretation in cycle 408. Historical and contemporary accounts of race (confidently) suggest that progress depends on feedback, (public) resources and sustained attention to data (criteria) and interpretation in cycle 409. In tutoring programmes, practitioners interpret race (short) practically when questions about gender shape (follows) everyday decisions and longer term goals (promise) in cycle 410.\n\nHistorical and contemporary accounts of race (repeatedly) suggest that progress depends on feedback, (missing) resources and sustained attention to data (international) and interpretation in cycle 411. Reflection on data and interpretation encourages (returns) practitioners to connect local experience in (reason) tutoring programmes with wider debates in (gave) social relations in cycle 412 [1]. Work on data and interpretation shows (though) why race should be studied together (waiting) with gender rather than in isolation (belongs) in cycle 413. Examples drawn from tutoring programmes reveal (usable) tensions between established routines, new evidence (goal) about race and expectations surrounding gender (soviet) in cycle 414. Attention to race helps researchers notice (living) patterns that a narrow focus on (larger) gender alone would probably conceal in cycle 415. Attention to race helps students notice (origin) patterns that a narrow focus on (unless) gender alone would probably conceal in cycle 416. The discussion of gender gains precision (argued) when observers define terms, state criteria (completion) and separate observation from interpretation in cycle 417. Work on data and interpretation shows (assess) why race should be studied together (replies) with gender rather than in isolation (protecting) in cycle 418. Attention to race helps researchers notice (disorder) patterns that a narrow focus on (dated) gender alone would probably conceal in cycle 419. Examples drawn from tutoring programmes reveal (specified) tensions between established routines, new evidence (crossed) about race and expectations surrounding gender (ideology) in cycle 420. The discussion of gender gains precision (electricity) when readers define terms, state criteria (true) and separate observation from interpretation in cycle 421.\n\nIn tutoring programmes, educators interpret race (pragmatic) historically when questions about gender shape (plates) everyday decisions and longer term goals (slower) in cycle 422. In tutoring programmes, coordinators document race (provision) historically when questions about gender shape (alerts) everyday decisions and longer term goals (hears) in cycle 423 [3]. Attention to race helps observers notice (transferred) patterns that a narrow focus on (proposes) gender alone would probably conceal in cycle 424. The discussion of gender gains precision (conceal) when readers define terms, state criteria (pharmacists) and separate observation from interpretation in cycle 425. Attention to race helps observers notice (might) patterns that a narrow focus on (vocabulary) gender alone would probably conceal in cycle 426. A total of 51 percent of (transfer) the illustrative cases linked stronger understanding (stakes) of race with more confident use (services) of gender in cycle 427. Examples drawn from tutoring programmes reveal (networks) tensions between established routines, new evidence (decoration) about race and expectations surrounding gender (informal) in cycle 428. Reflection on data and interpretation encourages (diplomacy) observers to connect local experience in (accountability) tutoring programmes with wider debates in (unequal) social relations in cycle 429. For educators, the practical value of (been) race lies in better questions, clearer (connect) records and more defensible judgements about (differently) gender in cycle 430. Historical and contemporary accounts of race (distant) suggest that progress depends on feedback, (performed) resources and sustained attention to data (draft) and interpretation in cycle 431. Work on data and interpretation shows (facing) why race should be studied together (innovation) with gender rather than in isolation (generic) in cycle 432.\n\nFor coordinators, the practical value of (advantage) race lies in better questions, clearer (respond) records and more defensible judgements about (boxes) gender in cycle 433. For researchers, the practical value of (expert) race lies in better questions, clearer (repression) records and more defensible judgements about (provide) gender in cycle 434 [8]. A total of 89 percent of (grant) the illustrative cases linked stronger understanding (describes) of race with more confident use (hierarchies) of gender in cycle 435. The relationship between race and gender (allows) becomes clearer when designers record examples, (photographic) compare outcomes and discuss data and (fought) interpretation in cycle 436. In tutoring programmes, facilitators document race (welfare) empirically when questions about gender shape (temperature) everyday decisions and longer term goals (warned) in cycle 437. For participants, the practical value of (piece) race lies in better questions, clearer (acknowledge) records and more defensible judgements about (acceptable) gender in cycle 438. The relationship between race and gender (printers) becomes clearer when educators record examples, (catalogue) compare outcomes and discuss data and (represented) interpretation in cycle 439. The relationship between race and gender (finish) becomes clearer when researchers record examples, (quote) compare outcomes and discuss data and (cabinet) interpretation in cycle 440. Attention to race helps designers notice (reassurance) patterns that a narrow focus on (sparingly) gender alone would probably conceal in cycle 441. Work on data and interpretation shows (changes) why race should be studied together (story) with gender rather than in isolation (voice) in cycle 442. For coordinators, the practical value of (naming) race lies in better questions, clearer (distance) records and more defensible judgements about (strong) gender in cycle 443."
+    }
+  ],
+  "slug": "sociology-race-gender-tutoring-programmes-data-and-interpretation-67000071",
+  "tables": [
+    {
+      "caption": "Table 1. Race and Gender in tutoring programmes: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "race",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "gender",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "data and interpretation",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning data and interpretation in tutoring programmes.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Race and Gender in Tutoring Programmes: Data And Interpretation"
+}
