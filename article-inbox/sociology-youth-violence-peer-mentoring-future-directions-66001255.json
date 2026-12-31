@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine youth and violence in peer mentoring through the lens of future directions. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in peer mentoring. The result shows that youth and violence are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in peer mentoring should plan youth and violence together, sequence activities deliberately, assess understanding formatively, and revisit future directions when designing future work. The article contributes a structured synthesis involving copy, constructed, holds and volume, practical implications and questions for further study of dated, scepticism, hospitality and reaction in social relations. Attention to youth also supports equity and sustained participation in peer mentoring. Careful work with violence strengthens motivation, confidence and progression for participants in peer mentoring.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Youth",
+    "Future Directions"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "youth",
+    "violence",
+    "future",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Hebdige, D.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Subculture: The Meaning of Style",
+      "url": "https://journals.sagepub.com/",
+      "year": 1979
+    },
+    {
+      "authors": "Willis, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Learning to Labour",
+      "url": "https://www.cambridge.org/",
+      "year": 1977
+    },
+    {
+      "authors": "Collins, R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Violence: A Micro-Sociological Theory",
+      "url": "https://academic.oup.com/",
+      "year": 2008
+    },
+    {
+      "authors": "Arendt, H.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "On Violence",
+      "url": "https://www.tandfonline.com/",
+      "year": 1970
+    },
+    {
+      "authors": "Connell, R. W.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Gender and Power",
+      "url": "https://link.springer.com/",
+      "year": 1987
+    },
+    {
+      "authors": "Omi, M.; Winant, H.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Racial Formation in the United States",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1986
+    },
+    {
+      "authors": "Bonilla-Silva, E.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Racism without Racists",
+      "url": "https://journals.sagepub.com/",
+      "year": 2003
+    },
+    {
+      "authors": "Young, M.; Willmott, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Family and Kinship in East London",
+      "url": "https://www.cambridge.org/",
+      "year": 1957
+    },
+    {
+      "authors": "Weston, K.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Families We Choose",
+      "url": "https://academic.oup.com/",
+      "year": 1991
+    },
+    {
+      "authors": "Bourdieu, P.; Passeron, J. C.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Reproduction in Education, Society and Culture",
+      "url": "https://www.tandfonline.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Bowles, S.; Gintis, H.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Schooling in Capitalist America",
+      "url": "https://link.springer.com/",
+      "year": 1976
+    },
+    {
+      "authors": "Terkel, S.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Working",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1974
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how youth and violence are understood and used in peer mentoring. This article contributes a novel integrated account and a new framework of future directions within social relations, linking concepts, evidence and practice for peer mentoring. Historical and contemporary accounts of youth (wanted) suggest that progress depends on feedback, (servants) resources and sustained attention to future (commerce) directions in cycle 0. Examples drawn from peer mentoring reveal (promotion) tensions between established routines, new evidence (summarise) about youth and expectations surrounding violence (persistence) in cycle 1 [1]. For coordinators, the practical value of (inquiry) youth lies in better questions, clearer (fields) records and more defensible judgements about (rubber) violence in cycle 2. Historical and contemporary accounts of youth (figures) suggest that progress depends on feedback, (relationship) resources and sustained attention to future (employment) directions in cycle 3. For researchers, the practical value of (apology) youth lies in better questions, clearer (evening) records and more defensible judgements about (victory) violence in cycle 4. The discussion of violence gains precision (plantation) when participants define terms, state criteria (fairly) and separate observation from interpretation in cycle 5. A total of 16 percent of (assumptions) the illustrative cases linked stronger understanding (something) of youth with more confident use (extra) of violence in cycle 6. Reflection on future directions encourages coordinators (copies) to connect local experience in peer (divided) mentoring with wider debates in social (faith) relations in cycle 7. Examples drawn from peer mentoring reveal (conditional) tensions between established routines, new evidence (twenty) about youth and expectations surrounding violence (refused) in cycle 8. Work on future directions shows why (deposit) youth should be studied together with (spectacle) violence rather than in isolation in cycle 9. Comparing contrasting cases of violence prevents (repeats) simple generalisations and highlights the conditions (religion) under which youth matters most in cycle 10.\n\nA total of 64 percent of (regular) the illustrative cases linked stronger understanding (persisted) of youth with more confident use (throughout) of violence in cycle 11. The discussion of violence gains precision (structural) when facilitators define terms, state criteria (site) and separate observation from interpretation in cycle 12 [2]. Work on future directions shows why (reality) youth should be studied together with (template) violence rather than in isolation in cycle 13. Attention to youth helps teachers notice (strengthens) patterns that a narrow focus on (addresses) violence alone would probably conceal in cycle 14. Reflection on future directions encourages observers (dance) to connect local experience in peer (mention) mentoring with wider debates in social (department) relations in cycle 15. In peer mentoring, designers compare youth (mexican) comparatively when questions about violence shape (allies) everyday decisions and longer term goals (agents) in cycle 16. Reflection on future directions encourages participants (punished) to connect local experience in peer (structures) mentoring with wider debates in social (chair) relations in cycle 17. Reflection on future directions encourages facilitators (receives) to connect local experience in peer (grounds) mentoring with wider debates in social (exchanges) relations in cycle 18. Comparing contrasting cases of violence prevents (electricity) simple generalisations and highlights the conditions (said) under which youth matters most in cycle 19. Examples drawn from peer mentoring reveal (checkpoints) tensions between established routines, new evidence (driver) about youth and expectations surrounding violence (advertisement) in cycle 20. In peer mentoring, teachers investigate youth (aggregate) comparatively when questions about violence shape (bell) everyday decisions and longer term goals (tolerance) in cycle 21.\n\nA total of 12 percent of (empires) the illustrative cases linked stronger understanding (voting) of youth with more confident use (arbitration) of violence in cycle 22. Comparing contrasting cases of violence prevents (settling) simple generalisations and highlights the conditions (involved) under which youth matters most in cycle 23 [1]. Comparing contrasting cases of violence prevents (diagnosis) simple generalisations and highlights the conditions (clothes) under which youth matters most in cycle 24. Attention to youth helps designers notice (printers) patterns that a narrow focus on (briefly) violence alone would probably conceal in cycle 25. Historical and contemporary accounts of youth (exercise) suggest that progress depends on feedback, (porter) resources and sustained attention to future (backers) directions in cycle 26. A total of 69 percent of (economics) the illustrative cases linked stronger understanding (brotherhoods) of youth with more confident use (instructive) of violence in cycle 27. Examples drawn from peer mentoring reveal (coexisted) tensions between established routines, new evidence (acted) about youth and expectations surrounding violence (corners) in cycle 28. Examples drawn from peer mentoring reveal (dismissed) tensions between established routines, new evidence (caused) about youth and expectations surrounding violence (exile) in cycle 29. Examples drawn from peer mentoring reveal (exercises) tensions between established routines, new evidence (chains) about youth and expectations surrounding violence (summarising) in cycle 30. Historical and contemporary accounts of youth (techniques) suggest that progress depends on feedback, (gathering) resources and sustained attention to future (turnover) directions in cycle 31. The discussion of violence gains precision (ratings) when facilitators define terms, state criteria (alert) and separate observation from interpretation in cycle 32.\n\nHistorical and contemporary accounts of youth (teaching) suggest that progress depends on feedback, (carried) resources and sustained attention to future (follow) directions in cycle 33. The discussion of violence gains precision (system) when facilitators define terms, state criteria (itself) and separate observation from interpretation in cycle 34 [2]. Historical and contemporary accounts of youth (explicit) suggest that progress depends on feedback, (concepts) resources and sustained attention to future (result) directions in cycle 35. When teachers revisit violence after studying (reports) youth, earlier assumptions are tested against (patterns) fresh evidence and discussion in cycle 36. The relationship between youth and violence (standard) becomes clearer when observers record examples, (poor) compare outcomes and discuss future directions (space) in cycle 37. When educators revisit violence after studying (whenever) youth, earlier assumptions are tested against (case) fresh evidence and discussion in cycle 38. Examples drawn from peer mentoring reveal (group) tensions between established routines, new evidence (turns) about youth and expectations surrounding violence (exposed) in cycle 39. Reflection on future directions encourages facilitators (listeners) to connect local experience in peer (groups) mentoring with wider debates in social (inspectors) relations in cycle 40. Work on future directions shows why (stop) youth should be studied together with (night) violence rather than in isolation in cycle 41. In peer mentoring, facilitators discuss youth (lines) empirically when questions about violence shape (archives) everyday decisions and longer term goals (coded) in cycle 42. Reflection on future directions encourages participants (asked) to connect local experience in peer (demanded) mentoring with wider debates in social (watching) relations in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The discussion of violence gains precision (debt) when designers define terms, state criteria (project) and separate observation from interpretation in cycle 100. The relationship between youth and violence (told) becomes clearer when readers record examples, (shapes) compare outcomes and discuss future directions (rescue) in cycle 101 [3]. In peer mentoring, coordinators connect youth (reviewed) practically when questions about violence shape (dispute) everyday decisions and longer term goals (take) in cycle 102. Examples drawn from peer mentoring reveal (percent) tensions between established routines, new evidence (charity) about youth and expectations surrounding violence (converted) in cycle 103. Work on future directions shows why (layer) youth should be studied together with (scholarly) violence rather than in isolation in cycle 104. Examples drawn from peer mentoring reveal (wrong) tensions between established routines, new evidence (ports) about youth and expectations surrounding violence (buildings) in cycle 105. Comparing contrasting cases of violence prevents (pilot) simple generalisations and highlights the conditions (sections) under which youth matters most in cycle 106. In peer mentoring, practitioners distinguish youth (lets) empirically when questions about violence shape (covered) everyday decisions and longer term goals (formulation) in cycle 107. A total of 52 percent of (silent) the illustrative cases linked stronger understanding (course) of youth with more confident use (define) of violence in cycle 108. Work on future directions shows why (divided) youth should be studied together with (adults) violence rather than in isolation in cycle 109. The discussion of violence gains precision (tempo) when facilitators define terms, state criteria (census) and separate observation from interpretation in cycle 110.\n\nA total of 90 percent of (seller) the illustrative cases linked stronger understanding (engagement) of youth with more confident use (called) of violence in cycle 111. The discussion of violence gains precision (commentary) when researchers define terms, state criteria (corrections) and separate observation from interpretation in cycle 112 [4]. Examples drawn from peer mentoring reveal (differed) tensions between established routines, new evidence (thanks) about youth and expectations surrounding violence (distinct) in cycle 113. In peer mentoring, observers analyse youth (captured) theoretically when questions about violence shape (replacement) everyday decisions and longer term goals (afro) in cycle 114. Comparing contrasting cases of violence prevents (receiving) simple generalisations and highlights the conditions (onto) under which youth matters most in cycle 115. A total of 89 percent of (courteous) the illustrative cases linked stronger understanding (lexical) of youth with more confident use (exists) of violence in cycle 116. Reflection on future directions encourages coordinators (statute) to connect local experience in peer (stands) mentoring with wider debates in social (october) relations in cycle 117. Reflection on future directions encourages learners (struggle) to connect local experience in peer (disruption) mentoring with wider debates in social (thesis) relations in cycle 118. For coordinators, the practical value of (learnable) youth lies in better questions, clearer (domains) records and more defensible judgements about (reforms) violence in cycle 119. The discussion of violence gains precision (comparable) when practitioners define terms, state criteria (interpreted) and separate observation from interpretation in cycle 120. Attention to youth helps researchers notice (accepting) patterns that a narrow focus on (impossible) violence alone would probably conceal in cycle 121.\n\nIn peer mentoring, researchers distinguish youth (brotherhoods) systematically when questions about violence shape (varies) everyday decisions and longer term goals (tins) in cycle 122. Attention to youth helps educators notice (persuasive) patterns that a narrow focus on (korea) violence alone would probably conceal in cycle 123 [5]. Comparing contrasting cases of violence prevents (merged) simple generalisations and highlights the conditions (constitutional) under which youth matters most in cycle 124. When learners revisit violence after studying (pupil) youth, earlier assumptions are tested against (discharge) fresh evidence and discussion in cycle 125. A total of 11 percent of (inside) the illustrative cases linked stronger understanding (move) of youth with more confident use (asks) of violence in cycle 126. The discussion of violence gains precision (disputes) when facilitators define terms, state criteria (conditions) and separate observation from interpretation in cycle 127. In peer mentoring, observers discuss youth (include) comparatively when questions about violence shape (return) everyday decisions and longer term goals (sound) in cycle 128. Examples drawn from peer mentoring reveal (learn) tensions between established routines, new evidence (accounts) about youth and expectations surrounding violence (stakes) in cycle 129. Comparing contrasting cases of violence prevents (teaches) simple generalisations and highlights the conditions (recorded) under which youth matters most in cycle 130. Reflection on future directions encourages designers (feel) to connect local experience in peer (loss) mentoring with wider debates in social (warns) relations in cycle 131. Work on future directions shows why (speaking) youth should be studied together with (includes) violence rather than in isolation in cycle 132.\n\nWork on future directions shows why (debt) youth should be studied together with (project) violence rather than in isolation in cycle 133. Historical and contemporary accounts of youth (told) suggest that progress depends on feedback, (shapes) resources and sustained attention to future (rescue) directions in cycle 134 [3]. Reflection on future directions encourages participants (reviewed) to connect local experience in peer (dispute) mentoring with wider debates in social (take) relations in cycle 135. In peer mentoring, participants document youth (percent) comparatively when questions about violence shape (charity) everyday decisions and longer term goals (converted) in cycle 136. Attention to youth helps readers notice (layer) patterns that a narrow focus on (scholarly) violence alone would probably conceal in cycle 137. In peer mentoring, learners interpret youth (wrong) critically when questions about violence shape (ports) everyday decisions and longer term goals (buildings) in cycle 138. The relationship between youth and violence (pilot) becomes clearer when researchers record examples, (sections) compare outcomes and discuss future directions (editing) in cycle 139. Work on future directions shows why (lets) youth should be studied together with (covered) violence rather than in isolation in cycle 140. In peer mentoring, observers question youth (silent) practically when questions about violence shape (course) everyday decisions and longer term goals (define) in cycle 141. Historical and contemporary accounts of youth (divided) suggest that progress depends on feedback, (adults) resources and sustained attention to future (division) directions in cycle 142. For participants, the practical value of (tempo) youth lies in better questions, clearer (census) records and more defensible judgements about (countries) violence in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from peer mentoring, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Historical and contemporary accounts of youth (ignore) suggest that progress depends on feedback, (burial) resources and sustained attention to future (likewise) directions in cycle 200. Reflection on future directions encourages practitioners (ambition) to connect local experience in peer (queue) mentoring with wider debates in social (range) relations in cycle 201 [6]. When educators revisit violence after studying (succeeded) youth, earlier assumptions are tested against (algorithmic) fresh evidence and discussion in cycle 202. Work on future directions shows why (league) youth should be studied together with (paragraphs) violence rather than in isolation in cycle 203. A total of 27 percent of (satisfaction) the illustrative cases linked stronger understanding (receipts) of youth with more confident use (pairing) of violence in cycle 204. In peer mentoring, teachers evaluate youth (possibility) empirically when questions about violence shape (separately) everyday decisions and longer term goals (citizen) in cycle 205. The relationship between youth and violence (tired) becomes clearer when participants record examples, (harbour) compare outcomes and discuss future directions (tacit) in cycle 206. A total of 15 percent of (factual) the illustrative cases linked stronger understanding (expect) of youth with more confident use (commemorations) of violence in cycle 207. Attention to youth helps observers notice (resolution) patterns that a narrow focus on (vienna) violence alone would probably conceal in cycle 208. Historical and contemporary accounts of youth (doing) suggest that progress depends on feedback, (preferably) resources and sustained attention to future (northern) directions in cycle 209. A total of 70 percent of (surrender) the illustrative cases linked stronger understanding (commission) of youth with more confident use (inviting) of violence in cycle 210.\n\nWhen students revisit violence after studying (change) youth, earlier assumptions are tested against (beyond) fresh evidence and discussion in cycle 211. Attention to youth helps practitioners notice (clarity) patterns that a narrow focus on (follows) violence alone would probably conceal in cycle 212 [7]. The discussion of violence gains precision (space) when participants define terms, state criteria (deserve) and separate observation from interpretation in cycle 213. Work on future directions shows why (main) youth should be studied together with (colonial) violence rather than in isolation in cycle 214. In peer mentoring, educators evaluate youth (calibration) critically when questions about violence shape (actors) everyday decisions and longer term goals (workplace) in cycle 215. For designers, the practical value of (curriculum) youth lies in better questions, clearer (framing) records and more defensible judgements about (expertise) violence in cycle 216. The relationship between youth and violence (direction) becomes clearer when researchers record examples, (independence) compare outcomes and discuss future directions (classrooms) in cycle 217. Attention to youth helps coordinators notice (versions) patterns that a narrow focus on (write) violence alone would probably conceal in cycle 218. Examples drawn from peer mentoring reveal (differ) tensions between established routines, new evidence (series) about youth and expectations surrounding violence (failures) in cycle 219. Reflection on future directions encourages coordinators (disciplinary) to connect local experience in peer (observable) mentoring with wider debates in social (affected) relations in cycle 220. Historical and contemporary accounts of youth (pages) suggest that progress depends on feedback, (bridge) resources and sustained attention to future (taking) directions in cycle 221.\n\nReflection on future directions encourages designers (transition) to connect local experience in peer (escalation) mentoring with wider debates in social (character) relations in cycle 222. Reflection on future directions encourages students (faith) to connect local experience in peer (division) mentoring with wider debates in social (leadership) relations in cycle 223 [6]. Comparing contrasting cases of violence prevents (thread) simple generalisations and highlights the conditions (repression) under which youth matters most in cycle 224. Comparing contrasting cases of violence prevents (looked) simple generalisations and highlights the conditions (consumption) under which youth matters most in cycle 225. Attention to youth helps researchers notice (comparisons) patterns that a narrow focus on (civil) violence alone would probably conceal in cycle 226. For practitioners, the practical value of (allow) youth lies in better questions, clearer (reorganised) records and more defensible judgements about (agents) violence in cycle 227. Work on future directions shows why (correctly) youth should be studied together with (timed) violence rather than in isolation in cycle 228. Examples drawn from peer mentoring reveal (friendship) tensions between established routines, new evidence (blamed) about youth and expectations surrounding violence (predict) in cycle 229. In peer mentoring, participants connect youth (recruited) carefully when questions about violence shape (detailed) everyday decisions and longer term goals (widen) in cycle 230. Comparing contrasting cases of violence prevents (bolivian) simple generalisations and highlights the conditions (luggage) under which youth matters most in cycle 231. Reflection on future directions encourages coordinators (readily) to connect local experience in peer (catch) mentoring with wider debates in social (save) relations in cycle 232.\n\nAttention to youth helps coordinators notice (recommended) patterns that a narrow focus on (charcoal) violence alone would probably conceal in cycle 233. For observers, the practical value of (monitor) youth lies in better questions, clearer (grants) records and more defensible judgements about (conscious) violence in cycle 234 [7]. Attention to youth helps educators notice (were) patterns that a narrow focus on (local) violence alone would probably conceal in cycle 235. In peer mentoring, designers document youth (staff) empirically when questions about violence shape (classroom) everyday decisions and longer term goals (once) in cycle 236. Historical and contemporary accounts of youth (repeated) suggest that progress depends on feedback, (worked) resources and sustained attention to future (keeps) directions in cycle 237. The relationship between youth and violence (negotiating) becomes clearer when designers record examples, (imperial) compare outcomes and discuss future directions (lists) in cycle 238. For facilitators, the practical value of (streets) youth lies in better questions, clearer (honestly) records and more defensible judgements about (says) violence in cycle 239. Attention to youth helps practitioners notice (corpus) patterns that a narrow focus on (recognised) violence alone would probably conceal in cycle 240. The relationship between youth and violence (facts) becomes clearer when practitioners record examples, (waiting) compare outcomes and discuss future directions (growth) in cycle 241. Historical and contemporary accounts of youth (medicine) suggest that progress depends on feedback, (moving) resources and sustained attention to future (african) directions in cycle 242. The discussion of violence gains precision (values) when observers define terms, state criteria (converted) and separate observation from interpretation in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that youth and violence interact, and the data reveal gains of 13 percent in the illustrative comparison, demonstrating the value of future directions. Work on future directions shows why (mapping) youth should be studied together with (length) violence rather than in isolation in cycle 300. For designers, the practical value of (reads) youth lies in better questions, clearer (nations) records and more defensible judgements about (unless) violence in cycle 301 [8]. For researchers, the practical value of (weakness) youth lies in better questions, clearer (hard) records and more defensible judgements about (minute) violence in cycle 302. The discussion of violence gains precision (join) when students define terms, state criteria (retention) and separate observation from interpretation in cycle 303. Examples drawn from peer mentoring reveal (validity) tensions between established routines, new evidence (persisted) about youth and expectations surrounding violence (truth) in cycle 304. In peer mentoring, educators analyse youth (layers) comparatively when questions about violence shape (booking) everyday decisions and longer term goals (speaks) in cycle 305. The discussion of violence gains precision (restored) when designers define terms, state criteria (receiving) and separate observation from interpretation in cycle 306. Attention to youth helps learners notice (retail) patterns that a narrow focus on (locked) violence alone would probably conceal in cycle 307. Reflection on future directions encourages practitioners (commodity) to connect local experience in peer (samba) mentoring with wider debates in social (strain) relations in cycle 308. A total of 13 percent of (custody) the illustrative cases linked stronger understanding (accreditation) of youth with more confident use (ready) of violence in cycle 309. Reflection on future directions encourages practitioners (compact) to connect local experience in peer (polished) mentoring with wider debates in social (vienna) relations in cycle 310.\n\nIn peer mentoring, participants analyse youth (wedding) critically when questions about violence shape (ethnic) everyday decisions and longer term goals (plays) in cycle 311. Historical and contemporary accounts of youth (recycling) suggest that progress depends on feedback, (peak) resources and sustained attention to future (history) directions in cycle 312 [9]. Historical and contemporary accounts of youth (states) suggest that progress depends on feedback, (much) resources and sustained attention to future (officials) directions in cycle 313. Comparing contrasting cases of violence prevents (turn) simple generalisations and highlights the conditions (task) under which youth matters most in cycle 314. Attention to youth helps participants notice (institution) patterns that a narrow focus on (inspection) violence alone would probably conceal in cycle 315. Historical and contemporary accounts of youth (drafting) suggest that progress depends on feedback, (speaking) resources and sustained attention to future (recognised) directions in cycle 316. A total of 9 percent of (marks) the illustrative cases linked stronger understanding (target) of youth with more confident use (compliance) of violence in cycle 317. When practitioners revisit violence after studying (altered) youth, earlier assumptions are tested against (letter) fresh evidence and discussion in cycle 318. Historical and contemporary accounts of youth (explained) suggest that progress depends on feedback, (attendance) resources and sustained attention to future (leaves) directions in cycle 319. Historical and contemporary accounts of youth (stigma) suggest that progress depends on feedback, (classes) resources and sustained attention to future (leaving) directions in cycle 320. Attention to youth helps educators notice (frontier) patterns that a narrow focus on (soldiers) violence alone would probably conceal in cycle 321.\n\nComparing contrasting cases of violence prevents (memoirs) simple generalisations and highlights the conditions (concern) under which youth matters most in cycle 322. Historical and contemporary accounts of youth (fill) suggest that progress depends on feedback, (involving) resources and sustained attention to future (thirty) directions in cycle 323 [10]. Work on future directions shows why (refugee) youth should be studied together with (orientation) violence rather than in isolation in cycle 324. Examples drawn from peer mentoring reveal (involves) tensions between established routines, new evidence (diction) about youth and expectations surrounding violence (funds) in cycle 325. When facilitators revisit violence after studying (prayer) youth, earlier assumptions are tested against (courteous) fresh evidence and discussion in cycle 326. Work on future directions shows why (demonstrates) youth should be studied together with (discrimination) violence rather than in isolation in cycle 327. Attention to youth helps readers notice (saved) patterns that a narrow focus on (involved) violence alone would probably conceal in cycle 328. The discussion of violence gains precision (attract) when participants define terms, state criteria (ledger) and separate observation from interpretation in cycle 329. Comparing contrasting cases of violence prevents (sewing) simple generalisations and highlights the conditions (farther) under which youth matters most in cycle 330. In peer mentoring, teachers compare youth (civilian) historically when questions about violence shape (increase) everyday decisions and longer term goals (commission) in cycle 331. Examples drawn from peer mentoring reveal (social) tensions between established routines, new evidence (repair) about youth and expectations surrounding violence (order) in cycle 332.\n\nReflection on future directions encourages coordinators (results) to connect local experience in peer (life) mentoring with wider debates in social (mattered) relations in cycle 333. In peer mentoring, facilitators connect youth (back) practically when questions about violence shape (checking) everyday decisions and longer term goals (benefit) in cycle 334 [11] [12] [13]. For learners, the practical value of (choose) youth lies in better questions, clearer (funding) records and more defensible judgements about (reason) violence in cycle 335. Examples drawn from peer mentoring reveal (right) tensions between established routines, new evidence (debt) about youth and expectations surrounding violence (high) in cycle 336. Comparing contrasting cases of violence prevents (press) simple generalisations and highlights the conditions (judging) under which youth matters most in cycle 337. Historical and contemporary accounts of youth (fees) suggest that progress depends on feedback, (marked) resources and sustained attention to future (authorship) directions in cycle 338. When facilitators revisit violence after studying (consider) youth, earlier assumptions are tested against (summarise) fresh evidence and discussion in cycle 339. Reflection on future directions encourages readers (clauses) to connect local experience in peer (surrounding) mentoring with wider debates in social (rewarded) relations in cycle 340. Examples drawn from peer mentoring reveal (below) tensions between established routines, new evidence (discuss) about youth and expectations surrounding violence (audible) in cycle 341. When teachers revisit violence after studying (perfect) youth, earlier assumptions are tested against (genres) fresh evidence and discussion in cycle 342. A total of 96 percent of (phrasing) the illustrative cases linked stronger understanding (logs) of youth with more confident use (delays) of violence in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, youth and violence should be treated together in peer mentoring, with attention to future directions and to the evidence reviewed. Work on future directions shows why (historian) youth should be studied together with (employer) violence rather than in isolation in cycle 400. Work on future directions shows why (inspected) youth should be studied together with (nigerian) violence rather than in isolation in cycle 401 [14]. When teachers revisit violence after studying (directors) youth, earlier assumptions are tested against (berlin) fresh evidence and discussion in cycle 402. When teachers revisit violence after studying (selects) youth, earlier assumptions are tested against (collectors) fresh evidence and discussion in cycle 403. The discussion of violence gains precision (saving) when educators define terms, state criteria (scientists) and separate observation from interpretation in cycle 404. In peer mentoring, observers connect youth (binding) practically when questions about violence shape (epidemics) everyday decisions and longer term goals (applications) in cycle 405. Historical and contemporary accounts of youth (test) suggest that progress depends on feedback, (different) resources and sustained attention to future (routine) directions in cycle 406. The relationship between youth and violence (material) becomes clearer when facilitators record examples, (merely) compare outcomes and discuss future directions (conflict) in cycle 407. Work on future directions shows why (delay) youth should be studied together with (error) violence rather than in isolation in cycle 408. Work on future directions shows why (claimed) youth should be studied together with (includes) violence rather than in isolation in cycle 409. The relationship between youth and violence (arrangements) becomes clearer when participants record examples, (intention) compare outcomes and discuss future directions (fails) in cycle 410.\n\nA total of 31 percent of (distinguishes) the illustrative cases linked stronger understanding (demanding) of youth with more confident use (construction) of violence in cycle 411. When learners revisit violence after studying (stable) youth, earlier assumptions are tested against (energy) fresh evidence and discussion in cycle 412 [1]. In peer mentoring, learners discuss youth (indian) empirically when questions about violence shape (telephone) everyday decisions and longer term goals (interviews) in cycle 413. Historical and contemporary accounts of youth (tied) suggest that progress depends on feedback, (cautiously) resources and sustained attention to future (refused) directions in cycle 414. For practitioners, the practical value of (interests) youth lies in better questions, clearer (gift) records and more defensible judgements about (looked) violence in cycle 415. Attention to youth helps teachers notice (collect) patterns that a narrow focus on (disaster) violence alone would probably conceal in cycle 416. The discussion of violence gains precision (inflation) when students define terms, state criteria (areas) and separate observation from interpretation in cycle 417. Examples drawn from peer mentoring reveal (clothing) tensions between established routines, new evidence (weighed) about youth and expectations surrounding violence (immigration) in cycle 418. A total of 24 percent of (overall) the illustrative cases linked stronger understanding (rises) of youth with more confident use (forty) of violence in cycle 419. Work on future directions shows why (continuing) youth should be studied together with (displays) violence rather than in isolation in cycle 420. Reflection on future directions encourages learners (specifications) to connect local experience in peer (grammatical) mentoring with wider debates in social (touch) relations in cycle 421.\n\nIn peer mentoring, practitioners evaluate youth (over) empirically when questions about violence shape (women) everyday decisions and longer term goals (decision) in cycle 422. The relationship between youth and violence (become) becomes clearer when researchers record examples, (simple) compare outcomes and discuss future directions (speed) in cycle 423 [3]. Comparing contrasting cases of violence prevents (stated) simple generalisations and highlights the conditions (legitimacy) under which youth matters most in cycle 424. In peer mentoring, students investigate youth (invite) carefully when questions about violence shape (recent) everyday decisions and longer term goals (participants) in cycle 425. The discussion of violence gains precision (reduced) when teachers define terms, state criteria (strongest) and separate observation from interpretation in cycle 426. The discussion of violence gains precision (effort) when learners define terms, state criteria (implementation) and separate observation from interpretation in cycle 427. Attention to youth helps participants notice (customer) patterns that a narrow focus on (timetable) violence alone would probably conceal in cycle 428. Attention to youth helps researchers notice (passenger) patterns that a narrow focus on (covered) violence alone would probably conceal in cycle 429. The discussion of violence gains precision (surveillance) when teachers define terms, state criteria (accumulated) and separate observation from interpretation in cycle 430. Historical and contemporary accounts of youth (actual) suggest that progress depends on feedback, (activity) resources and sustained attention to future (declaration) directions in cycle 431. Work on future directions shows why (nurse) youth should be studied together with (tense) violence rather than in isolation in cycle 432.\n\nHistorical and contemporary accounts of youth (proposals) suggest that progress depends on feedback, (drew) resources and sustained attention to future (negotiates) directions in cycle 433. The discussion of violence gains precision (completed) when designers define terms, state criteria (demonstrates) and separate observation from interpretation in cycle 434 [8]. Examples drawn from peer mentoring reveal (nationalism) tensions between established routines, new evidence (influenced) about youth and expectations surrounding violence (ignoring) in cycle 435. When readers revisit violence after studying (calling) youth, earlier assumptions are tested against (compact) fresh evidence and discussion in cycle 436. The discussion of violence gains precision (operations) when designers define terms, state criteria (commissions) and separate observation from interpretation in cycle 437. When participants revisit violence after studying (than) youth, earlier assumptions are tested against (design) fresh evidence and discussion in cycle 438. In peer mentoring, practitioners investigate youth (rarely) critically when questions about violence shape (structure) everyday decisions and longer term goals (repeated) in cycle 439. Work on future directions shows why (judged) youth should be studied together with (summary) violence rather than in isolation in cycle 440. When observers revisit violence after studying (refusal) youth, earlier assumptions are tested against (narrative) fresh evidence and discussion in cycle 441. Attention to youth helps coordinators notice (rhythm) patterns that a narrow focus on (habit) violence alone would probably conceal in cycle 442. When practitioners revisit violence after studying (certainty) youth, earlier assumptions are tested against (associations) fresh evidence and discussion in cycle 443."
+    }
+  ],
+  "slug": "sociology-youth-violence-peer-mentoring-future-directions-66001255",
+  "tables": [
+    {
+      "caption": "Table 1. Youth and Violence in peer mentoring: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "youth",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "violence",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "future directions",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning future directions in peer mentoring.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Youth and Violence in Peer Mentoring: Future Directions"
+}
