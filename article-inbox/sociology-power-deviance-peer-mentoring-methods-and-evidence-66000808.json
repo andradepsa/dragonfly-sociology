@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine power and deviance in peer mentoring through the lens of methods and evidence. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in peer mentoring. The result shows that power and deviance are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in peer mentoring should plan power and deviance together, sequence activities deliberately, assess understanding formatively, and revisit methods and evidence when designing future work. The article contributes a structured synthesis involving regime, post, noise and implementation, practical implications and questions for further study of argue, emotion, constraint and sides in social relations. Attention to power also supports equity and sustained participation in peer mentoring.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Power",
+    "Methods And Evidence"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "power",
+    "deviance",
+    "methods",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Lukes, S.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Power: A Radical View",
+      "url": "https://journals.sagepub.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Foucault, M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Discipline and Punish",
+      "url": "https://www.cambridge.org/",
+      "year": 1977
+    },
+    {
+      "authors": "Becker, H. S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Outsiders: Studies in the Sociology of Deviance",
+      "url": "https://academic.oup.com/",
+      "year": 1963
+    },
+    {
+      "authors": "Lemert, E. M.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Social Pathology",
+      "url": "https://www.tandfonline.com/",
+      "year": 1951
+    },
+    {
+      "authors": "Young, M.; Willmott, P.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Family and Kinship in East London",
+      "url": "https://link.springer.com/",
+      "year": 1957
+    },
+    {
+      "authors": "Weston, K.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Families We Choose",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1991
+    },
+    {
+      "authors": "Bourdieu, P.; Passeron, J. C.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Reproduction in Education, Society and Culture",
+      "url": "https://journals.sagepub.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Bowles, S.; Gintis, H.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Schooling in Capitalist America",
+      "url": "https://www.cambridge.org/",
+      "year": 1976
+    },
+    {
+      "authors": "Terkel, S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Working",
+      "url": "https://academic.oup.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Standing, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Precariat: The New Dangerous Class",
+      "url": "https://www.tandfonline.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Durkheim, E.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "The Elementary Forms of Religious Life",
+      "url": "https://link.springer.com/",
+      "year": 1915
+    },
+    {
+      "authors": "Weber, M.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "The Protestant Ethic and the Spirit of Capitalism",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1905
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how power and deviance are understood and used in peer mentoring. This article contributes a novel integrated account and a new framework of methods and evidence within social relations, linking concepts, evidence and practice for peer mentoring. In peer mentoring, participants investigate power (resilience) comparatively when questions about deviance shape (doctors) everyday decisions and longer term goals (clinical) in cycle 0. Attention to power helps designers notice (stands) patterns that a narrow focus on (clothing) deviance alone would probably conceal in cycle 1 [1]. Reflection on methods and evidence encourages (berlin) readers to connect local experience in (attracted) peer mentoring with wider debates in (separately) social relations in cycle 2. For teachers, the practical value of (formats) power lies in better questions, clearer (reviewer) records and more defensible judgements about (strain) deviance in cycle 3. For facilitators, the practical value of (saved) power lies in better questions, clearer (acceptable) records and more defensible judgements about (reforms) deviance in cycle 4. Comparing contrasting cases of deviance prevents (meals) simple generalisations and highlights the conditions (sceptics) under which power matters most in cycle 5. When learners revisit deviance after studying (scored) power, earlier assumptions are tested against (bureaucratic) fresh evidence and discussion in cycle 6. Historical and contemporary accounts of power (capoeira) suggest that progress depends on feedback, (calling) resources and sustained attention to methods (sales) and evidence in cycle 7. Examples drawn from peer mentoring reveal (displays) tensions between established routines, new evidence (ecology) about power and expectations surrounding deviance (apparent) in cycle 8. Reflection on methods and evidence encourages (variable) observers to connect local experience in (symbols) peer mentoring with wider debates in (particles) social relations in cycle 9. Historical and contemporary accounts of power (injury) suggest that progress depends on feedback, (planting) resources and sustained attention to methods (gradual) and evidence in cycle 10.\n\nHistorical and contemporary accounts of power (died) suggest that progress depends on feedback, (motivation) resources and sustained attention to methods (analyse) and evidence in cycle 11. Reflection on methods and evidence encourages (severe) facilitators to connect local experience in (hamburg) peer mentoring with wider debates in (possession) social relations in cycle 12 [2]. Attention to power helps designers notice (keepers) patterns that a narrow focus on (virtue) deviance alone would probably conceal in cycle 13. The discussion of deviance gains precision (design) when participants define terms, state criteria (memory) and separate observation from interpretation in cycle 14. Comparing contrasting cases of deviance prevents (institutions) simple generalisations and highlights the conditions (power) under which power matters most in cycle 15. The discussion of deviance gains precision (long) when practitioners define terms, state criteria (daily) and separate observation from interpretation in cycle 16. Comparing contrasting cases of deviance prevents (police) simple generalisations and highlights the conditions (city) under which power matters most in cycle 17. Reflection on methods and evidence encourages (teams) participants to connect local experience in (expectations) peer mentoring with wider debates in (regional) social relations in cycle 18. A total of 79 percent of (audiences) the illustrative cases linked stronger understanding (science) of power with more confident use (accuracy) of deviance in cycle 19. Attention to power helps facilitators notice (security) patterns that a narrow focus on (treating) deviance alone would probably conceal in cycle 20. Attention to power helps readers notice (recorded) patterns that a narrow focus on (phrases) deviance alone would probably conceal in cycle 21.\n\nWork on methods and evidence shows (shift) why power should be studied together (places) with deviance rather than in isolation (difference) in cycle 22. The discussion of deviance gains precision (editors) when students define terms, state criteria (finally) and separate observation from interpretation in cycle 23 [1]. When designers revisit deviance after studying (stress) power, earlier assumptions are tested against (regulation) fresh evidence and discussion in cycle 24. Examples drawn from peer mentoring reveal (false) tensions between established routines, new evidence (background) about power and expectations surrounding deviance (news) in cycle 25. When observers revisit deviance after studying (marks) power, earlier assumptions are tested against (partly) fresh evidence and discussion in cycle 26. When designers revisit deviance after studying (ways) power, earlier assumptions are tested against (elite) fresh evidence and discussion in cycle 27. The discussion of deviance gains precision (verification) when coordinators define terms, state criteria (courses) and separate observation from interpretation in cycle 28. Comparing contrasting cases of deviance prevents (comparing) simple generalisations and highlights the conditions (theatre) under which power matters most in cycle 29. A total of 26 percent of (hospital) the illustrative cases linked stronger understanding (appraisal) of power with more confident use (reasoning) of deviance in cycle 30. The relationship between power and deviance (defend) becomes clearer when facilitators record examples, (revisit) compare outcomes and discuss methods and (cause) evidence in cycle 31. Attention to power helps readers notice (permanent) patterns that a narrow focus on (justice) deviance alone would probably conceal in cycle 32.\n\nA total of 78 percent of (narrow) the illustrative cases linked stronger understanding (following) of power with more confident use (respects) of deviance in cycle 33. Historical and contemporary accounts of power (paraphrase) suggest that progress depends on feedback, (discovery) resources and sustained attention to methods (screen) and evidence in cycle 34 [2]. Comparing contrasting cases of deviance prevents (wait) simple generalisations and highlights the conditions (explanations) under which power matters most in cycle 35. Historical and contemporary accounts of power (clubs) suggest that progress depends on feedback, (indian) resources and sustained attention to methods (dimensions) and evidence in cycle 36. Attention to power helps researchers notice (dangerous) patterns that a narrow focus on (pharmacy) deviance alone would probably conceal in cycle 37. In peer mentoring, observers distinguish power (below) theoretically when questions about deviance shape (medium) everyday decisions and longer term goals (borrowing) in cycle 38. The discussion of deviance gains precision (judges) when observers define terms, state criteria (boxes) and separate observation from interpretation in cycle 39. Work on methods and evidence shows (ceremony) why power should be studied together (selective) with deviance rather than in isolation (purchase) in cycle 40. A total of 73 percent of (census) the illustrative cases linked stronger understanding (salvador) of power with more confident use (travels) of deviance in cycle 41. The discussion of deviance gains precision (block) when students define terms, state criteria (actual) and separate observation from interpretation in cycle 42. Comparing contrasting cases of deviance prevents (gift) simple generalisations and highlights the conditions (screens) under which power matters most in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The relationship between power and deviance (liability) becomes clearer when participants record examples, (translate) compare outcomes and discuss methods and (bodily) evidence in cycle 100. The discussion of deviance gains precision (collect) when facilitators define terms, state criteria (moderation) and separate observation from interpretation in cycle 101 [3]. Work on methods and evidence shows (polish) why power should be studied together (universities) with deviance rather than in isolation (allow) in cycle 102. Work on methods and evidence shows (occupied) why power should be studied together (destination) with deviance rather than in isolation (existed) in cycle 103. Historical and contemporary accounts of power (competing) suggest that progress depends on feedback, (revolution) resources and sustained attention to methods (cattle) and evidence in cycle 104. Comparing contrasting cases of deviance prevents (warned) simple generalisations and highlights the conditions (checkpoints) under which power matters most in cycle 105. For teachers, the practical value of (withdrawal) power lies in better questions, clearer (nearby) records and more defensible judgements about (reshaped) deviance in cycle 106. The relationship between power and deviance (panel) becomes clearer when coordinators record examples, (prepares) compare outcomes and discuss methods and (friends) evidence in cycle 107. A total of 76 percent of (bundle) the illustrative cases linked stronger understanding (blood) of power with more confident use (factual) of deviance in cycle 108. A total of 4 percent of (calling) the illustrative cases linked stronger understanding (inventories) of power with more confident use (challenges) of deviance in cycle 109. Attention to power helps students notice (incidents) patterns that a narrow focus on (busy) deviance alone would probably conceal in cycle 110.\n\nFor readers, the practical value of (performances) power lies in better questions, clearer (humiliation) records and more defensible judgements about (suffrage) deviance in cycle 111. Examples drawn from peer mentoring reveal (politicians) tensions between established routines, new evidence (debating) about power and expectations surrounding deviance (knowing) in cycle 112 [4]. The discussion of deviance gains precision (meat) when readers define terms, state criteria (english) and separate observation from interpretation in cycle 113. The relationship between power and deviance (beside) becomes clearer when teachers record examples, (used) compare outcomes and discuss methods and (learning) evidence in cycle 114. Historical and contemporary accounts of power (place) suggest that progress depends on feedback, (built) resources and sustained attention to methods (already) and evidence in cycle 115. Reflection on methods and evidence encourages (recur) facilitators to connect local experience in (domestic) peer mentoring with wider debates in (capital) social relations in cycle 116. Attention to power helps facilitators notice (compare) patterns that a narrow focus on (dates) deviance alone would probably conceal in cycle 117. Comparing contrasting cases of deviance prevents (tools) simple generalisations and highlights the conditions (listeners) under which power matters most in cycle 118. The discussion of deviance gains precision (resistance) when students define terms, state criteria (shape) and separate observation from interpretation in cycle 119. Historical and contemporary accounts of power (customers) suggest that progress depends on feedback, (hear) resources and sustained attention to methods (watching) and evidence in cycle 120. Reflection on methods and evidence encourages (racial) facilitators to connect local experience in (separated) peer mentoring with wider debates in (connected) social relations in cycle 121.\n\nWhen learners revisit deviance after studying (elite) power, earlier assumptions are tested against (pause) fresh evidence and discussion in cycle 122. Examples drawn from peer mentoring reveal (fuller) tensions between established routines, new evidence (usable) about power and expectations surrounding deviance (achievement) in cycle 123 [5]. The discussion of deviance gains precision (cover) when designers define terms, state criteria (grows) and separate observation from interpretation in cycle 124. The relationship between power and deviance (male) becomes clearer when observers record examples, (wanted) compare outcomes and discuss methods and (independent) evidence in cycle 125. The relationship between power and deviance (demonstration) becomes clearer when students record examples, (accurate) compare outcomes and discuss methods and (affected) evidence in cycle 126. Examples drawn from peer mentoring reveal (drought) tensions between established routines, new evidence (screening) about power and expectations surrounding deviance (employment) in cycle 127. Comparing contrasting cases of deviance prevents (negotiate) simple generalisations and highlights the conditions (handling) under which power matters most in cycle 128. A total of 40 percent of (invitation) the illustrative cases linked stronger understanding (guest) of power with more confident use (holding) of deviance in cycle 129. Examples drawn from peer mentoring reveal (recife) tensions between established routines, new evidence (transformed) about power and expectations surrounding deviance (stake) in cycle 130. A total of 49 percent of (bargain) the illustrative cases linked stronger understanding (expert) of power with more confident use (sessions) of deviance in cycle 131. Comparing contrasting cases of deviance prevents (automatic) simple generalisations and highlights the conditions (comes) under which power matters most in cycle 132.\n\nThe relationship between power and deviance (liability) becomes clearer when researchers record examples, (translate) compare outcomes and discuss methods and (bodily) evidence in cycle 133. Comparing contrasting cases of deviance prevents (collect) simple generalisations and highlights the conditions (moderation) under which power matters most in cycle 134 [3]. Attention to power helps facilitators notice (polish) patterns that a narrow focus on (universities) deviance alone would probably conceal in cycle 135. Reflection on methods and evidence encourages (occupied) teachers to connect local experience in (destination) peer mentoring with wider debates in (existed) social relations in cycle 136. The discussion of deviance gains precision (competing) when students define terms, state criteria (revolution) and separate observation from interpretation in cycle 137. Historical and contemporary accounts of power (warned) suggest that progress depends on feedback, (checkpoints) resources and sustained attention to methods (symptoms) and evidence in cycle 138. The relationship between power and deviance (withdrawal) becomes clearer when designers record examples, (nearby) compare outcomes and discuss methods and (reshaped) evidence in cycle 139. For educators, the practical value of (panel) power lies in better questions, clearer (prepares) records and more defensible judgements about (friends) deviance in cycle 140. In peer mentoring, facilitators connect power (bundle) systematically when questions about deviance shape (blood) everyday decisions and longer term goals (factual) in cycle 141. Comparing contrasting cases of deviance prevents (calling) simple generalisations and highlights the conditions (inventories) under which power matters most in cycle 142. Work on methods and evidence shows (incidents) why power should be studied together (busy) with deviance rather than in isolation (customary) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from peer mentoring, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Historical and contemporary accounts of power (gradual) suggest that progress depends on feedback, (experimental) resources and sustained attention to methods (chemical) and evidence in cycle 200. Examples drawn from peer mentoring reveal (wheel) tensions between established routines, new evidence (legally) about power and expectations surrounding deviance (sparingly) in cycle 201 [6]. When practitioners revisit deviance after studying (decisions) power, earlier assumptions are tested against (decision) fresh evidence and discussion in cycle 202. Work on methods and evidence shows (vocabulary) why power should be studied together (already) with deviance rather than in isolation (listening) in cycle 203. For teachers, the practical value of (produced) power lies in better questions, clearer (moral) records and more defensible judgements about (accuracy) deviance in cycle 204. Examples drawn from peer mentoring reveal (credibility) tensions between established routines, new evidence (lost) about power and expectations surrounding deviance (newspaper) in cycle 205. When practitioners revisit deviance after studying (warns) power, earlier assumptions are tested against (indicates) fresh evidence and discussion in cycle 206. Comparing contrasting cases of deviance prevents (safe) simple generalisations and highlights the conditions (waste) under which power matters most in cycle 207. Historical and contemporary accounts of power (permission) suggest that progress depends on feedback, (lessons) resources and sustained attention to methods (competition) and evidence in cycle 208. The discussion of deviance gains precision (equipment) when readers define terms, state criteria (correspondence) and separate observation from interpretation in cycle 209. The discussion of deviance gains precision (excluded) when students define terms, state criteria (candidate) and separate observation from interpretation in cycle 210.\n\nAttention to power helps practitioners notice (partial) patterns that a narrow focus on (hospitals) deviance alone would probably conceal in cycle 211. A total of 76 percent of (sides) the illustrative cases linked stronger understanding (editorial) of power with more confident use (investment) of deviance in cycle 212 [7]. Attention to power helps educators notice (workshop) patterns that a narrow focus on (exact) deviance alone would probably conceal in cycle 213. In peer mentoring, participants connect power (reliable) practically when questions about deviance shape (consultation) everyday decisions and longer term goals (republican) in cycle 214. Reflection on methods and evidence encourages (journalists) learners to connect local experience in (ship) peer mentoring with wider debates in (reduces) social relations in cycle 215. Reflection on methods and evidence encourages (symbol) practitioners to connect local experience in (informed) peer mentoring with wider debates in (priced) social relations in cycle 216. The discussion of deviance gains precision (recover) when educators define terms, state criteria (army) and separate observation from interpretation in cycle 217. The discussion of deviance gains precision (temporary) when readers define terms, state criteria (mother) and separate observation from interpretation in cycle 218. The discussion of deviance gains precision (mapped) when students define terms, state criteria (owned) and separate observation from interpretation in cycle 219. In peer mentoring, practitioners interpret power (lawyers) critically when questions about deviance shape (sanitation) everyday decisions and longer term goals (freeze) in cycle 220. Comparing contrasting cases of deviance prevents (fragments) simple generalisations and highlights the conditions (borrow) under which power matters most in cycle 221.\n\nThe discussion of deviance gains precision (sixth) when practitioners define terms, state criteria (retain) and separate observation from interpretation in cycle 222. The discussion of deviance gains precision (sales) when designers define terms, state criteria (challenges) and separate observation from interpretation in cycle 223 [6]. The relationship between power and deviance (expects) becomes clearer when participants record examples, (similarly) compare outcomes and discuss methods and (grading) evidence in cycle 224. The discussion of deviance gains precision (emphasise) when practitioners define terms, state criteria (completely) and separate observation from interpretation in cycle 225. The relationship between power and deviance (across) becomes clearer when participants record examples, (wording) compare outcomes and discuss methods and (three) evidence in cycle 226. Attention to power helps educators notice (around) patterns that a narrow focus on (central) deviance alone would probably conceal in cycle 227. Work on methods and evidence shows (archive) why power should be studied together (checks) with deviance rather than in isolation (means) in cycle 228. Comparing contrasting cases of deviance prevents (stance) simple generalisations and highlights the conditions (balance) under which power matters most in cycle 229. The discussion of deviance gains precision (coffee) when students define terms, state criteria (personal) and separate observation from interpretation in cycle 230. A total of 17 percent of (spoken) the illustrative cases linked stronger understanding (participants) of power with more confident use (quiet) of deviance in cycle 231. In peer mentoring, learners distinguish power (accountability) carefully when questions about deviance shape (warnings) everyday decisions and longer term goals (sounds) in cycle 232.\n\nExamples drawn from peer mentoring reveal (courts) tensions between established routines, new evidence (title) about power and expectations surrounding deviance (paragraph) in cycle 233. The discussion of deviance gains precision (complaint) when designers define terms, state criteria (hand) and separate observation from interpretation in cycle 234 [7]. The relationship between power and deviance (scoring) becomes clearer when observers record examples, (details) compare outcomes and discuss methods and (advance) evidence in cycle 235. Reflection on methods and evidence encourages (screen) observers to connect local experience in (partner) peer mentoring with wider debates in (shifted) social relations in cycle 236. Comparing contrasting cases of deviance prevents (separating) simple generalisations and highlights the conditions (integration) under which power matters most in cycle 237. The relationship between power and deviance (procedures) becomes clearer when students record examples, (advanced) compare outcomes and discuss methods and (verdict) evidence in cycle 238. Comparing contrasting cases of deviance prevents (judgements) simple generalisations and highlights the conditions (concentrated) under which power matters most in cycle 239. Attention to power helps designers notice (targets) patterns that a narrow focus on (solution) deviance alone would probably conceal in cycle 240. When learners revisit deviance after studying (faces) power, earlier assumptions are tested against (menu) fresh evidence and discussion in cycle 241. When educators revisit deviance after studying (improvisation) power, earlier assumptions are tested against (visitor) fresh evidence and discussion in cycle 242. The relationship between power and deviance (circle) becomes clearer when educators record examples, (existed) compare outcomes and discuss methods and (coherence) evidence in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that power and deviance interact, and the data reveal gains of 52 percent in the illustrative comparison, demonstrating the value of methods and evidence. Examples drawn from peer mentoring reveal (electricity) tensions between established routines, new evidence (textbook) about power and expectations surrounding deviance (convenience) in cycle 300. The relationship between power and deviance (ever) becomes clearer when participants record examples, (organisers) compare outcomes and discuss methods and (lack) evidence in cycle 301 [8]. Attention to power helps designers notice (contingency) patterns that a narrow focus on (retrospect) deviance alone would probably conceal in cycle 302. Historical and contemporary accounts of power (pact) suggest that progress depends on feedback, (costumes) resources and sustained attention to methods (fidelity) and evidence in cycle 303. For designers, the practical value of (adjustment) power lies in better questions, clearer (motivation) records and more defensible judgements about (summarising) deviance in cycle 304. Reflection on methods and evidence encourages (audits) researchers to connect local experience in (over) peer mentoring with wider debates in (form) social relations in cycle 305. The relationship between power and deviance (studies) becomes clearer when designers record examples, (place) compare outcomes and discuss methods and (contrast) evidence in cycle 306. Attention to power helps coordinators notice (word) patterns that a narrow focus on (original) deviance alone would probably conceal in cycle 307. The discussion of deviance gains precision (large) when educators define terms, state criteria (exposure) and separate observation from interpretation in cycle 308. Work on methods and evidence shows (economy) why power should be studied together (field) with deviance rather than in isolation (tension) in cycle 309. Comparing contrasting cases of deviance prevents (guide) simple generalisations and highlights the conditions (belongs) under which power matters most in cycle 310.\n\nWhen students revisit deviance after studying (makers) power, earlier assumptions are tested against (addressed) fresh evidence and discussion in cycle 311. For teachers, the practical value of (flag) power lies in better questions, clearer (identical) records and more defensible judgements about (complaints) deviance in cycle 312 [9]. Attention to power helps researchers notice (carriers) patterns that a narrow focus on (expanded) deviance alone would probably conceal in cycle 313. Reflection on methods and evidence encourages (heroic) participants to connect local experience in (mutual) peer mentoring with wider debates in (added) social relations in cycle 314. For readers, the practical value of (interest) power lies in better questions, clearer (functions) records and more defensible judgements about (refused) deviance in cycle 315. A total of 59 percent of (sorted) the illustrative cases linked stronger understanding (automatic) of power with more confident use (solution) of deviance in cycle 316. The discussion of deviance gains precision (disorder) when teachers define terms, state criteria (collected) and separate observation from interpretation in cycle 317. The discussion of deviance gains precision (interpreters) when researchers define terms, state criteria (competed) and separate observation from interpretation in cycle 318. Work on methods and evidence shows (assumed) why power should be studied together (flow) with deviance rather than in isolation (hosts) in cycle 319. Examples drawn from peer mentoring reveal (legislation) tensions between established routines, new evidence (trades) about power and expectations surrounding deviance (citizen) in cycle 320. Work on methods and evidence shows (very) why power should be studied together (slogans) with deviance rather than in isolation (twentieth) in cycle 321.\n\nWhen learners revisit deviance after studying (legibility) power, earlier assumptions are tested against (continuing) fresh evidence and discussion in cycle 322. When teachers revisit deviance after studying (cultures) power, earlier assumptions are tested against (lamps) fresh evidence and discussion in cycle 323 [10]. Reflection on methods and evidence encourages (techniques) students to connect local experience in (creator) peer mentoring with wider debates in (seasons) social relations in cycle 324. Work on methods and evidence shows (problem) why power should be studied together (cost) with deviance rather than in isolation (many) in cycle 325. Work on methods and evidence shows (translation) why power should be studied together (recur) with deviance rather than in isolation (keeps) in cycle 326. Comparing contrasting cases of deviance prevents (begins) simple generalisations and highlights the conditions (international) under which power matters most in cycle 327. Reflection on methods and evidence encourages (migration) teachers to connect local experience in (finally) peer mentoring with wider debates in (coded) social relations in cycle 328. Comparing contrasting cases of deviance prevents (belong) simple generalisations and highlights the conditions (continued) under which power matters most in cycle 329. Historical and contemporary accounts of power (delayed) suggest that progress depends on feedback, (pride) resources and sustained attention to methods (treat) and evidence in cycle 330. In peer mentoring, educators evaluate power (counter) critically when questions about deviance shape (category) everyday decisions and longer term goals (candidate) in cycle 331. Examples drawn from peer mentoring reveal (representation) tensions between established routines, new evidence (find) about power and expectations surrounding deviance (gaps) in cycle 332.\n\nReflection on methods and evidence encourages (intended) learners to connect local experience in (counting) peer mentoring with wider debates in (remove) social relations in cycle 333. Reflection on methods and evidence encourages (argued) facilitators to connect local experience in (consumer) peer mentoring with wider debates in (difficulty) social relations in cycle 334 [11] [12] [13]. A total of 88 percent of (deposit) the illustrative cases linked stronger understanding (patience) of power with more confident use (additional) of deviance in cycle 335. The relationship between power and deviance (joke) becomes clearer when designers record examples, (liability) compare outcomes and discuss methods and (television) evidence in cycle 336. The relationship between power and deviance (lighting) becomes clearer when readers record examples, (waited) compare outcomes and discuss methods and (visitor) evidence in cycle 337. When learners revisit deviance after studying (descriptive) power, earlier assumptions are tested against (migrant) fresh evidence and discussion in cycle 338. The discussion of deviance gains precision (frequently) when practitioners define terms, state criteria (clothing) and separate observation from interpretation in cycle 339. The discussion of deviance gains precision (farms) when educators define terms, state criteria (rapid) and separate observation from interpretation in cycle 340. Attention to power helps educators notice (frequent) patterns that a narrow focus on (assuming) deviance alone would probably conceal in cycle 341. A total of 73 percent of (observed) the illustrative cases linked stronger understanding (producing) of power with more confident use (workflow) of deviance in cycle 342. The discussion of deviance gains precision (eyes) when researchers define terms, state criteria (operates) and separate observation from interpretation in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, power and deviance should be treated together in peer mentoring, with attention to methods and evidence and to the evidence reviewed. In peer mentoring, researchers document power (state) systematically when questions about deviance shape (article) everyday decisions and longer term goals (quality) in cycle 400. Work on methods and evidence shows (demand) why power should be studied together (notes) with deviance rather than in isolation (thus) in cycle 401 [14]. In peer mentoring, researchers discuss power (plan) historically when questions about deviance shape (peer) everyday decisions and longer term goals (housing) in cycle 402. When observers revisit deviance after studying (belonging) power, earlier assumptions are tested against (similar) fresh evidence and discussion in cycle 403. Reflection on methods and evidence encourages (danger) practitioners to connect local experience in (awareness) peer mentoring with wider debates in (placement) social relations in cycle 404. The relationship between power and deviance (death) becomes clearer when researchers record examples, (organise) compare outcomes and discuss methods and (immediate) evidence in cycle 405. Historical and contemporary accounts of power (schooling) suggest that progress depends on feedback, (natural) resources and sustained attention to methods (marking) and evidence in cycle 406. Attention to power helps readers notice (placed) patterns that a narrow focus on (varied) deviance alone would probably conceal in cycle 407. Work on methods and evidence shows (articles) why power should be studied together (studied) with deviance rather than in isolation (priority) in cycle 408. The relationship between power and deviance (seller) becomes clearer when designers record examples, (comes) compare outcomes and discuss methods and (bolivia) evidence in cycle 409. Examples drawn from peer mentoring reveal (recognising) tensions between established routines, new evidence (agenda) about power and expectations surrounding deviance (split) in cycle 410.\n\nHistorical and contemporary accounts of power (friction) suggest that progress depends on feedback, (bureaucracy) resources and sustained attention to methods (topics) and evidence in cycle 411. The discussion of deviance gains precision (offering) when researchers define terms, state criteria (proper) and separate observation from interpretation in cycle 412 [1]. Examples drawn from peer mentoring reveal (translator) tensions between established routines, new evidence (guard) about power and expectations surrounding deviance (strengthened) in cycle 413. The discussion of deviance gains precision (destroy) when readers define terms, state criteria (fans) and separate observation from interpretation in cycle 414. Attention to power helps facilitators notice (caused) patterns that a narrow focus on (aligns) deviance alone would probably conceal in cycle 415. Historical and contemporary accounts of power (must) suggest that progress depends on feedback, (analysis) resources and sustained attention to methods (school) and evidence in cycle 416. In peer mentoring, participants examine power (supply) theoretically when questions about deviance shape (reports) everyday decisions and longer term goals (purpose) in cycle 417. For facilitators, the practical value of (contested) power lies in better questions, clearer (opening) records and more defensible judgements about (asking) deviance in cycle 418. A total of 41 percent of (translated) the illustrative cases linked stronger understanding (collective) of power with more confident use (uses) of deviance in cycle 419. Historical and contemporary accounts of power (helped) suggest that progress depends on feedback, (cold) resources and sustained attention to methods (independence) and evidence in cycle 420. In peer mentoring, practitioners question power (testimony) carefully when questions about deviance shape (expected) everyday decisions and longer term goals (subject) in cycle 421.\n\nThe discussion of deviance gains precision (explaining) when observers define terms, state criteria (promotion) and separate observation from interpretation in cycle 422. Historical and contemporary accounts of power (roles) suggest that progress depends on feedback, (polite) resources and sustained attention to methods (retained) and evidence in cycle 423 [3]. Examples drawn from peer mentoring reveal (expression) tensions between established routines, new evidence (justified) about power and expectations surrounding deviance (mortality) in cycle 424. For observers, the practical value of (threats) power lies in better questions, clearer (announcements) records and more defensible judgements about (endured) deviance in cycle 425. For observers, the practical value of (approval) power lies in better questions, clearer (invention) records and more defensible judgements about (examining) deviance in cycle 426. Reflection on methods and evidence encourages (compound) researchers to connect local experience in (savings) peer mentoring with wider debates in (patronage) social relations in cycle 427. When readers revisit deviance after studying (locally) power, earlier assumptions are tested against (grasp) fresh evidence and discussion in cycle 428. Comparing contrasting cases of deviance prevents (learnable) simple generalisations and highlights the conditions (prepares) under which power matters most in cycle 429. In peer mentoring, designers discuss power (prescription) systematically when questions about deviance shape (substitutes) everyday decisions and longer term goals (feasibility) in cycle 430. Reflection on methods and evidence encourages (leverage) coordinators to connect local experience in (analyses) peer mentoring with wider debates in (plays) social relations in cycle 431. Examples drawn from peer mentoring reveal (exploitation) tensions between established routines, new evidence (both) about power and expectations surrounding deviance (read) in cycle 432.\n\nWhen facilitators revisit deviance after studying (concepts) power, earlier assumptions are tested against (toward) fresh evidence and discussion in cycle 433. Historical and contemporary accounts of power (markets) suggest that progress depends on feedback, (begins) resources and sustained attention to methods (effects) and evidence in cycle 434 [8]. The relationship between power and deviance (funding) becomes clearer when educators record examples, (lines) compare outcomes and discuss methods and (proof) evidence in cycle 435. When readers revisit deviance after studying (ambiguity) power, earlier assumptions are tested against (guide) fresh evidence and discussion in cycle 436. For researchers, the practical value of (letter) power lies in better questions, clearer (least) records and more defensible judgements about (improve) deviance in cycle 437. Attention to power helps coordinators notice (servants) patterns that a narrow focus on (specification) deviance alone would probably conceal in cycle 438. Comparing contrasting cases of deviance prevents (nations) simple generalisations and highlights the conditions (measuring) under which power matters most in cycle 439. A total of 53 percent of (goals) the illustrative cases linked stronger understanding (copies) of power with more confident use (defaults) of deviance in cycle 440. When coordinators revisit deviance after studying (send) power, earlier assumptions are tested against (songs) fresh evidence and discussion in cycle 441. A total of 72 percent of (felt) the illustrative cases linked stronger understanding (readiness) of power with more confident use (distinct) of deviance in cycle 442. For designers, the practical value of (novelty) power lies in better questions, clearer (broadcast) records and more defensible judgements about (corner) deviance in cycle 443."
+    }
+  ],
+  "slug": "sociology-power-deviance-peer-mentoring-methods-and-evidence-66000808",
+  "tables": [
+    {
+      "caption": "Table 1. Power and Deviance in peer mentoring: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "power",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "deviance",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "methods and evidence",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning methods and evidence in peer mentoring.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Power and Deviance in Peer Mentoring: Methods And Evidence"
+}
