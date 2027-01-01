@@ -1,0 +1,303 @@
+{
+  "abstract": "The objective of this article is to audit what happens to a rural school craft shop, opened after satellite internet arrived, when the graduating student who holds the marketplace account leaves and the makers, listings and reviews remain behind. The method is a theoretical audit of a declared invented composite with 18 maker families, 42 listings, 2,400 listing visits, 180 orders and 96 reviews in a baseline year, comparing abrupt account replacement, informal password sharing and a formal succession protocol. The result is that abrupt replacement falls to 96 modelled orders and loses all 96 carried reviews, password sharing keeps the reviews but leaves seven password holders and 23 one-time-code interruptions, while succession keeps 168 orders, six unanswered enquiries out of 120 and a named two-person control. The conclusion is that connectivity creates a shop, but account succession decides whether its reputation, payout route and community memory survive graduation, with the founder released cleanly and buyers told plainly who now answers for each order, each refund and each parcel sent from the village to distant customers who trusted the reviews.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS202",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the school, student, makers, platform, buyers and counts are invented teaching constructions declared as such in the Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Baseline conversion = 180 orders / 2400 visits = 7.5 percent; gross = 180 x 90 = 16200 reais",
+    "Regime A orders = 2400 x 4.0 percent = 96; gross A = 96 x 90 = 8640 reais",
+    "Regime B orders = 2400 x 6.5 percent = 156; gross B = 156 x 90 = 14040 reais",
+    "Regime C orders = 2400 x 7.0 percent = 168; gross C = 168 x 90 = 15120 reais",
+    "Succession advantage over abrupt replacement = 168 - 96 = 72 orders; 72 x 90 = 6480 reais gross",
+    "Contribution advantage = 6480 x 55 percent = 3564 reais",
+    "Protocol first-year cost = 12 x 25 + 12 x 2 x 25 = 300 + 600 = 900 reais",
+    "Break-even orders = 900 / (90 x 55 percent) = 900 / 49.50 = about 19 orders",
+    "Net first-year advantage = 3564 - 900 = 2664 reais",
+    "Half-penalty sensitivity = (168 - 138) x 90 x 55 percent = 1485 reais, still above 900 reais"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "rural school satellite internet",
+    "craft shop account succession",
+    "online marketplace reputation",
+    "digital divide",
+    "graduating student account holder",
+    "reviews and repeat buyers"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:15:20Z",
+  "references": [
+    {
+      "authors": "Ramírez-Fernández, C. B.; Alva-Arévalo, A.; Seijas-Díaz, J.; Martell-Alfaro, K.",
+      "database": "crossref",
+      "source": "Diginomics",
+      "source_site": "https://doi.org/",
+      "title": "User-centred design of an e-commerce platform for the marketing of handicrafts from native communities in the Upper Amazon región",
+      "url": "https://doi.org/10.56294/digi2025203",
+      "year": 2025
+    },
+    {
+      "authors": "Procópio, F. C.; Demetrio, M.",
+      "database": "scielo",
+      "source": "Redes",
+      "source_site": "https://www.scielo.br/",
+      "title": "Digital food markets of the Association of Artisanal Cheese Producers of Southwestern Paraná (APROSUD): dynamics, challenges and innovations",
+      "url": "https://doi.org/10.17058/redes.v29i1.19452",
+      "year": 2024
+    },
+    {
+      "authors": "van Deursen, A. J. A. M.; van Dijk, J. A. G. M.",
+      "database": "sage",
+      "source": "New Media & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The digital divide shifts to differences in usage",
+      "url": "https://doi.org/10.1177/1461444813487959",
+      "year": 2014
+    },
+    {
+      "authors": "van Deursen, A. J. A. M.; Helsper, E. J.",
+      "database": "emerald",
+      "source": "Communication and Information Technologies Annual",
+      "source_site": "https://www.emerald.com/",
+      "title": "The third-level digital divide: Who benefits most from being online?",
+      "url": "https://doi.org/10.1108/S2050-206020150000010002",
+      "year": 2015
+    },
+    {
+      "authors": "Büchi, M.; Just, N.; Latzer, M.",
+      "database": "sage",
+      "source": "New Media & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Modeling the second-level digital divide: A five-country study of social differences in Internet use",
+      "url": "https://doi.org/10.1177/1461444815604154",
+      "year": 2016
+    },
+    {
+      "authors": "Scheerder, A.; van Deursen, A.; van Dijk, J.",
+      "database": "elsevier",
+      "source": "Telematics and Informatics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Determinants of Internet skills, uses and outcomes: A systematic review of the second- and third-level digital divide",
+      "url": "https://doi.org/10.1016/j.tele.2017.07.007",
+      "year": 2017
+    },
+    {
+      "authors": "Prieger, J. E.",
+      "database": "elsevier",
+      "source": "Telecommunications Policy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "The broadband digital divide and the economic benefits of mobile broadband for rural areas",
+      "url": "https://doi.org/10.1016/j.telpol.2012.11.003",
+      "year": 2013
+    },
+    {
+      "authors": "Melo Neto, J. A.; Oliveira, S. S. B.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Educação",
+      "source_site": "https://www.scielo.br/",
+      "title": "Connected Education Innovation Program: a new national policy for the use of digital technologies in public schools in Amazon",
+      "url": "https://doi.org/10.1590/S1413-24782022270085",
+      "year": 2022
+    },
+    {
+      "authors": "Luca, M.",
+      "database": "university of chicago press",
+      "source": "Innovation Policy and the Economy",
+      "source_site": "https://www.journals.uchicago.edu/",
+      "title": "Designing online marketplaces: Trust and reputation mechanisms",
+      "url": "https://doi.org/10.1086/688845",
+      "year": 2017
+    },
+    {
+      "authors": "Utz, S.; Kerkhof, P.; van den Bos, J.",
+      "database": "elsevier",
+      "source": "Electronic Commerce Research and Applications",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Consumers rule: How consumer reviews influence perceived trustworthiness of online stores",
+      "url": "https://doi.org/10.1016/j.elerap.2011.07.010",
+      "year": 2012
+    },
+    {
+      "authors": "Oliveira, J. V.; Lunardi, G. L.; Dolci, D. B.",
+      "database": "scielo",
+      "source": "Revista de Administração Mackenzie",
+      "source_site": "https://www.scielo.br/",
+      "title": "Relationship between seller attributes, trust and repurchase intention in e-marketplaces",
+      "url": "https://doi.org/10.1590/1678-6971/eRAMR250139",
+      "year": 2025
+    },
+    {
+      "authors": "Huang, E. Y.; Lin, S.-C.; Hsieh, I.-T.",
+      "database": "springer",
+      "source": "Electronic Commerce Research",
+      "source_site": "https://link.springer.com/",
+      "title": "Online marketplace sellers' influence on rating scores and comment orientation",
+      "url": "https://doi.org/10.1007/s10660-021-09511-x",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A satellite dish can arrive at a rural school in a single afternoon, yet the small online craft shop that grows from that connection may depend for years on one student's telephone number. In the scene examined here, students photograph woven baskets, carved wood, embroidered cloth and seed jewellery made by families around the school, write the listings during computer classes, answer buyers from a shared terminal and pack parcels for the weekly bus to town. The marketplace, however, does not see a school, a village or eighteen maker families. It sees one account holder, one identity document, one recovery telephone, one payout destination and one accumulating history of reviews. When that student graduates, moves away for work or loses the telephone, the community discovers that the most fragile part of its digital inclusion was never the satellite link. It was the succession of the account.\n\nThe problem examined here is therefore precise: who owns the continuity of a collective shop when the platform recognises only an individual seller? The question matters because studies of handicraft e-commerce repeatedly show that putting products online is only the first step, and that artisans often have limited digital marketing routines, uneven connectivity and little spare time for operating a shop [1]. Research on Brazilian artisanal producers selling through digital markets likewise finds that physical markets remain important, that operating digital tools competes with family work time, and that messaging applications become central because they are already familiar [2]. A school can temporarily supply the missing time, skills and connection. Graduation then removes exactly the person in whom those supplies were concentrated, even though the makers and their products have not moved at all.\n\nThis is not a complaint about one careless student or one badly designed platform. It is a sociological problem about how institutions are represented inside technical systems. Offline, everybody in the village knows that the shop belongs in practice to the makers, that the teacher supervises the money, and that a new class will answer messages next year. Online, that shared understanding has no field in the registration form. The review history attaches to the account, the search ranking attaches to the account, the buyer messages attach to the account, and the right to recover the password attaches to the account holder's telephone. A collective achievement is stored as personal property, and the mismatch stays invisible while the founding student is present every day. It becomes visible only at the moment of departure, which is also the moment when repair is hardest, because the person who can authorise recovery is leaving.\n\nThree common responses can be imagined, and each distributes risk differently. In the first, the shop simply starts again under a new student's account, losing its reviews, repeat buyers and search history. In the second, the graduating student hands over the password informally, so the shop keeps its history but the payout, identity and recovery route remain tied to someone who no longer lives there. In the third, the school and makers prepare a succession protocol before graduation: an institutional or cooperative account where the platform permits it, two named role holders, an exported ledger, written consent from makers, a public continuity note for buyers and a rehearsed handover of listings, photographs and open orders. The third response costs time before anything goes wrong, which is exactly why it is often postponed.\n\nThe contribution of this article is to make that postponed decision auditable before it becomes a crisis. Rather than asking in general whether rural internet access is good, the article follows one concrete asset, the accumulated reputation of a collective craft shop, across the predictable event of graduation. It counts orders, reviews, unanswered enquiries, payout delay, password holders and unattributable actions under each response, using a declared invented composite whose numbers are stated openly and can be replaced by any school's own records. The aim is not to predict the sales of a real shop. The aim is to show which quantities a community should inspect while the founding student is still present, and to separate three things that are often confused: keeping the password, keeping the reviews and keeping legitimate control.\n\nThe argument developed below is that password sharing is the most dangerous option precisely because it looks like continuity. It preserves the visible shop window while hollowing out accountability behind it: money still arrives in a personal account, recovery codes still go to a departed telephone, and nobody can later prove who changed a price, promised a refund or read a buyer's address. Abrupt replacement is honest but wasteful, destroying reputation that eighteen families earned together. Formal succession is neither free nor automatic, and it cannot force a platform to transfer reviews where the rules forbid transfer. Even then, it preserves the ledger, the consent records, the buyer communication and the payout route, and it tells buyers plainly what has changed. Connectivity opens the door; succession decides whether the community still holds the key a year later.\n\nA final introductory caution concerns language. Words such as empowerment, inclusion and entrepreneurship can hide the custody question by celebrating the moment a product first appears online. This article uses plainer words on purpose: holder, password, recovery, payout, ledger, review and successor. Plain words make responsibility assignable. When a buyer asks who will refund a broken parcel, when a maker asks where last month's money is, and when a graduate asks whether they are still liable for a shop they left, the answer should be a named role and a written record, not a slogan. Sociology contributes here by refusing to treat the account as a neutral technical detail. The account is a social relation frozen into a form, deciding in advance whose identity counts, whose memory is stored and whose departure will be treated as a crisis. Changing that form, or preparing honestly for its limits, is therefore part of the craft shop's real work, as material as weaving, carving and packing, and it deserves the same care before the founder leaves."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The theoretical background begins with the distinction between access, use and benefit. Van Deursen and van Dijk argue that the digital divide shifts from differences in physical access toward differences in usage, so that two groups with a connection may still do very different things with it [3]. Van Deursen and Helsper extend the point to a third level: who benefits most from being online, in income, services, participation and recognition [4]. A rural school with satellite internet has crossed the first level for a few hours a day, but the craft shop tests the second and third levels. Somebody must write listings, photograph products in good light, answer questions, calculate postage, pack fragile objects and reconcile payments. If those skills sit with one graduating student, the benefit is real but brittle, and the divide reappears inside the village between the account holder and the makers whose work is being sold.\n\nResearch on the second-level divide shows that social differences in internet use persist across countries even where access is widespread, because skills, confidence and support are unequally distributed [5]. A systematic review of determinants of internet skills, uses and outcomes reaches a similar conclusion: material access, social support and prior resources shape what people can convert a connection into [6]. In the school shop, support is institutional but temporary. The teacher, the timetable and the shared terminal are a scaffold. Scaffolds are valuable, yet a scaffold that is never replaced by a durable structure leaves the building exposed when it is removed. Graduation is a scheduled removal, known years in advance, which makes it different from an accident. A community that plans for rain but not for graduation has mistaken a calendar event for bad luck.\n\nThe rural dimension sharpens the problem. Prieger's work on the broadband digital divide and mobile broadband for rural areas underlines that rural connectivity has economic value precisely where distances to markets are large, while also remaining more fragile and costly to supply [7]. In Brazil, the Connected Education Innovation Program was intended to bring digital technologies into public schools, yet research on its implementation in Amazonas found very low adherence among public schools and concluded that universal school internet access had not been achieved on the promised timetable [8]. The lesson for this article is not that programmes fail, but that a connection delivered through a school programme inherits the rhythms and limits of the school: holidays, staff changes, equipment failure and cohorts leaving. A shop that depends on school connectivity must therefore plan for school time, including the departure of the cohort that built it.\n\nMarketplace reputation supplies the second theoretical strand. Luca's account of designing online marketplaces explains that trust between strangers is produced by review systems and other design choices, because buyers cannot inspect the seller in person [9]. Utz, Kerkhof and van den Bos show experimentally that consumer reviews influence the perceived trustworthiness of online stores more strongly than general reputation claims or assurance seals [10]. For a village craft shop, reviews do additional work: they certify that a distant maker, whom the buyer will never meet, actually posts the parcel, describes colours honestly and answers when a basket arrives crushed. Ninety-six reviews are therefore not decoration. They are a collectively produced trust asset, earned by makers who wove, carved and packed on time, but legally and technically stored inside one student's account.\n\nBrazilian evidence on e-marketplaces points in the same direction. Oliveira, Lunardi and Dolci find that customer evaluations, price, delivery and information quality influence consumer trust in third-party sellers, and that trust in turn supports repurchase intention [11]. Repeat buyers are especially valuable to a small rural shop because they already understand handmade variation, longer postage times and seasonal materials. Losing the account means losing the thread that connects those buyers to the makers, even if the same baskets are photographed again under a new name. At the same time, reputation systems can be manipulated, and research on online marketplace sellers shows that sellers may try to influence rating scores and comment orientation to secure more selling opportunities [12]. That warning matters for succession: transferring or preserving reviews is legitimate only when the underlying makers, products and fulfilment practice genuinely continue, and when buyers are told about the change of account holder. Continuity must be truthful, not a costume worn by a different shop.\n\nSociologically, the shop is a small institution with three layers that platforms collapse into one. The first layer is production: eighteen families make objects and bear the cost of materials and time. The second layer is representation: listings, photographs, prices and messages present those objects to strangers. The third layer is custody: the account, password, recovery telephone, payout destination and ledger decide who can act in the shop's name. Digital inclusion programmes usually celebrate the first two layers, because products appear online and income arrives. Custody is boring until it fails. Yet custody determines whether production and representation can continue after a predictable departure, whether money reaches makers without passing through a former student's personal account, and whether a dispute can be answered by someone with legitimate access to the record.\n\nThis framing also clarifies what fairness requires. The graduating student deserves recognition for building the shop and should not be treated as a suspect for having held the account; without that student there might be no shop at all. The makers deserve continuity of the reputation their work created and a payout route they can inspect. Buyers deserve honesty about who is responsible for an order today, not merely who was responsible last year. The school deserves a procedure that does not depend on a teacher's private telephone or memory. A succession protocol is therefore not bureaucracy for its own sake. It is the point where gratitude to the founder, rights of the makers and honesty to buyers are written down while everyone is still in the same room."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite. No real school, student, maker, platform or buyer was observed, and every count below is a stated assumption chosen to make the mechanism inspectable, not an empirical estimate. The composite is a rural school that received satellite internet, after which students helped eighteen maker families sell crafts online. In the baseline year the shop has 42 active listings, 2,400 listing visits, 180 completed orders, an average basket of 90 reais and therefore gross sales of 16,200 reais. It has accumulated 96 reviews with an average of 4.8 stars, 54 of its 180 orders come from repeat buyers, and it receives 120 buyer enquiries that need an answer about size, colour, postage or delivery time. The founding account holder is a final-year student who graduates at the end of that year. The teacher supervises informally, makers are paid after payout, and no written succession agreement exists at the start of the audit.\n\nThree regimes are compared over the following year, holding visits, products, prices and maker capacity constant so that only custody changes. Regime A is abrupt replacement: the graduate leaves, the old account cannot be recovered by the school, and a new student opens a fresh account, rebuilds all 42 listings and starts with zero carried reviews. Regime B is informal password sharing: the graduate hands the password to a younger student and a teacher, the shop window and its 96 reviews continue, but the identity, recovery telephone and payout destination remain the graduate's personal ones, and the password spreads to seven holders over the year as helpers rotate. Regime C is a formal succession protocol prepared before graduation: where platform rules allow, the account is moved to an institutional or cooperative holder with two named role holders; where transfer is not allowed, a new account is opened early, linked by a public continuity note, and the old account posts a closing notice pointing buyers to it. In both variants of regime C, the ledger, listing texts, photographs, maker consent records and open-order list are exported, payout goes to an inspectable community or cooperative route, and the handover is rehearsed with the graduate present.\n\nThe modelled outcomes are deliberately simple. Conversion from visits to orders is 7.5 percent in the baseline year, because 180 orders come from 2,400 visits. In regime A conversion falls to 4.0 percent, giving 96 orders, on the assumption that losing all reviews and repeat-buyer recognition roughly halves the shop's ability to turn a visit into a purchase. In regime B conversion is 6.5 percent, giving 156 orders, because the reviews remain visible but one-time codes sent to the graduate's telephone interrupt work and some enquiries wait. In regime C conversion is 7.0 percent, giving 168 orders, slightly below baseline because some buyers are confused by the continuity note and a few repeat buyers do not follow the move. These percentages are assumptions for audit, not findings; the sensitivity discussion below asks how small the reputation penalty would have to be before the conclusion changes.\n\nAlongside orders, the audit counts five custody quantities that a school can inspect without any platform data. First, carried reviews: how many of the 96 reviews remain visible and truthfully attached to the continuing makers. Second, unanswered enquiries out of 120, because silence is where handmade variation and postage doubts turn into abandoned purchases. Third, payout delay and destination: how many days money waits, and whether it lands in a personal or inspectable account. Fourth, password holders and one-time-code interruptions over ninety days, as a measure of how widely custody has leaked and how often work stops waiting for a departed telephone. Fifth, unattributable actions: price changes, refunds, message replies or address views that cannot later be assigned to a named person. A regime can look successful on sales while failing on custody, and the audit is designed to catch exactly that.\n\nCosts are counted in the same spirit. The succession protocol in regime C takes twelve hours to set up, covering the maker meeting, consent records, ledger export, account change, continuity note and rehearsal, plus two hours a month of checking by the two role holders. Valuing that time at 25 reais an hour gives a setup cost of 300 reais and an annual checking cost of 600 reais, or 900 reais in the first year. The contribution margin available to makers and community costs is assumed to be 55 percent of gross sales after materials, platform fees and postage subsidy, so each additional order at a 90-real basket contributes 49.50 reais. Break-even is therefore 900 divided by 49.50, about nineteen additional orders in the first year. That threshold is the heart of the audit: succession does not need to save the whole shop to pay for itself; it needs to prevent the loss of roughly one order every three weeks.\n\nThree safeguards keep the comparison honest. First, reviews may only be carried or linked where the makers, products and fulfilment practice genuinely continue, and buyers must be told about the change; otherwise regime C would be reputation laundering, not succession, a risk consistent with evidence that sellers may try to influence ratings [12]. Second, minors' photographs, names and personal data are not transferred as shop assets; consent records travel, personal data do not. Third, the graduate's personal account, telephone and payout history remain the graduate's own property, so the protocol must release the founder cleanly rather than keeping a former student permanently responsible for a shop they no longer run. The audit therefore treats a good handover as protection for the graduate as much as for the makers. With those safeguards stated, the results can be read as a decision tool: replace the assumed counts with a real school's ledger, in the spirit of artisan e-commerce studies that start from local routines [1][2],, and the same arithmetic shows whether succession is urgent, merely prudent, or already too late."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result of the audit is that the three regimes separate less by technology than by custody. All three keep the same satellite connection, the same 42 listings in substance, the same eighteen maker families and the same 2,400 visits. Yet modelled orders range from 96 in regime A to 168 in regime C, a difference of 72 orders in a year. At a 90-real basket that difference is 6,480 reais of gross sales, and at a 55 percent contribution margin it is 3,564 reais available to makers and community costs. Against the first-year protocol cost of 900 reais, the net advantage of succession over abrupt replacement is 2,664 reais in the composite. As marketplace research would predict, trust built through reviews is doing economic work here [9][10]. The satellite dish, in other words, is not the scarce asset after the first year. The scarce asset is the accumulated trust that tells a stranger in a distant city that these particular makers post what they promise.\n\nRegime A, abrupt replacement, is the honest failure. Nobody pretends that the new account is the old shop, no password circulates, and the graduate is cleanly released. The cost is paid in reputation: zero of the 96 reviews are carried, repeat buyers, whose repurchase depends on trust in the seller [11], search for the old shop and find a silent page, and conversion falls from 7.5 percent to an assumed 4.0 percent. Orders drop from the baseline 180 to 96, gross sales fall to 8,640 reais, and 38 of 120 enquiries go unanswered while the new student rebuilds listings and relearns postage answers. A payout of 2,700 reais, representing the final sales period, waits forty-five days because it is tied to the graduate's personal destination and documents. The makers experience this as a mysterious collapse: their baskets did not get worse, the connection did not disappear, yet orders halved. Without an audit, the community may blame the new student, the platform or the quality of the crafts, when the true cause was that collective reputation had been stored in a personal container and the container left.\n\nRegime B, password sharing, looks better in the shop window and worse in the ledger. Because the old account continues, all 96 reviews remain visible and modelled orders reach 156, only 24 below baseline. A visitor sees continuity. Behind the window, however, seven people hold the password by the end of the year, because each helper, substitute teacher and older student who once needed access keeps it. One-time codes still go to the graduate's telephone, interrupting work 23 times in ninety days, sometimes during the exact hour when the school connection is available. Eighteen of 120 enquiries go unanswered, not from laziness but because nobody is sure who is on duty for an account that officially belongs to someone else. Payout still lands in the graduate's personal account and reaches makers twelve days late, after messages, apologies and a bank transfer that depends on the graduate's goodwill and signal. Most seriously, 31 actions in the year cannot be attributed to a named person: a price changed, a refund promised, a buyer address opened. If a dispute arises, the community cannot prove who acted, and the graduate, who may be working in another town, remains formally responsible for acts they never saw.\n\nThis is why password sharing should be read as a governance failure rather than a clever workaround. It converts a collective shop into a borrowed identity. The longer it lasts, the more normal it feels, and the harder it becomes to unwind, because new reviews, new buyer threads and new payout history keep accumulating inside the wrong person's account. Each successful month raises the cost of eventual correction. The practice also teaches students the opposite of digital citizenship: that sharing credentials is how institutions work, that recovery codes are a nuisance to route around, and that accountability is optional when intentions are good. A school that would never hand the keys of its storeroom to seven unnamed people, with the stock registered in a former student's name, should not accept the digital equivalent merely because the storeroom is a marketplace account.\n\nRegime C, formal succession, does not magically preserve everything, and the audit deliberately gives it a small penalty. Modelled orders are 168 rather than the baseline 180, because some buyers hesitate at the continuity note and a few repeat buyers do not follow. Unanswered enquiries fall to six of 120, because two named role holders share a duty rota and the exported answer templates for size, colour and postage survive the cohort change. Password holders are exactly two named roles, with recovery held institutionally rather than on a personal telephone, and one-time-code interruptions fall to two in ninety days. Payout delay falls to two days and lands in an inspectable cooperative or community route, so makers can see the ledger entry that corresponds to their basket. Unattributable actions fall to zero, not because people become angels, but because each action is taken under a named role and recorded. The graduate is thanked, released and removed from custody, which protects the founder from future liability and lets gratitude replace dependence.\n\nThe comparison also shows where platform rules matter. If the platform permits account transfer to an institution or cooperative, regime C can carry the 96 reviews directly, with a public note explaining the change of holder. If transfer is forbidden, regime C cannot honestly carry the reviews, and the audit's order advantage must come from the continuity note, the early opening of the new account, messages to past buyers where permitted, and the preserved ledger and listing quality. In that stricter variant, conversion might be closer to 6.0 percent than 7.0 percent, giving 144 orders, still 48 more than abrupt replacement and still well above the nineteen-order break-even threshold. What succession cannot do is fabricate continuity, because the third-level divide is about real benefit, not displayed access [3][4]. It cannot fabricate continuity where the makers have changed or the products are different. The ethical line is clear: reputation may follow the continuing makers with disclosure; it may not be sold, lent or worn by an unrelated shop.\n\nSensitivity checks test whether the conclusion depends on heroic assumptions. Suppose the reputation penalty is only half as large as assumed, so abrupt replacement reaches 138 orders instead of 96, while succession still reaches 168. The difference is then 30 orders, worth 2,700 reais gross and 1,485 reais of contribution, still above the 900-real first-year protocol cost. Suppose instead that the average basket is 60 reais rather than 90, with the same 72-order difference: gross difference becomes 4,320 reais and contribution 2,376 reais, again above cost. Suppose the protocol takes twice as long, costing 1,800 reais in the first year: it still pays in the central case, though not in the half-penalty case, which tells a school to keep the procedure lean and rehearsed rather than elaborate. Only if reviews and repeat recognition make almost no difference to orders does succession fail to pay for itself in sales alone. In that limiting case its value is governance value: payout inspection, attribution, release of the graduate and protection of buyer data. A community may still choose it, but it should choose it for those reasons openly, not by pretending the sales arithmetic says more than it does.\n\nThe audit also identifies early-warning signs that a school can check in one afternoon, long before graduation week. Is the account holder a student who will leave within twelve months? Does recovery depend on one personal telephone? Does payout land in a personal account? Can anyone besides the founder export the ledger, listing texts and photographs? Are maker consent records written down, including who may be photographed and whose name may appear? Are there open orders, promised refunds or buyer threads that only one person understands? How many people know the password today, counted honestly rather than officially? Each yes is a small debt owed to the future. The point of counting them early is that all of them are cheap to fix while the founder is present and expensive afterwards, when the same fix requires tracing a former student, persuading a platform support desk or explaining to makers why money is waiting in someone else's account.\n\nThere is a wider sociological lesson about digital inclusion projects that measure success at the moment of connection. A photograph of students selling crafts online proves that access arrived; it does not prove that the community can keep selling after the photographed cohort leaves. Programmes and schools should therefore count succession as part of inclusion, alongside connectivity, devices and skills. That means budgeting the twelve setup hours, naming role holders who are not all in the final year, keeping the ledger outside the platform, and treating the review history as a community asset with rules for its custody. It also means asking platforms, collectively where possible, for legitimate institutional accounts, transfer procedures for cooperatives and schools, and export tools that let a small shop take its own records with it. Individual villages have little bargaining power, but the request is reasonable: a platform that benefits from rural sellers should not force collective production into a personal identity and then treat graduation as fraud or abandonment.\n\nNone of this diminishes the founding student's achievement. On the contrary, succession is how a founder's work becomes an institution instead of a memory. The graduate who hands over a clean ledger, trains two successors, posts a farewell note to buyers and is publicly thanked has done more for the village than the graduate whose password quietly circulates for years. The makers, for their part, move from being suppliers to a student's project toward being members of a shop whose rules they can inspect. Buyers receive the honesty that reputation systems are supposed to provide. The satellite connection remains necessary, but it stops being the whole story. What the audit finally measures is whether a community owns the continuity of its own digital presence, or merely borrows it from the next person to leave.\nTwo further distinctions prevent the protocol from becoming a ritual that protects the account while neglecting the people. The first is between succession of custody and succession of skill. Handing over a password, even legitimately, does not hand over the founder's judgement about which photograph shows true colour, which buyer question signals a sizing problem, or how long a particular maker needs before a woven piece can be posted without rushing the finish. Regime C therefore pairs each role holder with the founder for at least one full order cycle, from enquiry to packing to payout entry, and writes the answers to the twenty most common buyer questions into a shared notebook kept beside the terminal. Skill that remains only in one person's memory is another personal account, harder to see and impossible to reset. The audit counts it indirectly through unanswered enquiries: when templates and shadowing are absent, silence rises even if the login works perfectly.\n\nThe second distinction is between the school's timetable and the marketplace's clock. Buyers write at night, on weekends and during school holidays, while the satellite terminal may be available only in class hours and the makers may be in the fields during the day. A succession protocol that names two students in the same class recreates the original fragility in duplicate, because both will graduate together and both will be absent in the same holiday weeks. The two role holders should therefore come from different cohorts, with a teacher or cooperative member holding recovery but not daily operation, so that continuity survives both graduation and holidays. Listing pages should state response days honestly, dispatch days should match the bus that actually carries parcels to town, and holiday pauses should be announced before they happen. Honest slowness protects reviews better than promised speed followed by silence, especially for handmade goods whose buyers often accept waiting when they are told the truth in advance.\n\nMoney requires the same calendar thinking. Makers buy thread, clay, wood and seed before an order is paid, so a payout delay is not an administrative detail but a transfer of working-capital cost to the poorest person in the chain. In regime A the forty-five-day wait means a maker who sold a basket in the final school term may finance the next basket from household food money. In regime B the twelve-day wait, repeated every cycle, quietly taxes every sale and makes the graduate an unwilling bank. Regime C's two-day inspectable route matters because it lets the cooperative or school show each maker the entry, the fee and the date, and lets makers plan material purchases around a known rhythm. Trust inside the village is as important as trust on the platform, and it is built from predictable small payments more than from speeches about digital inclusion. A shop that buyers trust but makers cannot audit has only moved the divide, not closed it.\n"
+    },
+    {
+      "title": "Conclusion",
+      "text": "The conclusion is that a rural school craft shop should plan account succession with the same seriousness as connectivity, because graduation is a scheduled event and reputation is a collective asset stored, by default, in a personal account. In the declared invented composite, abrupt replacement falls to 96 modelled orders and loses all 96 carried reviews, password sharing keeps 156 orders but leaves seven password holders, 23 one-time-code interruptions and 31 unattributable actions, while a formal succession protocol keeps 168 orders, six unanswered enquiries out of 120, two named role holders and an inspectable payout route. The difference between succession and abrupt replacement is 72 orders, 6,480 reais of gross sales and 3,564 reais of contribution, against a first-year protocol cost of 900 reais and a break-even point of about nineteen orders.\n\nThe practical rule follows directly: before the founding student enters the final term, name two successors who are not both leaving, export the ledger and listings, write down maker consent, move payout to an inspectable route, tell buyers plainly about the change, rehearse the handover and release the graduate with thanks. Where a platform forbids review transfer, carry the ledger, the honesty and the buyer communication instead, and never borrow an identity to keep a shop window looking unchanged. Connectivity creates the possibility of selling; succession decides whether the makers still own that possibility after the student who opened the account has gone. That is the benefit test that digital inclusion must pass [4][9]. Future work should replace the composite counts with real school ledgers, compare platform transfer rules, and test whether continuity notes preserve repeat buyers in practice. The wider implication is that digital inclusion should be evaluated at the second graduation, not at the ribbon-cutting: a project has included a community only when the shop, the ledger and the buyer relationships survive the departure of the cohort that launched them. Schools, cooperatives and platforms each hold one part of that test, and none can pass it alone. The school supplies time and training, the makers supply products and legitimacy, and the platform supplies the account architecture in which continuity either is or is not representable. Naming succession as a shared responsibility turns a predictable crisis into a routine ceremony of handover, gratitude and release."
+    }
+  ],
+  "slug": "rural-school-satellite-craft-shop-graduating-account-holder-succession-review-audit-sociology",
+  "tables": [
+    {
+      "caption": "Custody regimes for the rural school craft shop in the declared invented composite: 18 maker families, 42 listings, 2,400 visits and 120 enquiries in the year after graduation. Counts are stated assumptions, not observations.",
+      "rows": [
+        [
+          "Outcome",
+          "A abrupt replacement",
+          "B password sharing",
+          "C succession protocol",
+          "Reading"
+        ],
+        [
+          "Modelled orders of 2,400 visits",
+          "96 (4.0 percent)",
+          "156 (6.5 percent)",
+          "168 (7.0 percent)",
+          "Reviews and continuity protect conversion"
+        ],
+        [
+          "Gross sales at 90 reais",
+          "8,640 reais",
+          "14,040 reais",
+          "15,120 reais",
+          "Same products, different custody"
+        ],
+        [
+          "Reviews carried of 96",
+          "0",
+          "96 in borrowed identity",
+          "96 where transfer is allowed, otherwise linked with disclosure",
+          "Continuity must be truthful"
+        ],
+        [
+          "Unanswered enquiries of 120",
+          "38",
+          "18",
+          "6",
+          "Named duty rota answers buyers"
+        ],
+        [
+          "Payout delay and destination",
+          "45 days, personal",
+          "12 days, graduate personal",
+          "2 days, inspectable route",
+          "Makers can inspect regime C"
+        ],
+        [
+          "Password holders",
+          "1 new student",
+          "7 holders",
+          "2 named roles",
+          "Sharing leaks custody"
+        ],
+        [
+          "Unattributable actions",
+          "0",
+          "31",
+          "0",
+          "Borrowed identity hides actors"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real school, student, maker or platform was observed."
+    },
+    {
+      "caption": "Costs and sensitivity cases in the declared invented composite. Time, margin and conversion values are stated assumptions; sensitivity rows are modelled cases about mechanism, not forecasts.",
+      "rows": [
+        [
+          "Case",
+          "Order difference C minus A",
+          "Contribution in reais",
+          "Protocol cost",
+          "Reading"
+        ],
+        [
+          "Central case, 90-real basket",
+          "72",
+          "3,564 reais",
+          "900 reais",
+          "Net advantage 2,664 reais"
+        ],
+        [
+          "Half reputation penalty",
+          "30",
+          "1,485 reais",
+          "900 reais",
+          "Still above break-even"
+        ],
+        [
+          "Smaller basket, 60 reais",
+          "72",
+          "2,376 reais",
+          "900 reais",
+          "Basket size does not reverse result"
+        ],
+        [
+          "Protocol takes twice as long",
+          "72",
+          "3,564 reais",
+          "1,800 reais",
+          "Keep procedure lean"
+        ],
+        [
+          "No-transfer platform variant",
+          "48",
+          "2,376 reais",
+          "900 reais",
+          "Ledger and disclosure still pay"
+        ],
+        [
+          "Break-even threshold",
+          "about 19",
+          "about 900 reais",
+          "900 reais",
+          "One saved order every three weeks"
+        ],
+        [
+          "Reviews make no difference",
+          "0",
+          "0 reais",
+          "900 reais",
+          "Value is governance only"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real school, student, maker or platform was observed."
+    }
+  ],
+  "title": "After the Founder Graduates: Rural School Satellite Internet, Craft Shop Account Succession and Marketplace Reputation"
+}
