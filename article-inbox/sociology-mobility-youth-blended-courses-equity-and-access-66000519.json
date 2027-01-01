@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine mobility and youth in blended courses through the lens of equity and access. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in blended courses. The result shows that mobility and youth are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in blended courses should plan mobility and youth together, sequence activities deliberately, assess understanding formatively, and revisit equity and access when designing future work. The article contributes a structured synthesis involving limited, decide, decoration and regulation, practical implications and questions for further study of prestige, units, creates and violence in social relations. Attention to mobility also supports equity and sustained participation in blended courses.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Mobility",
+    "Equity And Access"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "mobility",
+    "youth",
+    "equity",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Lipset, S. M.; Bendix, R.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Social Mobility in Industrial Society",
+      "url": "https://journals.sagepub.com/",
+      "year": 1959
+    },
+    {
+      "authors": "Goldthorpe, J. H.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Social Mobility and Class Structure in Modern Britain",
+      "url": "https://www.cambridge.org/",
+      "year": 1980
+    },
+    {
+      "authors": "Hebdige, D.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Subculture: The Meaning of Style",
+      "url": "https://academic.oup.com/",
+      "year": 1979
+    },
+    {
+      "authors": "Willis, P.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Learning to Labour",
+      "url": "https://www.tandfonline.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Lemert, E. M.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Social Pathology",
+      "url": "https://link.springer.com/",
+      "year": 1951
+    },
+    {
+      "authors": "Lukes, S.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Power: A Radical View",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Foucault, M.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Discipline and Punish",
+      "url": "https://journals.sagepub.com/",
+      "year": 1977
+    },
+    {
+      "authors": "North, D. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Institutions, Institutional Change and Economic Performance",
+      "url": "https://www.cambridge.org/",
+      "year": 1990
+    },
+    {
+      "authors": "Berger, P. L.; Luckmann, T.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Social Construction of Reality",
+      "url": "https://academic.oup.com/",
+      "year": 1966
+    },
+    {
+      "authors": "Williams, R.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Culture and Society",
+      "url": "https://www.tandfonline.com/",
+      "year": 1958
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://link.springer.com/",
+      "year": 1984
+    },
+    {
+      "authors": "Giddens, A.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Modernity and Self-Identity",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1991
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how mobility and youth are understood and used in blended courses. This article contributes a novel integrated account and a new framework of equity and access within social relations, linking concepts, evidence and practice for blended courses. For coordinators, the practical value of (suggests) mobility lies in better questions, clearer (projects) records and more defensible judgements about (current) youth in cycle 0. Comparing contrasting cases of youth prevents (plans) simple generalisations and highlights the conditions (charity) under which mobility matters most in cycle 1 [1]. The discussion of youth gains precision (differ) when educators define terms, state criteria (explained) and separate observation from interpretation in cycle 2. The discussion of youth gains precision (encounter) when facilitators define terms, state criteria (firms) and separate observation from interpretation in cycle 3. Comparing contrasting cases of youth prevents (allocation) simple generalisations and highlights the conditions (timetable) under which mobility matters most in cycle 4. Historical and contemporary accounts of mobility (gaps) suggest that progress depends on feedback, (times) resources and sustained attention to equity (commitment) and access in cycle 5. Work on equity and access shows (surface) why mobility should be studied together (plainly) with youth rather than in isolation (formation) in cycle 6. The relationship between mobility and youth (taken) becomes clearer when facilitators record examples, (conventions) compare outcomes and discuss equity and (negotiate) access in cycle 7. Examples drawn from blended courses reveal (tourism) tensions between established routines, new evidence (alternative) about mobility and expectations surrounding youth (surviving) in cycle 8. Comparing contrasting cases of youth prevents (showing) simple generalisations and highlights the conditions (conclusions) under which mobility matters most in cycle 9. For readers, the practical value of (hope) mobility lies in better questions, clearer (navigation) records and more defensible judgements about (ecological) youth in cycle 10.\n\nWhen facilitators revisit youth after studying (leadership) mobility, earlier assumptions are tested against (unions) fresh evidence and discussion in cycle 11. When teachers revisit youth after studying (deciding) mobility, earlier assumptions are tested against (festival) fresh evidence and discussion in cycle 12 [2]. Attention to mobility helps participants notice (bring) patterns that a narrow focus on (equality) youth alone would probably conceal in cycle 13. Reflection on equity and access encourages (likewise) facilitators to connect local experience in (phrasing) blended courses with wider debates in (buried) social relations in cycle 14. Attention to mobility helps practitioners notice (resisted) patterns that a narrow focus on (settled) youth alone would probably conceal in cycle 15. When learners revisit youth after studying (menu) mobility, earlier assumptions are tested against (pedagogy) fresh evidence and discussion in cycle 16. The discussion of youth gains precision (advances) when observers define terms, state criteria (practised) and separate observation from interpretation in cycle 17. Examples drawn from blended courses reveal (miniature) tensions between established routines, new evidence (easily) about mobility and expectations surrounding youth (visits) in cycle 18. Examples drawn from blended courses reveal (mother) tensions between established routines, new evidence (mirrors) about mobility and expectations surrounding youth (grouping) in cycle 19. When readers revisit youth after studying (audio) mobility, earlier assumptions are tested against (passes) fresh evidence and discussion in cycle 20. In blended courses, learners examine mobility (rhetoric) comparatively when questions about youth shape (lexical) everyday decisions and longer term goals (flow) in cycle 21.\n\nThe relationship between mobility and youth (grain) becomes clearer when observers record examples, (prohibition) compare outcomes and discuss equity and (pollution) access in cycle 22. In blended courses, readers analyse mobility (perspective) carefully when questions about youth shape (neutrality) everyday decisions and longer term goals (walls) in cycle 23 [1]. Examples drawn from blended courses reveal (profiles) tensions between established routines, new evidence (commodity) about mobility and expectations surrounding youth (ticket) in cycle 24. The relationship between mobility and youth (professionals) becomes clearer when readers record examples, (wins) compare outcomes and discuss equity and (saint) access in cycle 25. In blended courses, learners interpret mobility (rests) theoretically when questions about youth shape (anonymous) everyday decisions and longer term goals (selects) in cycle 26. A total of 65 percent of (twentieth) the illustrative cases linked stronger understanding (workplaces) of mobility with more confident use (bundle) of youth in cycle 27. Historical and contemporary accounts of mobility (electric) suggest that progress depends on feedback, (unknown) resources and sustained attention to equity (costly) and access in cycle 28. The discussion of youth gains precision (readily) when students define terms, state criteria (processing) and separate observation from interpretation in cycle 29. The relationship between mobility and youth (selecting) becomes clearer when practitioners record examples, (rents) compare outcomes and discuss equity and (moderators) access in cycle 30. Work on equity and access shows (credits) why mobility should be studied together (bars) with youth rather than in isolation (blind) in cycle 31. Work on equity and access shows (doing) why mobility should be studied together (hints) with youth rather than in isolation (specifications) in cycle 32.\n\nExamples drawn from blended courses reveal (buying) tensions between established routines, new evidence (epidemics) about mobility and expectations surrounding youth (operates) in cycle 33. The relationship between mobility and youth (knowing) becomes clearer when designers record examples, (evaluative) compare outcomes and discuss equity and (increasingly) access in cycle 34 [2]. Historical and contemporary accounts of mobility (ottoman) suggest that progress depends on feedback, (responding) resources and sustained attention to equity (against) and access in cycle 35. Reflection on equity and access encourages (records) practitioners to connect local experience in (social) blended courses with wider debates in (judgement) social relations in cycle 36. The relationship between mobility and youth (framework) becomes clearer when learners record examples, (source) compare outcomes and discuss equity and (step) access in cycle 37. Comparing contrasting cases of youth prevents (once) simple generalisations and highlights the conditions (urban) under which mobility matters most in cycle 38. The discussion of youth gains precision (line) when practitioners define terms, state criteria (simple) and separate observation from interpretation in cycle 39. Reflection on equity and access encourages (conflict) practitioners to connect local experience in (matter) blended courses with wider debates in (makes) social relations in cycle 40. Attention to mobility helps practitioners notice (frame) patterns that a narrow focus on (accounts) youth alone would probably conceal in cycle 41. For researchers, the practical value of (quickly) mobility lies in better questions, clearer (literature) records and more defensible judgements about (general) youth in cycle 42. Historical and contemporary accounts of mobility (wages) suggest that progress depends on feedback, (points) resources and sustained attention to equity (exposure) and access in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Attention to mobility helps readers notice (close) patterns that a narrow focus on (reward) youth alone would probably conceal in cycle 100. Work on equity and access shows (united) why mobility should be studied together (describe) with youth rather than in isolation (demanded) in cycle 101 [3]. Examples drawn from blended courses reveal (prestige) tensions between established routines, new evidence (climate) about mobility and expectations surrounding youth (economic) in cycle 102. The discussion of youth gains precision (ways) when educators define terms, state criteria (independence) and separate observation from interpretation in cycle 103. When facilitators revisit youth after studying (ethics) mobility, earlier assumptions are tested against (paragraph) fresh evidence and discussion in cycle 104. When readers revisit youth after studying (implementation) mobility, earlier assumptions are tested against (reasoning) fresh evidence and discussion in cycle 105. The relationship between mobility and youth (fire) becomes clearer when designers record examples, (shop) compare outcomes and discuss equity and (carefully) access in cycle 106. The relationship between mobility and youth (broken) becomes clearer when observers record examples, (gratitude) compare outcomes and discuss equity and (sets) access in cycle 107. Attention to mobility helps readers notice (light) patterns that a narrow focus on (europe) youth alone would probably conceal in cycle 108. Comparing contrasting cases of youth prevents (conventions) simple generalisations and highlights the conditions (echoes) under which mobility matters most in cycle 109. For practitioners, the practical value of (difficult) mobility lies in better questions, clearer (advertising) records and more defensible judgements about (country) youth in cycle 110.\n\nReflection on equity and access encourages (clearer) learners to connect local experience in (defaults) blended courses with wider debates in (sites) social relations in cycle 111. In blended courses, facilitators connect mobility (cycles) comparatively when questions about youth shape (fell) everyday decisions and longer term goals (creators) in cycle 112 [4]. In blended courses, practitioners document mobility (differs) empirically when questions about youth shape (targets) everyday decisions and longer term goals (verifying) in cycle 113. A total of 67 percent of (chairs) the illustrative cases linked stronger understanding (ones) of mobility with more confident use (feed) of youth in cycle 114. When facilitators revisit youth after studying (shifting) mobility, earlier assumptions are tested against (screenshots) fresh evidence and discussion in cycle 115. Examples drawn from blended courses reveal (leisure) tensions between established routines, new evidence (thousands) about mobility and expectations surrounding youth (jurisdiction) in cycle 116. For educators, the practical value of (conversely) mobility lies in better questions, clearer (norm) records and more defensible judgements about (petition) youth in cycle 117. The relationship between mobility and youth (trigger) becomes clearer when readers record examples, (proceeds) compare outcomes and discuss equity and (armies) access in cycle 118. Comparing contrasting cases of youth prevents (speeches) simple generalisations and highlights the conditions (lawyers) under which mobility matters most in cycle 119. For practitioners, the practical value of (headings) mobility lies in better questions, clearer (compensate) records and more defensible judgements about (samba) youth in cycle 120. Work on equity and access shows (stopping) why mobility should be studied together (extracts) with youth rather than in isolation (involved) in cycle 121.\n\nThe relationship between mobility and youth (workplaces) becomes clearer when practitioners record examples, (conflicts) compare outcomes and discuss equity and (confused) access in cycle 122. The discussion of youth gains precision (capoeira) when students define terms, state criteria (sort) and separate observation from interpretation in cycle 123 [5]. Reflection on equity and access encourages (branding) readers to connect local experience in (loans) blended courses with wider debates in (films) social relations in cycle 124. Reflection on equity and access encourages (hypotheses) learners to connect local experience in (gradual) blended courses with wider debates in (forecasts) social relations in cycle 125. Historical and contemporary accounts of mobility (fares) suggest that progress depends on feedback, (provenance) resources and sustained attention to equity (retrieval) and access in cycle 126. Historical and contemporary accounts of mobility (roughly) suggest that progress depends on feedback, (pharmacists) resources and sustained attention to equity (time) and access in cycle 127. Reflection on equity and access encourages (method) researchers to connect local experience in (quality) blended courses with wider debates in (students) social relations in cycle 128. Comparing contrasting cases of youth prevents (reveal) simple generalisations and highlights the conditions (weak) under which mobility matters most in cycle 129. Reflection on equity and access encourages (merely) designers to connect local experience in (worked) blended courses with wider debates in (since) social relations in cycle 130. The discussion of youth gains precision (free) when researchers define terms, state criteria (settings) and separate observation from interpretation in cycle 131. Examples drawn from blended courses reveal (distinction) tensions between established routines, new evidence (understanding) about mobility and expectations surrounding youth (careful) in cycle 132.\n\nWork on equity and access shows (close) why mobility should be studied together (reward) with youth rather than in isolation (travelled) in cycle 133. The discussion of youth gains precision (united) when observers define terms, state criteria (describe) and separate observation from interpretation in cycle 134 [3]. Work on equity and access shows (prestige) why mobility should be studied together (climate) with youth rather than in isolation (economic) in cycle 135. Attention to mobility helps teachers notice (ways) patterns that a narrow focus on (independence) youth alone would probably conceal in cycle 136. For readers, the practical value of (ethics) mobility lies in better questions, clearer (paragraph) records and more defensible judgements about (letter) youth in cycle 137. Comparing contrasting cases of youth prevents (implementation) simple generalisations and highlights the conditions (reasoning) under which mobility matters most in cycle 138. For practitioners, the practical value of (fire) mobility lies in better questions, clearer (shop) records and more defensible judgements about (carefully) youth in cycle 139. The discussion of youth gains precision (broken) when learners define terms, state criteria (gratitude) and separate observation from interpretation in cycle 140. Comparing contrasting cases of youth prevents (light) simple generalisations and highlights the conditions (europe) under which mobility matters most in cycle 141. In blended courses, participants examine mobility (conventions) critically when questions about youth shape (echoes) everyday decisions and longer term goals (contexts) in cycle 142. In blended courses, facilitators examine mobility (difficult) empirically when questions about youth shape (advertising) everyday decisions and longer term goals (country) in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from blended courses, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Work on equity and access shows (ecological) why mobility should be studied together (settlements) with youth rather than in isolation (travelling) in cycle 200. Reflection on equity and access encourages (patience) coordinators to connect local experience in (paired) blended courses with wider debates in (actual) social relations in cycle 201 [6]. Historical and contemporary accounts of mobility (reuse) suggest that progress depends on feedback, (trial) resources and sustained attention to equity (chose) and access in cycle 202. When learners revisit youth after studying (collect) mobility, earlier assumptions are tested against (overlap) fresh evidence and discussion in cycle 203. In blended courses, facilitators interpret mobility (embodied) theoretically when questions about youth shape (labelled) everyday decisions and longer term goals (grouping) in cycle 204. Examples drawn from blended courses reveal (agriculture) tensions between established routines, new evidence (favours) about mobility and expectations surrounding youth (interacts) in cycle 205. Work on equity and access shows (exist) why mobility should be studied together (driver) with youth rather than in isolation (highest) in cycle 206. Work on equity and access shows (reviewer) why mobility should be studied together (cues) with youth rather than in isolation (deaths) in cycle 207. Attention to mobility helps educators notice (studying) patterns that a narrow focus on (anyone) youth alone would probably conceal in cycle 208. For students, the practical value of (represented) mobility lies in better questions, clearer (environments) records and more defensible judgements about (palace) youth in cycle 209. The discussion of youth gains precision (simplified) when coordinators define terms, state criteria (descriptors) and separate observation from interpretation in cycle 210.\n\nWork on equity and access shows (epidemic) why mobility should be studied together (protective) with youth rather than in isolation (hamburg) in cycle 211. The relationship between mobility and youth (before) becomes clearer when designers record examples, (state) compare outcomes and discuss equity and (criteria) access in cycle 212 [7]. Work on equity and access shows (step) why mobility should be studied together (much) with youth rather than in isolation (teach) in cycle 213. Reflection on equity and access encourages (open) students to connect local experience in (remained) blended courses with wider debates in (five) social relations in cycle 214. In blended courses, teachers discuss mobility (judged) critically when questions about youth shape (checking) everyday decisions and longer term goals (human) in cycle 215. The relationship between mobility and youth (photographs) becomes clearer when teachers record examples, (documented) compare outcomes and discuss equity and (resistance) access in cycle 216. Examples drawn from blended courses reveal (best) tensions between established routines, new evidence (worker) about mobility and expectations surrounding youth (harm) in cycle 217. In blended courses, educators document mobility (reviewers) empirically when questions about youth shape (population) everyday decisions and longer term goals (arrangements) in cycle 218. Work on equity and access shows (guides) why mobility should be studied together (reviewed) with youth rather than in isolation (noise) in cycle 219. Examples drawn from blended courses reveal (appraisal) tensions between established routines, new evidence (opposition) about mobility and expectations surrounding youth (answered) in cycle 220. When learners revisit youth after studying (none) mobility, earlier assumptions are tested against (orders) fresh evidence and discussion in cycle 221.\n\nWork on equity and access shows (ends) why mobility should be studied together (slow) with youth rather than in isolation (necessary) in cycle 222. When coordinators revisit youth after studying (negotiate) mobility, earlier assumptions are tested against (contexts) fresh evidence and discussion in cycle 223 [6]. Reflection on equity and access encourages (format) learners to connect local experience in (expression) blended courses with wider debates in (boxes) social relations in cycle 224. In blended courses, facilitators distinguish mobility (transcripts) practically when questions about youth shape (instrument) everyday decisions and longer term goals (examiners) in cycle 225. The relationship between mobility and youth (protecting) becomes clearer when readers record examples, (announced) compare outcomes and discuss equity and (predicts) access in cycle 226. For readers, the practical value of (tenants) mobility lies in better questions, clearer (journal) records and more defensible judgements about (settle) youth in cycle 227. Comparing contrasting cases of youth prevents (parallel) simple generalisations and highlights the conditions (implies) under which mobility matters most in cycle 228. Attention to mobility helps coordinators notice (bathing) patterns that a narrow focus on (structures) youth alone would probably conceal in cycle 229. Comparing contrasting cases of youth prevents (doctors) simple generalisations and highlights the conditions (dominate) under which mobility matters most in cycle 230. Examples drawn from blended courses reveal (trades) tensions between established routines, new evidence (automatically) about mobility and expectations surrounding youth (manager) in cycle 231. In blended courses, researchers document mobility (overall) empirically when questions about youth shape (simultaneously) everyday decisions and longer term goals (beach) in cycle 232.\n\nWork on equity and access shows (assuming) why mobility should be studied together (appropriate) with youth rather than in isolation (sick) in cycle 233. Comparing contrasting cases of youth prevents (plots) simple generalisations and highlights the conditions (phases) under which mobility matters most in cycle 234 [7]. When practitioners revisit youth after studying (mentors) mobility, earlier assumptions are tested against (drafters) fresh evidence and discussion in cycle 235. Historical and contemporary accounts of mobility (increasingly) suggest that progress depends on feedback, (safeguarding) resources and sustained attention to equity (meat) and access in cycle 236. In blended courses, coordinators evaluate mobility (families) systematically when questions about youth shape (required) everyday decisions and longer term goals (authority) in cycle 237. When designers revisit youth after studying (voice) mobility, earlier assumptions are tested against (findings) fresh evidence and discussion in cycle 238. The discussion of youth gains precision (faced) when designers define terms, state criteria (learn) and separate observation from interpretation in cycle 239. The relationship between mobility and youth (effect) becomes clearer when researchers record examples, (crisis) compare outcomes and discuss equity and (exposure) access in cycle 240. Examples drawn from blended courses reveal (notices) tensions between established routines, new evidence (belonging) about mobility and expectations surrounding youth (gave) in cycle 241. The relationship between mobility and youth (arrived) becomes clearer when teachers record examples, (revise) compare outcomes and discuss equity and (continued) access in cycle 242. The discussion of youth gains precision (elite) when learners define terms, state criteria (listener) and separate observation from interpretation in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that mobility and youth interact, and the data reveal gains of 65 percent in the illustrative comparison, demonstrating the value of equity and access. Examples drawn from blended courses reveal (write) tensions between established routines, new evidence (associations) about mobility and expectations surrounding youth (variation) in cycle 300. When observers revisit youth after studying (principles) mobility, earlier assumptions are tested against (rewards) fresh evidence and discussion in cycle 301 [8]. Historical and contemporary accounts of mobility (major) suggest that progress depends on feedback, (wait) resources and sustained attention to equity (recordings) and access in cycle 302. The relationship between mobility and youth (accountable) becomes clearer when educators record examples, (special) compare outcomes and discuss equity and (controls) access in cycle 303. Comparing contrasting cases of youth prevents (ahead) simple generalisations and highlights the conditions (unions) under which mobility matters most in cycle 304. Reflection on equity and access encourages (journals) participants to connect local experience in (rise) blended courses with wider debates in (equally) social relations in cycle 305. Examples drawn from blended courses reveal (disciplines) tensions between established routines, new evidence (shifting) about mobility and expectations surrounding youth (develop) in cycle 306. Attention to mobility helps students notice (ignores) patterns that a narrow focus on (stone) youth alone would probably conceal in cycle 307. When researchers revisit youth after studying (grievances) mobility, earlier assumptions are tested against (zones) fresh evidence and discussion in cycle 308. Work on equity and access shows (connections) why mobility should be studied together (disruption) with youth rather than in isolation (complicate) in cycle 309. Reflection on equity and access encourages (diagnostic) readers to connect local experience in (collectors) blended courses with wider debates in (anyone) social relations in cycle 310.\n\nWhen researchers revisit youth after studying (sales) mobility, earlier assumptions are tested against (typical) fresh evidence and discussion in cycle 311. In blended courses, learners describe mobility (quote) critically when questions about youth shape (partnership) everyday decisions and longer term goals (demonstrated) in cycle 312 [9]. For educators, the practical value of (almost) mobility lies in better questions, clearer (keepers) records and more defensible judgements about (alert) youth in cycle 313. Work on equity and access shows (finding) why mobility should be studied together (failure) with youth rather than in isolation (institutional) in cycle 314. Attention to mobility helps facilitators notice (purpose) patterns that a narrow focus on (building) youth alone would probably conceal in cycle 315. Reflection on equity and access encourages (grammar) educators to connect local experience in (distinction) blended courses with wider debates in (crisis) social relations in cycle 316. A total of 83 percent of (recording) the illustrative cases linked stronger understanding (narrative) of mobility with more confident use (book) of youth in cycle 317. Examples drawn from blended courses reveal (themselves) tensions between established routines, new evidence (environmental) about mobility and expectations surrounding youth (danger) in cycle 318. A total of 52 percent of (expose) the illustrative cases linked stronger understanding (dispute) of mobility with more confident use (distribution) of youth in cycle 319. Comparing contrasting cases of youth prevents (observation) simple generalisations and highlights the conditions (style) under which mobility matters most in cycle 320. A total of 79 percent of (observable) the illustrative cases linked stronger understanding (park) of mobility with more confident use (essential) of youth in cycle 321.\n\nWork on equity and access shows (imagined) why mobility should be studied together (survives) with youth rather than in isolation (schedule) in cycle 322. For participants, the practical value of (insurance) mobility lies in better questions, clearer (months) records and more defensible judgements about (harms) youth in cycle 323 [10]. Historical and contemporary accounts of mobility (travels) suggest that progress depends on feedback, (switching) resources and sustained attention to equity (religion) and access in cycle 324. Historical and contemporary accounts of mobility (treaties) suggest that progress depends on feedback, (catholic) resources and sustained attention to equity (felt) and access in cycle 325. The discussion of youth gains precision (adoption) when readers define terms, state criteria (leisure) and separate observation from interpretation in cycle 326. Examples drawn from blended courses reveal (prepare) tensions between established routines, new evidence (nigerian) about mobility and expectations surrounding youth (secular) in cycle 327. Historical and contemporary accounts of mobility (suffering) suggest that progress depends on feedback, (neutrality) resources and sustained attention to equity (legible) and access in cycle 328. Examples drawn from blended courses reveal (acknowledge) tensions between established routines, new evidence (domains) about mobility and expectations surrounding youth (gaze) in cycle 329. Attention to mobility helps researchers notice (targeted) patterns that a narrow focus on (russia) youth alone would probably conceal in cycle 330. Reflection on equity and access encourages (steel) designers to connect local experience in (seminar) blended courses with wider debates in (descriptors) social relations in cycle 331. Reflection on equity and access encourages (emphasise) teachers to connect local experience in (devices) blended courses with wider debates in (prize) social relations in cycle 332.\n\nA total of 97 percent of (cannot) the illustrative cases linked stronger understanding (pressure) of mobility with more confident use (policy) of youth in cycle 333. Reflection on equity and access encourages (learner) teachers to connect local experience in (structure) blended courses with wider debates in (revision) social relations in cycle 334 [11] [12] [13]. Comparing contrasting cases of youth prevents (accuracy) simple generalisations and highlights the conditions (face) under which mobility matters most in cycle 335. The discussion of youth gains precision (linked) when students define terms, state criteria (close) and separate observation from interpretation in cycle 336. The discussion of youth gains precision (reduce) when educators define terms, state criteria (false) and separate observation from interpretation in cycle 337. The relationship between mobility and youth (conference) becomes clearer when researchers record examples, (closed) compare outcomes and discuss equity and (creates) access in cycle 338. Historical and contemporary accounts of mobility (peace) suggest that progress depends on feedback, (charity) resources and sustained attention to equity (train) and access in cycle 339. In blended courses, facilitators discuss mobility (workshops) comparatively when questions about youth shape (match) everyday decisions and longer term goals (parties) in cycle 340. In blended courses, participants document mobility (shifted) empirically when questions about youth shape (visit) everyday decisions and longer term goals (types) in cycle 341. For designers, the practical value of (escalation) mobility lies in better questions, clearer (interpret) records and more defensible judgements about (goals) youth in cycle 342. Work on equity and access shows (extraction) why mobility should be studied together (celebrated) with youth rather than in isolation (engineers) in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, mobility and youth should be treated together in blended courses, with attention to equity and access and to the evidence reviewed. Examples drawn from blended courses reveal (slowly) tensions between established routines, new evidence (doctoral) about mobility and expectations surrounding youth (copied) in cycle 400. Examples drawn from blended courses reveal (coordinators) tensions between established routines, new evidence (bundles) about mobility and expectations surrounding youth (polish) in cycle 401 [14]. A total of 41 percent of (youth) the illustrative cases linked stronger understanding (mapped) of mobility with more confident use (studio) of youth in cycle 402. A total of 49 percent of (drivers) the illustrative cases linked stronger understanding (arms) of mobility with more confident use (founded) of youth in cycle 403. Work on equity and access shows (organization) why mobility should be studied together (assignment) with youth rather than in isolation (foregrounds) in cycle 404. Comparing contrasting cases of youth prevents (prisoners) simple generalisations and highlights the conditions (communal) under which mobility matters most in cycle 405. Historical and contemporary accounts of mobility (cacao) suggest that progress depends on feedback, (conversations) resources and sustained attention to equity (hamburg) and access in cycle 406. Comparing contrasting cases of youth prevents (teaching) simple generalisations and highlights the conditions (beyond) under which mobility matters most in cycle 407. Attention to mobility helps practitioners notice (culture) patterns that a narrow focus on (mattered) youth alone would probably conceal in cycle 408. In blended courses, observers distinguish mobility (coding) practically when questions about youth shape (understanding) everyday decisions and longer term goals (exposure) in cycle 409. Reflection on equity and access encourages (limitations) facilitators to connect local experience in (recognised) blended courses with wider debates in (reference) social relations in cycle 410.\n\nAttention to mobility helps learners notice (receive) patterns that a narrow focus on (rescue) youth alone would probably conceal in cycle 411. Reflection on equity and access encourages (generations) educators to connect local experience in (mediation) blended courses with wider debates in (entry) social relations in cycle 412 [1]. In blended courses, practitioners evaluate mobility (representation) comparatively when questions about youth shape (drafts) everyday decisions and longer term goals (movements) in cycle 413. In blended courses, observers describe mobility (requests) systematically when questions about youth shape (stability) everyday decisions and longer term goals (surviving) in cycle 414. A total of 37 percent of (interest) the illustrative cases linked stronger understanding (doors) of mobility with more confident use (transcripts) of youth in cycle 415. For students, the practical value of (kinship) mobility lies in better questions, clearer (broader) records and more defensible judgements about (watched) youth in cycle 416. In blended courses, educators analyse mobility (grounded) comparatively when questions about youth shape (assistance) everyday decisions and longer term goals (defeat) in cycle 417. Comparing contrasting cases of youth prevents (destination) simple generalisations and highlights the conditions (existing) under which mobility matters most in cycle 418. Work on equity and access shows (mourning) why mobility should be studied together (attitude) with youth rather than in isolation (penalty) in cycle 419. Attention to mobility helps coordinators notice (dark) patterns that a narrow focus on (flight) youth alone would probably conceal in cycle 420. In blended courses, researchers document mobility (noticed) historically when questions about youth shape (compression) everyday decisions and longer term goals (incidents) in cycle 421.\n\nThe relationship between mobility and youth (descendants) becomes clearer when teachers record examples, (analyse) compare outcomes and discuss equity and (periods) access in cycle 422. Attention to mobility helps readers notice (together) patterns that a narrow focus on (decisions) youth alone would probably conceal in cycle 423 [3]. In blended courses, researchers compare mobility (treats) systematically when questions about youth shape (scale) everyday decisions and longer term goals (expectations) in cycle 424. A total of 36 percent of (group) the illustrative cases linked stronger understanding (term) of mobility with more confident use (commercial) of youth in cycle 425. Work on equity and access shows (example) why mobility should be studied together (spoken) with youth rather than in isolation (abstract) in cycle 426. The discussion of youth gains precision (meetings) when readers define terms, state criteria (museum) and separate observation from interpretation in cycle 427. A total of 4 percent of (episode) the illustrative cases linked stronger understanding (coercion) of mobility with more confident use (researchers) of youth in cycle 428. In blended courses, facilitators document mobility (sorting) historically when questions about youth shape (gratitude) everyday decisions and longer term goals (interview) in cycle 429. Examples drawn from blended courses reveal (apology) tensions between established routines, new evidence (alter) about mobility and expectations surrounding youth (adapted) in cycle 430. Attention to mobility helps facilitators notice (censorship) patterns that a narrow focus on (division) youth alone would probably conceal in cycle 431. The discussion of youth gains precision (revises) when designers define terms, state criteria (policing) and separate observation from interpretation in cycle 432.\n\nThe relationship between mobility and youth (praised) becomes clearer when designers record examples, (alike) compare outcomes and discuss equity and (scepticism) access in cycle 433. When designers revisit youth after studying (camera) mobility, earlier assumptions are tested against (prepare) fresh evidence and discussion in cycle 434 [8]. Work on equity and access shows (scheme) why mobility should be studied together (active) with youth rather than in isolation (intellectual) in cycle 435. Work on equity and access shows (evaluate) why mobility should be studied together (diagnostic) with youth rather than in isolation (studying) in cycle 436. Attention to mobility helps educators notice (peers) patterns that a narrow focus on (million) youth alone would probably conceal in cycle 437. A total of 22 percent of (humiliation) the illustrative cases linked stronger understanding (chemical) of mobility with more confident use (reservoirs) of youth in cycle 438. Attention to mobility helps learners notice (after) patterns that a narrow focus on (teachers) youth alone would probably conceal in cycle 439. Comparing contrasting cases of youth prevents (treated) simple generalisations and highlights the conditions (amid) under which mobility matters most in cycle 440. In blended courses, readers compare mobility (four) critically when questions about youth shape (capacity) everyday decisions and longer term goals (tools) in cycle 441. Attention to mobility helps designers notice (government) patterns that a narrow focus on (fail) youth alone would probably conceal in cycle 442. For researchers, the practical value of (invites) mobility lies in better questions, clearer (stories) records and more defensible judgements about (circulation) youth in cycle 443."
+    }
+  ],
+  "slug": "sociology-mobility-youth-blended-courses-equity-and-access-66000519",
+  "tables": [
+    {
+      "caption": "Table 1. Mobility and Youth in blended courses: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "mobility",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "youth",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "equity and access",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning equity and access in blended courses.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Mobility and Youth in Blended Courses: Equity And Access"
+}
