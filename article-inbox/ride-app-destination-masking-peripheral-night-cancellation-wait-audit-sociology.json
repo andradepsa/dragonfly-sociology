@@ -1,0 +1,276 @@
+{
+  "abstract": "The objective of this article is to test whether masking a peripheral destination until acceptance protects night ride-hailing passengers, or merely moves refusal to a later moment. The method is a theoretical comparison of three regimes applied to a declared invented composite of 240 identical night requests: destination shown before acceptance, destination masked until acceptance, and masking combined with a paid return-trip credit, priority rematching and auditable cancellation reasons. The result is that masking alone raises initial acceptance from 150 to 216 requests, yet completed pickups rise only from 132 to 156, because post-acceptance cancellations climb from 18 to 60. Adding the return credit raises completed pickups to 192 and cuts average waiting time from 20.0 to 15.0 minutes, at a stated cost of 96 reais per extra completion over masking alone. The conclusion is that secrecy is the brittle element and compensation for the empty return leg is the load-bearing one. Fairness audits should report the full gate sequence, from acceptance through cancellation to completed pickup, by destination zone and hour.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS202",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the platform, drivers, passengers, district and counts are invented teaching constructions declared as such in the Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Regime A completed pickups = 150 - 18 = 132 of 240 (55.0 percent)",
+    "Regime B completed pickups = 216 - 60 = 156 of 240 (65.0 percent)",
+    "Regime C completed pickups = 216 - 24 = 192 of 240 (80.0 percent)",
+    "Acceptance gain from masking = 216 - 150 = 66 requests",
+    "Completion gain from masking alone = 156 - 132 = 24 trips",
+    "Displaced refusals under masking alone = 66 - 24 = 42 cancellations",
+    "Post-acceptance cancellation rates: A = 18 / 150 = 12.0 percent; B = 60 / 216 = 27.8 percent; C = 24 / 216 = 11.1 percent",
+    "Average waiting time: A = 4800 / 240 = 20.0 minutes; B = 4320 / 240 = 18.0 minutes; C = 3600 / 240 = 15.0 minutes",
+    "Return credit cost in Regime C = 192 x 18 = 3456 reais",
+    "Cost per extra completion, C over B = 3456 / 36 = 96 reais; C over A = 3456 / 60 = 57.6 reais",
+    "Sensitivity with halved credit = 192 x 9 = 1728 reais; 1728 / 36 = 48 reais per extra completion over B"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "ride-hailing destination masking",
+    "peripheral neighbourhood night trips",
+    "post-acceptance cancellation",
+    "refusal displacement",
+    "return-trip credit",
+    "algorithmic management"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T02:27:41Z",
+  "references": [
+    {
+      "authors": "Ge, Y.; Knittel, C. R.; MacKenzie, D.; Zoepf, S.",
+      "database": "crossref",
+      "source": "Journal of Public Economics",
+      "source_site": "https://doi.org/",
+      "title": "Racial discrimination in transportation network companies",
+      "url": "https://doi.org/10.1016/j.jpubeco.2020.104205",
+      "year": 2020
+    },
+    {
+      "authors": "Brown, A. E.",
+      "database": "crossref",
+      "source": "Journal of Planning Education and Research",
+      "source_site": "https://doi.org/",
+      "title": "Prevalence and mechanisms of discrimination: Evidence from the ride-hail and taxi industries",
+      "url": "https://doi.org/10.1177/0739456X19871687",
+      "year": 2023
+    },
+    {
+      "authors": "Cobb, A.; Mohan, A.; Harper, C. D.; Nock, D.; Michalek, J.",
+      "database": "pubmed central",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "Ride-hailing technology mitigates effects of driver racial discrimination, but effects of residential segregation persist",
+      "url": "https://doi.org/10.1073/pnas.2408936121",
+      "year": 2024
+    },
+    {
+      "authors": "Rosenblat, A.; Stark, L.",
+      "database": "crossref",
+      "source": "International Journal of Communication",
+      "source_site": "https://ijoc.org/",
+      "title": "Algorithmic labor and information asymmetries: A case study of Uber's drivers",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/4892/1739",
+      "year": 2016
+    },
+    {
+      "authors": "Hughes, R.; MacKenzie, D.",
+      "database": "crossref",
+      "source": "Journal of Transport Geography",
+      "source_site": "https://doi.org/",
+      "title": "Transportation network company wait times in Greater Seattle, and relationship to socioeconomic indicators",
+      "url": "https://doi.org/10.1016/j.jtrangeo.2016.08.014",
+      "year": 2016
+    },
+    {
+      "authors": "Pandey, A.; Caliskan, A.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "Disparate impact of artificial intelligence bias in ridehailing economy's price discrimination algorithms",
+      "url": "https://doi.org/10.48550/arXiv.2006.04599",
+      "year": 2021
+    },
+    {
+      "authors": "Saxena, N. A.; Zhang, W.; Shahabi, C.",
+      "database": "springer",
+      "source": "AI and Ethics",
+      "source_site": "https://link.springer.com/",
+      "title": "Unveiling and mitigating bias in ride-hailing pricing for equitable policy making",
+      "url": "https://doi.org/10.1007/s43681-024-00498-3",
+      "year": 2025
+    },
+    {
+      "authors": "Pasqual, F. M.; Vargas, J. C. B.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://www.scielo.br/",
+      "title": "Ride-hailing apps and equity: an accessibility study in Porto Alegre/RS",
+      "url": "https://doi.org/10.1590/2236-9996.2024-6009.e",
+      "year": 2024
+    },
+    {
+      "authors": "Bokányi, E.; Hannák, A.",
+      "database": "springer",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Understanding inequalities in ride-hailing services through simulations",
+      "url": "https://doi.org/10.1038/s41598-020-63171-9",
+      "year": 2020
+    },
+    {
+      "authors": "Tu, Y.; Oshanreh, M. M.; Khaloei, M.; Khan, N. A.; MacKenzie, D.",
+      "database": "taylor francis",
+      "source": "International Journal of Sustainable Transportation",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Effect of trip attributes on ridehailing driver trip request acceptance",
+      "url": "https://doi.org/10.1080/15568318.2025.2580366",
+      "year": 2026
+    },
+    {
+      "authors": "Duarte, L. R.; Tozi, F.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://www.scielo.br/",
+      "title": "Platformization and algorithmic exclusion: iFood's territorial strategies in Belo Horizonte",
+      "url": "https://doi.org/10.1590/2236-9996.2025-6469570-en",
+      "year": 2025
+    },
+    {
+      "authors": "de Ruijter, A.; van Lint, H.",
+      "database": "springer",
+      "source": "Scientific Reports",
+      "source_site": "https://www.nature.com/",
+      "title": "Ridesourcing platforms thrive on socio-economic inequality",
+      "url": "https://doi.org/10.1038/s41598-024-57540-x",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At eleven at night, a passenger leaving a hospital, a warehouse shift or a family visit opens a ride-hailing application and types a home address in a peripheral neighbourhood. The screen promises a car in six minutes. Then the familiar sequence begins. One driver accepts and cancels. Another accepts, stays still on the map and cancels. A third never appears, and the application returns the polite fiction that no cars are available. The passenger experiences this as a personal rejection, yet the refusal is produced by a chain of design choices. What the driver sees, when the destination appears, what a cancellation costs and what the return trip pays all shape the outcome before any individual prejudice needs to be invoked. This article examines that chain through one precise question. Does hiding the destination until acceptance protect peripheral passengers at night, or does it merely move the refusal to a later and more costly moment?\n\nThe question matters because information timing is already known to change where discrimination becomes visible. In a randomized audit of transportation network companies, cancellation by Uber drivers doubled when the passenger name suggested an African American rider, because the name was revealed after acceptance [1]. A Los Angeles audit likewise found that discrimination appeared when drivers or dispatchers could infer rider characteristics, while ride-hailing still reduced the much larger gaps found in taxis [2]. These findings warn against a simple celebration of masking. Concealing a signal at the first click does not abolish the judgement attached to that signal. It can relocate the judgement to the seconds after acceptance, when the passenger has stopped searching for alternatives and has begun to trust that a car is coming. A later refusal is therefore not the same social event as an early refusal, even when both end without a trip.\n\nGeography adds a second layer that individual audits can miss. Simulation research on Chicago shows that rapid rematching can shrink the wait-time effect of driver discrimination, while residential segregation still leaves Black riders waiting about half as long again as white riders [3]. The map itself carries history. Peripheral neighbourhoods often combine longer distances, weaker public transport at night, fewer nearby drivers and reputations formed by crime reporting rather than by the street where the passenger actually lives. A destination name can thus act as a compressed judgement about safety, road quality, payment risk and the chance of a return fare. Some of those concerns are real costs for a driver working without a wage floor. Others are stereotypes attached to a whole district. A fair platform rule has to separate the compensable cost from the uncompensable stigma, instead of treating every refusal as either pure prejudice or pure economics.\n\nThis article proposes a novel framework for that separation, called refusal displacement. The framework follows a request through four gates: initial acceptance, post-acceptance cancellation, rematching and completed pickup. A policy is judged not by the first gate alone, but by how many passengers reach the last gate and how long they wait on the way. The contribution is to make visible a trade-off that platform dashboards can easily hide. If destination masking raises acceptance while also raising cancellation after acceptance, the platform can report a healthier acceptance rate while the passenger still stands on the pavement. Counting only acceptance would mistake a moved refusal for a removed refusal. Counting completed pickups and total waiting minutes exposes the difference. The framework also asks who pays for the remedy, because a rule that protects passengers by silently taxing drivers will be resisted, evaded or priced back into the peripheral trip.\n\nThe setting is a declared invented composite, not an observation of a real platform, city or driver. It imagines 240 identical night requests from a central pickup zone to homes in a peripheral district of a large Brazilian metropolis. The same 240 requests are run through three regimes. In the first, the driver sees the full destination before accepting. In the second, the destination is masked until acceptance and then revealed, with no other change. In the third, masking is combined with a paid return-trip credit, priority rematching after a cancellation and an auditable cancellation reason. Because the scenario is invented, its numbers cannot estimate any real city. Their purpose is narrower and more useful. They show, with transparent arithmetic, how a refusal can move between gates and what additional condition turns masking from a cosmetic change into a material improvement for the passenger waiting at night.\n\nThree claims organize the argument. First, destination masking alone improves completed trips in the composite, but far less than the acceptance figures suggest, because many refusals reappear as cancellations. Second, the decisive addition is not secrecy but compensation for the empty return leg, joined to a rematch rule that treats a cancelled peripheral passenger as urgent rather than as a new request. Third, any audit of fairness in ride-hailing should report the full gate sequence by destination zone and hour, not a single acceptance rate. A platform that will not publish cancellation after acceptance by destination area is asking the public to trust the first gate while the passenger lives or dies, socially, at the last one. The sections that follow ground these claims in the literature, state the method and assumptions, work through the arithmetic and discuss what regulators, platforms and passenger movements could demand without pretending that an invented composite is field evidence."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Algorithmic management is the first theoretical anchor. Rosenblat and Stark show that ride-hailing platforms govern drivers through information asymmetries, deciding what drivers know, when they know it and which metrics punish them [4]. Destination disclosure is a textbook case of that power. Showing the address before acceptance gives the driver a veto over territory, exercised quietly and at scale. Hiding it until acceptance removes that early veto, but creates a blind commitment that drivers may experience as a trap, especially when the trip ends far from the next fare. Neither setting is neutral. Each distributes risk between passenger, driver and platform. The sociological point is that a screen layout is a labour rule and a civil-rights rule at the same time. Debating masking as a mere interface preference misses the institutional choice embedded in the order in which facts appear.\n\nThe second anchor is the evidence that service quality varies across space and time in ways that averages conceal. Hughes and MacKenzie found that expected wait times in Greater Seattle were shorter in denser areas and, after adjustment, not simply worse in lower-income areas, while the association with minority share changed sign across the day, turning adverse late at night [5]. That time pattern is crucial here. A peripheral district may be adequately served at midday, when drivers circulate and return trips are likely, and badly served after eleven, when supply thins and each long trip threatens a long unpaid return. A fairness audit pooled over twenty-four hours can therefore certify a service that fails precisely when alternatives disappear. Night is not a detail in this article. It is the condition under which refusal becomes abandonment, because the bus has stopped, the street is emptier and walking home carries a different meaning.\n\nPricing research supplies the third anchor, because refusal and price are two faces of the same allocation. Pandey and Caliskan found that neighbourhoods with larger non-white populations and higher poverty were associated with higher ride-hailing fares in a very large Chicago dataset [6]. Saxena, Zhang and Shahabi then showed that pricing bias against disadvantaged neighbourhoods can be measured and partly mitigated by explicit fairness mechanisms, rather than treated as an unavoidable output of demand [7]. The lesson transfers to cancellation. If a platform can adjust price to pull supply toward a surge zone, it can also adjust compensation to pull supply toward a peripheral destination whose return leg is predictably empty. What looks like a driver attitude problem may partly be an unpriced externality. The driver who refuses a peripheral trip at midnight may be refusing forty unpaid minutes, not the passenger. A theory that ignores that arithmetic will moralize where it should redesign.\n\nBrazilian research gives the argument its local weight. Pasqual and Vargas found that ride-hailing accessibility in Porto Alegre sharply exacerbated inequality between income groups, especially for frequent trips, even though occasional trips could still help low-income users [8]. That distinction between occasional and frequent use maps onto the night request. A peripheral resident may manage an occasional expensive ride and still be excluded from the reliable, repeatable access that shift work, dialysis, evening classes or caring duties require. Reliability, not mere availability on a good day, is the social good at stake. A service that completes a peripheral trip only when a generous driver happens to accept is not yet public infrastructure. It is a lottery with a map. The composite in this article therefore counts completed pickups within a stated waiting budget, because a car that arrives after the passenger has given up has not served that passenger in any meaningful sense.\n\nA fourth anchor concerns the reputation of place. Neighbourhood names carry condensed stories about race, poverty, violence and road quality, and those stories travel faster than any individual address. When a driver sees a district name before accepting, the decision can be made about the story rather than the street. Masking interrupts that compression at the first gate. Yet the story returns at revelation, now with an added sense of having been deceived. That emotional sequence helps explain why post-acceptance cancellation can be so sharp under masking alone. The driver feels conscripted into a trip that would have been refused openly, and cancellation becomes the recovered veto. Any durable remedy must therefore do more than hide the name. It must change what the name predicts for the driver, above all the probability of an empty, unpaid return through dark streets. Compensation speaks to the prediction. Secrecy alone speaks only to the label.\n\nThe fifth anchor is the distinction between discrimination, statistical avoidance and cost avoidance. Discrimination refuses the person or the place as such. Statistical avoidance uses place as a proxy for risk. Cost avoidance refuses a trip whose paid leg does not cover the unpaid legs around it. In real platform data the three are entangled, and a single cancellation cannot reveal its motive. The framework of refusal displacement does not claim to read motives. It tracks outcomes across gates and tests which intervention changes them. If masking alone moves refusal later, stigma or cost is still operating after revelation. If adding a return credit then cuts cancellation sharply, part of the refusal was compensable cost. The residue that remains after compensation is the part that enforcement, audit and anti-discrimination rules must confront directly. This sequencing matters for policy, because punishing cost avoidance as if it were hatred will drive drivers off the platform at night, while excusing hatred as cost will abandon peripheral passengers.\n\nTogether, these anchors predict a specific pattern. Masking should raise initial acceptance, because the territorial veto is delayed. Masking alone should also raise cancellation after acceptance, because the veto is recovered at revelation. Completed trips should rise only modestly, and waiting time should fall less than acceptance improves. Adding a return-trip credit, priority rematching and an auditable cancellation reason should cut post-acceptance cancellation and raise completion more substantially, at a visible cost that someone must bear. If that pattern appears in the composite, it does not prove the pattern in any real city. It does, however, give regulators and researchers a sharper set of quantities to demand from real platforms. The theory is falsifiable in the right way. Real gate-by-gate data by destination zone and hour could confirm, shrink or overturn every step of the mechanism described here."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical comparison of three regimes applied to one declared invented composite. The composite contains 240 night requests, each from the same central pickup zone to a home in the same peripheral district, between 23:00 and 01:00. Every request is assumed to be legitimate, correctly located and ready at the kerb. The passenger rating, fare for the paid leg, weather, road conditions and driver supply are held constant across regimes, so that only the information and compensation rules change. This is a mechanism test, not a measurement. No real platform, driver, passenger or neighbourhood was observed, and no count in this article should be quoted as an empirical rate. The value of the design is that every assumption is visible and every derived number can be checked with school arithmetic. Simulation has an established role in ride-hailing research for exactly this purpose, exposing how design decisions distribute outcomes before field data are available [9].\n\nThe selection of regimes follows the policy debate. Regime A, destination shown, displays the full address and district before acceptance, as many drivers demand and some platforms now provide. Regime B, destination masked, shows only pickup distance and estimated paid-leg duration before acceptance, then reveals the address immediately after acceptance. Regime C, masked plus return credit, keeps the masking of Regime B and adds three elements. The driver receives an 18-real return-trip credit for a completed peripheral drop-off at night. A passenger cancelled after acceptance enters priority rematching instead of the back of the queue. The driver must select a cancellation reason from a short auditable list, with repeated destination-linked cancellations triggering review. The comparison isolates secrecy in the move from A to B, and compensation plus accountability in the move from B to C. Each step changes one family of rules at a time.\n\nThe data source for the counts is the stated assumption set, and the protocol is deliberately simple. For each regime, the article records how many of the 240 requests are initially accepted, how many accepted trips are then cancelled by the driver, and how many end in a completed pickup. Completed pickups equal initial acceptances minus post-acceptance cancellations, because rematching within the waiting budget is folded into the completion count rather than modelled as a separate fleet. Total waiting minutes are also assumed for each regime, covering the time from request to pickup or to abandonment at a thirty-minute cap. Average waiting time is total waiting minutes divided by 240 requests. These definitions keep the passenger, not the platform dashboard, at the centre. A request that is accepted twice and cancelled twice still counts once, as one person who waited. That choice is the methodological heart of the refusal-displacement framework.\n\nThe assumed counts are as follows. In Regime A, 150 of 240 requests are initially accepted and 18 accepted trips are cancelled, leaving 132 completed pickups and 90 requests never accepted. In Regime B, masking raises initial acceptance to 216, but post-acceptance cancellation rises to 60, leaving 156 completed pickups and 24 requests never accepted. In Regime C, initial acceptance stays at 216, cancellation falls to 24, and completed pickups rise to 192. Total waiting minutes are assumed to be 4,800 in Regime A, 4,320 in Regime B and 3,600 in Regime C. The credit in Regime C costs 18 reais per completed peripheral trip. These numbers were chosen to be round, checkable and directionally consistent with the theory, not to flatter any regime. A reader who prefers harsher or gentler assumptions can substitute them and rerun the same gate arithmetic.\n\nThe analysis compares the regimes on five criteria. The first is completed pickups, the outcome the passenger cares about. The second is the post-acceptance cancellation rate, which reveals whether refusal has moved rather than vanished. The third is average waiting time across all 240 requests, including those never served, so that abandonment is not hidden by averaging only over the lucky. The fourth is cost per extra completed trip in Regime C, which forces the compensation question into the open. The fifth is sensitivity: whether the ranking of regimes survives if the credit is halved or if masking performs worse than assumed. Trip attributes such as pickup time, trip length, surge and passenger rating are known to shape driver acceptance decisions [10], so holding them constant is a simplification that the discussion revisits. The review of limitations is part of the method, not an afterthought appended to it.\n\nThree guardrails govern interpretation. First, the composite cannot estimate how often any real driver refuses a peripheral trip, and it must not be cited as if it could. Second, the mechanism is portable even though the counts are not: any platform can report the same gates from real logs, by destination zone and hour, without exposing individual addresses. Third, the ethical burden is shared in the design. Passengers deserve completion and honest waiting information. Drivers deserve compensation for predictable unpaid return legs and protection from genuinely unsafe pickups. Platforms, which set the information order and take a commission on every completed trip, are the natural first payer of the return credit, with public subsidy defensible where night mobility is treated as essential access. A method that protects one side by silently taxing the other would reproduce, inside the remedy, the same hidden transfer that produced the refusal."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that masking works at the gate it touches and disappoints at the gate that matters. Initial acceptance rises from 150 of 240 requests in Regime A to 216 in Regime B. That is an increase of 66 acceptances, and a platform reporting only acceptance would announce a transformation. Completed pickups, however, rise only from 132 to 156, an increase of 24. The missing 42 acceptances were recovered as cancellations after the destination was revealed. Post-acceptance cancellation climbs from 18 to 60, and the cancellation rate among accepted trips rises from 12.0 percent to 27.8 percent. The evidence in the composite therefore shows refusal displacement in its purest form. Secrecy did not abolish the territorial veto. It postponed the veto to the moment when the passenger had the most to lose, because the search for alternatives had already been suspended in reliance on an accepted car.\n\nThat postponement has a human cost that the completion count alone understates. A passenger refused at the first gate knows immediately that no car is coming and can call a relative, walk to a lit avenue, negotiate a taxi or abandon the trip while options remain. A passenger cancelled after acceptance has spent minutes watching a car icon, perhaps leaving a safe building to wait at the kerb, and must restart the search later at night with a thinner supply. The assumed waiting totals capture part of this. Average waiting time falls from 20.0 minutes in Regime A to 18.0 minutes in Regime B, a real but modest gain. The finding is not that masking is useless. Twenty-four extra completed trips among 240 requests is a material improvement for twenty-four people. The finding is that masking alone delivers roughly one third of what its acceptance headline promises, and delivers it with a sharper experience of rejection for those cancelled after acceptance.\n\nRegime C shows what changes when the return leg is paid. Initial acceptance stays at 216, because the information rule is unchanged from Regime B. Post-acceptance cancellation falls from 60 to 24, and completed pickups rise from 156 to 192. Against Regime A, completion rises by 60 trips, from 55.0 percent to 80.0 percent of requests. Average waiting time falls to 15.0 minutes, five minutes below the destination-shown regime. The mechanism is legible. The credit converts the peripheral drop-off from a predictable loss into a compensated assignment, priority rematching protects the cancelled passenger from restarting at the back of the queue, and the auditable reason raises the cost of using cancellation as a recovered veto. None of these elements requires the driver to love the district. They require the platform to stop asking the driver to subsidize peripheral access out of unpaid night driving.\n\nThe cost arithmetic is equally legible, and it should be stated without embarrassment. The credit pays 18 reais on each of 192 completed trips, a total of 3,456 reais for the night in the composite. Compared with Regime B, that buys 36 extra completed trips, at 96 reais per extra completion. Compared with Regime A, it buys 60 extra completions, at 57.6 reais each. Whether that is expensive depends on the counterfactual. A missed night trip can mean a lost shift, a missed medication window, an unsafe walk or a taxi fare far above the application price. A platform commission on 192 completed trips also offsets part of the credit, and a city that subsidizes night buses may rationally subsidize the last peripheral leg that buses cannot serve. The point of the calculation is not to fix a universal price. It is to replace a hidden transfer, currently paid by peripheral passengers in waiting and abandonment, with a visible price that can be debated, audited and shared.\n\nSensitivity analysis tests whether the ranking depends on generous assumptions. If the credit is halved to 9 reais and completion is unchanged, the nightly cost falls to 1,728 reais and the cost per extra completion over Regime B falls to 48 reais. The harder sensitivity runs the other way. Suppose masking performs worse than assumed, so that Regime B cancellation rises to 84 instead of 60. Completed pickups in Regime B would fall to 132, exactly the Regime A level, and masking alone would have achieved nothing except later rejection. Suppose instead that the credit in Regime C only halves the Regime B cancellation excess, bringing cancellation to 42 rather than 24. Completion would reach 174, still above both other regimes. The ranking is therefore robust to a weaker credit effect, but the value of masking alone is fragile. That asymmetry is itself a policy finding. Secrecy is the brittle element. Compensation is the load-bearing one.\n\nTerritorial exclusion research helps interpret why the brittle element fails. Duarte and Tozi documented algorithmic exclusion through geofencing in food delivery, where undesirable territories were effectively written out of the service map [11]. A risk map inside a ride-hailing application can perform the same writing-out without ever announcing a boundary. If the destination is shown, the boundary is enforced by thousands of individual refusals. If the destination is masked, the boundary is enforced later by cancellations, unless the economics of crossing it change. The map does not need to say that a district is excluded. It only needs to make serving that district predictably unprofitable or reputationally frightening, and then let decentralized choices draw the line. This is why gate-by-gate reporting by destination zone matters. Exclusion that is never drawn on an official map can still be measured, gate by gate, in the logs the platform already holds.\n\nSimulation work on ridesourcing inequality adds a further caution. De Ruijter and van Lint argue that ridesourcing platforms can thrive on socio-economic inequality, because unequal cities generate the demand patterns and labour supply on which the model depends [12]. If that is even partly right, voluntary fairness features will be adopted only where they do not disturb the underlying extraction. A return-trip credit is therefore unlikely to appear as a gift. It will appear, if at all, as a regulatory condition, a negotiated labour protection or a competitive response to public reporting of cancellation gaps. The composite supports that political reading. The intervention that works is the one that costs the platform money on every peripheral completion. Expecting it to emerge from interface goodwill alone repeats the error of expecting masking alone to abolish refusal. Design follows incentives, and incentives follow whoever is made to pay for the empty return leg.\n\nDriver safety must be addressed directly, because it is the strongest objection and the easiest to abuse. Some night pickups are genuinely unsafe, and no passenger right to completion overrides a driver right to refuse a threatening situation. The auditable reason list in Regime C is designed for that distinction. A cancellation for a verified safety incident, a wrong location or a passenger who never appears should carry no penalty. A pattern of cancellations that clusters by destination district, after acceptance and after revelation, is a different object. It is measurable without reading any individual mind. Platforms already detect patterns for fraud and rating abuse. Applying the same pattern logic to destination-linked cancellation is technically modest. What is missing is not capability but the decision that peripheral completion is a metric worth governing. Safety explains individual cancellations. It cannot explain a district-level cliff that appears only when the address is revealed.\n\nPassenger behaviour belongs in the discussion as well, because a fair system cannot be built on romanticizing either side. Wrong pins, unreachable phones, large groups ordering a small car and passengers who order from several applications and abandon the slowest all impose real costs that fall hardest on night drivers. Priority rematching after cancellation could be gamed if it rewarded careless ordering. The composite assumes ready, correctly located passengers, so it cannot price that gaming. A real implementation should pair priority rematching with the same pattern audit applied to passengers, so that repeated no-shows lose priority. Symmetry is not decoration here. Drivers will accept destination masking and cancellation audit more readily if passenger reliability is governed with equal seriousness. The sociological principle is reciprocal accountability inside an asymmetric system. The platform holds the most power and pays the credit. Drivers and passengers each answer for the refusals and abandonments that are genuinely theirs.\n\nWhat should a regulator or a city actually demand? The composite suggests a reporting standard before it suggests a ban. Platforms operating at night should publish, by destination zone and hour band, the number of requests, initial acceptances, post-acceptance cancellations, completed pickups and average waiting time including abandonments. Those five numbers make refusal displacement visible and prevent acceptance-rate public relations. With that reporting in place, a city can set a completion floor for peripheral zones, require a return-leg compensation mechanism where the floor is missed, and audit whether cancellation reasons cluster by district. Masking can be required or permitted as part of the package, but never accepted as the whole remedy. A rule that mandates secrecy without compensation would, on the logic shown here, manufacture later and crueller rejections while allowing everyone to claim that discrimination had been designed away.\n\nThe limitations are substantial and should travel with every use of this article. The counts are invented, the district is a composite, and the three regimes are cleaner than any real platform, where destination display, surge, driver tiers and safety tools interact. The model folds rematching into completion, assumes constant supply and ignores the possibility that a credit attracts drivers into peripheral zones in ways that change waiting times further. It also treats the peripheral district as homogeneous, when real districts contain lit avenues and unlit alleys, formal addresses and informal settlements, strong and weak mobile coverage. None of these simplifications is hidden, and each points to a real quantity that platform logs could supply. The article demonstrates a mechanism and a measurement standard. It does not estimate a rate, accuse a company or describe a neighbourhood. Readers who need those things must demand the gate data from the platforms that hold them.\n\nThe broader sociological lesson concerns how inequality hides inside sequence. A single decision looks small: a driver taps cancel. A single screen looks neutral: an address appears after acceptance. A single metric looks encouraging: acceptance rises. Only the sequence reveals the structure, in which a peripheral passenger is promised a car, loses it at revelation and restarts the search in a thinner market, while the dashboard records progress. Refusal displacement names that sequence so that it can be argued about in public. The remedy follows from the name. Do not only hide the destination. Pay for the return leg, protect the cancelled passenger in the rematch queue, audit the reasons and publish the gates. A city is not equally served when its centre is served reliably and its periphery is served by lottery. The night request is the test, because at night there is no alternative story to tell about why the car never came."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article asked whether hiding a peripheral destination until acceptance protects night passengers, or merely moves the refusal to a later moment. In the declared invented composite, the answer is that masking alone does some of both. Acceptance rises by 66 requests, yet completed pickups rise by only 24, because post-acceptance cancellation climbs from 18 to 60 [1][2]. The refusal is displaced, not abolished, and it lands after the passenger has relied on the promise of a car. That distinction between an early no and a late cancellation is the central finding, and it is invisible to any audit that stops at the acceptance rate. Platforms, regulators and researchers should therefore report the full gate sequence by destination zone and hour before claiming that an information rule has made service fairer.\n\nThe composite also shows which addition turns masking into material protection. A paid return-trip credit, priority rematching after cancellation and an auditable cancellation reason raise completed pickups to 192 of 240 requests and cut average waiting time to 15.0 minutes. The cost is visible: 3,456 reais for the night, or 96 reais per extra completion over masking alone. That visibility is a virtue. The present system also has a cost, paid by peripheral passengers in waiting, abandonment and unsafe alternatives, and by drivers in unpaid return legs when they do accept. Compensation does not invent a burden. It moves an existing burden into the open, where a platform, a city or a negotiated labour agreement can decide who should bear it [7][8].\n\nThree recommendations follow. First, require gate-by-gate reporting for night requests, including post-acceptance cancellation and waiting time that counts abandonment. Second, treat destination masking as one component of a package, never as the remedy itself, and pair it with return-leg compensation where peripheral completion falls below a stated floor. Third, audit cancellation patterns by destination district while protecting genuine safety refusals, so that enforcement targets the measurable cliff rather than individual motives [4][11]. Each recommendation is modest in technical terms. Platforms already hold the logs, already run pattern detection and already adjust payments by zone and hour. What is required is the decision that peripheral completion at night is a governed outcome, not a residual of decentralized vetoes.\n\nThe limits of the argument must be repeated plainly at the end. Every count in the composite is invented, and no rate in this article describes a real platform, driver, passenger or district. The contribution is a framework, refusal displacement, and a measurement standard that real data can confirm or overturn. If platform logs showed that masking raised completion as much as acceptance, the framework would have done its work by forcing the right comparison. If they showed the displacement pattern modelled here, the case for compensation and audit would be difficult to refuse. Either way, the passenger waiting at midnight deserves an answer measured at the last gate, where the car either arrives or does not. A fair city is one in which that answer does not depend on the reputation of the street where she lives.\n\nA final word concerns the passenger who never appears in any of these counts. Some peripheral residents stop requesting night trips after repeated cancellations, and their absence then reads in platform data as low demand rather than as learned abandonment. That silent exit is the deepest form of refusal displacement, because the refusal has moved inside the passenger's own expectations [3][8]. Gate reporting cannot count a request that was never made. It can, however, show whether completion in peripheral zones is rising toward the level that would make requesting rational again. Until that level is reached and published, the burden of proof should not rest on the resident who stopped believing the map. It should rest on the platform that drew the sequence in which her car was promised, revealed and withdrawn."
+    }
+  ],
+  "slug": "ride-app-destination-masking-peripheral-night-cancellation-wait-audit-sociology",
+  "tables": [
+    {
+      "caption": "Gate outcomes for 240 declared invented night requests to a peripheral district under three destination-disclosure regimes. Counts are stated assumptions for mechanism comparison, not observations of a real platform, driver or neighbourhood.",
+      "rows": [
+        [
+          "Outcome",
+          "A destination shown",
+          "B destination masked",
+          "C masked plus return credit",
+          "Reading"
+        ],
+        [
+          "Initially accepted",
+          "150 of 240",
+          "216 of 240",
+          "216 of 240",
+          "Masking removes the early veto"
+        ],
+        [
+          "Cancelled after acceptance",
+          "18",
+          "60",
+          "24",
+          "Refusal moves, then falls"
+        ],
+        [
+          "Completed pickups",
+          "132 (55.0 percent)",
+          "156 (65.0 percent)",
+          "192 (80.0 percent)",
+          "Completion is the passenger outcome"
+        ],
+        [
+          "Never accepted",
+          "90",
+          "24",
+          "24",
+          "Early refusal shrinks under masking"
+        ],
+        [
+          "Average waiting time",
+          "20.0 minutes",
+          "18.0 minutes",
+          "15.0 minutes",
+          "Abandonment counted in the average"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real platform or passenger was observed."
+    },
+    {
+      "caption": "Costs and sensitivity cases in the declared invented composite. Money values are stated assumptions in reais; sensitivity rows test direction, not forecast a real platform budget.",
+      "rows": [
+        [
+          "Case",
+          "Extra completed trips",
+          "Added cost",
+          "Cost per extra completion",
+          "Reading"
+        ],
+        [
+          "B masking alone over A",
+          "24",
+          "0 reais",
+          "0 reais",
+          "Cheap but refusal is displaced"
+        ],
+        [
+          "C credit package over B",
+          "36",
+          "3456 reais",
+          "96 reais",
+          "Compensation completes trips"
+        ],
+        [
+          "C credit package over A",
+          "60",
+          "3456 reais",
+          "57.6 reais",
+          "Full package against status quo"
+        ],
+        [
+          "C with halved credit over B",
+          "36",
+          "1728 reais",
+          "48 reais",
+          "Ranking survives cheaper credit"
+        ],
+        [
+          "B with harsher cancellation",
+          "0 over A",
+          "0 reais",
+          "Not applicable",
+          "Masking alone can achieve nothing"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real platform or passenger was observed."
+    }
+  ],
+  "title": "Masked Until Acceptance: Destination Disclosure, Night Cancellations and Peripheral Ride-Hailing Trips"
+}
