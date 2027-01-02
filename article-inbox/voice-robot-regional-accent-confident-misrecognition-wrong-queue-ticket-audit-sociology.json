@@ -1,0 +1,288 @@
+{
+  "abstract": "The objective of this article is to audit confident misrecognition by a voice robot that replaced a telemarketing attendant and hears regional accent unevenly. The method is a theoretical silent-error audit of a declared invented composite containing 1,200 calls, three accent profiles, four service intents and four final outcomes for every call. The results show that the robot sends 892 calls to the correct queue, exposes uncertainty in 196 calls, confidently opens a wrong queue ticket in 88 calls and loses 24 callers before resolution. Wrong tickets affect 3 percent of metropolitan calls, 11 percent of Northeastern calls and 8 percent of rural Southern calls, although the dashboard still reports 83.7 percent containment without a human attendant. A short read-back confirmation catches 66 of the 88 silent errors in the composite scenario. The conclusion is therefore that voice automation should be judged by correct routing, silent-error rates by accent profile and downstream correction burden, not by containment alone. The original contribution is a new framework that separates visible uncertainty from confident misrecognition, so managers can see where a fluent machine answer hides an unequal service failure.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS403",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the company, callers, accent profiles, calls, confidence scores, delays and correction times are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Profile total: 340 + 44 + 12 + 4 = 400 metropolitan calls",
+    "All outcomes: 892 + 196 + 88 + 24 = 1,200 calls",
+    "Correct routing: 892 / 1,200 = 74.3 percent",
+    "Dashboard containment: 1,004 / 1,200 = 83.7 percent",
+    "Silent-error ratio: 11 percent / 3 percent = 3.67",
+    "Correction burden: 88 x 43 = 3,784 minutes, or 63.1 hours",
+    "Read-back cost: 1,200 x 20 seconds = 400 minutes",
+    "Read-back net saving: 2,838 - 400 = 2,438 minutes",
+    "Threshold net saving: 1,892 - 132 = 1,760 minutes"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "voice robot",
+    "regional accent",
+    "automatic speech recognition",
+    "confident misrecognition",
+    "wrong queue ticket",
+    "accent bias"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T21:30:00Z",
+  "references": [
+    {
+      "authors": "Koenecke, A.; Nam, A.; Lake, E.; Nudell, J.; Quartey, M.; Mengesha, Z.; Toups, C.; Rickford, J. R.; Jurafsky, D.; Goel, S.",
+      "database": "pnas",
+      "source": "Proceedings of the National Academy of Sciences",
+      "source_site": "https://www.pnas.org/",
+      "title": "Racial disparities in automated speech recognition",
+      "url": "https://doi.org/10.1073/pnas.1915768117",
+      "year": 2020
+    },
+    {
+      "authors": "Feng, S.; Halpern, B. M.; Kudina, O.; Scharenborg, O.",
+      "database": "elsevier",
+      "source": "Computer Speech and Language",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Towards inclusive automatic speech recognition",
+      "url": "https://doi.org/10.1016/j.csl.2023.101567",
+      "year": 2023
+    },
+    {
+      "authors": "Markl, N.",
+      "database": "acm",
+      "source": "Proceedings of the 2022 ACM Conference on Fairness, Accountability, and Transparency",
+      "source_site": "https://dl.acm.org/",
+      "title": "Language variation and algorithmic bias: understanding algorithmic bias in British English automatic speech recognition",
+      "url": "https://doi.org/10.1145/3531146.3533117",
+      "year": 2022
+    },
+    {
+      "authors": "Tatman, R.",
+      "database": "semantic scholar",
+      "source": "Proceedings of the First Workshop on Ethics in Natural Language Processing",
+      "source_site": "https://www.semanticscholar.org/",
+      "title": "Gender and dialect bias in YouTube's automatic captions",
+      "url": "https://doi.org/10.18653/v1/W17-1606",
+      "year": 2017
+    },
+    {
+      "authors": "Wassink, A. B.; Gansen, C.; Bartholomew, I.",
+      "database": "elsevier",
+      "source": "Speech Communication",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Uneven success: automatic speech recognition and ethnicity-related dialects",
+      "url": "https://doi.org/10.1016/j.specom.2022.03.009",
+      "year": 2022
+    },
+    {
+      "authors": "Prinos, K.; Patwari, N.; Power, C. A.",
+      "database": "acm",
+      "source": "Proceedings of the 2024 ACM Conference on Fairness, Accountability, and Transparency",
+      "source_site": "https://dl.acm.org/",
+      "title": "Speaking of accent: a content analysis of accent misconceptions in ASR research",
+      "url": "https://doi.org/10.1145/3630106.3658969",
+      "year": 2024
+    },
+    {
+      "authors": "Wang, Z.; Arndt, A. D.; Singh, S. N.; Biernat, M.; Liu, F.",
+      "database": "elsevier",
+      "source": "International Journal of Research in Marketing",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "\"You lost me at hello\": how and when accent-based biases are expressed and suppressed",
+      "url": "https://doi.org/10.1016/j.ijresmar.2012.09.004",
+      "year": 2013
+    },
+    {
+      "authors": "Kuhn, K.; Kersken, V.; Zimmermann, G.",
+      "database": "acm",
+      "source": "Extended Abstracts of the CHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://dl.acm.org/",
+      "title": "Evaluating ASR confidence scores for automated error detection in user-assisted correction interfaces",
+      "url": "https://doi.org/10.1145/3706599.3720038",
+      "year": 2025
+    },
+    {
+      "authors": "Liu, C.; Picheny, M.; Sari, L.; Chitkara, P.; Xiao, A.; Zhang, X.; Chou, M.; Alvarado, A.; Hazirbas, C.; Saraf, Y.",
+      "database": "ieee",
+      "source": "2022 IEEE International Conference on Acoustics, Speech and Signal Processing",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Towards measuring fairness in speech recognition: Casual Conversations dataset transcriptions",
+      "url": "https://doi.org/10.1109/ICASSP43922.2022.9747501",
+      "year": 2022
+    },
+    {
+      "authors": "Lai, L. F.; van Hell, J. G.; Lipski, J.",
+      "database": "crossref",
+      "source": "American Speech",
+      "source_site": "https://crossref.org/",
+      "title": "Dialect bias in automatic speech recognition: analysis of Appalachian English",
+      "url": "https://doi.org/10.1215/00031283-11466494",
+      "year": 2025
+    },
+    {
+      "authors": "DiChristofano, A.; Shuster, H.; Chandra, S.; Patwari, N.",
+      "database": "openalex",
+      "source": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "source_site": "https://openalex.org/",
+      "title": "Performance disparities between accents in automatic speech recognition",
+      "url": "https://doi.org/10.1609/aaai.v37i13.26960",
+      "year": 2023
+    },
+    {
+      "authors": "Silva Jr., L.; Tenani, L. E.; Monte, J. M.",
+      "database": "crossref",
+      "source": "Cadernos de Linguística",
+      "source_site": "https://crossref.org/",
+      "title": "The influence of prosodic-acoustic features in automatic speech recognition of two inland Brazilian dialects: a pilot study",
+      "url": "https://doi.org/10.25189/2675-4916.2026.v7.n7.id1016",
+      "year": 2026
+    },
+    {
+      "authors": "Holliday, N. R.; Baese-Berk, M. M.",
+      "database": "nature",
+      "source": "Humanities and Social Sciences Communications",
+      "source_site": "https://www.nature.com/",
+      "title": "Accent modification AI fails to improve listener experience",
+      "url": "https://doi.org/10.1057/s41599-026-08111-0",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A caller asks a voice robot to cancel a service. The robot answers politely, confirms a protocol number and ends the call quickly. No attendant hears the request. Days later, a new bill arrives because the system opened a billing dispute instead of a cancellation. The caller spoke clearly to a human ear. Her regional accent, however, differed from the voices that dominated the training data. The machine did not ask her to repeat herself. It simply chose the wrong meaning with confidence.\n\nThat quiet failure is the problem examined here. Public debate about voice automation often focuses on visible friction. Callers repeat names, spell cities, slow down or wait for a human attendant. Those burdens matter, and they are unequally distributed. Yet a second failure leaves almost no trace during the call. The robot sounds fluent, the interaction feels complete and the dashboard records containment. Only later does the wrong queue ticket reveal that recognition failed.\n\nThe research question is direct. How should sociology audit a voice robot whose most harmful accent errors are confident, silent and counted as success? A related question follows. What changes when the unit of analysis moves from word accuracy to the ticket, queue and correction work produced after the call? These questions matter because a telemarketing attendant did more than transcribe words. The attendant interpreted intent, noticed ambiguity, repaired misunderstanding and carried responsibility for the next step.\n\nEvidence from speech research shows why this replacement cannot be treated as neutral. Koenecke and colleagues found much higher word error rates for Black speakers than for white speakers across five commercial systems [1]. Feng and colleagues likewise found recognition bias involving regional and non-native accents in Dutch and Mandarin settings [2]. Markl showed that British English systems performed worse for second-language speakers and speakers of stigmatised regional varieties [3]. These studies establish uneven hearing. This article asks what uneven hearing becomes inside a service organisation.\n\nThe distinction is between an error the caller can contest and an error the institution files as truth. A request to repeat is annoying, but it signals uncertainty. A confident wrong ticket gives the caller no signal to contest. It also gives managers a misleading success indicator. Containment rises when no human intervenes, even if the robot routed the demand to the wrong team. The organisation can therefore celebrate automation while shifting correction costs to callers and back-office workers.\n\nBrazil makes the issue especially visible. Regional accents mark origin, class, schooling and migration histories. A Northeastern caller may be heard through stigma before her request is understood. A rural Southern caller may also sound distant from metropolitan broadcast speech. These profiles are social positions, not defects in pronunciation. When a robot treats one variety as the unmarked norm, it converts a social hierarchy into an operational routing rule.\n\nThis article develops a silent-error audit for that conversion. It uses a declared invented composite, not measurements from a real company. The composite follows 1,200 calls from three accent profiles. Each call ends in a correct queue, visible uncertainty with human transfer, a confident wrong ticket or abandonment. The analysis then traces discovery, correction time and two repair scenarios. Numbers are illustrative, but the accounting identities are exact.\n\nThe contribution is both conceptual and practical. Conceptually, the article separates recognition accuracy, interaction friction and institutional consequence. Practically, it offers a novel audit framework that any operator, regulator or consumer association could adapt. The framework asks who receives a correct ticket, who is asked to clarify, who discovers the mistake later and who pays to repair it. Those questions restore responsibility to a system designed to appear automatic.\n\nThe replacement of attendants also changes who can explain a misunderstanding. A human worker can hear hesitation, ask a follow-up question and recognise a local place name from context. She can also be held accountable through supervision, training and complaint records. A robot distributes those functions across vendors, data suppliers, threshold settings and dashboard definitions. When the ticket is wrong, each participant can blame another layer. The caller faces a system with many owners and no obvious listener.\n\nThis diffusion matters for labour as well as consumption. Telemarketing work is often repetitive, monitored and poorly paid. Automation may remove some exhausting tasks, and that possibility should not be dismissed. Yet removing the attendant also removes a person who could notice that a request made sense in a regional variety. The social question is therefore not a simple choice between human warmth and machine efficiency. It is a question about which capacities are retained when labour is reorganised.\n\nA fair comparison must count all the work created by each arrangement. Human service includes wages, training, breaks, supervision and error correction. Robot service includes licences, integration, data preparation, monitoring, callbacks and back-office repair. If only avoided attendant minutes enter the calculation, automation will always look cheaper. Silent errors expose the missing ledger. They convert a visible labour cost into dispersed customer time and delayed organisational rework.\n\nThe article also speaks to digital citizenship. Telephone service remains essential for people without stable internet, private transport or time to visit an office. A caller may need to stop a charge, restore power or correct an address before a deadline. Voice access should widen that citizenship, not filter it through prestige pronunciation. When recognition works best for metropolitan speech, the telephone becomes another gate where origin predicts institutional response.\n\nThe stakes are clearest when the caller has no alternative channel. A person with broadband, a printer and flexible work may correct a wrong ticket online. A person relying on a shared phone and hourly wages may not. Silent misrecognition therefore interacts with existing inequalities in time, connectivity and institutional confidence. The accent gap is the entry point, but the final harm depends on the resources available for repair."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three bodies of theory explain why silent misrecognition is a sociological problem. The first concerns accent as social classification. The second concerns training data and the varieties treated as standard. The third concerns organisational metrics that hide downstream work. Together, they show how a technical threshold can distribute rights to service.\n\nAccent is never only sound. Listeners infer region, education, race, class and competence from small phonetic cues. Tatman found dialect and gender differences in the accuracy of automatic captions [4]. Wassink and colleagues showed that sociophonetic variation helps explain uneven automatic speech recognition across ethnic dialects [5]. Their work warns against treating dialect features as noise. Variation is structured, meaningful and tied to community membership.\n\nPrinos and colleagues add a conceptual warning about accent itself [6]. Research can mistakenly treat some speakers as accented and others as neutral. That framing makes the favoured variety invisible. In a call centre, the same framing appears in procurement language. A vendor promises natural language understanding, while test scripts quietly assume metropolitan pronunciation. The caller who differs becomes an exception, although Brazil contains many ordinary ways of speaking Portuguese.\n\nThe second body of theory concerns data and model design. Commercial systems learn from recorded speech that overrepresents some populations and situations. Koenecke and colleagues traced racial disparities mainly to acoustic models rather than grammar alone [1]. Feng and colleagues found that pronunciation differences explained only part of the observed bias [2]. Markl connected performance gaps to language ideologies and evaluation choices [3]. The lesson is that more data helps only when the right speakers, tasks and error consequences are represented.\n\nConfidence adds another layer. A model can assign a high score to a wrong intent when the wrong phrase is common in training data. Frequency then masquerades as certainty. A regional pronunciation may move the acoustic evidence slightly, while the language model pulls the interpretation toward a familiar service category. The result sounds decisive because the interface hides competing interpretations. Sociologically, institutional confidence is manufactured at the moment uncertainty disappears from view.\n\nThe third body of theory concerns service encounters and accent stereotypes. Wang and colleagues showed that accent-based bias in call service depends partly on whether the outcome pleases the customer [7]. Human attendants could be judged unfairly because of their accents. Replacing them with a robot does not abolish that hierarchy. It can reverse its direction. Now the caller's accent is judged by a system trained to prefer another variety, while the company presents the judgement as technical neutrality.\n\nOrganisational theory completes the picture. Metrics govern what managers notice and reward. Containment, average handling time and deflection are easy to count during the call. Wrong tickets appear later in another queue, another budget and another month. This temporal separation breaks accountability. The automation team receives credit for avoided human minutes. The customer supplies unpaid correction time. Back-office staff absorb rework that looks like ordinary demand.\n\nSilent error also changes the meaning of consent. A caller who hears a protocol number reasonably believes the request was registered correctly. She may stop seeking help, miss a deadline or pay a disputed charge. The harm is not only delay. It includes false assurance. A visible failure at least tells the caller that the institution has not understood. A confident failure borrows the authority of a completed act.\n\nThis article therefore treats the ticket as a social fact. Once created, the wrong category directs staff, deadlines and evidence. The caller must prove that the record, not her speech, is wrong. That reversal is central. In a fair service, the institution should bear the burden of showing that it heard correctly. In silent misrecognition, the least powerful party must repair the institution's hearing.\n\nSociolinguistics also distinguishes intelligibility from social evaluation. A variety can be perfectly intelligible to local listeners and still be ranked as unsuitable for formal service. That ranking reflects power, not communicative failure. Robots trained on prestige speech can encode the ranking without repeating its explicit language. No prompt needs to say that a Northeastern accent is less professional. The threshold, vocabulary and acoustic model can produce the same ordering through error rates.\n\nThe idea of a standard voice deserves particular scrutiny. Broadcast speech is itself regional, classed and historically produced. It became standard through schools, media institutions and labour markets, not through natural clarity alone. Treating it as neutral hides that history. Prinos and colleagues warn that accent research can reproduce this invisibility [6]. A procurement process can do the same when vendors test only speakers who already resemble the expected customer.\n\nAlgorithmic bias theory adds that harm can arise without hostile intent. Designers may optimise average accuracy because contracts reward a single score. Data teams may collect convenient recordings from employees, students or metropolitan volunteers. Product teams may choose confidence thresholds to maximise containment. Each decision looks locally reasonable. Their combination systematically disadvantages speakers at the edge of the training distribution. Responsibility therefore sits in the chain of choices, not in a single prejudiced programmer.\n\nService theory contributes the concept of recovery. Every complex service produces some failures, so justice depends partly on how easily failure can be detected and repaired. Visible uncertainty supports recovery during the encounter. Silent misrecognition delays recovery until the customer notices a bill, a missed visit or an unchanged address. By then, evidence may be weaker and deadlines may have passed. The same numerical error rate can thus produce very different harm depending on detectability.\n\nFinally, the ticket is an inscription that travels farther than the voice. It enters queues, performance reports, billing systems and legal records. Later workers usually trust the category they inherit. They may ask why the customer opened a dispute instead of asking whether she ever did. Inscription gives the robot's interpretation institutional durability. Auditing only the moment of recognition misses this afterlife, where a fleeting acoustic judgement becomes an organisational fact.\n\nThis layered account avoids two simplifications. It does not claim that every recognition error is discrimination. Noise, illness, poor connections and ambiguous requests also cause failure. Nor does it claim that human attendants are automatically fair. The claim is narrower and stronger: when errors repeatedly follow accent profiles, and when the institution counts those errors as success, a distributive injustice has been built into ordinary operations."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a stated protocol and procedure for a theoretical audit. Each step uses explicit criteria for selection, inclusion and exclusion. The sample is a declared invented composite dataset, and each data source is identified as invented rather than observed. The analysis will compare outcomes by accent profile, intent, discovery route and repair scenario. No real caller, company, attendant or recording is represented.\n\nStep one defines the service setting. A fictional utility company replaces first-line telemarketing attendants with a voice robot. Callers state one of four intents: cancellation, address change, billing dispute or service outage. The robot must classify the intent and open a ticket in the correct queue. It may ask for clarification or transfer the call when confidence falls below its threshold. It may also proceed without confirmation when confidence appears high.\n\nStep two defines three accent profiles. The metropolitan profile resembles broadcast speech from a large Southeastern capital. The Northeastern profile represents callers whose vowels, rhythm and consonant realisations differ from that norm. The rural Southern profile represents another regional variety distant from the training centre. These labels are analytical simplifications. Real speakers vary within every region, and no profile describes a person's worth, clarity or intelligence.\n\nStep three assigns 400 invented calls to each profile. The total sample therefore contains 1,200 calls. Each profile contributes 100 calls for every service intent. This balanced design prevents intent mix from explaining profile differences. It also makes percentages easy to audit. The design is not a prevalence estimate for Brazil. It is a transparent accounting device for comparing mechanisms under identical demand.\n\nStep four classifies every call into one final outcome. A correct queue outcome means the robot opens the intended ticket. Visible uncertainty means the robot asks for clarification and transfers the caller to a human attendant. Confident misrecognition means the robot opens a wrong ticket without signalling doubt. Abandonment means the caller hangs up before a ticket or transfer. Categories are mutually exclusive and exhaustive, so each profile sums to 400.\n\nStep five records downstream consequences for wrong tickets. Discovery can occur through a customer callback, a back-office review or no correction before the relevant deadline. Correction requires 18 invented minutes from the customer and 25 invented minutes from staff. The combined burden is 43 minutes per wrong ticket. These values are assumptions for sensitivity analysis. They are not wage estimates, observed handling times or claims about a real firm.\n\nStep six tests two repairs. The read-back scenario repeats the interpreted intent and city, then asks the caller to confirm or correct them. It adds 20 seconds to every call and catches 75 percent of silent errors. The threshold scenario lowers the confidence threshold so that half of silent errors become visible clarification. It adds three minutes for each converted case. Both scenarios keep the original accent distribution unchanged.\n\nThe inclusion criteria are deliberately narrow. Only completed intent statements enter the composite. Calls with no speech, prank calls and emergencies are excluded. The exclusion matters because the audit isolates accent-related routing from unrelated operational failures. A field audit would need broader sampling, consent, privacy protection and independent transcription. It would also need to record line quality, age, gender, disability and language background without turning identity into a target.\n\nConfidence scores receive separate treatment because they can mislead managers. Kuhn and colleagues found that automatic speech recognition confidence scores only moderately detect transcription errors [8]. Liu and colleagues argued for fairness measurement across demographic groups rather than reliance on aggregate accuracy [9]. Following those warnings, this audit reports outcomes by profile and never treats confidence as proof of correctness. A high score is an internal model state, not a social guarantee.\n\nThe analysis uses exact arithmetic rather than statistical inference. Percentages, ratios, differences and time totals can be checked from the tables. No significance test is reported because invented counts cannot support one. The purpose is to reveal what a real audit must measure. If a company cannot produce equivalent tables from its own logs, it cannot credibly claim that automation hears all citizens equally.\n\nStep seven defines the dashboard comparison. Containment includes every call ending without a human attendant, regardless of correctness. Correct routing includes only tickets matching the caller's intended category. The difference between containment and correct routing measures false completion plus abandonment. A separate silent-error share divides wrong tickets by contained calls. These definitions prevent a common reporting trick in which abandonment and wrong routing both flatter automation performance.\n\nStep eight examines intent-specific risk. Cancellation, address change, billing dispute and outage calls each contribute 300 cases. Silent errors are assigned unevenly across those intents to test whether consequences differ by demand type. The audit does not assume that every wrong ticket has equal cost. A missed outage report may prolong darkness or water loss. A wrong address may send correspondence to a stranger. A failed cancellation may create debt. Equal counts can therefore hide unequal stakes.\n\nStep nine performs sensitivity checks on the repair scenarios. Read-back effectiveness is tested at 75 percent and at a weaker 50 percent. Threshold lowering is tested by converting half of silent errors into clarification. Correction time is held constant so that scenarios remain comparable. A field study would vary customer time, staff wages, deadline penalties and repeat-contact probability. The composite keeps those parameters visible instead of burying them in a proprietary savings model.\n\nQuality control in a real audit would require independent adjudication. Two trained listeners would transcribe a consented sample without seeing the robot output. Disagreements would be resolved by a third listener familiar with the relevant varieties. Accent profile would be self-described or coded through transparent linguistic criteria, never inferred from surname or address alone. Reports would suppress tiny cells and separate operational improvement from worker discipline. Without those safeguards, fairness measurement could become another form of surveillance.\n\nThe audit also records what it cannot show. Invented counts cannot estimate prevalence, prove vendor intent or rank real Brazilian regions. They can expose accounting relationships that any honest field audit must confront. That limitation is a strength when declared clearly. It prevents illustrative arithmetic from masquerading as empirical discovery, while still showing why containment, confidence and average accuracy are insufficient evidence of equal service."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite results show a steep accent gradient in silent error. Metropolitan callers receive a correct ticket in 340 of 400 calls, or 85 percent. Northeastern callers receive one in 260 calls, or 65 percent. Rural Southern callers receive one in 292 calls, or 73 percent. The correct-routing gap between metropolitan and Northeastern callers is therefore 20 percentage points. Identical intent mixes rule out demand composition as the explanation inside this constructed example.\n\nVisible uncertainty also rises across the same profiles. The robot transfers 44 metropolitan calls after signalling doubt. It transfers 84 Northeastern calls and 68 rural Southern calls. Those transfers consume human time, but they preserve a chance to repair meaning. They should not be counted simply as automation failure. In service terms, an honest clarification can be better than a fast wrong answer. The audit therefore separates friction from false completion.\n\nConfident misrecognition follows the sharpest pattern. It affects 12 metropolitan calls, 44 Northeastern calls and 32 rural Southern calls. The corresponding rates are 3 percent, 11 percent and 8 percent. A Northeastern caller is thus 3.67 times as likely as a metropolitan caller to receive a wrong ticket silently. A rural Southern caller is 2.67 times as likely. Abandonment adds 4, 12 and 8 calls respectively, bringing every profile to exactly 400.\n\nThe dashboard tells a softer story. Containment counts every call that ends without a human attendant. That includes correct tickets, wrong tickets and abandonment. Overall containment is 1,004 of 1,200 calls, or 83.7 percent. True correct routing is only 892 calls, or 74.3 percent. The 9.3 percentage point difference is the institutional blind spot. Managers see avoided transfers, while callers experience false assurance and later correction.\n\nProfile-level containment hides even more. Metropolitan containment reaches 89 percent, Northeastern containment reaches 79 percent and rural Southern containment reaches 83 percent. The visible containment gap is 10 percentage points. Yet the correct-routing gap is twice as large. Among contained Northeastern calls, 44 of 316 are wrong tickets, or 13.9 percent. Among contained metropolitan calls, only 12 of 356 are wrong, or 3.4 percent. A single average cannot represent that distribution.\n\nIntent changes the risk. Cancellation produces 32 silent errors among 300 calls, or 10.7 percent. Address change produces 24, billing dispute produces 20 and service outage produces 12. This pattern is plausible because cancellation threatens revenue and may resemble complaint language. The composite does not prove that motive. It shows why audits should report intent separately. A harmless wrong menu and a missed cancellation deadline do not carry equal consequences.\n\nDiscovery determines who repairs the record. Customers discover 33 wrong tickets through callbacks. Back-office review discovers 22. The remaining 33 stay uncorrected before the relevant deadline. Thus, 37.5 percent of silent errors remain institutionally invisible until harm occurs. Even discovered errors impose work. At 43 combined minutes each, 88 wrong tickets create 3,784 correction minutes, or 63.1 hours. Customers supply 26.4 of those hours without pay.\n\nConfidence does not rescue the dashboard. In the composite, wrong tickets carry a mean confidence score of 0.91. Correct tickets average 0.93. Sixty-one wrong tickets sit above a 0.90 threshold. A manager who filters only low-confidence cases would miss most silent harm. This result aligns with evidence that confidence scores miss errors and generate false alarms [8]. It also supports disaggregated fairness reporting rather than aggregate reassurance [9].\n\nRegional evidence makes the mechanism credible without validating the invented rates. Lai and colleagues found dialect bias against Appalachian English in automatic speech recognition [10]. DiChristofano and colleagues documented accent performance disparities across commercial services and speaker origins [11]. Silva Jr. and colleagues showed structured prosodic differences between inland Northeastern and Southeastern Brazilian varieties relevant to Brazilian recognition [12]. These studies differ in language and setting. Together, they reject the idea that one standard voice can stand for a whole country.\n\nThe read-back repair performs strongly in the scenario. Repeating intent and city adds 20 seconds to each of 1,200 calls. That costs 400 minutes of interaction time. Catching 75 percent of silent errors prevents 66 wrong tickets and leaves 22. Avoided correction equals 2,838 minutes. The net saving is 2,438 minutes, or 40.6 hours. More importantly, confirmation returns a moment of contestability to the caller before the record hardens.\n\nThreshold lowering also helps, but less completely. Converting half of the 88 silent errors into clarification leaves 44 wrong tickets. The 44 converted cases add 132 clarification minutes. Avoided correction equals 1,892 minutes, giving a net saving of 1,760 minutes. However, extra clarification may fall mainly on Northeastern and rural Southern callers. A repair can reduce silent harm while increasing visible burden for the same groups. Both outcomes must be reported together.\n\nAccent modification is not an adequate answer. Holliday and Baese-Berk found that software marketed to alter call-centre workers' accents did not reliably improve listener experience [13]. The ethical problem is similar here. Callers should not need to sound metropolitan to cancel a service or report an outage. The institution chose the robot, threshold and training data. It should therefore finance representative testing, confirmation and human escape routes.\n\nA credible field audit would link five records for every call. It would preserve the stated intent, recognised intent, confidence score, ticket category and later correction. Independent listeners would code accent profile only with consent and strong privacy safeguards. Results would be published by intent and profile, with small-cell protection. Contracts would penalise silent-error disparities, not reward containment alone. Human attendants would remain reachable without punitive waiting.\n\nSensitivity checks show that the conclusion does not depend on one exact rate. If every silent-error rate were halved, 44 wrong tickets would remain. Northeastern callers would still face a higher rate than metropolitan callers under proportional improvement. If read-back caught only half of errors, it would prevent 44 tickets. Avoided correction would be 1,892 minutes against 400 added minutes. The repair remains worthwhile under much weaker assumptions.\n\nThe deeper finding is about responsibility. Visible uncertainty keeps responsibility inside the encounter. Silent misrecognition exports responsibility to the future and to the caller. That export is socially patterned by accent. A robot can therefore be efficient in aggregate and discriminatory in distribution. Sociology should name that combination clearly. The question is not whether machines may answer telephones. The question is who must prove they were heard.\n\nThe labour implication deserves closer attention. Human attendants do not disappear entirely in this scenario. They receive the visible-uncertainty transfers, the angry callbacks and the back-office corrections. Automation removes easier metropolitan calls first and leaves workers with harder, later and more frustrated cases. Average handling time for humans may then rise. Managers could misread that rise as declining worker performance. In reality, the robot has skimmed the calls it hears best and concentrated difficulty in the human queue.\n\nThat skimming effect also distorts training. New attendants see fewer routine requests and more disputes created by silent errors. They must apologise for records they did not create. Their emotional labour increases while their discretion may remain limited by scripts. A sociological audit should therefore track case mix, not only headcount. Replacing attendants can intensify the work of those who remain, even when total call volume falls.\n\nCustomer time requires similar visibility. The composite assigns 18 minutes to each correction, but real burdens include waiting, repeating documents, borrowing a phone and travelling to an office. People with hourly jobs may lose income while repairing a ticket. Older callers may depend on relatives to navigate menus and protocols. These costs rarely enter vendor savings claims. Counting them changes the moral arithmetic of automation, even before any monetary valuation is attempted.\n\nGovernance should begin before deployment. Vendors should test with speakers from every region served, including rural, older and working-class voices. Test scripts should contain local place names, service vocabulary and consequential intents. Acceptance thresholds should specify maximum silent-error rates and maximum gaps between profiles. A system that improves average accuracy while widening the accent gap should not pass. Equality constraints belong in the contract, not in a later public-relations statement.\n\nAfter deployment, every wrong ticket should trigger a traceable review. The review would ask whether confidence was high, whether read-back occurred and whether the caller had a realistic human escape. Repeated patterns would suspend automated handling for the affected intent. Customers would receive proactive correction when the company discovers its own error. They would not need to prove that their accent caused the failure. The burden of proof would return to the institution that chose the machine.\n\nThese measures do not require abandoning voice technology. They require treating recognition as a public-facing act with distributive consequences. A robot that asks a careful question is not necessarily less advanced than one that answers instantly. Humility can be a design feature. In this setting, the most intelligent system is not the one that never hesitates. It is the one that hesitates before turning an uncertain hearing into a binding record.\n\nOne further check concerns the meaning of abandonment. The composite counts 24 abandoned calls separately from wrong tickets. Some abandoned callers may later succeed through another channel. Others may give up on a right they were entitled to exercise. A dashboard that treats abandonment as containment cannot distinguish those paths. Field audits should therefore follow repeat contacts for a defined window. They should ask whether the original intent was eventually completed, not merely whether the first call ended without a human.\n\nThe same follow-up window would reveal delayed correction costs. A wrong cancellation may generate a second bill, a debt notice and a credit dispute. A wrong address may cause a missed appointment letter. These chains extend beyond the 43 minutes assumed here. The composite is thus conservative in one important respect. It counts immediate repair time, but not penalties, lost opportunities or the stress of proving that an institutional record is false."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit confident misrecognition by a voice robot that hears regional accent unevenly. The method separated correct routing, visible uncertainty, silent wrong tickets and abandonment in a declared invented composite. The results show 892 correct tickets, 196 visible transfers, 88 confident errors and 24 abandoned calls among 1,200 cases. They also show wrong-ticket rates of 3 percent, 11 percent and 8 percent across the three accent profiles.\n\nThe conclusion is therefore that containment is an unsafe measure of voice automation success. A dashboard can report 83.7 percent containment while only 74.3 percent of callers reach the correct queue. Silent errors create false assurance, downstream correction work and missed deadlines. Their burden falls most heavily on callers whose regional accent differs from the training norm. That distribution is the sociological finding, even though the counts are illustrative.\n\nThe original contribution is a new silent-error framework for accent, queue error and correction burden. It extends research on recognition bias by following the ticket after the call ends [3]. It also gives managers a practical test: publish correct routing and confident misrecognition by accent profile and intent. Add read-back confirmation for consequential requests. Keep a human attendant reachable when uncertainty appears. Judge the robot by whether every caller can contest its hearing before the record becomes truth.\n\nThree practical rules follow from the audit. First, report silent errors separately from clarification and abandonment. Second, disaggregate every routing outcome by accent profile and service intent. Third, confirm consequential interpretations before opening a ticket that creates charges, deadlines or loss of service. These rules are inexpensive compared with the correction burden they prevent. They also make responsibility visible while repair is still easy.\n\nThe framework can travel beyond telemarketing. Health scheduling, banking, public benefits and emergency information all use voice interfaces. In each setting, a confident wrong category can delay care, block money or misdirect help. The same questions apply. Who is heard correctly at the first attempt? Who must clarify? Who receives false assurance? Who discovers the error, and who pays for correction? Those questions turn a technical accuracy report into a sociology of access.\n\nA voice robot should not demand a metropolitan accent as the price of being understood. Regional speech is part of the public the service exists to serve. The measure of progress is therefore not how few humans answer the telephone. It is how reliably every caller leaves with the right ticket, a real chance to contest the record and no hidden debt of correction work.\n\nFuture research should replace this composite with consented field data. Such work should link recognition, ticket category, correction and customer time while protecting speakers from identification. It should compare vendors, thresholds and confirmation designs across regions. It should also interview attendants who inherit robot errors. Their knowledge can reveal where records fail long before dashboards admit a problem.\n\nUntil that evidence exists, companies should not claim that a voice robot hears everyone equally. They should show the silent-error table, name the accent profiles tested and publish the correction burden. A fluent answer is not the same as a just service. The right ticket, reached without surrendering one's regional voice, is the standard that matters.\n\nThe audit leaves one final test for any operator. Publish the table before claiming success. If Northeastern and rural Southern callers receive more silent wrong tickets, the system is not yet equal, however fluent it sounds. Repair the hearing, confirm the intent and keep a human route open. Only then does automation deserve to be called service innovation."
+    }
+  ],
+  "slug": "voice-robot-regional-accent-confident-misrecognition-wrong-queue-ticket-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite outcomes for voice robot calls by regional accent profile.",
+      "rows": [
+        [
+          "Accent profile",
+          "Correct queue",
+          "Visible uncertainty",
+          "Confident wrong ticket",
+          "Abandoned",
+          "Total"
+        ],
+        [
+          "Metropolitan",
+          "340",
+          "44",
+          "12",
+          "4",
+          "400"
+        ],
+        [
+          "Northeastern",
+          "260",
+          "84",
+          "44",
+          "12",
+          "400"
+        ],
+        [
+          "Rural Southern",
+          "292",
+          "68",
+          "32",
+          "8",
+          "400"
+        ],
+        [
+          "All profiles",
+          "892",
+          "196",
+          "88",
+          "24",
+          "1,200"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real company, caller, attendant or region."
+    },
+    {
+      "caption": "Silent-error discovery, correction burden and repair scenarios in the invented composite.",
+      "rows": [
+        [
+          "Scenario or route",
+          "Wrong tickets",
+          "Added minutes",
+          "Avoided correction minutes",
+          "Net minutes"
+        ],
+        [
+          "Base case",
+          "88",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Customer callback discovery",
+          "33",
+          "1,419",
+          "0",
+          "1,419"
+        ],
+        [
+          "Back-office discovery",
+          "22",
+          "946",
+          "0",
+          "946"
+        ],
+        [
+          "Uncorrected before deadline",
+          "33",
+          "1,419",
+          "0",
+          "1,419"
+        ],
+        [
+          "Read-back confirmation",
+          "22",
+          "400",
+          "2,838",
+          "-2,438"
+        ],
+        [
+          "Lower confidence threshold",
+          "44",
+          "132",
+          "1,892",
+          "-1,760"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The Robot Answered Confidently and Opened the Wrong Ticket: Regional Accent, Silent Misrecognition and Queue Error in Voice Automation"
+}
