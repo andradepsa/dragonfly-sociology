@@ -1,0 +1,300 @@
+{
+  "abstract": "The objective of this article is to audit the login cascade that older adults face when a mobile banking application asks for a fingerprint first and a personal identification number only after biometric failure, in a community centre where grandchildren help with the phone. The method is a declared invented composite of 120 older adults, half with a lifetime of manual work and half without, followed through first fingerprint attempt, repeated attempts with cleaning and drying guidance, PIN fallback, grandchild prompting, PIN sharing and lockout. The result is that 118 of 120 people eventually log in, yet only 102 do so unaided, and unaided login reaches 75.0 percent among former manual workers against 95.0 percent among the others, while 5 people hand their PIN to a grandchild. The conclusion is that a near-perfect login rate can hide unequal autonomy and a small but serious transfer of credentials, so banks and community programmes should report unaided login, fallback use and credential sharing, and should repair enrolment before teaching people to endure failure.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the older adults, grandchildren, community centre, bank, phones, fingerprints, PINs and login counts are invented teaching constructions declared as such in the text and tables, and no real person or service was observed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "First-attempt fingerprint success = 66 / 120 = 55.0 percent; manual work 24 / 60 = 40.0 percent; others 42 / 60 = 70.0 percent",
+    "Fingerprint success within three attempts = 87 / 120 = 72.5 percent; manual work 36 / 60 = 60.0 percent; others 51 / 60 = 85.0 percent",
+    "PIN fallback = 33 / 120 = 27.5 percent, split as 15 unaided + 11 prompted + 5 shared + 2 lockout or abandonment",
+    "Eventual login = 87 + 15 + 11 + 5 = 118 / 120 = 98.3 percent",
+    "Unaided login = 87 + 15 = 102 / 120 = 85.0 percent; manual work 45 / 60 = 75.0 percent; others 57 / 60 = 95.0 percent; gap = 20.0 percentage points",
+    "Shared PIN = 5 / 120 = 4.2 percent of participants and 5 / 33 = 15.2 percent of fallback cases",
+    "Modelled login time = 87x1 + 15x4 + 11x7 + 5x6 + 2x12 = 278 person-minutes; manual work 183 / 60 = 3.05 minutes each; others 95 / 60 = 1.58 minutes each"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "older adults",
+    "mobile banking",
+    "fingerprint authentication",
+    "PIN fallback",
+    "digital exclusion",
+    "intergenerational support"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:26:34Z",
+  "references": [
+    {
+      "authors": "Depiné, F. M.; Ferneda, E.; Prado, H. A.; Silva, K. H. C. V.; Hedler, H. C.",
+      "database": "crossref",
+      "source": "Revista Tecnologia e Sociedade",
+      "source_site": "https://www.crossref.org/",
+      "title": "Fatores que influenciam a adesão ao mobile banking por idosos",
+      "url": "https://doi.org/10.3895/rts.v21n65.18509",
+      "year": 2025
+    },
+    {
+      "authors": "Msweli, N. T.; Mawela, T.",
+      "database": "crossref",
+      "source": "Acta Informatica Pragensia",
+      "source_site": "https://www.crossref.org/",
+      "title": "Financial Inclusion of the Elderly: Exploring the Role of Mobile Banking Adoption",
+      "url": "https://doi.org/10.18267/j.aip.143",
+      "year": 2021
+    },
+    {
+      "authors": "Riaz, I.; Ali, A. N.; Ibrahim, H.",
+      "database": "springer",
+      "source": "Multimedia Tools and Applications",
+      "source_site": "https://link.springer.com/",
+      "title": "Loss of fingerprint features and recognition failure due to physiological factors- a literature survey",
+      "url": "https://doi.org/10.1007/s11042-024-19848-8",
+      "year": 2024
+    },
+    {
+      "authors": "Zhou, J.; Chen, F.; Wu, N.; Wu, C.",
+      "database": "crossref",
+      "source": "Pattern Recognition",
+      "source_site": "https://www.crossref.org/",
+      "title": "Crease detection from fingerprint images and its applications in elderly people",
+      "url": "https://doi.org/10.1016/j.patcog.2008.09.011",
+      "year": 2009
+    },
+    {
+      "authors": "Barber, P.; Soubutts, E.; Knowles, B.; Singh, A.",
+      "database": "acm",
+      "source": "Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://dl.acm.org/",
+      "title": "Beyond the 'Unofficial Proxy' - Navigating Technology Support for Older Adults' Banking Activities with Close Others",
+      "url": "https://doi.org/10.1145/3706598.3713160",
+      "year": 2025
+    },
+    {
+      "authors": "Latulipe, C.; Dsouza, R.; Cumbers, M.",
+      "database": "acm",
+      "source": "Proceedings of the 2022 CHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://dl.acm.org/",
+      "title": "Unofficial proxies: How close others help older adults with banking",
+      "url": "https://doi.org/10.1145/3491102.3501845",
+      "year": 2022
+    },
+    {
+      "authors": "Cham, T.-H.; Cheah, J.-H.; Cheng, B.-L.; Lim, X.-J.",
+      "database": "crossref",
+      "source": "International Journal of Bank Marketing",
+      "source_site": "https://www.crossref.org/",
+      "title": "I am too old for this! Barriers contributing to the non-adoption of mobile payment",
+      "url": "https://doi.org/10.1108/IJBM-06-2021-0283",
+      "year": 2022
+    },
+    {
+      "authors": "Amouzadeh, E.; Dianat, I.; Faradmal, J.; Khalili, M.; Babamiri, M.",
+      "database": "europe pmc",
+      "source": "Health Promotion Perspectives",
+      "source_site": "https://europepmc.org/",
+      "title": "What Makes Mobile Banking Difficult for Older Adults? A Multi-Layer Usability Investigation",
+      "url": "https://doi.org/10.34172/hpp.44884",
+      "year": 2026
+    },
+    {
+      "authors": "Kowtko, M.",
+      "database": "ieee",
+      "source": "IEEE Long Island Systems, Applications and Technology (LISAT) Conference 2014",
+      "source_site": "https://ieeexplore.ieee.org/",
+      "title": "Biometric authentication for older adults",
+      "url": "https://doi.org/10.1109/LISAT.2014.6845213",
+      "year": 2014
+    },
+    {
+      "authors": "Hall, J. L.; John, J.; Liebig, J.; Skariah, A.",
+      "database": "crossref",
+      "source": "Proceedings of the 8th International Conference on Information Systems Security and Privacy",
+      "source_site": "https://www.crossref.org/",
+      "title": "Age Bias in Finger Vein Biometric Research",
+      "url": "https://doi.org/10.5220/0010876700003120",
+      "year": 2022
+    },
+    {
+      "authors": "Deng, Y.; He, C.; Li, B.; Zou, Y.",
+      "database": "acm",
+      "source": "Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems",
+      "source_site": "https://dl.acm.org/",
+      "title": "What If My Face Gets Scanned Without Consent: Older Adults' Experiences with Biometric Payment",
+      "url": "https://doi.org/10.1145/3772318.3791562",
+      "year": 2026
+    },
+    {
+      "authors": "Martínez, C.; Olsson, T.; Viscovi, D.",
+      "database": "crossref",
+      "source": "Human Technology",
+      "source_site": "https://www.crossref.org/",
+      "title": "Family matters – warm experts, older adults and social support for learning: A sequential exploratory mixed-methods approach",
+      "url": "https://doi.org/10.14254/1795-6889.2025.21-1.6",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A fingerprint is sold as the end of the password. The older adult touches the sensor, the bank recognises the body, and no number has to be remembered, written down or spoken aloud. For many people that promise is real. For others, the first screen of the banking application becomes a small examination that their own hands keep failing. The sensor asks again. The grandchild wipes the glass, dries the finger, turns the phone towards the light and says to press more slowly. After the third refusal, the application offers the very thing biometrics was meant to replace: a personal identification number, typed under time pressure, in front of a helper, with a lockout waiting behind a few mistakes.\n\nThis article examines that moment sociologically. Its setting is the catalogue scene of older adults learning to use a bank by mobile phone with help from grandchildren in a community centre, but its angle is narrower and, for policy, more uncomfortable. The question is not whether older adults can learn mobile banking in general. Brazilian evidence already shows that acceptance depends on trust, security, privacy, schooling and income, and that the experience of a small town differs from that of a large capital [1]. The question here is what happens inside one apparently successful login when the body does not match the template stored by the phone, and when the fallback route quietly redistributes autonomy, embarrassment and risk inside the family.\n\nThe distinction matters because digital inclusion is often counted at the wrong point. A bank can report active application users. A community programme can report attendance and completed tasks. A family can report that grandmother now pays her bills by phone. Each statement may be true while hiding who actually crossed the authentication gate. Research on financial inclusion of older people through mobile banking stresses barriers such as lack of information, security and trust concerns, language, application complexity and resistance to change [2]. Those barriers are usually discussed before adoption. The fingerprint cascade shows a barrier after adoption, repeated at every session, for people who have already done everything the inclusion programme asked: they own or borrow a phone, they installed the application, they enrolled a finger, they came to the centre and they tried.\n\nAgeing and work both write on the fingertip. A literature survey of fingerprint loss identifies ageing, skin disease, finger wrinkles and occupational hazards as main causes of lost features and recognition failure [3]. Earlier technical work explains that creases on elderly fingertips make minutiae extraction difficult and can produce false features that lower recognition [4]. The sociological translation is direct. A lifetime of cleaning houses, laying bricks, harvesting, sewing, washing clothes or handling tools can leave a person with ridges that a consumer sensor reads poorly. The same labour history that limited pension income may therefore limit access to the cheapest and most promoted banking channel. The body carries class history into the login screen, where it is reclassified as a user error.\n\nThe fallback is not neutral either. A PIN is knowledge, and knowledge can be prompted, watched, shared, forgotten or taken. Studies of older adults and close others show that help with banking often travels through unofficial mechanisms such as credential sharing, which put privacy and security at risk even when the helper is trusted [5]. Earlier work on unofficial proxies reached a similar conclusion: close others help older adults with banking in ways that circumvent the formal design of the system [6]. In the community centre, the grandchild is both teacher and witness. Prompting a memory without seeing the digits preserves autonomy. Typing the number for the older person completes the task and dissolves the boundary that the bank assumes between account holder and everyone else.\n\nThis article therefore builds a declared invented composite and audits it as a cascade. The composite is not fieldwork and must not be read as a measurement of any real centre, bank or family. Its purpose is the purpose of a good teaching model: to make denominators visible, to separate eventual completion from unaided completion, and to show how a headline rate of 98.3 percent can coexist with a twenty-point autonomy gap between former manual workers and others. The numbers are invented, but the mechanisms they organise are grounded in the literature on older adults, mobile banking, biometric failure and family help [1][2][3][6][5].\n\nThree claims organise the argument. First, authentication is a social relation, not only a security control, because failure recruits other people into the transaction. Second, biometric convenience is unevenly distributed by age and occupational history, so a universal design claim must be tested on worn fingers, not only on average users. Third, the correct indicator for inclusion is unaided, safe completion over repeated sessions, including what happened to the credential on the way. A login completed by a grandchild who now knows the PIN is a completed login and a changed security situation at the same time.\n\nThe article proceeds in four steps. The theoretical background connects mobile banking adoption, biometric ageing, unofficial proxy help and warm expertise in families. The approach states the invented composite, its groups, its rules and its arithmetic. The development follows the cascade, compares the two work histories, examines time and credential exposure, and tests four repairs: re-enrolment of more than one finger, a consented face alternative, PIN rehearsal in a dummy account, and faster grandchild substitution. The conclusion proposes a reporting standard for banks and community programmes that counts autonomy, not only access.\n\nThe contribution of this article is a new framework for counting digital inclusion at the authentication gate. It extends adoption research, which usually stops at intention or first use, by following the repeated login where autonomy is either kept or surrendered. The framework is deliberately small: first attempt, success within three attempts, fallback route, credential fate and time. Its smallness is its virtue. A centre worker can record it on paper, a bank can record it in aggregate logs, and a family can recognise its own Tuesday afternoon in the categories. What looks like a technical cascade is therefore also a moral ledger, because each step names who did the work, who saw the secret and who carried the risk home."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mobile banking research often begins with intention: whether an older person perceives the application as useful, easy, safe and worth learning. That beginning is necessary but incomplete. In Brazil, Depiné and colleagues surveyed older adults in Taió and Brasília and found that education, income, trust, security and privacy shape acceptance of mobile banking, with urban respondents better placed in schooling, income and device ownership [1]. A person who has crossed that threshold still has to cross the sensor every week. Adoption models explain the decision to enter the digital bank. They do not explain why the door recognises one entrant and interrogates another.\n\nMsweli and Mawela, writing on financial inclusion of the elderly through mobile banking adoption, list enablers such as convenience and cost-effectiveness beside barriers such as lack of understanding, security and trust issues, demographic factors, language and application complexity [2]. The fingerprint sits exactly on the seam between enabler and barrier. When it works, it is convenience in its purest form: no queue, no card, no number. When it fails repeatedly, complexity returns in a harsher form, because the user is told that the failure is attached to her own body. A forgotten PIN can be blamed on memory and repaired by rehearsal. A rejected fingerprint feels like being unrecognised by an institution that already holds one's money.\n\nResistance research adds the emotional register. Cham and colleagues found that functional, psychological and risk barriers, including perceived complexity, lack of trust, inertia, technological anxiety and privacy, security, financial and operational risks, influence older consumers' resistance to mobile payment [7]. Repeated biometric refusal feeds each of those barriers at once. Complexity rises because the fallback path is longer. Anxiety rises because mistakes have a lockout price. Risk becomes visible because a helper is standing close enough to see the keypad. What a usability log records as three failed attempts, the older adult may experience as public proof that the new system was not built for hands like hers.\n\nUsability evidence supports that reading. Amouzadeh and colleagues evaluated six Iranian mobile banking applications for older adults and found many usability issues, with error prevention and visibility of system status among the most critical, alongside cognitive overload and cultural mismatch [8]. Error prevention is the precise virtue missing from a badly designed fallback. A good system would say how many attempts remain, whether the finger should be cleaned or repositioned, when to stop trying, and how to reach a human without losing the session. A poor system repeats a generic refusal and then demands a secret number under stress. The difference is not cosmetic. It decides whether failure is information or humiliation.\n\nThe biometric literature gives the mechanism. Riaz, Ali and Ibrahim survey how ageing, skin disease, wrinkles and occupation hazards cause loss of fingerprint features and recognition failure [3]. Zhou and colleagues show that creases crossing elderly fingertips interfere with minutiae extraction, creating false features and missing true ones, although crease detection can improve performance [4]. Kowtko's early work on biometric authentication for older adults already treated age as a design condition rather than an exception [9]. Hall and colleagues, studying finger vein recognition, warn that excluding elderly people from biometric research can exclude them from goods and services that use biometric authentication, and they recall cases where fingerprint capture failed because of reduced skin elasticity [10]. The common lesson is that the average finger in the laboratory is not the population at the community centre.\n\nBiometric payment research with older adults adds consent and comprehension to performance. Deng and colleagues interviewed older users and non-users of biometric payment in China and found that reducing memory demand is attractive, while questions about scanning, consent and control remain live [11]. That finding matters for any proposal to solve fingerprint failure by switching to the face. A second biometric is not automatically a kinder biometric. It may work better on worn hands and still raise fears about being photographed, tracked or authorised without understanding. Repair must therefore offer choice and explanation, not merely a different sensor.\n\nFamily help is the second mechanism. Latulipe, Dsouza and Cumbers describe unofficial proxies: close others who help older adults with banking outside the formal roles the system imagines [6]. Barber and colleagues replicate and extend that work in the United Kingdom, showing that support often uses credential sharing, that formal power of attorney does not remove the workaround, and that design should formalise safer support rather than pretend it does not happen [5]. The grandchild in the community centre is a benign version of the proxy. Benign intent does not settle the security question. A PIN learned during a moment of embarrassment remains known after the embarrassment passes, and it can be reused in a later family conflict, a later fraud attempt or a later well-meant shortcut.\n\nYet help is not only risk. Martínez, Olsson and Viscovi describe warm experts: family members whose support for older adults' learning is social, patient and embedded in trust [12]. The warm expert explains, waits, lets the older person press the keys and treats repetition as normal. That kind of help builds the competence that adoption models call self-efficacy. The same grandchild can be warm expert at ten o'clock, prompting a memory cue with eyes turned away, and unofficial proxy at ten-oh-five, typing the PIN because the queue is growing. The difference lies in the design of the task and the time allowed, not in the character of the family.\n\nSociologically, the cascade joins three forms of inequality. The first is material: income, schooling and device quality shape who reaches mobile banking at all [1][2]. The second is corporeal: age and manual work shape whose fingerprint the sensor accepts [3][4][10]. The third is relational: who has a patient grandchild nearby, and whether that help preserves or absorbs autonomy [6][5][12]. A single login can therefore be equal in outcome and unequal in everything that matters for dignity and safety. Counting only the outcome is a political choice disguised as a technical metric.\n\nThis framing also clarifies what a repair must do. It must reduce failure at the sensor, make fallback safe when failure remains, and keep the helper in the role of teacher rather than substitute. Re-enrolling a less worn finger addresses the body. A consented alternative biometric addresses modality choice [11]. Dummy-account PIN rehearsal addresses memory without exposing the real credential. Formal delegated access, of the kind Barber and colleagues argue design should support, addresses the proxy problem directly [5]. Faster substitution by grandchildren addresses only the clock, and the audit will show that it can improve completion while damaging the very autonomy inclusion programmes claim to build."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a declared invented composite, built for teaching and audit design. No real older adult, grandchild, community centre, bank, phone or account was observed. Every count in this section is an assumption stated so that the arithmetic can be checked, challenged and replaced with field data by anyone who later does the empirical work. The composite follows the catalogue scene of older adults learning mobile banking with grandchildren at a community centre, and it isolates one task: logging in to check a balance and confirm that a small bill can be paid. The task ends at successful login, because authentication is the gate under examination.\n\nThe composite contains 120 older adults. Sixty have a lifetime of manual work, defined here as paid or unpaid work that repeatedly abrades, dries, cuts or chemically exposes the hands, such as cleaning, construction, farming, laundry, sewing and food preparation. Sixty do not have that history, a group that includes former clerks, teachers, shopkeepers and office workers. The split is deliberately equal so that rates can be compared without weighting. It is not a claim about the composition of any real centre. Age, income, schooling, phone model and bank are held constant in the story, not because they are unimportant in life, but because the audit wants the fingerprint mechanism visible. Brazilian research warns that those held-constant factors matter greatly in reality [1], and the discussion returns to that limit.\n\nEach person attempts fingerprint login up to three times. The first attempt is unaided. If it fails, a grandchild or centre worker may give the standard guidance: clean the sensor, dry the finger, centre the pad, press without sliding. Guidance is verbal and does not touch the credential. A person who succeeds within three attempts is counted as fingerprint success. A person who still fails moves to PIN fallback. Four fallback outcomes are distinguished. In unaided PIN entry, the older adult remembers and types the number alone. In prompted entry, the grandchild gives a memory cue or holds the phone steady but does not see or type the digits; the older adult still enters the secret. In shared entry, the older adult says the PIN aloud or the grandchild types it, so the credential becomes known to another person. In lockout or abandonment, the session ends without login and the person must seek a branch, a cash machine with help, or a later session.\n\nTwo completion concepts are kept separate throughout. Eventual login means the account was opened in the session by any route, including shared entry. Unaided login means fingerprint success or unaided PIN entry, with verbal guidance and prompting excluded from the unaided count only where the secret was involved. Prompted entry is therefore treated as assisted but credential-safe: autonomy is partial, secrecy is intact. Shared entry is assisted and credential-exposing. This three-way distinction follows the proxy literature, where the important question is not whether help occurred but whether help circumvented the security boundary [6][5]. It also respects warm expertise, because prompting that leaves the keys in older hands is pedagogically different from substitution [12].\n\nTime is modelled with simple invented minutes per person: one minute for fingerprint success, four for unaided PIN entry, seven for prompted entry, six for shared entry and twelve for lockout or abandonment, including explanation and calming after failure. These are not measured durations. They exist to show how failure concentrates waiting and attention on the same people who already face the sensor problem. A real study would record timestamps, attempt counts, sensor type, enrolment quality and whether the same finger failed across sessions, because biometric performance depends on capture conditions as well as on the finger [3][4][9].\n\nFour sensitivity cases change one assumption at a time. Re-enrolment registers a second, less worn finger for people whose first finger repeatedly fails, with a quality check at the centre. A face alternative is offered only after explanation and explicit consent, in line with older adults' concerns about biometric scanning and control [11]. PIN rehearsal uses a dummy account in monthly sessions so that the number sequence and keypad routine are practised without exposing the real credential. Grandchild substitution lets the helper type the PIN whenever fallback is reached, in the name of speed. Each case reports fingerprint or alternative success, unaided login, shared entry and eventual login, so that a repair cannot win on completion while losing on autonomy.\n\nThe audit questions are fixed before the numbers. What share eventually logs in? What share logs in unaided? How large is the gap between former manual workers and others at each step? How many credentials are shared, and among whom? Where does time accumulate? Which repair improves unaided login without increasing sharing? Those questions turn a familiar scene into an accountable cascade. They also prevent the most common reporting trick in digital inclusion, which is to choose the denominator after seeing which rate looks best.\n\nTwo recording rules protect the audit from flattering itself. First, a login is classified by the most exposing route used in the session, so a person who shares the PIN after prompting is counted as shared, not prompted. Second, guidance at the sensor does not move a fingerprint success into the assisted column, because verbal coaching about cleaning and placement is ordinary teaching, comparable to the warm expert support described in family learning research [12]. The boundary is drawn at the secret. Help that never touches the credential is pedagogy. Help that learns the credential changes the security state of the account. That single rule keeps the categories honest and prevents a programme from hiding disclosure inside a general claim that help was given. It also gives grandchildren a clear, kind instruction: coach the finger, cue the memory, never learn the number."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The cascade begins with a reassuring headline and then refuses to stay reassuring. Of 120 older adults in the invented composite, 118 eventually log in during the session, an eventual completion rate of 98.3 percent. A programme reporting only that figure could claim near-universal success. The same session, audited by route, tells another story. Fingerprint login succeeds within three attempts for 87 people, or 72.5 percent. Thirty-three people, more than one in four, are pushed into PIN fallback. Fifteen of them enter the PIN unaided, eleven enter it with prompting that keeps the digits secret, five share the PIN with a grandchild who types or hears it, and two are locked out or abandon the session. Unaided login, counting fingerprint success and unaided PIN entry, reaches 102 of 120, or 85.0 percent. The distance between 98.3 and 85.0 is the hidden work of helpers and the hidden exposure of credentials.\n\nThe first fingerprint attempt already separates the groups. Among former manual workers, 24 of 60 succeed at once, a first-attempt rate of 40.0 percent. Among the others, 42 of 60 succeed, or 70.0 percent. The total first-attempt success is 66 of 120, or 55.0 percent. Guidance helps, and it helps both groups: cleaning, drying and repositioning rescue 12 more former manual workers and 9 more of the others within three attempts. After guidance, fingerprint success stands at 36 of 60 former manual workers, or 60.0 percent, against 51 of 60 others, or 85.0 percent. Good guidance narrows nothing in relative terms; it lifts both groups and leaves a twenty-five-point gap at the sensor. That pattern is exactly what the biometric literature predicts when ageing, wrinkles and occupational wear degrade the captured features [3][4]. The sensor is not malfunctioning in a random way. It is reading labour history as low quality.\n\nFallback then converts a corporeal gap into an autonomy gap. Twenty-four former manual workers reach PIN entry, against nine of the others. Among those twenty-four, nine enter the PIN unaided, nine need prompting, four share the PIN and two are locked out or abandon. Among the nine others, six enter unaided, two are prompted, one shares and none is locked out. Unaided login therefore totals 45 of 60 former manual workers, or 75.0 percent, against 57 of 60 others, or 95.0 percent. The autonomy gap is twenty percentage points in a session whose eventual completion gap is small: 58 of 60 former manual workers eventually log in, or 96.7 percent, against 60 of 60 others. A bank dashboard that records successful sessions would see near parity. The older adults in the room would see who needed rescue, who whispered a number and who went home without entering the account.\n\nCredential sharing is numerically small and institutionally large. Five shared PINs are 4.2 percent of all participants, but they are 15.2 percent of the thirty-three people who reached fallback, and four of the five come from the manual-work group. Sharing is therefore not a general habit of careless users. In this composite it is a downstream product of biometric failure concentrated by work history. That concentration matters for blame. Security education often tells older adults never to share a PIN, as if sharing were a knowledge defect. The proxy literature shows a more structural picture: when formal support routes are absent or rigid, close others help through credential sharing because the task still has to be done [6][5]. Telling a person whose fingerprint has failed three times, whose grandchild is waiting and whose bill is due, simply to refuse help, is not a security policy. It is an instruction to fail privately so that the institution's metric stays clean.\n\nPrompting deserves separate honour in the count. Eleven people enter the PIN with a memory cue or a steadied phone while keeping the digits secret. In a crude assisted-versus-unassisted binary, they would be grouped with the five who shared. Sociologically they belong elsewhere. Prompting is warm expertise in action: the helper supports recall and confidence while leaving the secret and the keystrokes with the account holder [12]. It is slower than substitution and safer than sharing. Community programmes should train exactly this skill: how to cue without seeing, how to look away without making a performance of distrust, how to hold the phone without taking it, and how to stop before frustration turns into disclosure. The grandchild's hands are part of the interface, and they can be designed by training even when the application cannot.\n\nTime accumulates on the same side of the room. With the invented minute values, total session time is 278 person-minutes, a mean of 2.32 minutes per participant. Former manual workers account for 183 of those minutes, a mean of 3.05 minutes each, against 95 minutes and a mean of 1.58 minutes for the others. The manual-work group thus spends almost twice as long per login, before any banking task has begun. In a real centre, that time is not free. It consumes the grandchild's patience, the worker's attention and the older adult's willingness to return next week. It also creates queue pressure, and queue pressure is the enemy of credential-safe prompting. When others are waiting, typing the number for grandmother feels kind. The audit reframes that kindness: speed purchased by disclosure is a transfer of risk from the institution's schedule to the family's future.\n\nThe sensitivity cases show that repairs differ in what they value. Re-enrolling a second, less worn finger, with a quality check, is assumed to rescue 18 of the 33 fallback cases before PIN entry, fourteen of them former manual workers. Fingerprint success rises to 105 of 120. Of the remaining fifteen fallback cases, seven enter the PIN unaided, five are prompted, two share and one is locked out. Unaided login rises to 112 of 120, or 93.3 percent, shared entry falls to two, and eventual login reaches 119. This is the strongest repair in the composite because it treats the cause: the enrolled template never matched the finger the person actually has. It also follows the technical literature, where capture quality and feature extraction decide whether elderly fingerprints can be recognised at all [4][9][10].\n\nA consented face alternative rescues fewer people in the assumptions used here, twelve of the thirty-three, and it carries a different burden. Unaided login rises to 109 of 120, or 90.8 percent, with three shared PINs remaining. The gain is real, but Deng and colleagues warn that older adults' acceptance of biometric payment depends on understanding scanning, consent and control, not only on convenience [11]. A centre that switches a frightened person from finger to face without explanation may solve the login and create a new suspicion that the phone is watching her. Face access should therefore be an offered option with plain-language consent, a visible indicator, a way to revoke it and a non-biometric route that remains respectable. Choice is part of accessibility.\n\nPIN rehearsal in a dummy account attacks the fallback rather than the sensor. Fingerprint success stays at 87, but unaided PIN entry among the thirty-three fallback cases rises from fifteen to twenty-four, prompting falls to five, sharing to three and lockout to one. Unaided login reaches 111 of 120, or 92.5 percent. The repair is attractive because it is cheap, social and repeatable in the centre, and because it rehearses error recovery, the usability virtue whose absence Amouzadeh and colleagues found so damaging [8]. Its limit is equally clear: it teaches people to endure a failure that better enrolment might have prevented. Rehearsal should accompany re-enrolment, not excuse the bank from it.\n\nGrandchild substitution is the cautionary case. If the helper types the PIN whenever fallback is reached, eventual login can rise to 119 of 120 and the session feels faster, but unaided login falls back to the 87 fingerprint successes, or 72.5 percent, and shared entry explodes to the whole fallback group that completes. The composite's exact shared count in that case is thirty-one completed substitutions plus the lockout problem transformed into dependence. Even if the arithmetic is softened, the direction is not. Substitution maximises the headline and minimises the person. It also creates the precise unofficial proxy arrangement that Barber and colleagues show formal design must replace with safer, recognised support [5]. A programme that celebrates substitution as inclusion is training families to breach the bank's security model and then blaming them when the breach is abused.\n\nThree objections should be answered. First, the composite is invented, so its rates prove nothing about Brazil. Correct, and the article says so in every table. What the composite proves is accounting: once routes are distinguished, eventual completion cannot represent autonomy, and any real programme can collect the route counts tomorrow. Second, manual work is a crude proxy for fingerprint wear. Correct again. Real research should measure enrolment quality, attempt history, skin condition, sensor type and occupation together, because ageing, disease, wrinkles and hazards interact [3]. The proxy is used here to make a distributional question unavoidable, not to diagnose any individual hand. Third, some older adults may prefer delegation to unaided login. That preference must be respected, but preference under no safe alternative is not the same as choice. Formal, revocable, limited delegation would let a person choose help without surrendering the master secret [5]. Until that exists, shared entry should be counted as a system outcome, not as a user sin.\n\nThe policy proposal follows. Banks should report, for older customers and in aggregate privacy-preserving form, first-attempt biometric success, success within three attempts, fallback rate, lockout rate and re-enrolment rate, split by age band and, where lawfully and voluntarily collected, by broad occupational history. Community programmes should report unaided login, prompted login, shared entry and abandonment, not only attendance and eventual completion. Enrolment should register more than one finger, test the template immediately, and schedule re-enrolment when failure repeats. Fallback screens should show attempts remaining, offer a pause, and route to human help without punishing the user. Training should teach credential-safe prompting as a named skill. None of this requires abandoning biometrics. It requires admitting that a fingerprint is a social interface whose failures are patterned by a life of work."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The fingerprint that work wore away is not a metaphor for technological resistance. It is a precise point where labour history, ageing skin, sensor design and family help meet inside a banking login. In the declared invented composite, eventual login reaches 98.3 percent while unaided login reaches only 85.0 percent, and former manual workers log in unaided at 75.0 percent against 95.0 percent for others. Five people share a PIN, four of them from the group whose fingerprints failed most. Those invented counts are not evidence about any real centre. They are an audit instrument showing which real counts must be collected before inclusion can be claimed.\n\nThe literature supports the instrument. Mobile banking acceptance among older Brazilians depends on trust, security, privacy, schooling and income [1], and financial inclusion through mobile banking is blocked by information, trust, language and complexity barriers [2]. Resistance grows with complexity, anxiety and perceived risk [7], and poor error prevention deepens exclusion [8]. Fingerprint recognition itself degrades with ageing, wrinkles, skin conditions and occupational hazards [3][4], a problem biometric design for older adults has long needed to face [9][10]. Alternative biometrics raise consent questions that convenience cannot silence [11]. Family help, finally, is both warm expertise that builds competence [12] and unofficial proxy work that can expose credentials when formal support is missing [6][5].\n\nThe conclusion is therefore a reporting rule and a repair order. Report unaided, prompted, shared and abandoned login separately, with the manual-work and age pattern visible. Repair enrolment first, rehearse fallback safely second, offer alternative biometrics only with informed choice, and formalise delegation so that help does not require surrendering the secret. An older adult who enters her own account, with her own worn finger finally recognised or her own PIN finally remembered, has gained more than access. She has kept authorship of her financial life. Digital inclusion should count nothing less.\n\nA final word concerns dignity. Older adults are often described as resistant, anxious or left behind, as if the deficit lived inside them. The cascade reverses the gaze. A woman who cleaned houses for forty years presents a fingertip shaped by that work, and the sensor calls it poor quality. A man who harvested, built and repaired presents creased skin, and the application calls it a mismatch. The deficit is in the match between a designed template and a lived body, and in an inclusion metric that cannot tell rescue from autonomy. Naming that mismatch is not an argument against digital banking, which can spare older people queues, travel and dependence on branch hours [1][2]. It is an argument for building the digital bank around the hands that actually arrive at it. When re-enrolment works, when fallback is rehearsed safely, when prompting is trained and delegation is formal, the same technology that exposed inequality can reduce it. The test is simple to state and hard to fake: the older adult logs in, the secret stays hers, and nobody had to be rescued in public for the headline to look good."
+    }
+  ],
+  "slug": "older-adult-mobile-banking-fingerprint-failure-pin-fallback-grandchild-help-audit-sociology",
+  "tables": [
+    {
+      "caption": "Login cascade in the declared invented composite: 120 older adults at a community centre, 60 with a lifetime of manual work and 60 without, fingerprint first and PIN only after three failed attempts. Counts are arithmetic from invented teaching assumptions, not observed cases.",
+      "rows": [
+        [
+          "Cascade step",
+          "All 120",
+          "Manual work 60",
+          "Others 60",
+          "What it describes"
+        ],
+        [
+          "Fingerprint success, first attempt",
+          "66 (55.0 percent)",
+          "24 (40.0 percent)",
+          "42 (70.0 percent)",
+          "Sensor accepts at once"
+        ],
+        [
+          "Fingerprint success within 3 attempts",
+          "87 (72.5 percent)",
+          "36 (60.0 percent)",
+          "51 (85.0 percent)",
+          "Guidance included"
+        ],
+        [
+          "Reached PIN fallback",
+          "33 (27.5 percent)",
+          "24",
+          "9",
+          "Biometric route exhausted"
+        ],
+        [
+          "PIN entered unaided",
+          "15",
+          "9",
+          "6",
+          "Secret kept, no help"
+        ],
+        [
+          "PIN entered with prompting",
+          "11",
+          "9",
+          "2",
+          "Cue given, digits not seen"
+        ],
+        [
+          "PIN shared with grandchild",
+          "5",
+          "4",
+          "1",
+          "Credential becomes known"
+        ],
+        [
+          "Lockout or abandonment",
+          "2",
+          "2",
+          "0",
+          "No login in session"
+        ],
+        [
+          "Unaided login",
+          "102 (85.0 percent)",
+          "45 (75.0 percent)",
+          "57 (95.0 percent)",
+          "Fingerprint plus unaided PIN"
+        ],
+        [
+          "Eventual login",
+          "118 (98.3 percent)",
+          "58 (96.7 percent)",
+          "60 (100.0 percent)",
+          "Any route, sharing included"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real older adult, grandchild, centre, bank or account was observed."
+    },
+    {
+      "caption": "Sensitivity of the invented composite to re-enrolment, a consented face alternative, dummy-account PIN rehearsal and grandchild substitution. Each row changes one assumption from the base case; values are teaching arithmetic, not forecasts for any real bank or centre.",
+      "rows": [
+        [
+          "Case",
+          "Unaided login",
+          "Shared PIN",
+          "Eventual login",
+          "Reading"
+        ],
+        [
+          "Base case",
+          "102 of 120 (85.0 percent)",
+          "5",
+          "118 of 120 (98.3 percent)",
+          "Headline hides autonomy gap"
+        ],
+        [
+          "Re-enrol second finger",
+          "112 of 120 (93.3 percent)",
+          "2",
+          "119 of 120 (99.2 percent)",
+          "Repairs the cause"
+        ],
+        [
+          "Consented face alternative",
+          "109 of 120 (90.8 percent)",
+          "3",
+          "119 of 120 (99.2 percent)",
+          "Choice and consent required"
+        ],
+        [
+          "Dummy-account PIN rehearsal",
+          "111 of 120 (92.5 percent)",
+          "3",
+          "119 of 120 (99.2 percent)",
+          "Repairs fallback endurance"
+        ],
+        [
+          "Grandchild substitution",
+          "87 of 120 (72.5 percent)",
+          "31 completed substitutions",
+          "119 of 120 (99.2 percent)",
+          "Fastest headline, least autonomy"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite and sensitivity cases stated in the Approach."
+    }
+  ],
+  "title": "The Fingerprint Work Wore Away: Biometric Login, PIN Fallback and Grandchild Help in Older Adults' Mobile Banking"
+}
