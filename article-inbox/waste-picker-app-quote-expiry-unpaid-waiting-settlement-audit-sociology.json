@@ -1,0 +1,297 @@
+{
+  "abstract": "Waste pickers using an application to sell recyclable material directly to industry are promised escape from low intermediary prices, yet the quoted price may expire before the bale reaches the buyer. The objective of this article is to audit quote expiry, unpaid waiting and settlement revision as mechanisms that redistribute income and risk. The method builds a declared composite transaction with four scenarios, break-even arithmetic and sensitivity checks across settlement prices and expiry windows. Results show that honoured direct sale beats the intermediary route in net cash and effective hourly return, while expired settlement removes 25 percent of quoted gross value and pays the longer working day at a lower hourly rate. Waiting at the industrial gate alone can reverse the hourly ranking. The conclusion is that disintermediation must be judged at settlement rather than at the screenshot, and that fair platform design requires realistic expiry windows, settlement floors, paid waiting, evidence-based deductions and collective cooperative negotiation.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS403",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available; the composite scenario, thresholds, tables and equations are fully stated in the text.",
+    "ethics": "No human participants, animals or personal data were involved in this article; the picker, bale, prices, hours, lots and deductions form a declared composite teaching construction, and no real person, cooperative, application or industrial buyer was observed or described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Intermediary net cash: 120 x 1.60 - 30 = 162 reais; hourly return 162 / 6 = 27.00 reais per hour",
+    "Honoured quote net cash: 120 x 2.80 - 55 = 281 reais; hourly return 281 / 9 = 31.22 reais per hour",
+    "Expired quote net cash: 120 x 2.10 - 55 = 197 reais; hourly return 197 / 9 = 21.89 reais per hour",
+    "Expiry tax: 336 - 252 = 84 reais; 84 / 336 = 0.25, exactly 25 percent of quoted gross value",
+    "Contamination case: 120 x 0.92 = 110.4 payable kilograms; 110.4 x 2.10 - 55 = 176.84 reais net",
+    "Break-even settlement price: (27 x 9 + 55) / 120 = 298 / 120 = 2.48 reais per kilogram, approximately",
+    "Waiting share: 2 / 9 = 0.222, about 22.2 percent of the nine-hour working day"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "waste pickers",
+    "recycling cooperatives",
+    "platform work",
+    "algorithmic control",
+    "quote expiry",
+    "unpaid waiting"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:20:00Z",
+  "references": [
+    {
+      "authors": "Fergutz, O., Dias, S., and Mitlin, D.",
+      "database": "sage journals",
+      "doi": "10.1177/0956247811418742",
+      "source": "Environment and Urbanization",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Developing urban waste management in Brazil with waste picker organizations",
+      "url": "https://doi.org/10.1177/0956247811418742",
+      "year": 2011
+    },
+    {
+      "authors": "Dias, S. M.",
+      "database": "sage journals",
+      "doi": "10.1177/0956247816657302",
+      "source": "Environment and Urbanization",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Waste pickers and cities",
+      "url": "https://doi.org/10.1177/0956247816657302",
+      "year": 2016
+    },
+    {
+      "authors": "Wilson, D. C., Velis, C., and Cheeseman, C.",
+      "database": "elsevier",
+      "doi": "10.1016/j.habitatint.2005.09.005",
+      "source": "Habitat International",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Role of informal sector recycling in waste management in developing countries",
+      "url": "https://doi.org/10.1016/j.habitatint.2005.09.005",
+      "year": 2006
+    },
+    {
+      "authors": "Magni, A. A. C., and Günther, W. M. R.",
+      "database": "scielo",
+      "doi": "10.1590/S0104-12902014000100011",
+      "source": "Saúde e Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Cooperativas de catadores de materiais recicláveis como alternativa à exclusão social e sua relação com a população de rua",
+      "url": "https://doi.org/10.1590/S0104-12902014000100011",
+      "year": 2014
+    },
+    {
+      "authors": "Pereira, M. L. A., and Messias, I. A.",
+      "database": "scielo",
+      "doi": "10.1590/2317-6369/16524pt2025v50eddsst7",
+      "source": "Revista Brasileira de Saúde Ocupacional",
+      "source_site": "https://www.scielo.br/",
+      "title": "Trabalho decente e sustentável em cooperativa de materiais recicláveis",
+      "url": "https://doi.org/10.1590/2317-6369/16524pt2025v50eddsst7",
+      "year": 2025
+    },
+    {
+      "authors": "Vallas, S., and Schor, J. B.",
+      "database": "annual reviews",
+      "doi": "10.1146/annurev-soc-121919-054857",
+      "source": "Annual Review of Sociology",
+      "source_site": "https://www.annualreviews.org/",
+      "title": "What Do Platforms Do? Understanding the Gig Economy",
+      "url": "https://doi.org/10.1146/annurev-soc-121919-054857",
+      "year": 2020
+    },
+    {
+      "authors": "Wood, A. J., Graham, M., Lehdonvirta, V., and Hjorth, I.",
+      "database": "sage journals",
+      "doi": "10.1177/0950017018785616",
+      "source": "Work, Employment and Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Good Gig, Bad Gig: Autonomy and Algorithmic Control in the Global Gig Economy",
+      "url": "https://doi.org/10.1177/0950017018785616",
+      "year": 2018
+    },
+    {
+      "authors": "Kellogg, K. C., Valentine, M. A., and Christin, A.",
+      "database": "crossref",
+      "doi": "10.5465/annals.2018.0174",
+      "source": "Academy of Management Annals",
+      "source_site": "https://api.crossref.org/",
+      "title": "Algorithms at Work: The New Contested Terrain of Control",
+      "url": "https://doi.org/10.5465/annals.2018.0174",
+      "year": 2020
+    },
+    {
+      "authors": "Coelho, A. P. F., Beck, C. L. C., Fernandes, M. N. S., Freitas, N. Q., Prestes, F. C., and Tonel, J. Z.",
+      "database": "scielo",
+      "doi": "10.1590/1983-1447.2016.03.57321",
+      "source": "Revista Gaúcha de Enfermagem",
+      "source_site": "https://www.scielo.br/",
+      "title": "Mulheres catadoras de materiais recicláveis: condições de vida, trabalho e saúde",
+      "url": "https://doi.org/10.1590/1983-1447.2016.03.57321",
+      "year": 2016
+    },
+    {
+      "authors": "Rosenblat, A., and Stark, L.",
+      "database": "international journal of communication",
+      "source": "International Journal of Communication",
+      "source_site": "https://ijoc.org/",
+      "title": "Algorithmic Labor and Information Asymmetries: A Case Study of Uber's Drivers",
+      "url": "https://ijoc.org/index.php/ijoc/article/view/4892/1739",
+      "year": 2016
+    },
+    {
+      "authors": "Sakamoto, J. L., Cano, N. S. L., Oliveira, J. F. D., and Rutkowski, E. W.",
+      "database": "taylor francis",
+      "doi": "10.1080/13549839.2021.1952965",
+      "source": "Local Environment",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "How much for an inclusive and solidary selective waste collection? A Brazilian study case",
+      "url": "https://doi.org/10.1080/13549839.2021.1952965",
+      "year": 2021
+    },
+    {
+      "authors": "Gutberlet, J., and Carenzo, S.",
+      "database": "crossref",
+      "doi": "10.5334/wwwj.50",
+      "source": "Worldwide Waste",
+      "source_site": "https://api.crossref.org/",
+      "title": "Waste Pickers at the Heart of the Circular Economy: A Perspective of Inclusive Recycling from the Global South",
+      "url": "https://doi.org/10.5334/wwwj.50",
+      "year": 2020
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article concerns waste pickers using an application to sell recyclable material directly to industry, without an intermediary. That promise sounds simple on a phone screen. A price appears, a buyer appears, and the old middleman seems to disappear. Yet the material still has to be gathered, sorted, compressed, carried, weighed, inspected and paid for. Each stage consumes time, and time is where a direct-sale promise can quietly lose its value.\n\nBrazilian research has long shown why the intermediary matters so much in this chain. Fergutz, Dias and Mitlin describe waste pickers facing very low incomes because intermediaries pay low prices for collected material [1]. The same account notes that cooperatives able to sell directly to industry can obtain better prices and better working conditions [1]. Dias likewise places waste pickers inside urban systems that depend on their labour while often refusing them recognition [2]. A digital route around the middleman therefore answers a real problem, not an invented inconvenience.\n\nThe problem examined here is narrower than digital inclusion in general. It is the gap between the moment a price is quoted inside an application and the moment money is finally settled. A quote may expire after a few hours. The bale, however, may need a full working day before it reaches the buyer's scale. When the price changes during that interval, the picker absorbs a risk created by the timetable of the platform itself. The research question is therefore precise: under what conditions does an expired quote erase the advantage of selling directly?\n\nThat question matters because headline prices are easy to advertise and hard to audit. An application can truthfully display a higher price per kilogram than a local intermediary offers. The display still says nothing about waiting at a gate, extra transport to a distant plant, rejected material, or a settlement price revised after arrival. Sociological analysis should follow the whole transaction, from notification to payment, rather than stopping at the screenshot. The unknown element is not whether direct sale can help. The unknown element is which clock governs the bargain, and who pays when that clock runs out.\n\nInformal recycling research gives a second reason for caution. Wilson, Velis and Cheeseman argue that the informal sector performs substantial recovery work in developing countries while remaining poorly integrated into formal waste systems [3]. Integration through an application may improve that position, but integration can also import new forms of discipline. A picker who once negotiated face to face may now negotiate against a countdown. The countdown looks neutral because it applies to everyone. Its burden is not neutral, because distance, traffic, care duties and vehicle access differ sharply among pickers.\n\nThe objective of this article is to audit quote expiry as a mechanism that redistributes income and risk. The contribution is a new model that joins three ledgers usually kept apart. The first ledger records price per kilogram. The second ledger records unpaid hours spent sorting, travelling and waiting. The third ledger records deductions and revisions applied at settlement. Only the three ledgers together reveal whether direct sale through an application actually leaves the picker better off.\n\nA declared composite case carries the arithmetic throughout the article. The picker, the bale, the prices and the hours are invented teaching values, stated openly as such. No real picker, cooperative, application or industrial buyer was observed for this analysis. Composite values are useful precisely because every number can be checked by the reader. They also prevent a vivid anecdote from masquerading as representative evidence about Brazilian waste pickers.\n\nThe central claim can be stated before the details. Direct sale retains its advantage when the quoted price survives until settlement, or when the revised price stays above a calculable break-even line. Once expiry, waiting and transport push the effective hourly return below the intermediary route, disintermediation has changed the address of dependence rather than abolishing dependence. That distinction is the article's original contribution to debates on platform work and informal recycling.\n\nReaders should keep one caution in mind from the start. Nothing here denies the gains that organised waste pickers have won through cooperatives, contracts and direct industrial sales [1][2]. The audit instead asks platforms to prove their promise at the point of payment. A fair application should show the expiry window, the expected waiting time and the settlement rule before the picker lifts the first bag. Transparency after arrival arrives too late for someone who has already spent the day travelling.\n\nA classroom example clarifies the stakes without needing any real application data. Suppose two neighbours sell identical bales on the same morning. One accepts the intermediary price and finishes before lunch, free for another route. The other chases the higher industrial quote, waits at a gate, and returns after dark with slightly more cash. Judging only by money received crowns the second neighbour the winner. Judging by money per hour, fatigue and lost second route may crown the first. Sociology should keep both judgements visible, because households live by total income and by time alike.\n\nThe expiry window also interacts with geography in ways a flat rule conceals. Pickers near an industrial district can reach the scale quickly and safely inside a short window. Pickers in peripheral neighbourhoods face longer roads, weaker transport and greater traffic uncertainty. A single countdown therefore rewards proximity that already correlates with advantage. Equal treatment in the interface can produce unequal exposure in the city. That pattern echoes broader findings on waste pickers and urban inequality [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sociology offers several lenses for a price that expires before a bale arrives. The first lens concerns the organisation of informal recycling itself. Wilson, Velis and Cheeseman show that informal recovery persists because it performs economic and environmental functions that formal systems often fail to perform [3]. Waste pickers are therefore not a residual category waiting to be modernised away. They are workers inside a functioning, unequal division of labour. Any application entering that division of labour inherits its inequalities before writing a single line of code.\n\nBrazilian studies sharpen that point with organisational detail. Magni and Günther examine cooperatives of recyclable-material pickers as an alternative to social exclusion, linked also to people living on the street [4]. Their account treats cooperative organisation as a route toward citizenship, self-management and recognition. Pereira and Messias, studying a recyclable-materials cooperative ethnographically, connect cooperative organisation with decent and sustainable work [5]. Read together, these studies suggest that bargaining power grows through collective organisation, not through individual exposure to a buyer. An application that individualises each sale may therefore weaken the very mechanism that historically raised prices.\n\nDias adds an urban dimension to the same argument. Waste pickers sustain city cleanliness and material recovery while their own claims to space, safety and income remain contested [2]. Fergutz, Dias and Mitlin similarly describe a shallow pyramid in the Brazilian recycling chain, with few industrial buyers at the top and many intermediaries below [1]. Direct sale promises to shorten that pyramid. The theoretical question is whether shortening the chain also redistributes power, or merely replaces a visible middleman with an invisible timetable.\n\nPlatform-work theory supplies the second lens. Vallas and Schor ask what platforms actually do in the gig economy, refusing both celebration and simple condemnation [6]. Their framing directs attention to how platforms organise markets, allocate risk and govern workers through technical design. A quote-expiry rule is exactly such a design choice. It decides how long a price promise binds the buyer, while the picker's labour commitment begins immediately. Asymmetry of commitment, rather than the presence of software, is the sociologically interesting feature.\n\nWood, Graham, Lehdonvirta and Hjorth describe autonomy and algorithmic control coexisting in the global gig economy [7]. Workers may value flexibility while algorithms still shape pace, visibility and earnings. The waste-picker application presents a similar pairing. The picker chooses when to accept a quote, which feels like autonomy. The expiry countdown then disciplines sorting speed, departure time and route choice, which is control. Calling the arrangement flexible does not settle who bears the cost of delay.\n\nKellogg, Valentine and Christin analyse algorithms at work as a contested terrain of control, coordination and evaluation [8]. Their vocabulary helps separate three functions that an application may combine. Coordination matches a bale with a buyer. Evaluation grades contamination, weight and punctuality. Control follows when those grades change the price after the work is done. A settlement revision can thus be evaluation and control at once, even when presented as a neutral market update.\n\n\nA third lens concerns time as a form of payment. Informal workers are rarely paid for waiting, travelling, queuing or repairing equipment, although each activity is necessary for the sale. Coelho and colleagues document precarious living and working conditions among women waste pickers in a cooperative in southern Brazil [9]. Their findings remind readers that unpaid or underpaid time falls on bodies already exposed to overload, accidents and social insecurity [9]. Waiting at an industrial gate is therefore not empty time. It is labour time removed from collection, rest and care.\n\nRosenblat and Stark provide the classic account of information asymmetry in platform labour [10]. In their study of Uber drivers, the application structured control partly by deciding what workers could know and when they could know it. The waste-picker case reverses one detail while keeping the structure. Here the picker knows the quoted price clearly, yet may not know the settlement price that will replace it. Visible information at the start can coexist with consequential opacity at the end.\n\nSakamoto and colleagues add a financial warning from a Brazilian selective-collection case [11]. Their study argues that material sales alone may not sustain inclusive collection, and that payment for the urban cleaning service itself deserves recognition [11]. That argument matters here because a per-kilogram quote prices only the material. It leaves the collection service, the sorting service and the waiting time outside the price. An application can raise the material price while still underpaying the service wrapped around the material.\n\nGutberlet and Carenzo place waste pickers at the heart of the circular economy from a Global South perspective [12]. Their inclusive-recycling argument supports recognising pickers as central environmental workers rather than informal leftovers. Recognition, however, must survive contact with contract details. A celebrated circular-economy worker who loses a quarter of the quoted value to expiry has received symbolism instead of income. Theory should therefore descend from recognition to the settlement slip, where recognition either becomes money or evaporates.\n\nThree theoretical expectations follow from these literatures. First, collective organisation should protect pickers better than isolated application sales, because cooperatives can negotiate windows, transport and rejection rules [4][5]. Second, algorithmic control should appear in timing rules as much as in ratings or surveillance [7][8]. Third, effective hourly return should predict welfare better than headline price per kilogram, because unpaid time is a real cost [11][9]. The composite audit in later sections tests those expectations arithmetically, without claiming field evidence.\n\nOne further concept deserves naming before the method begins. The article calls the gap between quoted value and settled value the expiry tax. The term is analytical, not legal, and it does not imply that any named company charges such a tax. It simply marks value lost because a price promise aged faster than physical work could move. Naming the gap makes it measurable, and measurable gaps can be negotiated, regulated or designed away.\n\nRisk allocation theory adds a final expectation about who should carry volatility. The party able to diversify across many loads, hedge prices or absorb a delayed truck should bear more market risk. Industrial buyers purchase from numerous suppliers across weeks and materials. A lone picker sells one bale whose value may decide the week's food and rent. Assigning expiry risk to the picker therefore reverses the insurance logic of efficient risk bearing. Cooperative aggregation partly corrects that reversal by pooling loads and timing across members [4][5]."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a theoretical audit built on a declared composite transaction. Every person, price, hour and deduction in the model is invented for teaching and checking. No fieldwork, interview, application log or cooperative record stands behind the numbers. That limitation is stated plainly so that arithmetic clarity is never confused with empirical prevalence. The method instead asks what must be true for a direct-sale promise to remain advantageous.\n\nThe composite picker sells one bale of mixed plastic weighing 120 kilograms. A local intermediary offers 1.60 Brazilian reais per kilogram, payable immediately on delivery nearby. The application displays a direct industrial quote of 2.80 reais per kilogram. That quote remains valid for six hours from acceptance. The industrial plant sits farther away, so transport costs more and the working day grows longer.\n\nFour scenarios organise the comparison. Scenario A sells to the intermediary at the lower price with shorter hours. Scenario B sells through the application and the quote is honoured at settlement. Scenario C sells through the application after the quote expires, and the settlement price falls to 2.10 reais per kilogram. Scenario D adds an eight percent contamination deduction to the expired-quote case. Each scenario uses the same bale, which keeps the comparison honest.\n\nSelection of values follows three criteria. First, prices must be round enough for readers to verify without a spreadsheet. Second, the gap between intermediary and industrial prices must be large enough to represent the promised benefit of direct sale. Third, hours must include sorting, travel and waiting, because excluding those hours would rig the audit in favour of the application. These criteria are declared before results appear, so the reader can judge the construction itself.\n\nThe procedure has five steps. Step one computes gross value as payable weight multiplied by price per kilogram. Step two subtracts transport cost to obtain net cash. Step three divides net cash by total working hours to obtain effective hourly return. Step four finds the break-even settlement price that matches the intermediary route. Step five varies settlement price and expiry window to test sensitivity. Each step uses only the declared composite inputs.\n\nData sources for interpretation come from the cited literature on waste pickers, cooperatives and platform work [1][2][6][7]. Those sources guide concepts such as bargaining power, algorithmic control and unpaid time. They do not supply the composite prices, and no cited author is responsible for the invented bale. Keeping conceptual sources and invented numbers separate protects both. Literature explains mechanisms, while arithmetic exposes thresholds.\n\nInclusion and exclusion rules also need stating. The model includes transport cash cost, waiting hours, sorting hours and contamination deduction. It excludes equipment depreciation, mobile-phone data cost, injury risk, tax, social-security contributions and the value of rest. Excluding those items understates the full cost of the longer industrial trip. The audit is therefore conservative in a specific direction. If the expired quote already loses under these narrow rules, adding fuller costs would widen the loss.\n\nA second composite exercise examines expiry windows across twenty invented lots. Completion times for sorting and delivery are assumed to spread across the working day. Windows of four, six, eight, ten and twelve hours are compared. The count of lots finishing inside each window shows how design choices change exposure to repricing. These twenty lots are also invented, and their distribution is a teaching device rather than a measured frequency.\n\nAnalysis compares scenarios by net cash and by effective hourly return together. Net cash alone would favour whichever route pays more for the bale, regardless of the day consumed. Hourly return alone could hide the importance of total income for a household needing a lump sum. Reporting both measures respects how workers actually judge a sale. A picker may accept a lower hourly return for higher total cash, but that trade-off should be visible rather than buried.\n\nThe review standard for claims is deliberately strict. A claim counts as shown only when the composite arithmetic demonstrates it under stated assumptions. A claim about real applications, real cooperatives or real buyers would require field evidence that this article does not possess. Such claims are therefore framed as questions for contracts, regulators and future research. The method produces thresholds and audit questions, not prevalence estimates.\n\nFinally, the approach mirrors the curricular concern with technology, work and social relations. Students can repeat every calculation with local prices gathered from public notices or classroom discussion. Replacing composite values with observed values would turn the exercise into empirical research requiring consent and care. Until then, the model's virtue is transparency. Every assumption sits on the table, where disagreement can target a number instead of guessing at hidden inputs.\n\nTwo checks guard the arithmetic against internal inconsistency. First, every hourly return must equal net cash divided by declared hours, with rounding only at presentation. Second, every percentage must name its denominator, whether quoted gross, total hours or twenty invented lots. Denominator discipline prevents a common rhetorical trick in platform reporting. A saving quoted against gross value can look larger than the same saving against net income. Readers repeating the audit should preserve those denominators when substituting local values.\n\nThe composite bale also fixes material quality across scenarios, apart from the explicit contamination case. That choice isolates timing and price rules from disputes about sorting skill. Real transactions entangle quality, moisture, colour and bale density with price in complicated ways. Holding quality constant is therefore an analytical simplification, declared rather than hidden. If expiry already reverses the ranking under constant quality, quality disputes would add another layer of settlement risk."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "Results begin with the intermediary baseline, because direct sale must beat something concrete. In Scenario A, 120 kilograms at 1.60 reais per kilogram produce gross value of 192 reais. Transport to the nearby intermediary costs 30 reais, leaving net cash of 162 reais. The working time totals six hours across collection, sorting and delivery. Effective hourly return therefore equals 162 divided by 6, which is 27 reais per hour.\n\nScenario B shows the application promise when the quote survives. The same 120 kilograms at 2.80 reais per kilogram produce gross value of 336 reais. Transport to the distant plant costs 55 reais, leaving net cash of 281 reais. Working time rises to nine hours, including two hours waiting at the gate. Effective hourly return equals 281 divided by 9, approximately 31.22 reais per hour. Honoured direct sale thus beats the intermediary on both net cash and hourly return.\n\nScenario C introduces expiry, and the ranking reverses on the hourly measure. Settlement at 2.10 reais per kilogram yields gross value of 252 reais for the bale. After the same 55 reais of transport, net cash falls to 197 reais. Nine working hours then produce an effective return of approximately 21.89 reais per hour. The picker still receives more total cash than the intermediary route paid. Yet the longer day is rewarded at a lower hourly rate, which is the hidden cost of expiry.\n\nThe expiry tax in Scenario C equals the quoted gross minus the settled gross. That difference is 336 minus 252, exactly 84 reais. Relative to quoted gross, the loss is 84 divided by 336, exactly 25 percent. One quarter of the advertised value disappeared while the picker was working. No bag became lighter during that interval, and no material changed quality. Only the clock moved, and the contract allowed the clock to reprice completed labour.\n\nScenario D adds an eight percent contamination deduction after expiry. Payable weight falls from 120 kilograms to 110.4 kilograms. At 2.10 reais per kilogram, gross value becomes 231.84 reais. Transport of 55 reais leaves net cash of 176.84 reais. Divided by nine hours, effective return drops to approximately 19.65 reais per hour. Deduction and expiry compound each other, because each applies after the picker has already committed the day.\n\nEvidence from cooperative studies helps interpret why such compounding matters beyond arithmetic [4][5]. A cooperative can contest a contamination grade, share transport, or negotiate a longer quote window for aggregated loads. An isolated picker at a gate has weaker options, especially after paying to reach the plant. The choice at that moment is rarely between the settled price and the quoted price. The real choice is between accepting the revised price and carrying the bale home at further cost.\n\nBreak-even analysis turns that power imbalance into a precise threshold. Matching the intermediary hourly return across nine hours requires net cash of 243 reais. Adding transport of 55 reais means gross value must reach 298 reais. Dividing 298 by 120 kilograms gives a break-even settlement price near 2.48 reais per kilogram. Any settlement below that line pays the longer industrial day worse than the shorter intermediary day. The quoted 2.80 clears the line comfortably, while the expired 2.10 falls well beneath it.\n\nSensitivity results show how quickly the advantage drains as settlement price falls. At 1.60 reais per kilogram, the industrial route returns only about 15.22 reais per hour after transport. At 1.90, the return rises to about 19.22 reais per hour, still below the intermediary baseline. At 2.10, the return reaches about 21.89, as Scenario C showed. Only near 2.48 does the route match the baseline, and only the honoured 2.80 exceeds it clearly. Headline price therefore needs a floor, not merely a starting value.\n\nWaiting time deserves separate attention because platforms often treat it as nobody's cost. Two waiting hours inside a nine-hour day represent about 22.2 percent of working time. Removing those two hours from Scenario C would raise the denominator advantage considerably. Net cash of 197 reais across seven hours would equal about 28.14 reais per hour. That counterfactual would beat the intermediary baseline despite expiry. Gate discipline and appointment scheduling are thus income policy, not mere logistics.\n\nThe twenty-lot window exercise extends the same finding from one bale to design choice. With a four-hour expiry window, only 3 of 20 invented lots finish in time, or 15 percent. A six-hour window admits 7 lots, or 35 percent. An eight-hour window admits 11 lots, or 55 percent. Ten hours admit 16 lots, or 80 percent, and twelve hours admit 19 lots, or 95 percent. Window length alone decides how many workers face repricing after committing labour.\n\nThose percentages are composite teaching values, not measured completion rates. Their function is to show the shape of the design problem. A short window transfers market volatility to the party least able to hedge it. A long window asks the buyer to carry price risk for material already promised. Neither allocation is technically inevitable. Contract design chooses the bearer of risk, and sociology should name that choice instead of calling it market weather.\n\nPlatform theory clarifies why the burden lands where it does. Vallas and Schor emphasise that platforms organise markets and govern participation through their architecture [6]. Wood and colleagues show algorithmic control operating alongside experienced autonomy [7]. Kellogg, Valentine and Christin separate control, coordination and evaluation inside algorithmic management [8]. Quote expiry combines all three functions in one timestamp. It coordinates delivery, evaluates punctuality and controls earnings through repricing.\n\nInformation asymmetry completes the mechanism, following Rosenblat and Stark [10]. The picker sees the attractive quote before working, which encourages acceptance. The settlement rule, the likely waiting time and the probability of revision may remain obscure until arrival. That sequence matters because sunk labour weakens refusal. After nine hours and paid transport, rejecting a revised price costs more than rejecting the original offer would have cost. Opacity at the end therefore exploits commitment created at the beginning.\n\nCooperative organisation offers a counter-design rather than nostalgia for intermediaries. Magni and Günther link picker cooperatives to inclusion and self-management [4]. Pereira and Messias connect cooperative organisation with decent work and sustainability goals [5]. Sakamoto and colleagues argue that material sales alone may underpay inclusive collection services [11]. A cooperative negotiating collectively could demand quote windows matched to route times, paid waiting beyond a threshold, and transparent contamination grading. The application would then serve organised labour instead of atomising it.\n\nGender and bodily cost deepen the discussion further. Coelho and colleagues document overload, accidents and social insecurity among women waste pickers [9]. Extra waiting hours are not interchangeable with rest, childcare or safer collection routes. A settlement rule that consumes two unpaid hours may push return travel into darkness or compress care work at home. Effective hourly return captures part of that burden in money terms. It cannot capture fear, fatigue or exposure, which is why numbers need sociological interpretation.\n\nGutberlet and Carenzo insist that waste pickers stand at the heart of inclusive circular economy transitions [12]. Dias similarly refuses to treat pickers as invisible infrastructure [2]. Those positions imply a design test for any recycling application. Does the tool increase picker control over price, time and grading, or does it merely digitise dependence on distant buyers? Expiry windows, waiting payment and appeal rights answer that test more honestly than download counts.\n\nSeveral remedies follow directly from the audit thresholds. First, quotes should remain valid for a window matched to realistic sorting and travel time, with the window shown before acceptance. Second, settlement should never fall below a disclosed floor once the picker has departed with an accepted load. Third, waiting beyond a short grace period should trigger a per-hour payment added to settlement. Fourth, contamination deductions should require photographic evidence and an appeal channel. Fifth, cooperatives should be able to accept quotes collectively for aggregated bales.\n\nEach remedy reallocates a specific risk identified in the scenarios. Longer windows reduce the expiry tax. A settlement floor protects the break-even line near 2.48 reais in the composite case. Paid waiting converts gate delay from picker subsidy into buyer cost. Evidence-based grading limits compounding deductions. Collective acceptance restores bargaining power that individual application sales dissolve. None of these remedies requires abandoning digital coordination.\n\nObjections deserve fair hearing before conclusions harden. Buyers face genuine price volatility in recycled-material markets, and open-ended quotes could expose plants to losses. Intermediaries also provide immediacy, local knowledge and sometimes credit that a distant plant does not offer. Some pickers may prefer higher total cash even at lower hourly return, as Scenario C illustrates. The audit does not forbid that preference. It demands that the trade-off be disclosed before labour is committed, not discovered at the scale.\n\nA further objection concerns composite numbers themselves. Invented prices cannot prove that any real application expires quotes unfairly. That objection is correct, and the article accepts it fully. Composite auditing proves conditional statements of the form: if prices, hours and rules resemble these values, then expiry reverses the hourly ranking. Field research must establish how often such conditions occur. Contract inspection can establish whether floors, windows and waiting payments exist at all.\n\nThe discussion therefore returns to the opening screenshot with new questions. What time does the quote die, and when does the bale realistically arrive? Who pays for the queue at the gate? Which price survives a delayed truck, a traffic jam or a sick child? Can a cooperative sign instead of a lone picker? Those questions convert a marketing claim into an auditable labour arrangement, which is the practical contribution of this analysis.\n\nA municipal angle completes the discussion, because cities benefit from every bale diverted from landfill. Sakamoto and colleagues show that inclusive selective collection creates public value beyond material revenue [9]. If public value exists, public contracts could require settlement floors and paid waiting in subsidised digital platforms. Procurement rules already shape labour conditions in many service chains. Recycling applications seeking municipal partnership should expect similar scrutiny of expiry windows and deduction appeals. Environmental credit should not be earned by transferring market risk onto the poorest worker in the chain."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit quote expiry in waste-picker application sales directly to industry. The method used a declared composite bale, four scenarios, break-even arithmetic and sensitivity checks across settlement prices and expiry windows. Results show that honoured direct sale beats the intermediary route in both net cash and effective hourly return. Expired settlement at the composite price still pays more total cash, yet rewards the longer day at a lower hourly rate. The conclusion is that disintermediation must be judged at settlement, after unpaid waiting and transport have done their work.\n\nThree findings summarise the evidence from the composite model. First, expiry removed exactly 25 percent of quoted gross value in the central scenario. Second, the break-even settlement price sat near 2.48 reais per kilogram, far above the expired price of 2.10. Third, waiting time alone could reverse the hourly ranking, because two unpaid gate hours consumed about 22.2 percent of the working day. Quote expiry, settlement floors and waiting payment therefore belong inside any serious evaluation of recycling platforms.\n\nThe contribution extends beyond one invented bale of mixed plastic. Sociological debates on platform work often examine ratings, surveillance and task allocation, while recycling debates examine recognition and cooperative organisation. Joining those debates through the expiry tax reveals a quieter mechanism of control. A timestamp can govern labour as effectively as a supervisor when repricing follows sunk effort. That mechanism deserves attention wherever workers commit time before final payment is fixed.\n\nPolicy and design implications follow without exaggerating the evidence. Applications should disclose expiry windows before acceptance and match those windows to realistic route times. Settlement floors should protect accepted loads already in transit. Waiting beyond a grace period should be paid, and contamination deductions should carry evidence plus appeal. Cooperatives should hold collective accounts able to negotiate windows, transport and grading for aggregated material. Each measure protects the hourly return that headline prices conceal.\n\nLimits remain explicit at the end, as they were at the beginning. Composite values cannot establish prevalence, and no real picker, cooperative, application or buyer was studied here. Real prices vary by material, city, season and buyer, while real hours vary with distance, health and care obligations. Those variations strengthen rather than weaken the audit framework. Any observed transaction can be inserted into the same ledgers and tested against its own break-even line.\n\nTherefore, the fairest question to ask a direct-sale application is not how high its quoted price climbs. The fair question is how much value survives the journey from notification to settlement, and how many unpaid hours the picker donated along the way. When quote expiry and unpaid waiting erase the direct-sale advantage, the intermediary has not vanished. Dependence has merely moved inside the phone, wearing the respectable clothing of a countdown.\n\nStudents reading this audit can repeat it with prices from their own city, provided observation respects consent and safety. They should record quoted price, expiry window, departure time, arrival time, waiting minutes, deductions and final settlement for each load. They should also record who carried transport cost and whether a cooperative negotiated the sale. Such a ledger would transform the composite thresholds into empirical evidence about real platform design. Until that evidence exists, the composite result stands as a warning and a measurement tool. A higher price on a screen is a promise, and promises to workers should survive the journey to the scale.\n\nThe waste picker at the centre of this analysis deserves the final word in conceptual terms. Recognition as an environmental worker means little if a countdown can confiscate a quarter of quoted value. Decent work requires predictable payment, paid time and a voice in grading disputes [5][11]. Direct sale to industry can support those goals when contracts protect the settlement moment. Designing that protection is the difference between digital inclusion and digital dependence."
+    }
+  ],
+  "slug": "waste-picker-app-quote-expiry-unpaid-waiting-settlement-audit-sociology",
+  "tables": [
+    {
+      "caption": "Declared composite scenarios for one invented 120-kilogram bale of mixed plastic. Prices, transport costs and hours are teaching values, not observed transactions.",
+      "rows": [
+        [
+          "Scenario",
+          "Price (BRL/kg)",
+          "Payable kg",
+          "Gross (BRL)",
+          "Transport (BRL)",
+          "Net (BRL)",
+          "Hours",
+          "Hourly return (BRL/h)"
+        ],
+        [
+          "A Intermediary immediate",
+          "1.60",
+          "120",
+          "192.00",
+          "30",
+          "162.00",
+          "6",
+          "27.00"
+        ],
+        [
+          "B App quote honoured",
+          "2.80",
+          "120",
+          "336.00",
+          "55",
+          "281.00",
+          "9",
+          "31.22"
+        ],
+        [
+          "C App quote expired",
+          "2.10",
+          "120",
+          "252.00",
+          "55",
+          "197.00",
+          "9",
+          "21.89"
+        ],
+        [
+          "D Expired plus 8% deduction",
+          "2.10",
+          "110.4",
+          "231.84",
+          "55",
+          "176.84",
+          "9",
+          "19.65"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared composite inputs stated in the Approach section; no real picker, application or buyer was observed."
+    },
+    {
+      "caption": "Declared composite sensitivity checks. Settlement prices vary for the same invented bale, and twenty invented lots test how expiry-window length changes exposure to repricing.",
+      "rows": [
+        [
+          "Settlement price (BRL/kg)",
+          "Net cash (BRL)",
+          "Hourly return (BRL/h)",
+          "Expiry window (hours)",
+          "Lots inside window (of 20)",
+          "Share inside window"
+        ],
+        [
+          "1.60",
+          "137.00",
+          "15.22",
+          "4",
+          "3",
+          "15%"
+        ],
+        [
+          "1.90",
+          "173.00",
+          "19.22",
+          "6",
+          "7",
+          "35%"
+        ],
+        [
+          "2.10",
+          "197.00",
+          "21.89",
+          "8",
+          "11",
+          "55%"
+        ],
+        [
+          "2.48",
+          "242.60",
+          "26.96",
+          "10",
+          "16",
+          "80%"
+        ],
+        [
+          "2.80",
+          "281.00",
+          "31.22",
+          "12",
+          "19",
+          "95%"
+        ]
+      ],
+      "source": "Author's arithmetic from declared composite inputs; the twenty lots and completion counts are invented teaching values, not measured frequencies."
+    }
+  ],
+  "title": "When the Quote Expires Before the Bale Arrives: Waste-Picker App Settlement, Unpaid Waiting and Direct Sale to Industry"
+}
