@@ -1,0 +1,266 @@
+{
+  "abstract": "The objective of this article is to audit how wet-weather bypass can hide inside an annual treated-sewage share, so that a municipality looks well served on average while a rainy-day remainder of untreated load returns again and again. The approach builds a declared invented composite city, with no real municipality, plant, neighbourhood or resident observed, in which 100 units of sewage load arrive every day, storm inflow raises rainy-day flow to 250 units, treatment capacity is 110 units a day, and 60 of 365 days are rainy. The result shows a split indicator: 90.8 percent of the annual sewage load is treated, yet only 44.0 percent is treated on a rainy day, only 62.7 percent in a wet month with 20 rainy days, and 100 percent in a dry month, while the treated share of total flow volume is a different number again, 81.5 percent. The conclusion is that an annual treated-sewage share is a statement about a calendar, not only about a plant: published alone it converts concentrated rainy-day exposure, which falls on whoever lives downstream of the bypass, into a calm municipal average. The contribution is a small audit protocol that reports annual, rainy-day and wet-month load shares together, with bypass days, bypass volume and the downstream population named beside the headline percentage.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS606",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the composite city, plant, rainy days, flows and downstream neighbourhood are invented teaching constructions declared as such in the text and tables, and no real municipality or resident was observed.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Rainy-day bypass volume = arriving flow - capacity = 250 - 110 = 140 units",
+    "Rainy-day untreated load = 100 x (140 / 250) = 56.0 units; rainy-day treated load share = 44.0 percent",
+    "Annual untreated load = 60 rainy days x 56.0 = 3,360 units; annual treated load share = 1 - 3,360 / 36,500 = 90.8 percent",
+    "Wet-month treated load share = 1 - (20 x 56.0) / 3,000 = 62.7 percent; dry-month share = 100 percent",
+    "Treated volume share = (305 x 100 + 60 x 110) / (305 x 100 + 60 x 250) = 37,100 / 45,500 = 81.5 percent",
+    "Capacity 160: rainy-day untreated load = 100 x (90 / 250) = 36.0; annual treated load share = 1 - 2,160 / 36,500 = 94.1 percent",
+    "First-flush factor 1.5: rainy-day untreated load = 56.0 x 1.5 = 84.0; rainy-day treated share = 16.0 percent; annual share = 86.2 percent"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "treated sewage",
+    "wet-weather bypass",
+    "sanitation inequality",
+    "Brazilian society in data",
+    "rainy-day exposure",
+    "indicator audit"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:11:30Z",
+  "references": [
+    {
+      "authors": "Vaiss, D. P.; Freitas, L. S.; Miranda, F. B. de; Brião, D. S.; Damasceno, S. S.; Azevedo, G. M. G. V. de; Finger-Jardim, F.; Silva Júnior, F. M. R. da",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciências",
+      "source_site": "https://www.scielo.br/",
+      "title": "Regional Inequalities in Basic Sanitation and Public Health Impacts in Brazil's capitals",
+      "url": "https://doi.org/10.1590/0001-3765202620241531",
+      "year": 2026
+    },
+    {
+      "authors": "Misse Filho, M.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://www.scielo.br/",
+      "title": "Racial inequalities in access to sewerage services in Brazilian metropolitan regions",
+      "url": "https://doi.org/10.1590/2236-9996.2026-6571193-en",
+      "year": 2026
+    },
+    {
+      "authors": "Boing, A. F.; Boing, A. C.; Subramanian, S. V.",
+      "database": "scielo",
+      "source": "Cadernos de Saúde Pública",
+      "source_site": "https://www.scielo.br/",
+      "title": "Inequalities in the access to healthy urban structure and housing: an analysis of the Brazilian census data",
+      "url": "https://doi.org/10.1590/0102-311X00233119",
+      "year": 2021
+    },
+    {
+      "authors": "Ianes, J.; Polesel, F.; Cantoni, B.; Remigi, E. U.; Vezzaro, L.; Antonelli, M.",
+      "database": "elsevier",
+      "source": "Journal of Environmental Management",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Modeling an integrated urban wastewater system to assess (micro-)pollutant discharge under dry- and wet-weather: mitigation strategies and climate change scenarios",
+      "url": "https://doi.org/10.1016/j.jenvman.2025.128516",
+      "year": 2026
+    },
+    {
+      "authors": "Brokamp, C.; Beck, A. F.; Muglia, L.; Ryan, P.",
+      "database": "elsevier",
+      "source": "Science of the Total Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Combined sewer overflow events and childhood emergency department visits: A case-crossover study",
+      "url": "https://doi.org/10.1016/j.scitotenv.2017.07.104",
+      "year": 2017
+    },
+    {
+      "authors": "Raupp, L.; Fávaro, T. R.; Cunha, G. M.; Santos, R. V.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Epidemiologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Condições de saneamento e desigualdades de cor/raça no Brasil urbano: uma análise com foco na população indígena com base no Censo Demográfico de 2010",
+      "url": "https://doi.org/10.1590/1980-5497201700010001",
+      "year": 2017
+    },
+    {
+      "authors": "Dias, M. L.; Heller, L.",
+      "database": "scielo",
+      "source": "Revista Katálysis",
+      "source_site": "https://www.scielo.br/",
+      "title": "Capitalismo dependente e saneamento: análise da trajetória da Copasa",
+      "url": "https://doi.org/10.1590/1982-0259.2025.e107314",
+      "year": 2025
+    },
+    {
+      "authors": "Bezerra, F. D. da S.; Silva, A. C. da; Garcia, A. C. de S.; Bezerra, M. A. da S.",
+      "database": "crossref",
+      "source": "Desenvolvimento em Questão",
+      "source_site": "https://doi.org/",
+      "title": "Inequality in access to sanitation services in the Amazon: An analysis of the northern region",
+      "url": "https://doi.org/10.21527/2237-6453.2025.63.16812",
+      "year": 2025
+    },
+    {
+      "authors": "von Sperling, M.",
+      "database": "inter-american development bank",
+      "source": "Inter-American Development Bank Technical Notes",
+      "source_site": "https://publications.iadb.org/",
+      "title": "Urban Wastewater Treatment in Brazil",
+      "url": "https://doi.org/10.18235/0009301",
+      "year": 2016
+    },
+    {
+      "authors": "Ozaki, N.; Yamauchi, T.; Kindaichi, T.; Ohashi, A.",
+      "database": "crossref",
+      "source": "Water Science and Technology",
+      "source_site": "https://doi.org/",
+      "title": "Stormwater inflow loading of polycyclic aromatic hydrocarbons into urban domestic wastewater treatment plant for separate sewer system",
+      "url": "https://doi.org/10.2166/wst.2019.143",
+      "year": 2019
+    },
+    {
+      "authors": "Dunn, F.; Wilson, J.",
+      "database": "crossref",
+      "source": "World Environmental and Water Resources Congress 2018",
+      "source_site": "https://doi.org/",
+      "title": "Disinfection By-Product Formation in Combined Sewer Overflow under Wet Weather Conditions",
+      "url": "https://doi.org/10.1061/9780784481417.006",
+      "year": 2018
+    },
+    {
+      "authors": "Enfinger, K.; Stevens, P.",
+      "database": "crossref",
+      "source": "Pipelines 2014",
+      "source_site": "https://doi.org/",
+      "title": "Rainfall Requirements for Wet Weather Sewer Evaluation",
+      "url": "https://doi.org/10.1061/9780784413692.024",
+      "year": 2014
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A mayor announces that the city now treats 90.8 percent of its collected sewage. The number is printed in a report, repeated in a hearing and placed on a map in which the municipality takes the colour reserved for good coverage. In the same city, on sixty rainy days a year, more than half of that day's sewage load leaves through a bypass without treatment, travelling down the stream that passes the peripheral neighbourhood where rents are cheapest precisely because the stream is there. Both statements can be arithmetically true at once. The problem this article examines is the distance between them, and the question is what kind of social fact an annual treated-sewage share actually is: a measure of a treatment plant, of a calendar of rain, or of the distribution of exposure among the people who live with the water afterwards?\n\nThe question matters in Brazil because sanitation indicators already carry a known geography of inequality before any rain falls. Regional comparisons of Brazilian capitals show pronounced disparities in sewerage coverage, with Northern and Northeastern capitals combining the lowest coverage with the highest rates of disease related to inadequate environmental sanitation, while Southern and Southeastern capitals show better sanitation and health indicators (Vaiss et al., 2026) [1]. A map of treated sewage by municipality therefore tends to concentrate its reassuring colours in the Southeast and South, exactly as the catalogue variant behind this article describes. Yet the municipal colour is an average over a territory and over a year, and both averagings can hide the people for whom the service fails. Metropolitan census analysis shows that sewerage coverage improved between 2010 and 2022 while a robust racial disparity persisted across every variable examined, perpetuating historical environmental injustices inside cities whose averages were rising (Misse Filho, 2026) [2]. If inequality can survive inside a rising average across space, it can also survive inside a rising average across time, and rainy days are the time in which a sewer system is most likely to hand its failure to somebody downstream.\n\nHousehold-level census evidence points in the same direction. In the 2010 Brazilian census, about a third of households had no sewage collection system, and families headed by Black, Indigenous or brown householders, together with census tracts where most residents were Black and incomes were low, had systematically poorer sanitation and urban structure, including storm drains (Boing, Boing and Subramanian, 2021) [3]. The storm drain in that list is not a decorative detail. Where drainage is poor, rain enters houses, streets and sewers together; where sewers receive stormwater through cracks, illegal connections and flooded manholes, rain also enters the treatment plant as a hydraulic shock. Integrated urban wastewater research describes the resulting mechanism plainly: during wet weather, combined sewer overflows and treatment-plant bypass release untreated wastewater because conveyance and plant capacity are exceeded (Ianes et al., 2026) [4]. The sociology begins where the hydraulics ends, because the untreated fraction does not fall on the city in general. It falls on a receiving water, at a place, on the days when the sky is already making life harder for the households with the weakest drainage.\n\nThere is also evidence that overflow events are not merely an engineering embarrassment. A case-crossover study of combined sewer overflow events found elevated gastrointestinal emergency department visits among children living near overflow sites in the days after events (Brokamp et al., 2017) [5]. That study belongs to another country and another sewer tradition, and this article does not transfer its risk estimate to Brazil. It is cited for a narrower point: the timing and location of an overflow are part of its social meaning, so an indicator that dissolves timing and location into an annual municipal percentage is discarding exactly the dimensions along which harm is organised. A percentage can be correct and still be an instrument of invisibility.\n\nThis article therefore performs a deliberately small audit. It invents a composite city, declares every assumption, and computes what three honest indicators say about the same system: the annual share of sewage load treated, the rainy-day share, and the wet-month share, together with the treated share of total flow volume, which is a fourth number often confused with the first. The invented scenario is not a disguised real case and estimates nothing about any actual Brazilian municipality. Its purpose is to isolate the arithmetic of averaging, in the same way a thought experiment isolates a mechanism, so that readers, students and public managers can see how much rainy-day failure a respectable annual percentage can contain. The contribution claimed here is modest and specific: a novel way of reading a familiar indicator, an original audit protocol for publishing it without the rainy-day remainder disappearing, and a worked example in which every number can be checked with a pocket calculator. The article extends indicator criticism from the denominator, where sociologists usually look, to the calendar, where they look less often.\n\nThree cautions frame everything that follows. First, bypass is sometimes the least bad option in an emergency, protecting houses from sewage flooding and the biological process of the plant from destruction; auditing its visibility is not the same as demanding that it never happen. Second, dilution is real: bypassed flow on a rainy day is mostly rainwater, so volume shares and load shares tell different stories and neither should be quoted as the other. Third, the composite city is invented, so its percentages are teaching numbers, while the inequality literature cited around it is real and is what gives the arithmetic its social weight. With those cautions stated, the audit can proceed.\n\nThe stakes are visible in the way sanitation success is usually narrated. A rising treated share is presented as a city becoming modern, and the neighbourhood beside the receiving stream is asked to wait for the average to reach it. Yet census evidence shows that the wait is not randomly assigned: households headed by Black, Indigenous or brown people and tracts with low income and majority-Black composition carry poorer sanitation and drainage together (Boing, Boing and Subramanian, 2021) [3]. When rain then converts a treatment shortfall into a discharge, the same households meet the failure in its most concentrated form, at the moment when streets, houses and streams are already under stress. Naming that concentration is the first step toward counting it, and counting it is the first step toward refusing to call it weather."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sanitation is one of the clearest cases in which a technical network distributes a social good. A sewer either passes a street or it does not; a household either connects or improvises; a stream either receives treated effluent or receives whatever the city could not hold. Brazilian research has repeatedly shown that these either-or outcomes are patterned by region, race, income and schooling rather than scattered at random. Census analysis focused on Indigenous households found sewerage the most precarious of the sanitation services examined and Indigenous-headed households disadvantaged relative to other colour or race categories across urban Brazil (Raupp et al., 2017) [6]. Metropolitan analysis two census rounds later still finds sewerage distributed along the racial composition of territories, with open sewage in the surroundings and discharge into rudimentary pits, ditches and water bodies marking the same side of the city (Misse Filho, 2026) [2]. The theoretical point is that infrastructure is a slow, concrete form of stratification: it converts past political choices about where to invest into present daily exposure, and it does so with an appearance of neutral engineering.\n\nThe political economy of that investment has its own literature. A critical history of a large Brazilian sanitation company argues that financialisation subordinates universalisation to the requirements of financial valorisation, so that the human rights to water and sanitation are conditioned by structural mediations rather than delivered by technical progress alone (Dias and Heller, 2025) [7]. Regional studies of the Amazon similarly find precarious sanitation in all services, with inequalities most pronounced among groups with lower schooling and income and among Black, brown and Indigenous people (Bezerra et al., 2025) [8]. Read together, these works warn against treating a coverage percentage as a purely technical achievement. The percentage is the visible tip of decisions about whose neighbourhood was worth a trunk sewer, whose stream was acceptable as a receiving body, and whose rainy season was planned for. An audit of the indicator is therefore also an audit of the decisions the indicator summarises and conceals.\n\nOn the technical side, the Brazilian treatment stock itself is heterogeneous. A survey of urban wastewater treatment in Brazil described around 2,800 treatment plants, with configurations ranging from pond systems to upflow anaerobic sludge blanket reactors and activated sludge, and found actual performance highly variable and usually inferior to values reported in the technical literature (von Sperling, 2016) [9]. That variability matters for indicator reading in two ways. First, a plant counted as treating sewage may remove very different fractions of load from its neighbour, so a binary treated-or-not classification already simplifies. Second, hydraulic capacity and biological capacity are different constraints: a plant can pass a large flow while treating it badly, or protect its biology by bypassing part of the flow. Wet weather forces the choice. Stormwater inflow into a separate sewer system has been shown to carry its own pollutant load into a domestic wastewater treatment plant, changing what arrives at the gate on rainy days (Ozaki et al., 2019) [10]. Even systems designed to keep rain and sewage apart, as Brazilian systems generally are, receive rain through infiltration, inflow and cross-connections, so the rainy-day problem is not limited to old combined sewers in other countries.\n\nThe overflow literature adds the vocabulary of events. Combined sewer overflow under wet weather conditions has been studied for the disinfection by-products formed in the discharged mixture, a reminder that bypassed flow is a chemical as well as a biological event (Dunn and Wilson, 2018) [11]. Rainfall requirements for wet-weather sewer evaluation show that how much rain, of what intensity and duration, is needed before a system can even be judged is itself a methodological decision (Enfinger and Stevens, 2014) [12]. Integrated modelling of an urban wastewater system under dry and wet weather, including climate scenarios, finds that overflows and plant bypass are the pathways through which untreated wastewater reaches the environment when capacity is exceeded, and that mitigation performance depends on how much of the catchment is retrofitted (Ianes et al., 2026) [4]. For the sociologist, the shared lesson is that failure is episodic. A system can be adequate for most hours of the year and inadequate in a concentrated set of hours that coincide with flooded streets, interrupted transport and the days when poor households can least absorb another problem.\n\nEpisodic failure interacts with indicator design in a predictable way. Annual percentages weight every day by its load, so sixty bad days are diluted by three hundred and five good ones. Municipal percentages weight every neighbourhood by its population, so a downstream district is diluted by districts upstream that never see the bypass. Volume percentages weight rainwater and sewage equally, so dilution by storm flow makes treatment look worse in volume terms even when the load story is better, or, if bypass volume is excluded from the denominator altogether, makes treatment look perfect by construction. Each of these is a defensible statistic for some purpose. The theoretical claim of this article is that publishing only the first, at municipal scale, is a choice with distributive consequences: it defines the relevant public as the average resident on the average day, a person who does not exist, and it defines the downstream resident on the rainy day as an anecdote. Environmental justice begins, methodologically, by refusing that definition and asking which resident, on which day, the indicator is about.\n\nA final theoretical distinction separates connection, collection and treatment, three words often compressed into one coverage figure. A household can be connected to a network whose collected sewage is discharged untreated; sewage can be collected and reach a plant that bypasses it under rain; effluent can be treated to a standard that still leaves a load. The catalogue variant behind this article, a map of treated sewage concentrated in the Southeast and South, sits at the end of that chain, which is why its rainy-day remainder is worth auditing: it is the most favourable indicator in the family, the one most likely to be quoted as success, and therefore the one whose hidden remainder matters most. The approach below keeps the chain intact by following load, not households, and by refusing to let the calendar average the remainder away.\n\nA related distinction separates the stock of infrastructure from the flow of service. Maps usually display stock: networks built, plants inaugurated, households connected. Residents experience flow: whether the toilet flushes away, whether the stream is usable, whether the rainy week brings sewage into the street. Stock indicators improve monotonically as concrete accumulates, which makes them attractive for reporting, while flow indicators can deteriorate on a single rainy day in a city whose stock has never been larger. The gap between stock and flow is where episodic failure lives, and it is systematically wider for households whose connection was last, whose drainage is weakest and whose receiving water was chosen as the city's outlet (Raupp et al., 2017; Bezerra et al., 2025) [6][8]. An indicator family that reports only stock and annual flow averages will therefore always flatter the system relative to the experience of its most exposed users."
+    },
+    {
+      "title": "Approach",
+      "text": "The approach is a declared invented composite, built for arithmetic transparency rather than realism. No real municipality, treatment plant, stream, neighbourhood or resident was observed, sampled or estimated, and no number in this section describes Brazil. The composite city generates 100 units of sewage load every day of a 365-day year, where a unit is an abstract load-equivalent volume at dry-weather concentration, chosen so that percentages can be read directly. On 305 dry days, flow arriving at the plant is exactly those 100 units. On 60 rainy days, storm inflow and infiltration add 150 units of rainwater, so arriving flow is 250 units with the same 100 units of sewage load diluted inside it. The plant can treat 110 units of flow a day, slightly above dry-weather flow, a common design posture in which a modest hydraulic margin exists but nothing like rainy-day flow can be passed through the process. Whatever cannot be treated bypasses the plant as mixed flow and reaches the receiving stream.\n\nThe audit then applies four definitions, stated here as criteria so that any reader can replicate the procedure. First, the annual treated load share is treated sewage load over the year divided by generated sewage load over the year. Second, the rainy-day treated load share applies the same ratio within a single rainy day. Third, the wet-month treated load share applies it within a 30-day month containing 20 rainy days, a plausible concentration of the rainy season rather than a claim about any climate. Fourth, the treated volume share divides treated flow volume by total arriving flow volume, rainwater included, which is the number produced when flow meters rather than load estimates drive the indicator. A fifth, deliberately defective definition is computed for contrast: treated flow divided by flow that reached the plant process, excluding bypass from the denominator, which must equal 100 percent by construction and shows how an indicator can be made tautological.\n\nTwo assumptions govern the load arithmetic and are flagged as the points where reality would complicate the picture. The base case assumes perfect mixing, so the bypassed fraction of flow carries the same fraction of the day's sewage load; if 140 of 250 units bypass, then 56 percent of the load bypasses. A sensitivity case replaces perfect mixing with a first-flush factor of 1.5, representing sediment resuspension and the early, dirtier part of the storm, so the bypass carries one and a half times its volumetric share of load. The second assumption is that treatment removes the load it receives; in reality removal is partial and variable, as Brazilian plant performance surveys emphasise (von Sperling, 2016) [9], so the composite flatters the plant and the rainy-day remainder found here is, if anything, understated. Both assumptions are conservative in the same direction, which is the right direction for an audit whose claim is that the remainder is large.\n\nThe procedure has five steps. Step one computes dry-day and rainy-day balances separately, because averaging before computing is the error under examination. Step two aggregates to the year and to the wet month, keeping load and volume accounts apart. Step three computes the defective denominator for contrast. Step four runs sensitivity cases: capacity raised from 110 to 160 units a day; storm inflow halved from 150 to 75 units a day, representing sewer separation, rehabilitation and disconnection of roof drainage; rainy days increased from 60 to 90, representing a wetter regime or a more honest rain gauge; and the first-flush factor applied. Step five translates the arithmetic into a publication protocol, specifying which fields a bulletin must show so that the remainder cannot hide. Selection of literature followed a simple inclusion rule: real, verifiable studies of Brazilian sanitation inequality or of wet-weather overflow and bypass, each cited where its finding is used, with exclusion of any source whose bibliographic identity could not be confirmed. Data sources for the composite are the assumptions above and nothing else; the analysis is deterministic arithmetic, reported to one decimal place, and every result can be reproduced from the equations and tables without software.\n\nThe method has clear limits, declared before the results so they cannot be mistaken for discoveries. It says nothing about pathogen concentration, receiving-water dilution, distance to the first downstream household, or the health dose that Brokamp et al. (2017) [5] measured in their setting. It treats all rainy days as identical, although rainfall intensity and duration govern real overflow behaviour (Enfinger and Stevens, 2014) [12]. It assumes the bypass is the only failure, ignoring pumping-station outages, power cuts and the open-sewage surroundings that census research records in poorer territories (Misse Filho, 2026) [2]. These limits are acceptable because the object of study is not a city but an indicator: the question is how much episodic failure an annual percentage can contain under transparent assumptions, and for that question a simple composite is the correct instrument, provided its invented status is never allowed to blur.\n\nOne further design choice deserves explicit statement because it determines what the audit can and cannot show. The composite holds population, generated load and network extent constant, so every change in the indicators comes from rain, capacity or definition, never from growth or new connections. Real municipalities change all of these at once, which is precisely why their published percentages are hard to interpret: a falling treated share may mean a wetter year, a growing connected population whose load arrived before the plant expansion, or genuine deterioration. By freezing everything except the calendar and the denominator, the composite isolates the interpretive problem in its pure form. Readers who wish to apply the protocol to a real bulletin should therefore demand the same separation in reporting: load generated, load collected, load treated, bypass volume and events, and rainfall, each as its own series, so that weather, growth and performance are not compressed into one moving percentage whose movement nobody can explain (Enfinger and Stevens, 2014) [12]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results begin with the two days that the annual average will later blend. On a dry day the plant receives 100 units, treats all 100, and the treated load share is 100 percent. On a rainy day it receives 250 units, treats 110, and bypasses 140 units of mixed flow. Under perfect mixing the bypass carries 140 divided by 250, that is 56 percent, of the day's sewage load, so the rainy-day treated load share is 44.0 percent and 56 units of load reach the stream untreated. Nothing exotic has happened: no breakdown, no negligence, only rain arriving at a plant sized for dry weather plus a margin. Yet the service experienced downstream on that day is closer to half treatment than to the headline figure the city will publish.\n\nAggregating to the year produces the headline. Generated load is 36,500 units. Untreated load is 60 rainy days times 56 units, equal to 3,360 units. Treated load is therefore 33,140 units and the annual treated load share is 90.8 percent. This is the number that colours the map. It is also, in a precise sense, a statement about the calendar: 60 days, 16.4 percent of the year, contain 100 percent of the untreated load, and the remaining 305 days contain none. The wet month tells the story the year conceals. In a 30-day month with 20 rainy days, generated load is 3,000 units, untreated load is 1,120 units, and the treated share falls to 62.7 percent, while a dry month sits at 100 percent. The gap between the annual figure and the wet-month figure is 28.1 percentage points, produced entirely by the concentration of rain in time. A resident who judges the service by the month in which the stream smells, the street floods and children are kept from the water is not misreading the indicator; the indicator is misdescribing the resident's month.\n\nThe volume account adds a second, opposite distortion. Total arriving flow over the year is 305 times 100 plus 60 times 250, equal to 45,500 units. Treated volume is 305 times 100 plus 60 times 110, equal to 37,100 units, so the treated volume share is 81.5 percent, lower than the load share because rainwater inflates the denominator. A utility reporting volume looks worse than a utility reporting load, although both describe the same plant on the same days, and a critic quoting volume against a mayor quoting load will talk past the mayor without either lying. Worse is the defective denominator: if bypassed flow is excluded and only flow entering the process is counted, treated share is 37,100 over 37,100, exactly 100 percent, a tautology that has appeared in real reporting whenever the boundary of the system is drawn at the plant gate rather than at the household. The audit's first finding is therefore that the family of treated-sewage percentages contains at least four honest numbers, 100, 90.8, 81.5 and 44.0 percent, plus one dishonest one, and that public argument usually selects among them without naming the selection.\n\nSensitivity cases show which levers move which number. Raising capacity from 110 to 160 units a day cuts rainy-day bypass to 90 units, untreated load to 36 units a day, and lifts the annual treated load share to 94.1 percent and the rainy-day share to 64.0 percent. Halving storm inflow from 150 to 75 units, through separation and rehabilitation, produces a similar annual figure, 93.9 percent, with a rainy-day share of 62.9 percent, because the plant then bypasses only 65 of 175 units. The two investments look equivalent in the annual account and nearly equivalent on the rainy day, which is useful information for a manager choosing between concrete at the plant and work in the streets. Integrated modelling in the literature likewise finds that source control and end-of-pipe storage trade off against each other depending on how much of the catchment is retrofitted (Ianes et al., 2026) [4]. What neither investment does, at these sizes, is abolish the remainder: a rainy day still delivers roughly a third of the load untreated, and the wet month still falls far below the annual headline.\n\nThe adverse sensitivities are more instructive. If rainy days rise from 60 to 90, with everything else unchanged, untreated load becomes 5,040 units and the annual treated share falls to 86.2 percent, although the plant, the network and the population have not changed at all; only the weather has. An indicator that can lose 4.6 percentage points to rainfall frequency alone will punish wet municipalities and reward dry ones in any league table, confounding climate with competence. If the first-flush factor of 1.5 applies, so bypassed flow is dirtier than the daily average mixture, untreated load on a rainy day rises to 84 units, the rainy-day treated share collapses to 16.0 percent, and the annual share again falls to 86.2 percent. Sediment resuspension during wet weather is a documented mechanism in overflow research, and stormwater inflow carries its own pollutant load into plants (Ozaki et al., 2019) [10], so the perfect-mixing base case should be read as a floor for the remainder, not a central estimate. The disinfection by-products formed in overflow mixtures add a further reason to treat bypass composition, not only bypass volume, as a reporting field (Dunn and Wilson, 2018) [11].\n\nThe sociological discussion starts from the observation that the remainder has an address. Bypassed load enters a receiving water at a point, and the population that lives with that water, fishes in it, crosses it, or draws from it is rarely the population whose neighbourhoods were connected first. Brazilian evidence shows sanitation disadvantage concentrated by race, income and region at every scale examined, from Indigenous households in urban census data (Raupp et al., 2017) [6] to metropolitan territories sorted by racial composition (Misse Filho, 2026) [2] to Amazonian municipalities where deficits deepen as schooling and income fall (Bezerra et al., 2025) [8]. A rainy-day remainder discharged upstream of a peripheral district therefore lands on ground already prepared by that stratification. The annual percentage, by contrast, distributes the remainder evenly over all residents and all days, an egalitarian fiction. This is the sense in which indicator design is a distributive act: it decides whether concentrated exposure appears as a fact requiring remedy or dissolves into an average requiring applause.\n\nIt also decides what kind of remedy looks rational. Under the annual indicator, the cheapest path to a higher percentage may be connecting more households in dry, easy districts, since each new connection adds treated load on 305 dry days and the rainy remainder is already diluted. Under a rainy-day indicator, the rational investments are storage, separation, rehabilitation of infiltrated pipes and capacity at the specific plants whose bypass reaches inhabited water. The political economy literature warns that investment follows valorisation unless rights are enforced against it (Dias and Heller, 2025) [7]; indicator choice is one of the quiet mechanisms through which that following happens, because managers optimise what is published. Publishing the rainy-day share beside the annual share does not build a single sewer, but it changes which sewer looks necessary.\n\nThe proposed publication protocol is therefore the practical output of the audit. A municipal bulletin should report, together: the annual treated load share; the rainy-day treated load share or, where load cannot be estimated, bypass days and bypass volume; the wettest-month treated share; the treated volume share, labelled as volume; the number of bypass events and their total duration; and the population living downstream of each bypass point within a stated distance. Exposure then has a denominator of people and not only of flow. Rainfall in the period should be printed beside the percentages, following the lesson that wet-weather evaluation depends on the rain that actually fell (Enfinger and Stevens, 2014) [12], and regional comparisons should be read against the known geography of coverage rather than as a simple ranking of virtue (Vaiss et al., 2026) [1]. None of these fields requires new science; flow meters, rain gauges and census tracts already exist. What they require is the decision that the downstream resident on the rainy day is part of the public the indicator serves, which is a sociological decision before it is a technical one.\n\nTwo objections deserve direct answers. The first says the composite is invented, so nothing follows for real cities. The reply is that the arithmetic of averaging is not invented: any system with episodic failure concentrated in a minority of days will show the same qualitative split, and the composite merely sizes it under declared assumptions that readers can vary. The second objection says bypass protects homes and plants, so highlighting it is unfair to operators. The reply is that the protocol reports bypass, it does not forbid it; a city that bypasses rarely, briefly and into uninhabited water will look good under the protocol, and a city that bypasses often into a peripheral district will finally have to say so in numbers. Fairness to operators and visibility for downstream residents are compatible, and both are served by replacing a single calm percentage with the small set of numbers that describe the year as it was actually lived, dry days and rainy days together.\n\nThere is a classroom use for this audit that fits the curricular setting from which the theme was drawn. Students can be given the composite assumptions and asked to compute the four percentages before being shown the headline, then asked which number they would publish if they were the mayor, the plant operator, the downstream resident and the public prosecutor. The exercise teaches that indicator choice is an argument about whose experience counts, using arithmetic simple enough that the argument cannot hide behind technique. It also connects the geography of the map, treated sewage concentrated in the Southeast and South (Vaiss et al., 2026) [1], with the sociology of the territory inside each coloured municipality (Misse Filho, 2026) [2]. A student who has computed a rainy-day remainder once will read every future coverage map with a new question ready: treated for whom, on which days, and where does the rest go when it rains? That question, carried into adult citizenship, is worth more than the percentage that provoked it."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit how wet-weather bypass hides inside an annual treated-sewage share. The approach was a declared invented composite city in which 100 units of sewage load arrive daily, rainy-day flow rises to 250 units, capacity is 110 units a day and 60 of 365 days are rainy. The result is a split indicator: 90.8 percent of annual sewage load treated, 81.5 percent of flow volume treated, 62.7 percent treated in a wet month and only 44.0 percent on a rainy day, with all untreated load concentrated in 16.4 percent of the year. Capacity expansion and storm-inflow reduction each lift the annual share to about 94 percent without abolishing the rainy-day remainder, while more rainy days or first-flush loading pull the annual share down to 86.2 percent without any change in the plant. The conclusion follows directly: an annual treated-sewage share is a statement about a calendar and a territory as much as about a treatment plant, and published alone it converts concentrated rainy-day exposure downstream into a calm municipal average.\n\nThe contribution is a small, replicable audit protocol: report annual, rainy-day and wet-month load shares together, label volume shares as volume, count bypass days, events and volume, print the rainfall of the period, and name the downstream population beside the headline percentage. Brazilian sanitation inequality is documented by region, race, income and territory (Vaiss et al., 2026; Misse Filho, 2026; Boing, Boing and Subramanian, 2021) [1][2][3], and wet-weather bypass is a documented pathway of untreated discharge when capacity is exceeded (Ianes et al., 2026) [4]. Joining those two literatures through the arithmetic of averaging shows that the rainy-day remainder is where they meet: the days the system fails are the days, and the places, where inequality is already deepest. A map that colours a municipality by its annual percentage should therefore be required to show, in the same legend, what happens there when it rains. Until it does, the most favourable sanitation indicator in the family will keep telling the truth about the year and misleading everyone about the rainy day.\n\nThe limits of the exercise should be repeated at the end so that its conclusion is not borrowed for purposes it cannot serve. The composite city is invented; its 90.8 percent headline and 44.0 percent rainy day describe no real municipality, and no ranking, sanction or investment decision should be based on them. What transfers to a real system is the structure of the split, not its size: wherever failure is episodic and concentrated in rainy periods, an annual average will dilute it, a volume share will differ from a load share, and a denominator drawn at the plant gate will flatter the operator. The size of the remainder in any real city is an empirical question answerable with flow meters, rain gauges, bypass logs and census tracts, and the protocol proposed here is a request that those already-existing records be published together. Future work could apply the protocol to a real bulletin series, compare municipalities with similar rainfall, and test whether rainy-day reporting changes investment choices toward storage, separation and the plants whose bypass reaches inhabited water. Until then, the honest summary of the present audit is narrow and firm: the annual treated-sewage share, quoted alone, is an incomplete truth, and its rainy-day remainder is a social fact with an address, a calendar and a population that deserves to appear in the same table as the headline."
+    }
+  ],
+  "slug": "treated-sewage-wet-weather-bypass-rainy-day-load-share-audit-sociology",
+  "tables": [
+    {
+      "caption": "Treated-sewage indicators in the declared invented composite: 100 units of sewage load a day, 60 rainy days with flow of 250 units, capacity 110 units a day. Counts are arithmetic from invented teaching assumptions, not observed cases.",
+      "rows": [
+        [
+          "Indicator",
+          "Untreated load",
+          "Treated share",
+          "What it describes"
+        ],
+        [
+          "Dry day",
+          "0 units",
+          "100.0 percent",
+          "Service on 305 days of the year"
+        ],
+        [
+          "Rainy day",
+          "56.0 units",
+          "44.0 percent",
+          "Service on 60 days, downstream of the bypass"
+        ],
+        [
+          "Wet month, 20 rainy days",
+          "1,120 units",
+          "62.7 percent",
+          "The month residents judge the stream by"
+        ],
+        [
+          "Whole year, load basis",
+          "3,360 units",
+          "90.8 percent",
+          "The headline that colours the map"
+        ],
+        [
+          "Whole year, volume basis",
+          "8,400 units of flow",
+          "81.5 percent",
+          "Flow treated, rainwater in the denominator"
+        ],
+        [
+          "Bypass excluded from denominator",
+          "not counted",
+          "100.0 percent",
+          "Tautology: only flow entering the process counted"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real municipality, plant or resident was observed."
+    },
+    {
+      "caption": "Sensitivity of the invented composite to capacity, storm inflow, rainy days and first-flush loading. Each row changes one assumption from the base case; values are teaching arithmetic, not forecasts for any real system.",
+      "rows": [
+        [
+          "Case",
+          "Rainy-day untreated load",
+          "Rainy-day treated share",
+          "Annual treated load share"
+        ],
+        [
+          "Base case",
+          "56.0 units",
+          "44.0 percent",
+          "90.8 percent"
+        ],
+        [
+          "Capacity 160 units a day",
+          "36.0 units",
+          "64.0 percent",
+          "94.1 percent"
+        ],
+        [
+          "Storm inflow halved to 75 units",
+          "37.1 units",
+          "62.9 percent",
+          "93.9 percent"
+        ],
+        [
+          "Rainy days rise from 60 to 90",
+          "56.0 units",
+          "44.0 percent",
+          "86.2 percent"
+        ],
+        [
+          "First-flush factor 1.5",
+          "84.0 units",
+          "16.0 percent",
+          "86.2 percent"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite and sensitivity cases stated in the Approach."
+    }
+  ],
+  "title": "The Rainy-Day Remainder: Wet-Weather Bypass Hidden Inside an Annual Treated-Sewage Share"
+}
