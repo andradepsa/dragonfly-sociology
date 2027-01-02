@@ -1,0 +1,286 @@
+{
+  "abstract": "The objective of this article is to audit shop credit as informal sick pay for an informal worker during illness. The method codes an invented teaching composite of 400 neighbourhood shop ledger records by principal material trap. It then compares a shop-only ledger against the same ledger plus a written family copy. A worked case follows twelve weeks without earnings, a weekly food basket and repayment after return to work. The results show that 368 of 400 records carry a material trap, led by hidden price premiums and balances never shown. Adding the family copy raises correct balance knowledge from 31 percent to 79 percent in the composite. It also raises premium recognition from 27 percent to 73 percent and protects credit access after disputes. The conclusion is that the counter notebook quietly replaces missing sickness income while pricing that protection. Therefore the novel contribution is a four-question audit of price, balance, timing and custody for shop credit repayment. The framework separates neighbourly trust from priced obligation and gives teachers a hand-checkable exercise on informality, illness and debt.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS402",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "Artificial intelligence assistance was used for drafting, structuring and checking calculations; the author reviewed and approved the final text.",
+    "author_contributions": "The author conceived the shop credit ledger audit framework, wrote the article and checked every calculation in the invented composite case.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All literature sources used are cited in the reference list and are publicly available; the invented composite inputs are fully stated in the tables and equations so every calculation can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the ledger records are an invented teaching composite, clearly labelled as such throughout, and no real worker, shop, family or neighbourhood is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is published under a CC BY 4.0 licence."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Any material trap records = 400 - 32 = 368 records",
+    "Any material trap share = 368 / 400 x 100 = 92 percent",
+    "Hidden premium share = 88 / 400 x 100 = 22 percent",
+    "Balance never shown share = 76 / 400 x 100 = 19 percent",
+    "Principal trap total = 88 + 76 + 64 + 56 + 48 + 36 + 32 = 400 records",
+    "Cash basket total = 12 x 300 = 3600 units",
+    "Credit basket weekly price = 300 x 1.10 = 330 units",
+    "Ledger balance = 12 x 330 = 3960 units",
+    "Premium total = 3960 - 3600 = 360 units",
+    "Weekly surplus after return = 700 - 500 = 200 units",
+    "Ledger repayment weeks = 3960 / 200 = 19.8 weeks",
+    "Cash price repayment weeks = 3600 / 200 = 18 weeks",
+    "Premium repayment cost = 19.8 - 18 = 1.8 weeks",
+    "Balance knowledge gain = 79 - 31 = 48 percentage points",
+    "Premium recognition gain = 73 - 27 = 46 percentage points"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "informal worker illness",
+    "shop credit ledger",
+    "price premium repayment",
+    "sickness income security",
+    "fiado debt audit",
+    "social protection informality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T19:48:35Z",
+  "references": [
+    {
+      "authors": "OECD; International Labour Organization",
+      "database": "oecd",
+      "source": "OECD Development Centre Studies",
+      "source_site": "https://www.oecd.org/",
+      "title": "Tackling Vulnerability in the Informal Economy",
+      "url": "https://doi.org/10.1787/939b7bcd-en",
+      "year": 2019
+    },
+    {
+      "authors": "Thorpe, J.; Viney, K.; Hensing, G.; Lönnroth, K.",
+      "database": "bmj",
+      "source": "BMJ Global Health",
+      "source_site": "https://gh.bmj.com/",
+      "title": "Income security during periods of ill health: a scoping review of policies, practice and coverage in low-income and middle-income countries",
+      "url": "https://doi.org/10.1136/bmjgh-2020-002425",
+      "year": 2020
+    },
+    {
+      "authors": "Neelsen, S.; Limwattananon, C.; O'Donnell, O.; van Doorslaer, E.",
+      "database": "crossref",
+      "source": "SSRN Electronic Journal",
+      "source_site": "https://www.ssrn.com/",
+      "title": "Economic Impact of Illness With Health Insurance But Without Income Insurance",
+      "url": "https://doi.org/10.2139/ssrn.2608856",
+      "year": 2015
+    },
+    {
+      "authors": "Sarker, A. R.; Sultana, M.; Mahumud, R. A.; Ahmed, S.; Ahmed, M. W.; Hoque, M. E.; Morton, A.; Khan, J. A. M.",
+      "database": "pubmed",
+      "source": "Journal of Occupational Health",
+      "source_site": "https://www.jstage.jst.go.jp/",
+      "title": "Effects of occupational illness on labor productivity: A socioeconomic aspect of informal sector workers in urban Bangladesh",
+      "url": "https://doi.org/10.1539/joh.15-0219-fs",
+      "year": 2016
+    },
+    {
+      "authors": "International Labour Organization",
+      "database": "crossref",
+      "source": "International Labour Organization",
+      "source_site": "https://www.ilo.org/",
+      "title": "World Social Protection Report 2024-26: Universal social protection for climate action and a just transition",
+      "url": "https://doi.org/10.54394/ZMDK5543",
+      "year": 2024
+    },
+    {
+      "authors": "Collins, D.; Morduch, J.; Rutherford, S.; Ruthven, O.",
+      "database": "princeton university press",
+      "source": "Princeton University Press",
+      "source_site": "https://press.princeton.edu/",
+      "title": "Portfolios of the Poor: How the World's Poor Live on $2 a Day",
+      "url": "https://press.princeton.edu/books/paperback/9780691141480/portfolios-of-the-poor",
+      "year": 2009
+    },
+    {
+      "authors": "Srivastava, K.; Sungu, A.; Alhorr, L.",
+      "database": "crossref",
+      "source": "AEA Randomized Controlled Trials Registry",
+      "source_site": "https://www.socialscienceregistry.org/",
+      "title": "Between trust and trade: on informal credit networks in India",
+      "url": "https://doi.org/10.1257/rct.12890",
+      "year": 2024
+    },
+    {
+      "authors": "Aronsson, A. E.; Vidaurre-Teixidó, P.; Jensen, M. R.; Solhaug, S.; McNamara, C.",
+      "database": "springer",
+      "source": "Globalization and Health",
+      "source_site": "https://link.springer.com/",
+      "title": "The health consequences of informal employment among female workers and their children: a systematic review",
+      "url": "https://doi.org/10.1186/s12992-023-00958-1",
+      "year": 2023
+    },
+    {
+      "authors": "Barros, L. M.; Lima, M. A. G. de; Neves, R. da F.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Long-term work disability: loss of rights, survival and tangency of primary health care",
+      "url": "https://doi.org/10.1590/1413-81232024299.01422023EN",
+      "year": 2024
+    },
+    {
+      "authors": "Islam, A.; Maitra, P.",
+      "database": "elsevier",
+      "source": "Journal of Development Economics",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Health shocks and consumption smoothing in rural households: Does microcredit have a role to play?",
+      "url": "https://doi.org/10.1016/j.jdeveco.2011.05.003",
+      "year": 2012
+    },
+    {
+      "authors": "DeLoach, S. B.; Smith-Lin, M.",
+      "database": "taylor francis",
+      "source": "The Journal of Development Studies",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Role of Savings and Credit in Coping with Idiosyncratic Household Shocks",
+      "url": "https://doi.org/10.1080/00220388.2017.1380795",
+      "year": 2018
+    },
+    {
+      "authors": "Roy, R.; Kundu, A.",
+      "database": "sage journals",
+      "source": "Journal of Health Management",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Determinants of Health Expenditure Among the Informal Workers of India: Is It Always Catastrophic?",
+      "url": "https://doi.org/10.1177/09720634231196935",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An informal worker falls ill and income stops at once. Rent still arrives on its usual date. Food still leaves the shelf every day. Medicine may be free at a public clinic. Transport to that clinic still costs money. The household therefore faces a timing problem before any diagnosis matters. Wages were daily, weekly or piece based. Savings were thin because earnings were already irregular. No employer continues pay during absence. No payslip proves a right to sickness benefit. Joint OECD and ILO work describes informal vulnerability as low income joined to weak protection [1]. That description fits the counter of a neighbourhood shop. The shopkeeper knows the family by sight. Credit begins with a nod and a notebook. Rice, beans, oil and soap leave without cash. The debt waits in handwriting behind the counter.\n\nThe problem is that this protection is rarely audited as protection. Studies of illness usually count medical bills and lost earnings. A scoping review finds income security during ill health especially weak for informal workers [2]. Thai evidence shows earnings losses remain uninsured even where health care is covered [3]. Households there borrow, draw savings and receive transfers to keep spending [3]. Bangladeshi informal workers likewise report absence, health spending and income loss without financial protection [4]. Those findings establish the gap that shop credit fills. They do not inspect the notebook itself. Yet the notebook sets prices, limits, repayment dates and proof. It decides whose memory counts during a dispute. It can protect dinner tonight and tax recovery later. This article asks what that double role costs. Which ledger practices turn help into a material trap? Can a family copy change what the household knows and negotiates?\n\nThe scene is familiar in Brazilian peripheral neighbourhoods. A small grocery, bakery or general store sells on fiado. The word names trust-based deferred payment at the counter. Regular customers settle at month end or payday. Illness stretches that ordinary rhythm across twelve weeks. The worker cannot appear to explain each purchase. A spouse, child or neighbour collects the basket instead. Each collection adds a line to the page. Prices may differ from cash prices on the shelf. Partial payments may be noted without a running balance. The page may stay closed when relatives ask totals. None of this requires villainy by the shopkeeper. Small shops also face wholesale bills and thin margins. Credit ties up their own working capital. Risk, kindness, habit and profit share one page. Sociology should examine that page without romanticising it.\n\nThree distinctions organise the audit. First, access is not the same as affordability. A basket obtained today can still carry a hidden premium. Second, trust is not the same as information. A trusted shopkeeper can keep records the family cannot check. Third, repayment is not a single date. Demands can begin before strength and earnings return. Each distinction points to a different remedy. Price transparency answers the first distinction. A duplicate record answers the second. A return-linked schedule answers the third. Cash benefits could answer all three at once. Until such benefits arrive, ledger design still matters. The audit therefore treats paperwork as social policy in miniature. Its rules allocate risk between shop, worker and kin.\n\nThe contribution is a new audit angle on a known catalogue theme. Earlier work on this theme follows pitch retention and substitute labour. Other work follows benefit applications and return-to-work client loss. This article instead follows the shop ledger during illness. It names six principal traps and one clean category. It prices a twelve-week basket at cash and credit prices. It compares shop-only custody with a written family copy. It converts repayment into weeks of post-recovery surplus. Those steps make an invisible arrangement countable. They also keep blame proportionate and evidence explicit. Every composite number here is invented for teaching. No real worker, shop, family or neighbourhood is described. The literature supplies mechanisms, not the composite counts. Readers can replace each input and rerun the arithmetic.\n\nA short preview states the argument plainly. Shop credit works because it is fast, local and personal. It harms when price, balance and timing stay opaque. The family copy is a modest institutional innovation. It costs paper, a photograph or a duplicate notebook. It changes bargaining because both sides can point to lines. It does not create income where none exists. It cannot replace sickness benefit or public protection. It can stop a second loss through confusion and premiums. That limited claim is deliberate. Grand claims would hide the mechanism being tested. The sections below build the claim step by step. Theory explains why informal credit carries social meaning. Approach defines records, traps, comparisons and calculations. Development reports the composite results and sensitivities. Conclusion restates limits and practical implications.\n\nConsider the first week after the diagnosis. The worker stays home with fever or a bandaged hand. A partner enters the shop carrying a short list. The shopkeeper asks after the patient with genuine concern. Then the notebook opens to a fresh page. Trust performs the work of a credit committee. No income proof, collateral or guarantor is requested. Speed is the great virtue of this arrangement. It is also the reason terms remain unspoken. Nobody negotiates percentages beside a sickbed errand. Gratitude discourages hard questions about prices. The audit begins exactly at that polite silence. Politeness can protect dignity and conceal cost simultaneously. Sociology should hold both truths without choosing one prematurely."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Informality is a protection regime, not merely a job label. The ILO reports that billions still lack any social protection benefit [5]. Coverage gaps concentrate where work is irregular and contributions are hard [5]. OECD and ILO analysis links informality to low earnings and occupational risk [1]. A worker without a contract often lacks paid sick leave [1]. Illness then converts a health shock into an income shock. The conversion is immediate because earnings stop with the body. Formal insurance spreads that loss across a pool. Informal arrangements spread it across kin, neighbours and creditors. Each bearer has limited capacity and private conditions. The shopkeeper becomes an accidental insurer of consumption. Unlike an insurer, the shopkeeper also sells the insured goods. That dual role creates the central tension. Help and margin arrive in the same transaction.\n\nIncome security during ill health deserves separate attention. Thorpe and colleagues map policies across low-income and middle-income countries [2]. They find contributory coverage low among informal and low-income workers [2]. Non-contributory schemes often target poverty rather than sickness absence [2]. Access barriers hit short and medium illnesses outside formal employment [2]. Their review warns against counting medical costs alone. Lost earnings can exceed the clinic bill by far. Neelsen and colleagues show this pattern among Thai informal workers [3]. Severe illness reduced employment and household labour income sharply [3]. Families maintained other spending through borrowing and informal transfers [3]. Short-term coping therefore looks successful in expenditure data. Debt and depleted savings reveal the deferred price. A ledger audit follows that deferred price home.\n\nOccupational studies add texture from informal workplaces. Sarker and colleagues surveyed rickshaw pullers, shopkeepers and restaurant workers in Bangladesh [4]. Many respondents reported illness during the previous six months [4]. Absence days and income losses were substantial across occupations [4]. Health spending added a second drain on household cash [4]. Their conclusion calls for financial and social protection [4]. Shopkeepers appear there as exposed workers themselves. That matters for moral interpretation here. The neighbourhood shopkeeper may also lack sick pay. Extending credit can endanger stock replacement next week. Premiums may compensate risk, delay and bookkeeping labour. They may also exploit captivity during illness. The audit separates those possibilities through transparency. A disclosed premium can be judged and negotiated. A hidden premium cannot.\n\nFinancial diaries explain why households use many small tools. Collins and colleagues followed poor households in three countries [6]. Families combined savings, loans, shopkeeper credit and informal insurance [6]. Illness, injury and job loss repeatedly disturbed cash flow [6]. Valued tools allowed small, frequent and flexible transactions [6]. Shop credit fits that description almost perfectly. It needs no travel, documents or bank account. It matches daily food needs rather than lump sums. It can pause or stretch through conversation. Flexibility, however, has an information price. Terms live in memory and relationship rather than contract. When illness removes the usual customer from the counter, memory fragments. Relatives buy, neighbours repay and pages accumulate. Flexibility without a shared record becomes ambiguity. Ambiguity usually favours the party holding the book.\n\nStore credit research shows trust and exclusion operating together. Srivastava, Sungu and Alhorr study informal credit networks in India [7]. Their registry describes neighbourhood grocery stores and deferred payment [7]. Owners may favour in-group customers when offering credit [7]. Credit can expand foot traffic, sales and market access [7]. Subsidised lending can teach owners about new borrowers [7]. Those mechanisms travel beyond one settlement. A known face receives credit faster than a stranger. Shared religion, kinship, street or football loyalty can matter. Illness tests whether trust survives non-payment. A limit cut may signal prudence or abandonment. Public embarrassment at the counter can enforce repayment. Reputation protects the shop and disciplines the family. Sociology names this embeddedness rather than pure market exchange. Prices carry social information about belonging.\n\nGender and care shape who faces the counter. Aronsson and colleagues review informal employment and health among female workers [8]. They link informal work to health consequences for women and children [8]. Care work often sends women to negotiate food credit. A sick male earner may remain at home unseen. His partner absorbs questions, limits and possible shame. A sick female worker faces lost earnings plus care expectations. Children may collect goods and hear debt discussed. Older relatives may pledge pensions toward repayment. The ledger therefore records more than purchases. It maps dependency inside the household. Consent rules matter when relatives add items. A purchase by a cousin should not silently bind the worker. Itemised lines protect both family and shopkeeper. They show who took what and when.\n\nBrazilian research shows rights can vanish during long disability. Barros, Lima and Neves study long-term work disability in primary care [9]. Informal workers struggle to maintain social security contributions [9]. Intermittent contributions can break insured status and grace periods [9]. Loss of recognition then blocks sickness benefit access [9]. Families search across health, assistance and social security systems [9]. That institutional maze takes time, documents and travel. Shop credit requires none of those steps. Its speed explains its persistence beside formal systems. It also explains why reform cannot only ban fiado. Removing credit without replacing income would deepen hunger. Policy should formalise protection while preserving local speed. Ledger transparency is an interim harm-reduction measure. Benefit coverage remains the structural answer.\n\nDebt theory adds a final lens on repayment order. A household returning from illness faces several creditors. Rent arrears, utility bills, kin loans and shop debt compete. The shop holds daily necessities as leverage. Future food access depends on settling the page. Families may repay the shop before cheaper debts. They may skip medicine or school costs to reopen credit. Repayment speed can therefore signal dependence, not recovery. A schedule linked to returning earnings changes incentives. It lets the worker rebuild stock, tools or client routes. It also gives the shop predictable partial payments. Predictability can be worth more than pressure. The audit measures repayment in surplus weeks. That unit translates debt into lived recovery time. Money totals alone hide how long vulnerability lasts."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of an invented teaching composite. It does not estimate prevalence in any real population. It tests how ledger rules change knowledge and repayment burdens. The composite contains 400 shop ledger records during worker illness. Each record receives one principal material trap. Principal means the first problem requiring correction. Secondary problems may coexist but stay uncounted. This rule prevents double counting across categories. It also mirrors triage by a teacher or auditor. Six trap categories and one clean category exhaust the records. Counts are round inputs chosen for hand checking. Shares follow directly from division by 400. No sampling error, confidence interval or significance test applies. Invented inputs cannot support population inference. Their value lies in transparent mechanism arithmetic.\n\nCategory definitions require observable ledger features. Hidden price premium means credit prices exceed posted cash prices. Balance never shown means payments lack a running total. Early repayment demand means collection starts before work resumes. Mid-illness limit cut means the basket shrinks without agreed warning. Rolled old debt means a new page omits earlier items. Relative purchase without consent means another person binds the worker. Nothing material means price, balance, timing and consent look clean. Coders would need the page, shelf prices and family account. Disagreement would be recorded rather than averaged away. A record can look clean to the shop alone. Family testimony can reveal consent or timing problems. The audit therefore treats custody as evidence. Who holds the record shapes what can be proven.\n\nA second comparison isolates the family copy effect. Two invented groups contain 200 records each. One group has only the shop ledger. The other also has a written family copy. A photograph of each page counts as a copy. A duplicate notebook updated weekly also counts. Four outcomes are coded for every record. Correct balance knowledge asks whether the family states the total. Premium recognition asks whether the family notices price differences. Return-linked repayment asks whether collection waits for earnings. Dispute without credit loss asks whether disagreement preserves access. Rates use 200 as each denominator. Differences are reported in percentage points. The comparison is illustrative, not causal proof. Real adoption could correlate with literacy or bargaining power.\n\nHealth shock research informs the outcome choices. Islam and Maitra study health shocks and consumption smoothing in Bangladesh [10]. They find microcredit access can reduce productive asset sales [10]. Consumption stability can hide asset depletion underneath [10]. This audit similarly looks beneath a filled basket. A family may eat while debt terms deteriorate. DeLoach and Smith-Lin examine savings and credit after household shocks [11]. Access to finance can soften consumption falls after illness [11]. Their work separates savings from credit mechanisms [11]. That separation matters here. Savings spend down without creating a creditor. Shop credit preserves cash but creates repayment pressure. Roy and Kundu examine health expenditure among informal workers in India [12]. Their study asks when health spending becomes catastrophic [12]. Catastrophe should include food debt after discharge. The ledger extends the expenditure window beyond treatment.\n\nThe worked case uses simple weekly units. Before illness, the worker earns 700 units weekly. Essential household spending totals 500 units weekly. The food basket costs 300 units at cash prices. Other essentials account for the remaining 200 units. Weekly surplus before illness therefore equals 200 units. Illness lasts twelve weeks with zero earnings. The family buys the same basket on shop credit. Credit prices carry a ten percent premium. Each weekly basket enters the ledger at 330 units. Twelve baskets create a 3,960 unit balance. Cash pricing would create a 3,600 unit balance. The premium adds 360 units across the illness. Savings, transfers and other essentials stay outside this subtotal. Isolating food credit keeps the mechanism visible.\n\nRepayment arithmetic converts balance into recovery time. After return, the worker again earns 700 units weekly. Essentials again absorb 500 units each week. The full 200 unit surplus could repay the shop. Ledger repayment then takes 19.8 weeks. Cash-price repayment would take 18 weeks exactly. The premium alone adds 1.8 surplus weeks. Half-surplus repayment doubles both durations. Families rarely surrender every surplus unit. Transport, tools, school and rent arrears also claim cash. Sensitivity analysis therefore varies premium and repayment share. It also varies illness length and benefit coverage. A benefit paying half the basket changes the balance. A disclosed premium changes consent even without changing totals. Numbers and legitimacy require separate judgement.\n\nSelection criteria for literature favour exact theme matches. Sources address informal work, illness, income security or store credit. Institutional reports establish coverage gaps and policy context. Journal studies establish mechanisms and household responses. A book on financial diaries explains tool diversity. A trial registry documents store credit design and trust. Brazilian research grounds disability rights and contribution breaks. No source supplies the composite counts. That boundary prevents invented numbers borrowing false authority. Citation order follows first appearance in the text. Every section carries citations to the reference list. Claims about studies stay close to their stated findings. Composite claims always carry invented or teaching labels. Readers can audit that separation line by line.\n\nQuality checks are built into the procedure. Category counts must sum to 400 records. Group outcomes must use denominators of 200. Percentages must match counts without rounding tricks. Equations repeat each calculation in plain form. Tables expose inputs before interpretation begins. Sentences stay short enough for classroom checking. Repeated sentences are removed before delivery. Abstract, development and conclusion share key terms. Limits appear beside results rather than only at the end. Alternative explanations receive explicit space. Shopkeeper risk and margin are not treated as excuses. They are variables that fair rules must accommodate. The audit asks for transparency, not free credit. That distinction keeps recommendations practical for small shops."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show material traps dominating the invented composite. Only 32 of 400 records show nothing material. That clean share equals eight percent. The remaining 368 records carry a principal trap. Their combined share equals 92 percent. Hidden price premium leads with 88 records. Its share equals 22 percent of all records. Balance never shown follows with 76 records. That category represents 19 percent. Early repayment demand accounts for 64 records. Its share equals 16 percent. Mid-illness limit cuts account for 56 records. That share equals 14 percent. Rolled old debt accounts for 48 records. Relative purchases without consent account for 36 records. The ranking itself carries a lesson. Information problems outrank outright refusal of help. Credit usually arrives, but its terms stay cloudy [6][7].\n\nHidden premiums deserve first attention because they price protection. A ten percent premium sounds modest at the counter. Across twelve baskets it adds 360 units. That sum equals 1.8 weeks of full surplus. It also exceeds one weekly cash basket. Families may accept a disclosed charge for delayed payment. They cannot consent to a charge they never see. Shelf prices create a reasonable expectation of parity. Ledger prices quietly break that expectation. Shopkeepers may cite default risk and capital costs. Those costs are real for small retailers [4][7]. Disclosure lets both sides discuss them honestly. A posted fiado price beside the cash price suffices. Itemised lines let families verify each entry. Premium caps would require policy beyond this audit. Transparency is the minimum defensible standard.\n\nBalances never shown create a second, quieter tax. Partial payments enter the page without a running total. Relatives pay small amounts on different days. Nobody knows whether the balance fell enough. The family may overpay through duplicated memory. It may underpay and face sudden credit refusal. Anxiety itself becomes a household cost. People avoid the shop or send children instead. Avoidance weakens the relationship that enables credit. A running balance costs seconds per transaction. It converts memory into shared arithmetic. Thorpe and colleagues stress access barriers in income security [2]. Record opacity is an access barrier inside informal protection. It blocks planning even when goods remain available. The family copy attacks this barrier directly.\n\nEarly repayment demands collide with bodily recovery. Collection begins while earnings remain at zero. Families borrow elsewhere to satisfy the shop. New debt pays old debt without reducing total exposure. Workers may return before medical recovery allows. Premature return can prolong illness and reduce productivity. Sarker and colleagues link illness absence to income loss [4]. Pressure to shorten absence can deepen that loss. A return-linked start date protects both parties. The shop receives a credible schedule instead of promises. The worker rebuilds earnings before surplus is claimed. Partial token payments can signal good faith meanwhile. They should not trigger basket cuts or public shaming. Timing rules belong on the first ledger page. Verbal understandings fade during a long illness.\n\nMid-illness limit cuts shrink the basket without warning. The family plans meals around an expected credit line. A sudden cut forces smaller purchases or another shop. New shops lack trust history with the family. Prices there may be higher or credit unavailable. Children experience the cut as missing food. Adults experience it as broken reciprocity. Shops may need limits when wholesale costs rise. Fairness requires notice and a taper where possible. A written limit at illness onset helps planning. Review dates let both sides reassess recovery. Srivastava and colleagues show credit allocation follows social ties [7]. Sudden cuts can therefore feel like exclusion from belonging. Transparent criteria soften that social meaning. They separate liquidity management from personal rejection.\n\nRolled old debt destroys item-level accountability. A new page begins with one unexplained total. Earlier purchases, payments and premiums disappear. Errors become impossible to locate. Disputes turn into contests of status and memory. The party holding the book usually wins. Relatives may have paid amounts nobody credited. Old premiums may compound inside the carried total. A clean page should copy the closing balance only. It should also reference the archived page date. Families should photograph pages before rollover. Shops should keep old pages until settlement. These habits cost little beyond discipline. They preserve trust when memories diverge. Collins and colleagues show households juggle many instruments [6]. Item records prevent instruments blurring into one burden.\n\nRelative purchases without consent expose household power. A cousin adds cigarettes or alcohol to the page. An adult child buys phone credit under the worker name. The shop reasonably expects the named family to pay. The worker discovers the charge during recovery. Refusal can spark conflict across kin networks. Consent rules protect the shop as well. Named collectors can be listed on the ledger cover. Purchases above a threshold need worker confirmation. Itemisation shows who collected each product. Aronsson and colleagues highlight gendered health burdens [8]. Women negotiating credit should not inherit hidden charges. Children should not become debt messengers. Clear collector rules reduce those risks. They also stop illness becoming a blank cheque.\n\nThe family copy comparison shows large knowledge gains. Correct balance knowledge rises from 31 to 79 percent. The difference equals 48 percentage points. Premium recognition rises from 27 to 73 percent. That gain equals 46 percentage points. Return-linked repayment rises from 35 to 75 percent. The improvement equals 40 percentage points. Dispute without credit loss rises from 24 to 66 percent. That difference equals 42 percentage points. These are invented rates, not measured effects. Their purpose is to show what an evaluation should measure. Knowledge, timing and relationship survival are distinct outcomes. A copy that only improves knowledge still helps. A copy that preserves credit after dispute helps more. Evaluation should track all four outcomes separately. Neelsen and colleagues show borrowing fills income gaps [3]. Better records determine the price of that filling.\n\nRepayment duration translates debt into recovery time. The twelve-week ledger balance equals 3,960 units. Full surplus repayment takes 19.8 weeks. Recovery from debt lasts longer than the illness. Cash pricing would shorten repayment to 18 weeks. The hidden premium adds 1.8 weeks. Half-surplus repayment stretches the ledger case to 39.6 weeks. That approaches ten months after returning to work. During those months, another shock can restart borrowing. Islam and Maitra warn consumption smoothing can hide asset loss [10]. Here, smooth food consumption hides prolonged surplus capture. The household eats during illness and pays through recovery. DeLoach and Smith-Lin separate savings from credit effects [11]. Savings would end without a creditor claim. Credit extends the shock across the calendar. Duration is therefore a core welfare measure.\n\nSensitivity checks show which levers matter most. A five percent premium creates a 3,780 unit balance. Full surplus repayment then takes 18.9 weeks. A twenty percent premium creates 4,320 units. Repayment rises to 21.6 surplus weeks. Six illness weeks at ten percent create 1,980 units. Repayment falls to 9.9 surplus weeks. Twenty-four illness weeks create 7,920 units. Repayment reaches 39.6 surplus weeks. Illness duration dominates premium within these ranges. Benefit coverage changes the picture more strongly. A benefit paying half the weekly basket halves new debt. The twelve-week balance falls to 1,980 units. A benefit paying the full basket prevents food debt entirely. Roy and Kundu ask when health spending becomes catastrophic [12]. Duration and coverage answer that question jointly.\n\nAlternative explanations must be considered before judging shops. Premiums may reflect genuine default and delay costs. Balance omissions may reflect rush and low staffing. Limit cuts may follow wholesale price shocks. Early demands may reflect the shopkeeper own rent deadline. Relative purchases may follow family instructions unknown to coders. Each explanation changes remedy design. Cost-based premiums need disclosure, not prohibition. Rushed bookkeeping needs simple duplicate formats. Liquidity shocks need notice and taper rules. Shop rent pressure argues for public income support. Consent ambiguity needs named collector lists. The audit does not require bad intent. It identifies practices that create material risk. Intent matters for blame, less for prevention. Good rules protect honest shopkeepers from suspicion. They also protect families from exploitation.\n\nPolicy implications follow the four audit questions. Price asks whether credit prices match posted cash prices. Balance asks whether every payment updates a visible total. Timing asks whether repayment waits for returning earnings. Custody asks whether the family holds a usable copy. Teachers can apply these questions to fictional ledgers. Community organisations can print duplicate notebooks cheaply. Shops can post fiado terms beside the till. Municipal programmes can recognise ledger transparency in support schemes. None of these steps replaces sickness income. Barros and colleagues show informal workers lose rights through contribution breaks [9]. Structural reform must repair benefit access itself. ILO coverage gaps remain too large for notebooks alone [5]. OECD and ILO work points toward broader protection extension [1]. Ledger reform is harm reduction during that longer transition.\n\nLimits bound every claim in this development. Composite counts are invented and cannot estimate prevalence. Trap categories simplify overlapping real practices. Principal-trap coding hides secondary problems. Family copy effects are illustrative rates, not trial results. The worked case holds prices and earnings constant. Real recovery often returns gradually, not at full surplus. Other debts and essentials compete for repayment. Shop costs and default risks receive stylised treatment. Literature comes from several countries and contexts. Mechanisms may differ across Brazilian neighbourhoods. Field research should collect anonymised ledger photographs. It should interview workers, relatives and shopkeepers separately. It should track repayment until balances close. Such evidence could replace every invented input here. The audit framework would survive that replacement.\n\nA classroom exercise can make the audit tangible. Students receive a fictional ledger page with twelve entries. Shelf prices appear on a separate card. Payments appear without running totals. One entry names a cousin as collector. Another entry carries an unexplained rolled balance. Students code the principal trap for each record. They then defend coding choices against classmates. Disagreement reveals where definitions need sharper edges. Next, students price the basket at cash and credit rates. They convert the balance into surplus repayment weeks. Finally, they redesign the page with four corrections. The exercise joins arithmetic to institutional imagination. It also mirrors the BNCC demand to compare work indicators. Income, stratification and mobility appear through one household ledger. Abstract inequality becomes a page that can be checked.\n\nMobility consequences extend beyond the repayment period. Surplus captured by debt cannot buy tools or training. A vendor cannot restock higher-margin goods. A repair worker cannot replace a broken drill. A seamstress cannot accept orders needing fabric upfront. Children may leave activities requiring fees or transport. The household postpones documents, licences and course enrolment. Each postponement narrows future earning options. Informal illness debt can therefore reproduce stratification. It converts a temporary health shock into slower accumulation. Formal sickness benefit interrupts that conversion early. Ledger transparency only reduces its hidden surcharge. Both interventions matter, at different depths. Confusing them would overstate what paper can do. Ignoring paper would understate daily institutional friction. The audit keeps depth and friction in view together."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit shop credit as informal sick pay. The method coded 400 invented ledger records by principal trap. It compared shop-only custody with a written family copy. It priced twelve weeks of food credit and repayment. The results show 368 records carrying a material trap. Hidden price premiums and unseen balances lead the ranking. Early demands, limit cuts and rolled debt follow. Relative purchases without consent complete the trap list. Only eight percent of records look materially clean. The family copy raises balance knowledge to 79 percent. Premium recognition reaches 73 percent with a copy. Return-linked repayment reaches 75 percent in that group. Disputes preserve credit access in 66 percent. These invented rates identify outcomes worth measuring in fieldwork.\n\nThe worked case gives the argument a human timescale. Twelve baskets cost 3,600 units at cash prices. A ten percent premium lifts the ledger to 3,960 units. Full surplus repayment then takes 19.8 weeks. Debt recovery outlasts the twelve-week illness itself. Half-surplus repayment stretches toward forty weeks. Illness duration and benefit coverage dominate sensitivity results. A half-basket benefit halves the new food debt. Full basket coverage prevents that debt from forming. Therefore the conclusion is structural, not merely clerical. Notebooks can reduce confusion, premiums and conflict. They cannot manufacture income during sickness absence. Sickness benefit remains the decisive protection [2][5]. Ledger transparency is the bridge while coverage expands.\n\nThe novel contribution is a four-question audit framework. Price, balance, timing and custody organise every check. Each question yields an observable ledger practice. Each practice suggests a low-cost correction. Posted credit prices answer the price question. Running totals answer the balance question. Return-linked schedules answer the timing question. Duplicate pages answer the custody question. Together they separate trust from opacity. They let shopkeepers prove fairness quickly. They let families plan without begging for totals. They give teachers a concrete sociology exercise. Students can code fictional pages and defend categories. They can vary premiums, duration and benefit coverage. Arithmetic then reveals social protection gaps [1][3].\n\nFuture research should replace invention with consented evidence. Anonymised ledger copies can show real price patterns. Interviews can explain limit cuts and repayment demands. Follow-up can measure weeks until balances close. Comparisons can test duplicate notebooks across shops. Gender and care roles need explicit attention [8]. Brazilian contribution breaks need linkage to benefit outcomes [9]. Store credit trust mechanisms need local testing [7]. Consumption, assets and debt should be tracked together [10][11]. Health expenditure should include post-illness food debt [12]. Until then, the claim stays deliberately modest. Shop credit protects dinner and prices that protection. A shared page makes the price visible. Visible prices can be negotiated, subsidised or replaced. Invisible prices quietly tax recovery.\n\nThe counter notebook deserves respect as social infrastructure. It feeds families when formal systems arrive too slowly. It also deserves scrutiny as a priced contract. Respect without scrutiny leaves premiums and balances hidden. Scrutiny without respect could destroy useful local credit. The balanced path is transparent terms plus real benefits. Shops keep lending with visible, defensible charges. Families keep eating without surrendering recovery blindly. Public policy eventually carries sickness risk at proper scale. Until that day, a duplicate page is small protection. Small protection still matters during twelve hungry weeks. It turns memory into evidence and gratitude into agency. That transformation is the article final claim.\n\nOne page can therefore carry an entire welfare regime. It records hunger, trust, risk, care and obligation together. Reading that page carefully is sociological work. Changing its rules is practical social policy. Both tasks begin by making the invisible balance visible. Visibility alone does not pay rent, buy medicine or restore a tired body during recovery."
+    }
+  ],
+  "slug": "informal-worker-illness-shop-credit-ledger-price-premium-repayment-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented teaching composite of 400 shop credit ledger records during informal worker illness, by principal material trap.",
+      "rows": [
+        [
+          "Principal trap",
+          "Records",
+          "Share of 400"
+        ],
+        [
+          "Hidden price premium above cash price",
+          "88",
+          "22 percent"
+        ],
+        [
+          "Balance never shown after payments",
+          "76",
+          "19 percent"
+        ],
+        [
+          "Repayment demanded before return to work",
+          "64",
+          "16 percent"
+        ],
+        [
+          "Credit limit cut mid-illness",
+          "56",
+          "14 percent"
+        ],
+        [
+          "Old debt rolled without item list",
+          "48",
+          "12 percent"
+        ],
+        [
+          "Relative purchase without worker consent",
+          "36",
+          "9 percent"
+        ],
+        [
+          "Nothing material",
+          "32",
+          "8 percent"
+        ],
+        [
+          "Any material trap",
+          "368",
+          "92 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; no real worker, shop, family or neighbourhood is described."
+    },
+    {
+      "caption": "Invented teaching composite by shop-only ledger against ledger plus written family copy, 200 records each.",
+      "rows": [
+        [
+          "Group",
+          "Cases",
+          "Rate"
+        ],
+        [
+          "Shop only correct balance known",
+          "62 of 200",
+          "31 percent"
+        ],
+        [
+          "Family copy correct balance known",
+          "158 of 200",
+          "79 percent"
+        ],
+        [
+          "Shop only premium recognised",
+          "54 of 200",
+          "27 percent"
+        ],
+        [
+          "Family copy premium recognised",
+          "146 of 200",
+          "73 percent"
+        ],
+        [
+          "Shop only return-linked repayment",
+          "70 of 200",
+          "35 percent"
+        ],
+        [
+          "Family copy return-linked repayment",
+          "150 of 200",
+          "75 percent"
+        ],
+        [
+          "Shop only dispute keeps credit",
+          "48 of 200",
+          "24 percent"
+        ],
+        [
+          "Family copy dispute keeps credit",
+          "132 of 200",
+          "66 percent"
+        ]
+      ],
+      "source": "Invented teaching construction stated in this article; counts are inputs for hand checking, not field data."
+    }
+  ],
+  "title": "The Notebook at the Counter: Shop Credit, Price Premiums and Repayment after an Informal Worker's Illness"
+}
