@@ -1,0 +1,274 @@
+{
+  "abstract": "The objective of this article is to audit handwashing water, soap and refill distance at a Venezuelan food fair in Boa Vista. The method is a theoretical chain audit of a declared invented composite with 48 stalls, 96 handlers and 960 handwashing opportunities. Water presence, soap presence, attempted washing and complete scrubbing form four sequential gates. The results show 288 complete washes, or 30 percent of opportunities, in the base case. Near stalls complete 45 percent, middle stalls 30 percent and far stalls only 15 percent. Repairing water alone reaches 384 complete washes, while repairing soap alone reaches 360. Repairing both together reaches 480 complete washes, or 50 percent of opportunities. Queue capacity and gendered refill labour explain why aggregate container volume can look sufficient while timed access fails. The conclusion is that a second water point, fixed soap, drainage and organiser responsibility should precede blame or further exhortation. A food fair recognises migrant workers fully only when the infrastructure behind the counter matches the welcome offered at it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the fair, stalls, vendors, counts, distances, queues and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Opportunities: 48 stalls x 20 opportunities = 960 handwashing opportunities",
+    "Chain: 960 x 0.75 x 0.80 x 0.75 x (2/3) = 288 complete washes",
+    "Whole-chain completion: 288 / 960 = 30 percent",
+    "Losses: 240 + 144 + 144 + 144 = 672, and 672 + 288 = 960",
+    "Equity check: 144 + 96 + 48 = 288, with near-to-far ratio 45 / 15 = 3",
+    "Water volume: 288 x 0.5 litres = 144 litres used, against 48 x 20 = 960 litres capacity",
+    "Tap queue: 18 refills x 4.3 minutes = 77.4 tap minutes demanded in a 30 minute peak",
+    "Far refill penalty: 32 trips x 9 extra minutes = 288 minutes per evening",
+    "Season cost: (4 x 450 + 12 x 80) / (192 x 12) = 2760 / 2304 = 1.20 units per added complete wash"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "Venezuelan food fair",
+    "handwashing water",
+    "street food vendors",
+    "refill queue",
+    "Boa Vista",
+    "informal work"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:21:25Z",
+  "references": [
+    {
+      "authors": "Vasconcelos, I. S.",
+      "database": "scielo",
+      "source": "REMHU: Revista Interdisciplinar da Mobilidade Humana",
+      "source_site": "https://www.scielo.br/",
+      "title": "Receber, enviar e compartilhar comida: aspectos da migração venezuelana em Boa Vista, Brasil",
+      "url": "https://doi.org/10.1590/1980-85852503880005309",
+      "year": 2018
+    },
+    {
+      "authors": "Cavalcante Neto, A. S.; Oliveira, M. A. C.; Egry, E. Y.",
+      "database": "scielo",
+      "source": "Revista da Escola de Enfermagem da USP",
+      "source_site": "https://www.scielo.br/",
+      "title": "Vulnerability of Venezuelan immigrants living in Boa Vista, Roraima",
+      "url": "https://doi.org/10.1590/1980-220X-REEUSP-2023-0074en",
+      "year": 2023
+    },
+    {
+      "authors": "Moreira, F. D.; Heller, L.; Rezende, S.",
+      "database": "taylor francis",
+      "source": "Local Environment",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Street vendors and the human rights to water and sanitation: a scoping review",
+      "url": "https://doi.org/10.1080/13549839.2024.2318574",
+      "year": 2024
+    },
+    {
+      "authors": "Moreira, F. D.; Heller, L.; Rezende, S.",
+      "database": "elsevier",
+      "source": "Utilities Policy",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Navigating rights and responsibilities: Water and sanitation access for informal vendors in Brazil",
+      "url": "https://doi.org/10.1016/j.jup.2025.102051",
+      "year": 2025
+    },
+    {
+      "authors": "Neves, C.; Eves, A.; Souza, A. C.; Martins Filho, A. O.; Kunzler, L.; Denis, M.; Mello, J.; Rodrigues, K.",
+      "database": "scielo",
+      "source": "Revista Chilena de Nutrición",
+      "source_site": "https://www.scielo.cl/",
+      "title": "Underlying factors influencing street food vendors' implementation of food safety behaviours",
+      "url": "https://doi.org/10.4067/S0717-75182022000500423",
+      "year": 2022
+    },
+    {
+      "authors": "Salamandane, A.; Malfeito-Ferreira, M.; Brito, L.",
+      "database": "pubmed central",
+      "source": "Foods",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "The socioeconomic factors of street food vending in developing countries and its implications for public health: a systematic review",
+      "url": "https://doi.org/10.3390/foods12203774",
+      "year": 2023
+    },
+    {
+      "authors": "Sepadi, M. M.; Nkosi, V.",
+      "database": "pubmed",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Environmental and occupational health exposures and outcomes of informal street food vendors in South Africa: a quasi-systematic review",
+      "url": "https://doi.org/10.3390/ijerph19031348",
+      "year": 2022
+    },
+    {
+      "authors": "Nijhawan, A.; Budge, S.; Reddy, O.; Bartram, J.; Howard, G.",
+      "database": "iwa publishing",
+      "source": "Journal of Water, Sanitation and Hygiene for Development",
+      "source_site": "https://iwaponline.com/",
+      "title": "Environmental hygiene in outdoor food markets in Africa: a scoping review",
+      "url": "https://doi.org/10.2166/washdev.2023.221",
+      "year": 2023
+    },
+    {
+      "authors": "Kariuki, E. N.; Ng'ang'a, Z. W.; Wanzala, P.",
+      "database": "pubmed",
+      "source": "East African Health Research Journal",
+      "source_site": "https://pubmed.ncbi.nlm.nih.gov/",
+      "title": "Food-handling practices and environmental factors associated with food contamination among street food vendors in Nairobi County, Kenya: a cross-sectional study",
+      "url": "https://doi.org/10.24248/EAHRJ-D-16-00382",
+      "year": 2017
+    },
+    {
+      "authors": "Foddai, A. C. G.; Grant, I. R.; Dean, M.",
+      "database": "elsevier",
+      "source": "Journal of Food Protection",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Efficacy of instant hand sanitizers against foodborne pathogens compared with hand washing with soap and water in food preparation settings: a systematic review",
+      "url": "https://doi.org/10.4315/0362-028X.JFP-15-492",
+      "year": 2016
+    },
+    {
+      "authors": "Insfran-Rivarola, A.; Tlapa, D.; Limon-Romero, J.; Baez-Lopez, Y.; Miranda-Ackerman, M.; Arredondo-Soto, K.; Ontiveros, S.",
+      "database": "pubmed central",
+      "source": "Foods",
+      "source_site": "https://pmc.ncbi.nlm.nih.gov/",
+      "title": "A systematic review and meta-analysis of the effects of food safety and hygiene training on food handlers",
+      "url": "https://doi.org/10.3390/foods9091169",
+      "year": 2020
+    },
+    {
+      "authors": "World Health Organization",
+      "database": "who",
+      "source": "World Health Organization",
+      "source_site": "https://www.who.int/",
+      "title": "Five keys to safer food manual",
+      "url": "https://iris.who.int/handle/10665/43546",
+      "year": 2006
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A folding table can hold arepas, empanadas, juices and sweets in a Boa Vista square. Behind that table, a plastic container may hold the water for washing hands. The container looks like a minor accessory beside the stove and the cash box. This article treats it as the point where belonging, livelihood and public health meet. A Venezuelan food fair can make cultural knowledge visible and saleable in public space. Research on food circulation in Boa Vista shows receiving, sending and sharing food shaping unequal and equal relations [1]. The same stall that earns income must also answer a simpler question. Can the vendor wash hands with water and soap at the moment the task requires it?\n\nThat question matters because migration to Boa Vista has often meant informal work and fragile access to services. A mixed methods study of Venezuelan immigrants in the city linked vulnerability to living and working conditions, weak public policies and language barriers [2]. Informal selling therefore carries a double burden for many newcomers. The vendor must prove competence to customers who may already view migrants with suspicion. The vendor must also improvise infrastructure that a restaurant kitchen would normally receive from pipes. When the container empties during the dinner peak, hygiene becomes a queueing problem. The problem is sociological before it is technical, because distance, permission and status decide who waits.\n\nPublic discussion often praises migrant food while ignoring the water behind the stall. Customers taste familiarity, novelty or solidarity in a filled arepa. Inspectors may see licensing, pavement occupation and food temperature first. Neither gaze necessarily follows the refill trip to a distant tap. Yet that trip removes one worker from cooking, serving or watching children. It also decides whether handwashing happens before food handling resumes. A scoping review of street vendors and the human rights to water and sanitation found facilities frequently treated as background rather than as a workplace right [3]. The gap between celebration and infrastructure is the problem examined here.\n\nThe objective is to audit handwashing as a chain rather than as a personal virtue. A chain can fail because water is absent, soap is missing, time is scarce or scrubbing is rushed. Each failure has a different remedy and a different responsible actor. Blaming vendors for the whole chain hides municipal choices about taps, drainage and pitch allocation. Praising vendors for resilience hides the unpaid labour that keeps the chain partly working. The audit therefore separates water presence, soap presence, attempted washing and complete washing. It also separates stalls by distance from the shared tap. Distance turns a common rule into unequal working conditions.\n\nThe contribution is a new framework for reading a small container as social infrastructure. The framework joins commensality, informal labour, gendered refill work and queue discipline. It asks who carries water, who waits, who can leave the stall and who cannot. It also asks whether a second water point changes outcomes more than another hygiene lecture. Those questions extend food fair research beyond taste, identity and income alone. They make maintenance visible as part of integration rather than as a private inconvenience. A fair that welcomes migrant cuisine but not migrant workers' basic facilities offers only partial recognition.\n\nThe composite fair in this article is invented and declared as such throughout. It contains 48 stalls, 96 handlers and 960 handwashing opportunities during one busy evening. Each stall begins with a 20 litre container and one shared tap serves the square. Sixteen stalls stand near that tap, sixteen in a middle band and sixteen far away. These numbers are teaching constructions, not measurements from any real fair. Their value lies in making every assumption inspectable and every calculation repeatable. Readers can replace the inputs with local observations and rerun the same audit logic.\n\nThree claims organise the argument that follows. First, aggregate water capacity can look sufficient while timed access still fails at peak demand. Second, distance to refill water creates an equity gradient inside the same fair. Third, repairing water and soap together yields more complete washes than exhorting vendors to try harder. None of these claims requires assuming careless vendors or hostile officials. They follow from arithmetic, queue capacity and the organisation of informal work. The conclusion will therefore recommend infrastructure, maintenance responsibility and measurement before moral judgement.\n\nA container also carries a history of decisions made before the first customer arrives. Someone chose the square, marked the pitches and placed the only tap. Someone decided whether soap would be supplied centrally or bought stall by stall. Someone set the fair hours without asking when refill queues would peak. Those decisions appear later as individual success or failure at the counter. The audit reverses that appearance by tracing each missed wash back to its gate. It treats the evening as a system whose parts can be inspected separately. That reversal is the article's central sociological move.\n\nCustomers rarely see the refill trip because it happens behind the counter or between rushes. That invisibility is precisely why the trip deserves sociological attention. Work that sustains a public scene often disappears from accounts of that scene. Cooking is visible, serving is visible and payment is visible. Carrying water, waiting for a tap and returning with wet hands are treated as interruptions. Yet those interruptions protect every visible act that follows them. Counting them restores maintenance to the centre of the fair. It also restores the people who perform maintenance to the centre of integration policy."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Food is never only nutrition in a migration setting. Vasconcelos describes Venezuelans in Boa Vista receiving food, sending food to relatives and eating together as equals in different moments [1]. Selling familiar dishes adds another moment to that sequence. The vendor becomes a provider for customers, household members and sometimes family across the border. Commensality can soften social distance when Brazilian customers learn names, flavours and pronunciations. It can also sharpen distance when the same customers demand spotless performance without supporting facilities. Recognition at the counter and neglect behind the counter can coexist.\n\nVulnerability research warns against treating that neglect as an individual deficit. Cavalcante Neto, Oliveira and Egry found vulnerabilities tied to ways of living and working in Boa Vista [2]. Their account connects informal jobs, low income, documentation worries and weak service links. A handwashing container sits inside that wider structure. A vendor without secure pitch tenure may hesitate to install a fixed basin. A vendor without a second worker cannot leave a hot grill for a long refill queue. A vendor facing xenophobia may avoid asking a nearby shop for tap access. Each constraint converts infrastructure into a negotiation.\n\nThe human rights literature names water and sanitation at work as more than convenience. Moreira, Heller and Rezende reviewed 42 studies on street vendors and found availability, storage, toilets, privacy and dignity unevenly addressed [3]. Their scoping review shifts attention from vendor behaviour alone to service provision. A right that exists only at home does not protect a person working six hours in a square. Nor does a distant public toilet solve handwashing before food handling. Workplace water must be close enough, reliable enough and socially permitted enough to use. Those three qualities are distinct and separately measurable.\n\nBrazilian research on informal vendors shows how responsibility becomes blurred. Moreira, Heller and Rezende later examined water and sanitation access for informal vendors in a Brazilian city and identified policy gaps, institutional fragmentation and sociopolitical exclusion [4]. Fragmentation matters at a fair because several actors can each deny ownership. The municipality may license pitches without supplying water points. A health inspector may demand hygiene without controlling the tap. A fair association may collect fees without funding soap or repairs. Vendors then absorb the gap through carrying, waiting and improvising.\n\nBehavioural research adds a necessary caution against purely structural explanation. Neves and colleagues surveyed 303 street food vendors in Southern Brazil using the Theory of Planned Behaviour [5]. Vendors identified water supply as a facilitator and lack of water as a barrier to handwashing and cleaning. Subjective norms and consumer consequences also shaped intentions. That evidence supports neither blame nor fatalism. Intentions matter, but intentions need material opportunity at the precise minute of action. A vendor may value hygiene strongly and still skip a wash when the container is dry.\n\nGlobal reviews of street food vending show the same material pattern across settings. Salamandane, Malfeito-Ferreira and Brito reviewed 50 studies from developing countries and linked contamination to hygiene practices combined with absent potable water [6]. Women formed the majority of vendors in most countries examined in that review. Low education and weak facilities appeared together rather than as rival explanations. The sociological lesson is that knowledge travels through infrastructure. Training messages land differently where water is piped, stored, rationed or carried. Gender also shapes who performs the carrying and cleaning that training presupposes.\n\nOccupational health research widens the frame from consumer risk to worker exposure. Sepadi and Nkosi reviewed informal street food vendors in South Africa and connected inadequate water, waste facilities and hygiene awareness to illness vulnerability [7]. Their quasi-systematic review treats the stall as a workplace, not merely as a point of sale. That shift matters for migrant vendors whose own health may be invisible in food safety debates. Handwashing protects customers, but nearby water also protects vendors after toilet use, waste handling and cleaning. A policy that counts only consumer outcomes misses half the benefit.\n\nMarket hygiene research also warns that presence is not adequacy. Nijhawan and colleagues scoped environmental hygiene in outdoor food markets in Africa and found many studies reported services without evaluating quality [8]. A tap on a map may run slowly, close early or sit behind a locked gate. A container on a stall may contain yesterday's water or too little for the peak. Counting objects therefore overstates protection. The audit must count successful use at defined opportunities. It must also record waiting time, refill distance and who performs the refill labour.\n\nTogether, these literatures suggest a chain model with social links. Cultural recognition brings customers to the fair and income to migrant households. Informal status makes facilities negotiable rather than guaranteed. Distance and queueing distribute the cost of compliance unevenly among stalls. Gender and household organisation distribute that cost again inside each stall. Training can raise intention, while infrastructure decides whether intention becomes action. The model predicts a gradient rather than a uniform hygiene culture. Stalls near water should complete more washes than distant stalls with identical knowledge.\n\nQueueing is a social relation, not only a waiting time. A queue allocates a scarce tap according to arrival, assertiveness, familiarity and perceived entitlement. Newcomers may yield place to established vendors even when their container is emptier. Women carrying children may be waved forward or may be expected to wait without complaint. Shopkeepers who control a private tap can convert access into favour or debt. Each small negotiation teaches vendors where they rank in the square. Handwashing completion therefore records status as well as supply. The distance bands in this audit simplify that ranking into metres, while acknowledging that metres are not the whole story.\n\nInfrastructure studies often distinguish access, availability, affordability and acceptability. A tap may exist yet run dry during the fair, failing availability. Water may be sold at a price that small stalls cannot repeatedly pay, failing affordability. A tap inside a hostile business may be technically open yet socially unacceptable to use. Soap may be present but locked away, shared unhygienically or reserved for customers. These distinctions prevent a single presence indicator from declaring the problem solved. They also assign different remedies to different failures. The chain gates in the Approach translate those distinctions into countable moments.\n\nRecognition theory helps explain why facilities carry symbolic weight beyond hygiene. A supplied tap says that migrant workers were expected, planned for and welcomed as workers. A missing tap says that their food was welcome while their bodily needs were not. Soap supplied centrally says that compliance is a shared project rather than a private test. Drainage says that wastewater from migrant stalls belongs in municipal planning. These signals accumulate across evenings into a sense of place or displacement. Infrastructure is therefore a language that cities speak to newcomers. Vendors read that language accurately, even when officials speak only of celebration."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical closure audit of a declared invented composite. The composite fair has 48 stalls arranged around one square during a four hour evening. Each stall has two handlers, giving 96 people who may need to wash hands. The audit defines 20 handwashing opportunities per stall across preparation, service and closing. Opportunities include starting work, switching from money to food, handling raw ingredients, returning from the toilet and hourly resets. Multiplying 48 stalls by 20 opportunities gives 960 defined moments. Every later percentage uses that denominator unless another denominator is named.\n\nDistance bands divide the composite into three equal groups of 16 stalls. Near stalls stand within 20 metres of the shared tap. Middle stalls stand between 21 and 60 metres from that tap. Far stalls stand more than 60 metres away, around a corner from the water point. Each band therefore contributes 320 opportunities to the total. Equal band sizes prevent the equity comparison from being distorted by unequal denominators. Real fairs rarely divide so neatly, which is why the composite is labelled invented. The simplification isolates distance as the variable under inspection.\n\nThe chain has four gates after an opportunity arises. Water must be present in the container or immediately available at the stall. Soap must be present and usable at that same moment. The handler must actually attempt the wash rather than postponing it. The attempt must include a complete scrub, defined here as at least 20 seconds with soap. A wash counts as complete only after passing all four gates. This definition follows evidence that running water and handwashing before handling food are associated with lower contamination in market studies [9]. It also avoids counting a quick rinse as equivalent to washing.\n\nSoap and water are treated as complements, not substitutes. Foddai, Grant and Dean reviewed hand sanitizers against washing with soap and water in food preparation settings [10]. Their systematic review found soap and water generally better for removing soil and microorganisms from hands. Sanitizer may help between washes, but greasy or visibly soiled hands still need washing. The audit therefore gives no complete credit for sanitizer alone. That rule is strict, transparent and open to challenge. A local audit could add a separate sanitizer category without merging it into complete washing.\n\nThe base case assigns round retention rates to each gate. Water is present for 720 of 960 opportunities, or 75 percent. Soap is present for 576 of those 720 moments, or 80 percent. Handlers attempt washing in 432 of the 576 moments, or 75 percent. Complete scrubbing occurs in 288 of the 432 attempts, or two thirds. The chain yields 288 complete washes from 960 opportunities, exactly 30 percent. Losses are 240 without water, 144 without soap, 144 skipped attempts and 144 rushed attempts. Those four losses sum to 672, and 672 plus 288 returns the original 960.\n\nEquity results are imposed as a separate check on the same total. Near stalls complete 144 of 320 opportunities, or 45 percent. Middle stalls complete 96 of 320, or 30 percent. Far stalls complete 48 of 320, or 15 percent. The three counts sum to 288, matching the chain result exactly. The near rate is three times the far rate, although every stall faces the same written rule. This consistency check prevents the equity story from floating free of the aggregate arithmetic. It also shows how an average can hide a steep internal gradient.\n\nRefill labour receives its own protocol because queues consume working time. The composite records 96 refill trips during the evening, an average of two per stall. Women perform 72 of those trips and men perform 24, a declared gender allocation for inspection. A near refill round trip takes 5 minutes including filling and walking. A far refill round trip takes 14 minutes under peak queue conditions. The nine minute difference is not a measure of effort or virtue. It is a measure of where the square places its infrastructure relative to each pitch.\n\nSensitivity tests repair one gate at a time while holding the others fixed. Repairing water alone raises complete washes from 288 to 384. Repairing soap alone raises the total from 288 to 360. Repairing both water and soap raises the total to 480, or 50 percent of opportunities. These are arithmetic scenarios, not forecasts for any real municipality. They rank interventions inside the composite and expose interaction between complements. A soap dispenser cannot help during the 240 moments when water is absent. A new tap cannot complete washes when soap remains missing.\n\nSeveral exclusions keep the audit honest about its limits. The composite does not estimate illness, microbial counts or customer complaints. It does not measure water quality, container cleaning or drainage of wastewater. It does not observe real vendors, interview migrants or inspect an actual Boa Vista fair. Those exclusions mean the article cannot claim that any named place performs at 30 percent. Its claim is narrower and stronger within its stated scope. If opportunities, gates and distances resemble the composite, then the arithmetic consequences follow.\n\nThe audit procedure follows five explicit steps so another researcher can repeat it. Step one maps every pitch and measures walking distance to each usable water point. Step two defines trigger moments before observation begins, preventing hindsight from inventing opportunities. Step three records water, soap, attempt and scrub duration at each trigger. Step four records refill trips, queue minutes and the person performing each trip. Step five compares completion by distance band and tests repair scenarios arithmetically. Inclusion criteria cover stalls selling ready food during the full evening. Exclusion criteria remove drink-only stalls whose handlers never touch unpackaged food.\n\nData quality rules guard against flattering the intervention. A wash interrupted by a customer call counts as attempted but not complete. A container refilled after the trigger cannot retrospectively repair that missed opportunity. Soap borrowed from a neighbour counts as present only if it arrives before food handling resumes. Sanitizer use is recorded in a separate column and never merged into complete washing. Missing observations remain missing rather than being treated as success. These criteria make the composite conservative in a stated direction. They also show field researchers exactly where judgement enters the count.\n\nComparison logic matters as much as the headline percentage. The same stall should be compared before and after a second tap is installed. Far stalls should be compared with near stalls during the same peak period. Weekday and weekend fairs should not be pooled without reporting separate denominators. Rainy evenings may change queues, customer flow and container contamination risks. The composite holds those conditions constant to isolate distance and gate effects. Real evaluation should report variation rather than hiding it inside one seasonal average. A fair average that improves while far stalls stagnate should not be called equitable."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that aggregate capacity misleads. Forty eight containers of 20 litres hold 960 litres when every container starts full. Complete washes in the base case use an assumed half litre each, totalling 144 litres. Even washing at all 960 opportunities would use 480 litres at that rate. The square therefore does not lack container volume in aggregate. It lacks water at particular stalls during particular peak minutes. Timing and distribution, not total litres alone, produce the 240 water absences. Policy that only distributes bigger containers may miss the binding constraint.\n\nThe second result is the distance gradient hidden inside the fair average. Near stalls complete 45 percent of opportunities, while far stalls complete only 15 percent. Both groups sell under the same hygiene message and the same formal expectation. The difference is produced by refill time, queue exposure and the cost of leaving the stall. A far vendor who leaves for 14 minutes may lose sales or leave food unattended. A near vendor can refill in 5 minutes and return before the queue of customers dissolves. Equal rules applied across unequal distances generate unequal compliance capacity.\n\nQueue capacity explains why the far penalty grows during the busiest period. Filling a 20 litre container at 6 litres per minute takes about 3.3 minutes. Adding one minute for positioning, opening and lifting gives roughly 4.3 minutes per refill. Eighteen refill arrivals in a 30 minute peak would require about 78 tap minutes. One tap supplies only 30 tap minutes in that half hour. The queue must therefore lengthen, spill into selling time or discourage refills altogether. A second tap doubles service capacity before any behaviour change is requested.\n\nThe chain results rank repairs in a way that lectures cannot. Water repair alone adds 96 complete washes, moving the total to 384. Soap repair alone adds 72 complete washes, moving the total to 360. Repairing both adds 192 complete washes and reaches 480, exactly half of all opportunities. The combined gain equals the sum of the separate gains in this round numbered composite. That equality is an artefact of the chosen rates, not a general law. The durable point is complementarity: each missing input caps the value of the other.\n\nTraining still matters, but its place in the sequence changes. Insfran-Rivarola and colleagues meta-analysed food safety training and found larger effects on knowledge than on practice [11]. That pattern fits the composite chain, where attempted and complete washing remain imperfect after water and soap appear. Training should teach trigger moments, scrub duration, money separation and container cleaning. It should not be asked to compensate for a dry container at the dinner peak. Sequencing infrastructure first makes training measurable rather than theatrical. Vendors can then be assessed on actions that the setting actually permits.\n\nThe World Health Organization's Five Keys to Safer Food begin with keeping clean and using safe water [12]. Those keys are often printed as posters for individual food handlers. Read sociologically, they also describe municipal obligations in public markets. Keep clean requires somewhere to wash, something to wash with and time to do it. Use safe water requires a supply that remains safe after storage and transport. A poster above a dry container transfers responsibility downward without transferring capacity. The audit translates each key into an observable gate with an owner.\n\nGendered refill labour is the third result that a simple hygiene score would miss. Women perform 72 of 96 refill trips in the declared composite, exactly 75 percent. Far stalls require 32 of those trips if trips are evenly spread across bands. Each far trip takes nine minutes longer than a near trip in the protocol. The extra time for far refills is therefore 288 minutes across the evening. That burden falls inside households and stalls already managing cooking, childcare and cash. Infrastructure placement quietly allocates unpaid maintenance work by gender and pitch.\n\nMoney handling shows why opportunity definition matters as much as wash counting. A handler who takes cash, returns change and then touches ready food creates a clear trigger. If one partner always handles money, some triggers disappear through task separation. Only 12 of the 48 composite stalls can sustain that separation during peak service. The other stalls alternate roles as queues, cooking and childcare demand. Counting washes without counting triggers would reward stalls with fewer risky transitions. The denominator protects the audit from that distortion. Prevention can reduce opportunities as well as increase completion.\n\nA practical intervention package follows from the arithmetic. Install a second water point at the far end of the square before the next fair season. Fit fixed soap dispensers that cannot wander into private bags or neighbouring stalls. Assign refill responsibility to the fair organiser during peak hours rather than to each vendor alone. Mark a short queue lane so containers do not block customers or wheelchairs. Provide drainage so wastewater does not pool beside food preparation areas. Each element repairs a named gate instead of invoking hygiene in general.\n\nCosts can be compared without pretending that the composite is a procurement estimate. Four portable handwashing stations at 450 units each cost 1800 units. Servicing those stations at 80 units per fair for 12 fairs costs another 960 units. The combined cost is 2760 units across the season. If water and soap repair adds 192 complete washes per fair, twelve fairs add 2304 complete washes. Dividing 2760 by 2304 gives about 1.20 units per added complete wash. The figure excludes health benefits, sales protection and reduced refill labour.\n\nObjections deserve direct answers rather than dismissal. A sceptic may argue that vendors should simply bring more water from home. That answer ignores transport weight, storage safety, pitch tenure and the labour of carrying. Another sceptic may argue that customers do not care about invisible handwashing. Consumer indifference would strengthen, not weaken, the case for public infrastructure. A third sceptic may fear that facilities formalise the fair and invite exclusion. That risk is real if permits become a filter against the poorest migrants. Infrastructure must therefore arrive with inclusive pitch rights, not as a pretext for removal.\n\nMeasurement after intervention should repeat the same denominator and gates. Observers should record opportunities, water presence, soap presence, attempts and complete scrubs by distance band. They should also record refill trips, queue minutes and who performs each trip. A rise in the fair average with a persistent far stall penalty would count as partial success. A smaller average rise that closes the distance gap might be the fairer outcome. Publishing band results prevents organisers from hiding inequity inside aggregate improvement. The audit is useful precisely because it can embarrass its own sponsors.\n\nThe rights framing changes who must act after the audit. Moreira, Heller and Rezende show that vendor water access is frequently neglected in research and policy [3]. Brazilian evidence on institutional fragmentation warns that shared responsibility can become no responsibility [4]. The fair organiser should therefore own tap maintenance, soap supply and queue management during trading hours. Municipal government should own permanent water points, drainage and inclusive pitch allocation. Health authorities should own clear trigger guidance and supportive inspection. Vendors should own the practices that become possible once those duties are met. Naming owners prevents the chain from collapsing back into individual blame.\n\nBehavioural evidence also suggests designing norms, not only facilities. Neves and colleagues found subjective norms influential among Southern Brazilian vendors [5]. Visible handwashing stations can make washing a public sign of craft rather than a private interruption. Customers who see soap, water and scrubbing may reward stalls that pause to wash. Neighbouring vendors may remind each other at trigger moments when the station is close. Norms then reinforce infrastructure instead of substituting for it. The opposite also holds: a distant tap teaches that skipping is normal during peaks. Design teaches behaviour every evening, whether organisers intend that lesson or not.\n\nA second tap at the far end would change more than walking distance. It would split refill arrivals between two service points and shorten peak queues. Far stalls would move, in effect, into the near band for water access. If far completion rose from 15 percent to the near rate of 45 percent, far stalls would add 96 complete washes. That single spatial repair would lift the fair total from 288 to 384, matching water repair alone in the chain model. The equivalence is instructive because it locates water absence in geography. Water was missing at far stalls largely because refill access was rationed by distance and queue capacity.\n\nSeasonal planning should anticipate the evenings when the chain is most fragile. Festival dates multiply customers, trigger moments and refill arrivals at the same time. Hot weather increases drinking water demand and shortens patience in queues. Rain can contaminate open containers and turn drainage failures into standing water. School holidays bring children behind stalls and change who can leave for refills. A resilient fair roster would add temporary water points before predictable peaks. It would also schedule organiser refills ahead of the dinner rush. Planning for the average evening guarantees failure on the evenings that matter most."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit handwashing water, soap and refill distance at a Venezuelan food fair in Boa Vista. The method used a declared invented composite with 48 stalls and 960 handwashing opportunities. The results show 288 complete washes, or 30 percent, under the base case assumptions. Near stalls reach 45 percent completion, middle stalls 30 percent and far stalls 15 percent. Repairing water and soap together raises completion to 480 washes, or 50 percent. The conclusion is that the container, the tap and the queue form social infrastructure.\n\nThis framework contributes a way to discuss migrant food without reducing vendors to either heroes or risks. Cultural recognition matters, and familiar food can create income, presence and commensality [1]. Recognition remains incomplete when the worker behind the counter lacks nearby water. A fair should be judged by refill distance and soap reliability as well as by flavour and footfall. Those measures reveal whether integration includes the material conditions of work [2][3]. They also give municipalities a repair list that is concrete, costable and inspectable.\n\nFuture research should replace every composite input with observed local evidence. Fieldwork could map taps, time refill queues and record trigger moments across several evenings. Interviews could ask vendors who carries water, who minds the stall and who fears inspection. Water quality testing could separate safe supply from safe storage at the stall. Comparison across fairs could test whether second water points close distance gradients. Such evidence would confirm, revise or reject the chain rates used here.\n\nThe final claim is deliberately modest. No real fair has been measured in this article, and no vendor has been judged. What the audit proves is conditional: when water, soap, time and distance are organised as stated, completion follows the arithmetic shown. That conditional proof is enough to change the policy question. Instead of asking why a vendor failed to wash, ask which gate failed first. Instead of counting posters, count complete washes by distance band. The container empties before the queue ends only where the square was designed that way.\n\nPolicy should therefore begin with a map, a stopwatch and a denominator. Map every pitch against every usable tap before discussing vendor attitudes. Time refill trips during the peak rather than during quiet setup hours. Count opportunities before counting washes, so prevention and completion are not confused. Report near, middle and far bands separately in every public summary. Fund soap and maintenance as recurring services, not as one day donations. Those steps convert a moralised hygiene debate into an accountable infrastructure programme.\n\nThe Venezuelan food fair remains a place of flavour, memory, income and encounter. Nothing in this audit reduces that richness to a container of water. The argument is that the container belongs inside the story of recognition. A city that tastes migrant food while ignoring migrant working conditions accepts culture without accepting workers. A city that supplies water, soap, drainage and fair pitch rights makes recognition material. Handwashing then becomes what it should have been from the start. It becomes an ordinary, supported part of skilled food work in public space.\n\nReaders who replace the composite with field data may find different rates. They may find near stalls performing worse, or soap failing more often than water. They may find refill labour shared more equally than the declared allocation. Those findings would improve the audit rather than invalidate its method. The chain, denominator, distance bands and owner assignment would still organise the evidence. What should not survive contact with evidence is the habit of blaming the last person in the chain. The first failed gate is where explanation and repair should begin."
+    }
+  ],
+  "slug": "venezuelan-food-fair-handwashing-water-container-refill-queue-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite handwashing chain for 48 Venezuelan food fair stalls during one evening.",
+      "rows": [
+        [
+          "Gate",
+          "Opportunities entering",
+          "Retained",
+          "Lost at gate",
+          "Retention"
+        ],
+        [
+          "Water present",
+          "960",
+          "720",
+          "240",
+          "75 percent"
+        ],
+        [
+          "Soap present",
+          "720",
+          "576",
+          "144",
+          "80 percent"
+        ],
+        [
+          "Wash attempted",
+          "576",
+          "432",
+          "144",
+          "75 percent"
+        ],
+        [
+          "Complete scrub",
+          "432",
+          "288",
+          "144",
+          "66.7 percent"
+        ],
+        [
+          "Whole chain",
+          "960",
+          "288 complete",
+          "672 incomplete",
+          "30 percent"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real fair, stall or vendor."
+    },
+    {
+      "caption": "Distance equity and repair scenarios in the invented composite handwashing audit.",
+      "rows": [
+        [
+          "Scenario or band",
+          "Complete washes",
+          "Incomplete",
+          "Completion"
+        ],
+        [
+          "Near stalls, within 20 metres",
+          "144 of 320",
+          "176",
+          "45 percent"
+        ],
+        [
+          "Middle stalls, 21 to 60 metres",
+          "96 of 320",
+          "224",
+          "30 percent"
+        ],
+        [
+          "Far stalls, over 60 metres",
+          "48 of 320",
+          "272",
+          "15 percent"
+        ],
+        [
+          "Water repaired alone",
+          "384 of 960",
+          "576",
+          "40 percent"
+        ],
+        [
+          "Soap repaired alone",
+          "360 of 960",
+          "600",
+          "37.5 percent"
+        ],
+        [
+          "Water and soap repaired",
+          "480 of 960",
+          "480",
+          "50 percent"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The Container Empties Before the Queue Ends: Handwashing Water, Soap and Refill Distance at a Venezuelan Food Fair in Boa Vista"
+}
