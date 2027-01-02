@@ -1,0 +1,245 @@
+% Dragonfly article - professional LaTeX, compiled to article.pdf.
+% Journal: Dragonfly Journal of Sociology (no author name in the paper; ORCID only).
+% Dragonfly code: Dragonfly-XCwOjFkKKftN
+% Published: 29 December 2026, 18:05 UTC (GMT) (2026-12-29T18:05:43Z)
+% ORCID: https://orcid.org/0009-0007-6299-2008
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{amsmath}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathptmx}\usepackage[scaled=0.92]{helvet}\usepackage{courier}
+\else
+  \usepackage{fontspec}
+  \setmainfont{texgyretermes}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setsansfont{texgyreheros}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic]
+  \setmonofont{texgyrecursor}[Extension=.otf,UprightFont=*-regular,BoldFont=*-bold,ItalicFont=*-italic,BoldItalicFont=*-bolditalic,Scale=0.88]
+\fi
+\usepackage[a4paper,top=22mm,bottom=24mm,left=24mm,right=24mm,headheight=14pt]{geometry}
+\usepackage{microtype}
+\usepackage{setspace}\setstretch{1.08}
+\usepackage{parskip}\setlength{\parskip}{0.45em}\setlength{\parindent}{0pt}
+\usepackage[table]{xcolor}
+\definecolor{dgnavy}{HTML}{14213D}
+\definecolor{dggold}{HTML}{B7791F}
+\definecolor{dggray}{HTML}{5A6472}
+\definecolor{dglight}{HTML}{F2F0E9}
+\usepackage{titlesec}
+\titleformat{\section}{\normalfont\large\bfseries\color{dgnavy}}{\thesection}{0.7em}{}
+\titlespacing*{\section}{0pt}{1.5em}{0.55em}
+\titleformat{\paragraph}[runin]{\normalfont\normalsize\bfseries\color{dgnavy}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{0.7em}{0.6em}
+\usepackage{fancyhdr}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{dggray}DRAGONFLY JOURNAL OF SOCIOLOGY}
+\fancyhead[R]{\small\sffamily\color{dggray}Theoretical}
+\fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Sociology \textperiodcentered{} ORCID 0009-0007-6299-2008}
+\fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+\renewcommand{\headrulewidth}{0.6pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{firstpage}{\fancyhf{}
+  \fancyfoot[L]{\footnotesize\color{dggray}Dragonfly Journal of Sociology \textperiodcentered{} ORCID 0009-0007-6299-2008 \textperiodcentered{} CC BY 4.0}
+  \fancyfoot[R]{\footnotesize\color{dggray}\thepage}
+  \renewcommand{\headrulewidth}{0pt}}
+\usepackage{graphicx}\usepackage{booktabs}\usepackage{tabularx}\usepackage{caption}
+\captionsetup{font=small,labelfont={bf,color=dgnavy},margin=6pt}
+\usepackage{tcolorbox}
+\usepackage{enumitem}
+\usepackage{url}\usepackage{xurl}
+\usepackage[colorlinks=true,linkcolor=dgnavy,citecolor=dgnavy,urlcolor=dggold,
+  pdftitle={How Many Mouths per Wage? A Household-Size and Equivalence-Scale Audit of the Minimum-Wage Basket Count},pdfauthor={Dragonfly Journal of Sociology},
+  pdfsubject={Dragonfly Journal of Sociology},pdfkeywords={minimum wage, basic food basket, household size, equivalence scale, poverty measurement, Brazil}]{hyperref}
+\usepackage{bookmark}
+\widowpenalty=10000\clubpenalty=10000
+\begin{document}
+\thispagestyle{firstpage}
+\begin{center}
+{\sffamily\bfseries\color{dgnavy}\fontsize{13}{16}\selectfont DRAGONFLY JOURNAL OF SOCIOLOGY\par}
+\vspace{2pt}
+{\small\sffamily\color{dggray}A science communication journal \textperiodcentered{} Theoretical\par}
+\vspace{6pt}
+{\color{dggold}\rule{\linewidth}{1.6pt}\par}
+\vspace{14pt}
+{\LARGE\bfseries\color{dgnavy}How Many Mouths per Wage? A Household-Size and Equivalence-Scale Audit of the Minimum-Wage Basket Count\par}
+\vspace{12pt}
+{\small ORCID: \href{https://orcid.org/0009-0007-6299-2008}{https://orcid.org/0009-0007-6299-2008}\par}
+\vspace{3pt}
+{\small\sffamily\color{dggray}Published: 29 December 2026, 18:05 UTC (GMT)\par}
+\vspace{3pt}{\small\color{dggray}BNCC EM13CHS402 · Sociology\par}
+\end{center}
+\vspace{8pt}
+\begin{tcolorbox}[colback=dglight,colframe=dggold,boxrule=0.9pt,
+  arc=1.5mm,left=10pt,right=10pt,top=8pt,bottom=8pt]
+{\sffamily\bfseries\color{dgnavy}Abstract\par}\vspace{4pt}
+When a minimum wage buys fewer basic food baskets, the headline ratio hides the household that must eat from that wage. The objective of this article is to audit the basket count through household size, equivalence scales, earner count, and a non-food reserve. The method is exact arithmetic on a declared composite model in which one wage falls from 2.5 baskets to 2.0 baskets, applied to five invented household types. Results show that a single adult and a couple keep an equivalence margin, while a couple with two children falls to 95.2 percent coverage and an extended household falls to 87.0 percent. Reserving 40 percent of the wage for non-food necessities reduces food purchasing to 1.2 baskets in the second year and pushes even a couple below coverage. The conclusion is that basket counts should be reported with household denominators, reserve assumptions, and wage gaps stated explicitly, rather than as a single national ratio.
+\par\vspace{7pt}
+{\small\textbf{Keywords:} minimum wage, basic food basket, household size, equivalence scale, poverty measurement, Brazil}
+\end{tcolorbox}
+\vspace{6pt}
+\begin{tcolorbox}[colback=white,colframe=dgnavy!45,boxrule=0.5pt,arc=1.5mm,
+  left=10pt,right=10pt,top=7pt,bottom=7pt]
+\footnotesize\raggedright
+\textbf{Article identifiers}\\[2pt]
+Dragonfly code: \texttt{Dragonfly-XCwOjFkKKftN} (\url{https://andradepsa.github.io/dragonfly-sociology/articles/minimum-wage-basket-count-household-size-equivalence-scale-audit-sociology/})\\[3pt]
+\textbf{Published:} 29 December 2026, 18:05 UTC (GMT)\\[3pt]
+\textbf{How to cite:} How Many Mouths per Wage? A Household-Size and Equivalence-Scale Audit of the Minimum-Wage Basket Count. Dragonfly Journal of Sociology. Published 29 December 2026, 18:05 UTC (GMT). \texttt{Dragonfly-XCwOjFkKKftN}\\[3pt]
+\textbf{License:} CC BY 4.0 (\url{https://creativecommons.org/licenses/by/4.0/})
+\end{tcolorbox}
+
+\section{Introduction}
+A headline can sound simple while hiding the household behind it. When people say that a minimum wage buys fewer basic food baskets than before, the sentence compares one wage with one basket price. That comparison is useful, but it is not yet a statement about a family eating for a month. A single adult, a couple, and a couple with two children do not need the same amount of food. Nor do they face the same rent, transport, medicine, school, and care costs after food is bought. The sociological question therefore begins after the division is done. Who is supposed to live on the wage, and what share of that wage can honestly be assigned to food alone?
+
+Brazilian research on the basic food basket gives this question a concrete history. Studies of purchasing, availability, and nutritional adequacy show that the basket is both a price indicator and a social promise about minimum needs \cite{ref1}. Regional work also shows that the share of the minimum wage absorbed by the basket varies across places and remains high even when it falls \cite{ref2}. Milestones in food security policy connect the wage, the basket, and the language of rights rather than treating food as an ordinary commodity \cite{ref3}. Those findings justify attention to the basket count, but they also warn against reading it as a complete measure of living conditions.
+
+This article audits the basket count through household size and equivalence scales. Its starting scene is deliberately plain. In a declared composite model, one wage buys 2.5 baskets in the first year and 2.0 baskets in the second year. The fall is 0.5 basket, or 20 percent of the first count. A reader could stop there and say that purchasing power declined by one fifth. The audit asks a sharper question. For which households does that decline merely reduce a margin, and for which households does it cross the line between covering and not covering basic food needs?
+
+The answer depends on a denominator that headlines often leave invisible. If one basket is treated as one adult-equivalent month of basic food, then need rises with household composition. A couple with two children needs more than a single adult, although shared cooking and shared staples mean that need does not rise in simple proportion to heads. Equivalence scales were designed for exactly this problem. They translate different household compositions into comparable units, while making the assumed economies of shared living explicit instead of silent.
+
+Three denominators are compared in this audit. The first is the headline denominator, where one wage is divided by one basket price and no household appears. The second is an equivalence denominator, where need is counted in adult-equivalent units. The third is a per-person denominator, where every member is assigned a full basket and no sharing economy is allowed. None of these denominators is neutral. Each one encodes a view about family life, care, appetite, and the social meaning of a minimum.
+
+A fourth element is then added, because food does not claim the whole wage. A household that spends every unit of income on baskets has nothing left for housing or transport. The audit therefore tests a reserve rule in which 40 percent of the wage is set aside for non-food necessities. That rule is not presented as a Brazilian average or as a legal standard. It is a transparent stress test. It shows how quickly a comforting basket count changes once the rest of life is allowed back into the calculation.
+
+The contribution is methodological and sociological at the same time. Methodologically, the article separates price movement, wage movement, household need, earner count, and non-food reserve instead of compressing them into one ratio. Sociologically, it shows why the same national wage can feel adequate in one home and impossible in another. The difference is not only income level. It is also the number of mouths, the ages of children, the presence of a second earner, and the fixed costs that do not shrink when food becomes dearer.
+
+The composite numbers are invented and are declared as invented wherever they appear. They are normalized units chosen so that every division can be checked by hand. The first-year wage is 1,000 units and the first-year basket is 400 units. The second-year wage is 1,300 units and the second-year basket is 650 units. These values echo the direction of the catalogue scene, in which a wage bought fewer baskets in 2021 than in 2015, without claiming to reproduce any official series. The audit is about the logic of the indicator, not about estimating a new official statistic.
+
+That distinction matters for honesty. A theoretical audit can reveal what an indicator hides even when its inputs are stylized. It cannot tell readers what any real family paid at a real market. Keeping those claims apart protects both the argument and the reader. The model is a lens for reading public numbers more carefully, and its limits are stated as part of the result rather than hidden in a footnote.
+
+A classroom example shows why the denominator deserves this attention. Two students can both calculate that a wage buys two baskets and still disagree about whether a family is secure. One student imagines a worker living alone near the workplace. The other imagines a grandmother, two parents, and a child sharing one kitchen and one rent payment. Their arithmetic agrees, but their social worlds differ. Sociology begins in that gap between a correct division and an adequate description of life. Teaching indicators through household cases also prevents a common civic error. Citizens may blame families for failing to manage money when the real problem is that one wage is being stretched across more needs than the headline admits. The audit gives readers a disciplined way to ask who is inside the number before judging the people behind it.
+
+\section{Theoretical Background}
+The minimum wage is never only a labour-market price. In Brazil it also anchors benefits, signals a floor for formal work, and enters household budgets through several income sources at once. Research on Brazil finds that minimum wage policy can reduce poverty and inequality, while its reach depends on coverage, informality, and household composition \cite{ref4}. Decomposition studies of wage valorization likewise link the wage floor to falling household income inequality, without implying that every household gains equally \cite{ref5}. A wage received by one worker becomes food, rent, and care only after it is pooled, stretched, or divided inside a home.
+
+Family income research makes the same point from another direction. Evidence that higher minimum wages raise incomes at the bottom of the family distribution still requires attention to which families contain low-wage workers \cite{ref6}. Some minimum-wage earners live alone, some support children, and some are second earners in homes with another income. The social effect of the same wage therefore depends on the household that receives it. Counting baskets per wage without counting people per wage repeats the error of treating the worker as a solitary consumer.
+
+Equivalence scales address this problem by converting household composition into comparable need units. Work on household size, composition, and poverty dynamics shows that the chosen scale can change who counts as poor and how poverty moves over time \cite{ref7}. The modified OECD scale assigns 1.0 to the first adult, 0.5 to each additional adult, and 0.3 to each child. Those weights assume that shared housing, cooking, and durable goods create economies of scale. They also assume that children need less than adults, an assumption that is practical for comparison but contestable for nutrition, schooling, and care.
+
+Price measurement adds a second layer of caution. A basket price is an index built from selected items, quantities, outlets, and places, so its movement need not match the inflation experienced by a particular poor household \cite{ref8}. If the foods that rise fastest are the staples a family cannot substitute, its lived inflation exceeds the headline basket change. If the family shifts to cheaper calories, spending may look controlled while diet quality falls. The basket count can therefore improve on paper through substitution that represents loss rather than relief.
+
+Brazilian basket studies keep nutrition inside the frame. The basic basket has a legal and historical composition, and its nutritional adequacy cannot be assumed merely because its items are familiar \cite{ref1}. A household may buy the basket and still lack dietary diversity, fresh foods, or enough food for adolescents and pregnant members. Conversely, regional prices and food cultures mean that the same basket cost can represent different real access in different states \cite{ref2}. Sociology must therefore read the basket as a social institution, not only as a bundle of goods with a price tag.
+
+The idea of a minimum also carries a normative charge. Food security policy milestones in Brazil connect minimum income and basic food to citizenship and rights \cite{ref3}. Legal and social debates about the right to adequate food ask whether a wage that cannot secure food still fulfils its constitutional promise \cite{ref3}. That question cannot be answered by a ratio alone. It requires a statement about whose needs the minimum is supposed to meet and which other necessities compete for the same income.
+
+Household sociology further complicates the pooling assumption. Income entering a home is not always shared equally, and food work is not distributed evenly among members. Women may absorb scarcity by eating less, skipping meals, or spending more time searching for cheaper food. Recent Brazilian research on racial and gender inequalities in food insecurity underlines that exposure to hunger is structured, not random \cite{ref1}. A household coverage ratio above 100 percent can still hide unequal plates at the same table.
+
+Measurement research with reduced data offers a useful parallel. When surveys are shortened, analysts must decide which household characteristics preserve information about poverty and inequality. The same discipline applies to a public indicator. A short indicator is valuable only when its omitted variables are named and its failure modes are known. Basket count, equivalence coverage, per-person coverage, and reserve-adjusted coverage form a small dashboard rather than a single verdict.
+
+The theoretical claim of this article is therefore modest but firm. A minimum wage should be evaluated at the point where wages become meals, and that point is the household. Labour economics explains the wage floor, nutrition research explains the basket, and household sociology explains why identical ratios produce unequal lives. Bringing those lenses together does not make the indicator complicated for its own sake. It prevents a simple number from answering a question it was never designed to ask.
+
+Social reproduction theory adds another reason to keep households visible. Wages purchase commodities, but unpaid care turns those commodities into meals, clean clothes, rested workers, and children ready for school. When food prices rise, the extra work of searching, substituting, cooking from cheaper ingredients, and managing disappointment usually falls on someone in the home. That labour rarely appears in wage statistics. A basket count that improves because a caregiver spends three more hours hunting discounts has not necessarily improved welfare. It may have transferred the cost from money to time and exhaustion. Equivalence scales cannot capture that transfer, yet naming it prevents the scale from being mistaken for a complete theory of need.
+
+Stratification also shapes the capacity to absorb a shock. Households with savings, credit, a car for cheaper markets, storage space, and flexible work can respond to price rises in ways that crowded renters cannot. Bulk buying requires cash in advance and somewhere to store food safely. A freezer, a bus pass, and a predictable schedule are economic resources even when they never appear as income. The same basket price therefore meets unequal capacities. This is why a sociological audit reports thresholds and scenarios rather than pretending that one ratio ranks every family's experience.
+
+\section{Approach}
+The method is an exact audit of a declared composite model. No household was surveyed, no price was collected, and no official wage series was estimated. The inputs are round normalized values chosen for transparent arithmetic. In year one, labelled 2015 in the catalogue scene, the wage is 1,000 units and one basket costs 400 units. In year two, labelled 2021 in that scene, the wage is 1,300 units and one basket costs 650 units. The labels preserve the direction of the scene while the units prevent false precision about real prices.
+
+The headline basket count is wage divided by basket price. Year one gives 1,000 divided by 400, which equals 2.5 baskets. Year two gives 1,300 divided by 650, which equals 2.0 baskets. Wage growth is 300 divided by 1,000, or 30 percent. Basket price growth is 250 divided by 400, or 62.5 percent. The basket count falls by 0.5, and 0.5 divided by 2.5 equals 20 percent. The basket share of one wage rises from 400 divided by 1,000, or 40 percent, to 650 divided by 1,300, or 50 percent.
+
+Five composite households carry the audit. Household A is one adult living alone. Household B is two adults without children. Household C is two adults with two children. Household D is one adult with two children. Household E is three adults with one child, representing an extended home in which grandparents or adult children share costs. These households are teaching cases, not population shares. Their purpose is to expose thresholds, not to estimate how many Brazilian families live in each arrangement.
+
+Equivalence units follow the modified OECD weights stated in the theoretical discussion. Household A has 1.0 unit. Household B has 1.0 plus 0.5, which equals 1.5 units. Household C has 1.0 plus 0.5 plus 0.3 plus 0.3, which equals 2.1 units. Household D has 1.0 plus 0.3 plus 0.3, which equals 1.6 units. Household E has 1.0 plus 0.5 plus 0.5 plus 0.3, which equals 2.3 units. One basket is treated as the basic food need of one equivalence unit for one month.
+
+Coverage is baskets bought divided by equivalence units needed, multiplied by 100. For household C in year one, coverage is 2.5 divided by 2.1, or about 119.0 percent. In year two, coverage is 2.0 divided by 2.1, or about 95.2 percent. For household E, coverage falls from 2.5 divided by 2.3, about 108.7 percent, to 2.0 divided by 2.3, about 87.0 percent. The same arithmetic is applied to every household so that differences come only from composition.
+
+Three stress tests then challenge the equivalence result. The per-person test assigns one full basket to every member, removing all sharing economies. The reserve test allows only 60 percent of the wage for food, reserving 40 percent for non-food necessities. The earner test doubles the wage to represent two minimum-wage earners in the same home. A final sensitivity test raises the year-two basket price by another 10 percent, from 650 to 715 units, while holding the wage at 1,300 units.
+
+The audit also calculates the wage required to cover equivalence food need. Required wage equals equivalence units multiplied by basket price. For household C in year two, required wage is 2.1 multiplied by 650, which equals 1,365 units. The gap against the 1,300-unit wage is 65 units, or 5 percent of that wage. For household E, required wage is 2.3 multiplied by 650, which equals 1,495 units. Its gap is 195 units, or 15 percent of the wage. These gaps translate percentages back into the money a family must find.
+
+Evidence from labour research informs the interpretation of earner count and wage floors. Brazilian earnings inequality research shows why a national floor can compress wages while household outcomes still diverge \cite{ref9}. Legal scholarship on adequate food helps frame the reserve test as a rights question rather than a budgeting preference \cite{ref10}. Research on gender and racial inequalities in food insecurity warns that household averages can conceal unequal exposure inside the home \cite{ref11}. Reduced-data poverty measurement research supports reporting a small set of complementary indicators instead of one fragile ratio \cite{ref12}.
+
+Every figure in the tables can be recomputed from the inputs in this section. Rounding is to one decimal place for percentages and to whole units for money gaps. Small rounding differences do not affect any threshold claim. A household is described as covering basic food need only when coverage reaches at least 100 percent under the stated denominator. That language is deliberately narrow, because covering a stylized basket is not the same as achieving food security.
+
+The procedure followed five explicit steps so that another reader can repeat the analysis. First, the selection criteria for households required variation in adults, children, and earner count while keeping the cases small enough to inspect. Second, the data source for every number was the declared composite input set, with no hidden sample and no search for favourable prices. Third, the protocol applied the same coverage formula to each household in both years. Fourth, the analysis compared equivalence, per-person, reserve, and two-earner scenarios under inclusion rules stated before the results. Fifth, exclusion rules barred any claim about real Brazilian prevalence, because invented cases cannot estimate population shares. This method review makes the boundary between arithmetic proof and empirical claim easy to audit.
+
+Rounding and threshold rules were fixed as part of the procedure. Coverage ratios were calculated from unrounded inputs and only then displayed to one decimal place. A result of 99.96 percent would still count as below coverage, because the threshold is substantive rather than cosmetic. Money gaps were calculated in whole composite units from the same unrounded inputs. These criteria prevent a favourable rounding choice from moving a household across the line.
+
+\section{Development and Discussion}
+The headline result is clear and incomplete at the same time. One wage falls from 2.5 baskets to 2.0 baskets, a loss of one fifth of its basket purchasing power. The wage itself rises by 30 percent in the composite model, so a nominal pay increase coexists with a real food loss. Basket prices rise by 62.5 percent, more than twice the wage increase in percentage terms. The basket share of the wage rises from 40 percent to 50 percent. A public message saying only that pay rose would therefore mislead, while a message saying only that baskets fell would still hide who is hurt most.
+
+Household A remains comfortably above the equivalence threshold in both years. Its coverage falls from 250 percent to 200 percent, because one adult needs one unit while the wage buys two baskets in year two. Household B also remains above the threshold, falling from about 166.7 percent to about 133.3 percent. For these smaller households, the decline reduces slack rather than creating an immediate basic-food shortfall under the equivalence rule. Slack still matters, since it pays for rent, medicine, transport, and debt, but the food threshold itself is not crossed.
+
+Household D, one adult with two children, stays above the threshold yet with a thinner margin. Coverage falls from 156.3 percent to 125 percent. The single parent still covers 1.6 equivalence units with 2.0 baskets in year two. That result should not be read as ease. A single earner with children faces care time, school costs, and no second income when work is interrupted. The equivalence scale gives children a weight of 0.3, which may understate food, clothing, transport, and care needs in a home without another adult to share tasks.
+
+Households C and E cross the threshold. The couple with two children falls from 119.0 percent to 95.2 percent, leaving a shortfall of 0.1 basket in year two. The extended household falls from 108.7 percent to 87.0 percent, leaving a shortfall of 0.3 basket. These crossings are the central finding of the audit. The national headline still says that a wage buys two whole baskets, which sounds substantial. For larger households, two baskets are no longer enough under a modest equivalence rule that already assumes substantial sharing.
+
+The money gaps make the crossings tangible. Household C needs 1,365 units for equivalence food in year two but receives 1,300 units from one wage. The missing 65 units equal 5 percent of the wage, before any rent or transport is paid. Household E needs 1,495 units and lacks 195 units, equal to 15 percent of the wage. In year one, household C needed 840 units and had a 160-unit surplus over food need, while household E needed 920 units and had an 80-unit surplus. The change is therefore not a small trimming of comfort for these homes. It is a move from a narrow surplus to a deficit on food alone.
+
+The per-person test shows how sensitive the verdict is to sharing assumptions. If every member needs a full basket, household C needs four baskets and coverage falls from 62.5 percent to 50 percent. Household E also needs four baskets and receives the same coverage values. Household D needs three baskets, so coverage falls from about 83.3 percent to about 66.7 percent. Even household B, with two adults, falls from 125 percent to exactly 100 percent. The per-person rule is intentionally severe, because shared staples and cooking do create economies, but it reveals the cost of pretending that children eat almost nothing.
+
+The reserve test is more realistic as a warning, even though its 40 percent rule is stylized. Allowing only 60 percent of the wage for food gives 600 units in year one and 780 units in year two. Those budgets buy 1.5 baskets and 1.2 baskets respectively. Household A still covers equivalence need, with coverage falling from 150 percent to 120 percent. Household B falls from exactly 100 percent to 80 percent, crossing the threshold once non-food life is funded. Household C falls from about 71.4 percent to about 57.1 percent, and household E falls from about 65.2 percent to about 52.2 percent.
+
+That reserve result changes the political meaning of the basket count. A wage buying two baskets sounds like a wage with room to spare only if food may consume the entire income. Once 40 percent is reserved for other necessities, the same wage buys 1.2 baskets for food. A couple then fails the equivalence test, and larger households cover little more than half of basic food need. The audit does not claim that 40 percent is the correct reserve for any real city. It claims that any honest dashboard must state a reserve assumption instead of silently setting it to zero.
+
+The two-earner test shows the opposite lever. Two minimum wages in year two buy 4.0 baskets, because 2,600 divided by 650 equals four. Household C coverage rises to about 190.5 percent, and household E coverage rises to about 173.9 percent. Even after the 40 percent reserve, two earners could assign 1,560 units to food and buy 2.4 baskets. That would cover household C at about 114.3 percent and household E at about 104.3 percent. Earner count is therefore as important as wage level, which is why unemployment, care burdens, disability, and informal work belong in the same conversation.
+
+Sensitivity to further food inflation is sharp near the threshold. If the year-two basket rises another 10 percent to 715 units, one wage buys about 1.82 baskets. Household C coverage falls to about 86.6 percent, and household E coverage falls to about 79.0 percent. Household D coverage falls to about 113.6 percent, still above the line but with less room for any other shock. A family near 100 percent does not experience price rises as smooth percentages. It experiences them as a skipped item, a smaller portion, a loan, or a meal replaced by a cheaper and less nutritious substitute.
+
+Regional and nutritional evidence prevents overreading these stylized thresholds. Basket commitment differs by region, so the same wage can cross a threshold in one state while remaining above it in another \cite{ref2}. Nutritional adequacy also matters, because buying the basket does not guarantee a healthy diet for every member \cite{ref1}. A coverage ratio should therefore be reported with place, basket composition, and household type attached. Without those qualifiers, a national average can conceal both regional hardship and dietary loss behind an apparently precise decimal.
+
+The sociological interpretation is that scarcity is allocated by household structure before it is felt as individual hunger. Larger households, single earners, and homes with high fixed costs absorb the same price shock with less protection. Gendered and racialized patterns of food insecurity mean that the burden inside the home is also unequal \cite{ref11}. The adult who shops, cooks, and stretches ingredients may protect children by reducing her own intake. A dashboard that stops at the household door still misses that final allocation, but it is far better than a headline that never reaches the door.
+
+Policy discussion can use the audit without mistaking it for an official estimate. Wage adjustment debates should ask how many equivalence units one wage covers after a stated non-food reserve. Food policy should ask whether basket composition and regional prices match the diets families actually need. Income transfers, school meals, transport subsidies, and housing support change the reserve side of the equation even when the wage itself does not move. Each instrument acts on a different term in the audit, which is precisely why separating the terms is useful.
+
+The limits are substantial and should remain visible. Equivalence weights are conventions, not measurements of appetite or care. Children of different ages are compressed into one weight, and adolescents may need adult-sized meals. The composite prices ignore regional variation, seasonality, outlet choice, and substitution. The reserve rule ignores debts, health shocks, and the difference between renting and owning a home. None of these limits cancels the threshold finding, because the finding is about indicator logic under stated assumptions. They do cancel any attempt to quote the composite percentages as Brazilian facts.
+
+A better public dashboard would report five numbers together. It would report baskets per wage, equivalence coverage for several household types, per-person coverage as an upper-bound need test, reserve-adjusted coverage with the reserve stated, and the wage gap required to reach 100 percent. It would also report earner count, because one wage and two wages describe different homes. Such a dashboard fits the lesson from reduced-data measurement research, where a small set of well-chosen indicators preserves more truth than one number asked to do everything \cite{ref12}.
+
+The extended household deserves special attention because it is often misread as a solution by itself. Sharing a home can reduce rent per person and allow bulk cooking, which the equivalence scale already rewards through lower weights for additional members. Yet household E still crosses below food coverage with one wage, because three adults and one child need 2.3 equivalence units. If the other adults are elderly, ill, studying, or unable to find work, the home contains more need than earners. Co-residence is then a care arrangement, not a sign of comfort. Policy that assumes extended families can absorb every shock risks punishing the very solidarity that keeps people housed.
+
+The single-parent household shows a different blind spot. Household D remains above equivalence coverage, but its margin depends on one adult continuously earning the full wage. A week of illness, a broken bus route, a school closure, or an employer delay can remove income while food need stays fixed. There is no second earner to smooth the shock and no second adult to share care when work runs late. A static monthly ratio cannot price that fragility. Reporting coverage beside earner count at least signals where a small disruption becomes a food crisis.
+
+Children's ages create another sensitivity that the standard weights flatten. Two toddlers and two teenagers both receive a combined child weight of 0.6 in household C. Their food quantities, school transport, clothing, and supervision needs are plainly different. If each older child were weighted at 0.5 instead of 0.3, household C would need 2.5 equivalence units. Year-two coverage would fall from 95.2 percent to exactly 80 percent. That alternative is not proposed as a new standard. It demonstrates that a conventional weight can hide adolescent need inside an apparently technical choice.
+
+\section{Conclusion}
+The basket count fell from 2.5 to 2.0 in the composite audit, but that sentence alone does not say who stopped covering basic food need. Under the equivalence rule, a single adult and a couple retained a margin, while a couple with two children and an extended household crossed below 100 percent. The wage gap for the couple with two children was 65 units in year two, and the gap for the extended household was 195 units. Those gaps appeared before rent, transport, medicine, or school costs were paid.
+
+Adding a 40 percent non-food reserve made the picture stricter for every household. Food budgets then bought 1.5 baskets in year one and 1.2 baskets in year two. A couple crossed below equivalence coverage, and larger households covered only a little more than half of basic food need. Adding a second earner reversed the result, showing that household labour supply and care constraints belong beside wage policy in any serious discussion. Price sensitivity near the threshold was high, so small further increases produced concrete shortfalls rather than abstract percentage changes.
+
+The conclusion is that minimum-wage purchasing power should be reported at household level, with denominators and reserves stated in plain language. Brazilian basket research supplies the price and nutrition context \cite{ref1}\cite{ref2}, while equivalence-scale research supplies the household translation \cite{ref7}. A headline ratio can open the conversation, but it cannot finish it. The honest question is not only how many baskets a wage buys. It is how many people must eat from those baskets, what else the wage must pay for, and who inside the home absorbs the shortfall when the arithmetic fails.
+
+For public communication, the safest sentence is longer than a headline but still plain. It should say how many baskets one wage buys, which household types cover basic food need under a stated equivalence scale, and what happens after a stated reserve for non-food necessities. It should also say whether the home has one earner or two, because that fact can reverse the verdict. Such a sentence respects readers instead of asking them to trust a ratio whose hidden assumptions they cannot inspect. It also gives families language for their own experience when official averages sound better than the market basket they can actually carry home.
+
+For research, the next step would be empirical rather than composite. Real regional basket prices, real wage values, household composition, earner count, rent, transport, and food insecurity measures could be joined without collapsing them into one score. That design would test how often threshold crossings occur and which groups bear them. Until such evidence is assembled, the present audit offers a checked logic, a transparent dashboard, and a warning. A wage divided by a basket is only the beginning of the sociological story, never its end.
+
+The audit also leaves a practical test for any future headline about wages and food. Ask which household the headline imagines, which reserve it allows for the rest of life, and how many earners it quietly assumes. If those answers are missing, the number is not false, but it is unfinished. Completing it does not require abandoning simple communication. It requires pairing the simple ratio with the household facts that give the ratio meaning. That pairing is the difference between an indicator that informs citizens and one that merely sounds decisive while hiding the families most exposed to rising food prices.
+
+That discipline also protects debate from a false choice between compassion and arithmetic. The arithmetic is necessary, because gaps, ratios, and thresholds show exactly where pressure falls. Compassion enters through the choice of denominator, the reserve allowed for other necessities, and the attention paid to who absorbs scarcity inside the home. A minimum wage is a social promise before it is a statistic. Counting baskets per household is one honest way to check whether that promise still reaches the table.
+
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Equivalence coverage ratios by composite household, where 1.00 means basic food need is exactly covered. One basket equals one adult-equivalent month of basic food in the declared invented model; values are not official Brazilian statistics. Source: Author's exact arithmetic from the declared composite inputs: wage 1000 and basket 400 in year one; wage 1300 and basket 650 in year two.}\begin{tabularx}{\linewidth}{>{\hsize=1.156\hsize\raggedright\arraybackslash}X>{\hsize=0.921\hsize\raggedright\arraybackslash}X>{\hsize=0.921\hsize\raggedright\arraybackslash}X>{\hsize=1.033\hsize\raggedright\arraybackslash}X>{\hsize=1.033\hsize\raggedright\arraybackslash}X>{\hsize=0.937\hsize\raggedright\arraybackslash}X}\toprule Household & Members & Equivalence units & Coverage ratio year one & Coverage ratio year two & Year-two gap (units) \\ A: one adult & 1 & 1.0 & 2.50 & 2.00 & 0 \\ B: two adults & 2 & 1.5 & 1.67 & 1.33 & 0 \\ C: two adults, two children & 4 & 2.1 & 1.19 & 0.95 & 65 \\ D: one adult, two children & 3 & 1.6 & 1.56 & 1.25 & 0 \\ E: three adults, one child & 4 & 2.3 & 1.09 & 0.87 & 195 \\ \bottomrule\end{tabularx}\end{table}
+\begin{table}[htbp]\centering\small\setlength{\tabcolsep}{4pt}\caption{Stress tests for the composite model: per-person need, 40 percent non-food reserve, two earners, and a further 10 percent basket-price rise. Source: Author's exact arithmetic from the declared composite inputs stated in the Approach section; no real household or price was observed.}\begin{tabularx}{\linewidth}{>{\hsize=1.273\hsize\raggedright\arraybackslash}X>{\hsize=0.798\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X>{\hsize=0.976\hsize\raggedright\arraybackslash}X}\toprule Scenario & Baskets available & Household B coverage ratio & Household C coverage ratio & Household E coverage ratio \\ Year two, one wage, equivalence & 2.0 & 1.33 & 0.95 & 0.87 \\ Year two, per-person need & 2.0 & 1.00 & 0.50 & 0.50 \\ Year two, 40 percent reserve & 1.2 & 0.80 & 0.57 & 0.52 \\ Year two, two wages & 4.0 & 2.67 & 1.90 & 1.74 \\ Year two, basket price plus 10 percent & 1.82 & 1.21 & 0.87 & 0.79 \\ \bottomrule\end{tabularx}\end{table}
+\begin{equation}Headline baskets: year one 1000 / 400 = 2.5; year two 1300 / 650 = 2.0; change (2.0 - 2.5) / 2.5 = -20 percent\end{equation}
+\begin{equation}Wage growth 300 / 1000 = 30 percent; basket growth 250 / 400 = 62.5 percent; basket share 40 percent to 50 percent\end{equation}
+\begin{equation}Equivalence units: A = 1.0; B = 1.5; C = 1.0 + 0.5 + 0.3 + 0.3 = 2.1; D = 1.6; E = 2.3\end{equation}
+\begin{equation}Coverage = baskets / equivalence units x 100; household C year two 2.0 / 2.1 x 100 = 95.2 percent\end{equation}
+\begin{equation}Required wage = equivalence units x basket price; C year two 2.1 x 650 = 1365; gap 1365 - 1300 = 65\end{equation}
+\begin{equation}Reserve test: food budget = 0.60 x wage; year two 780 / 650 = 1.2 baskets\end{equation}
+\begin{equation}Sensitivity: basket 650 x 1.10 = 715; baskets 1300 / 715 = 1.82; household E coverage 1.82 / 2.3 x 100 = 79.0 percent\end{equation}
+
+\section*{Declarations}
+\addcontentsline{toc}{section}{Declarations}
+\paragraph{Ethics} No human participants, animals or personal data were involved in this article; all households, wages, prices and baskets are a declared composite teaching model stated as such in the text, and no real household or observation was used or claimed.
+\paragraph{Funding} No external funding was received for this article.
+\paragraph{Conflict of Interest} The author declares no conflict of interest.
+\paragraph{Data Availability} All sources used are cited in the reference list and are publicly available; every basket, coverage, gap and sensitivity figure is fully derived in the text, tables and equations from the declared composite model inputs.
+\paragraph{Author Contributions} The author conceived, wrote and revised the article.
+\paragraph{License} This article is published under a Creative Commons Attribution 4.0 International (CC BY 4.0) license.
+
+\small\raggedright
+\renewcommand{\refname}{References}
+\begin{thebibliography}{99}
+\setlength{\itemsep}{3pt}\setlength{\parskip}{0pt}
+\bibitem{ref1} Santana, A. B. C.; Sarti, F. M. (2020). Avaliação dos indicadores de aquisição, disponibilidade e adequação nutricional da cesta básica de alimentos brasileira. \textit{Ciência \& Saúde Coletiva}. \url{https://doi.org/10.1590/1413-812320202510.35192018}
+\bibitem{ref2} Alcântara, A. N. S.; Urraca-Ruiz, A.; Santos, A. M. A. (2025). O comprometimento do salário-mínimo pela cesta básica alimentar no Brasil: evolução e assimetrias regionais. \textit{Revista Brasileira de Estudos Regionais e Urbanos}. \url{https://doi.org/10.54766/rberu.v19i1.1134}
+\bibitem{ref3} Sarti, F. M.; Santana, A. B. C. (2019). Minimum Wage and National Basic Food Basket: Analysis on the Evolution of Milestones in Brazilian Food Security Policy. \textit{Current Developments in Nutrition}. \url{https://doi.org/10.1093/cdn/nzz034.or21-02-19}
+\bibitem{ref4} Sotomayor, O. J. (2021). Can the minimum wage reduce poverty and inequality in the developing world? Evidence from Brazil. \textit{World Development}. \url{https://doi.org/10.1016/j.worlddev.2020.105182}
+\bibitem{ref5} Brito, A. S.; Foguel, M. N.; Kerstenetzky, C. L. (2017). The contribution of minimum wage valorization policy to the decline in household income inequality in Brazil: a decomposition approach. \textit{Journal of Post Keynesian Economics}. \url{https://doi.org/10.1080/01603477.2017.1333436}
+\bibitem{ref6} Dube, A. (2019). Minimum Wages and the Distribution of Family Incomes. \textit{American Economic Journal: Applied Economics}. \url{https://doi.org/10.1257/app.20170085}
+\bibitem{ref7} Abanokova, K.; Dang, H.-A. H.; Lokshin, M. (2020). The Important Role of Equivalence Scales: Household Size, Composition, and Poverty Dynamics in the Russian Federation. \textit{World Bank Policy Research Working Paper 9270}. \url{https://doi.org/10.1596/1813-9450-9270}
+\bibitem{ref8} Deaton, A. (2010). Price Indexes, Inequality, and the Measurement of World Poverty. \textit{American Economic Review}. \url{https://doi.org/10.1257/aer.100.1.5}
+\bibitem{ref9} Engbom, N.; Moser, C. (2021). Earnings Inequality and the Minimum Wage: Evidence from Brazil. \textit{NBER Working Paper 28831}. \url{https://doi.org/10.3386/w28831}
+\bibitem{ref10} Araújo Conte, J.; Rodrigues do Nascimento-Silva, N.; Machado, V. (2024). Direito humano à alimentação adequada: relação entre o salário mínimo e a cesta básica. \textit{Revista da Faculdade de Direito da UFG}. \url{https://doi.org/10.5216/rfd.v48i2.80291}
+\bibitem{ref11} Santos, L. C. F. D.; Lisbôa, C. M. P.; Casemiro, J. P.; Monteiro, L. S.; Costa, R. R. D. S.; Sperandio, N. (2026). Racial and gender inequalities in food insecurity in the state of Rio de Janeiro, Brazil. \textit{Ciência \& Saúde Coletiva}. \url{https://doi.org/10.1590/1413-8123202631.14092024}
+\bibitem{ref12} Jordá, V.; Niño-Zarazúa, M. (2026). Measuring Poverty and Inequality with Reduced Data: A Machine Learning Approach Using Nigerian Household Data. \textit{arXiv:2606.07614}. \url{https://arxiv.org/abs/2606.07614}
+\end{thebibliography}
+\end{document}
