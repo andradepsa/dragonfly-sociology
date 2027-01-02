@@ -1,0 +1,317 @@
+{
+  "abstract": "The objective of this article is to audit what happens inside a waste picker cooperative after an app sale pays the whole amount into one member account. The method is a theoretical payout split audit of a declared invented composite with 24 members, 12,000 kilograms of recyclables and 18,000 units of gross revenue in one monthly cycle. The results show that deductions of 3,240 units leave 14,760 units to divide, that only 9 of 24 members can recompute their own share from visible records, and that five members wait more than three days for cash distribution. Equal, proportional and hybrid split rules pay the highest contributor 615, 984 and 799.5 units respectively, so the chosen rule matters as much as the sale price. The conclusion is therefore that direct sale removes the outside middleman while a single payout account can quietly create an inside one. The original contribution is a new framework that separates gross receipt, deduction visibility, kilogram records, split rule and waiting time, so cooperatives can audit fairness before trust is spent.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS403",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the cooperative, members, buyer, application, counts, delays and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Deductions: 1800 + 540 + 900 = 3240 units, and 3240 / 18000 = 18 percent of gross",
+    "Distributable remainder: 18000 - 3240 = 14760 units",
+    "Equal share: 14760 / 24 = 615 units per member",
+    "Proportional rate: 14760 / 12000 = 1.23 units per kilogram",
+    "Proportional payouts: 800 x 1.23 = 984, 500 x 1.23 = 615, 200 x 1.23 = 246 units",
+    "Hybrid payouts: 307.5 + 800 x 0.615 = 799.5, 307.5 + 500 x 0.615 = 615, 307.5 + 200 x 0.615 = 430.5 units",
+    "Verification closure: 9 / 24 = 37.5 percent of members recompute their own share",
+    "Concentration ratio: 18000 / 615 = 29.3 median member shares in one account",
+    "Ledger error cost: 50 x 1.23 = 61.5 units per affected member",
+    "Ledger keeper cost: 4 x 4 x 25 = 400 units, or 400 / 24 = 16.7 units per member"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "waste picker cooperative",
+    "app direct sale",
+    "payout split",
+    "ledger visibility",
+    "waiting time",
+    "recyclable materials"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:16:53Z",
+  "references": [
+    {
+      "authors": "Rosaldo, M.",
+      "database": "cambridge university press",
+      "source": "Latin American Politics and Society",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Dilemmas of co-production: how street waste pickers became excluded from inclusive recycling in Sao Paulo",
+      "url": "https://doi.org/10.1017/lap.2022.6",
+      "year": 2022
+    },
+    {
+      "authors": "Dean, M. R. U.; Asen, M. C.",
+      "database": "cambridge university press",
+      "source": "Cambridge Prisms: Plastics",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The contribution of global waste picker organizations in responding to the plastic pollution crisis",
+      "url": "https://doi.org/10.1017/plc.2024.24",
+      "year": 2024
+    },
+    {
+      "authors": "Gutberlet, J.",
+      "database": "elsevier",
+      "source": "World Development",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Grassroots waste picker organizations addressing the UN sustainable development goals",
+      "url": "https://doi.org/10.1016/j.worlddev.2020.105195",
+      "year": 2021
+    },
+    {
+      "authors": "Magni, A. A. C.; Gunther, W. M. R.",
+      "database": "scielo",
+      "source": "Saude e Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "Cooperatives of waste pickers as an alternative to social exclusion and its relationship with the homeless population",
+      "url": "https://doi.org/10.1590/S0104-12902014000100011",
+      "year": 2014
+    },
+    {
+      "authors": "Pisano, V.; Demajorovic, J.; Besen, G. R.",
+      "database": "scielo",
+      "source": "Ambiente e Sociedade",
+      "source_site": "https://www.scielo.br/",
+      "title": "The Brazilian National Solid Waste Policy: perspectives of the waste pickers cooperative networks",
+      "url": "https://doi.org/10.1590/1809-4422asoc20210151r1FT",
+      "year": 2022
+    },
+    {
+      "authors": "Silva, C. L.; Bolson, C.",
+      "database": "doaj",
+      "source": "Recycling",
+      "source_site": "https://doaj.org/",
+      "title": "Public policy for solid waste and the organization of waste pickers: potentials and limitations to promote social inclusion in Brazil",
+      "url": "https://doi.org/10.3390/recycling3030040",
+      "year": 2018
+    },
+    {
+      "authors": "Kenechi, O. J.; Uchenna, O. C.",
+      "database": "escholarship",
+      "source": "Institute for Money, Technology and Financial Inclusion final report",
+      "source_site": "https://escholarship.org/",
+      "title": "Mobile money, social capital, and financial behavior of women's cooperatives in rural Nigeria",
+      "url": "https://escholarship.org/uc/item/8mh233gq",
+      "year": 2015
+    },
+    {
+      "authors": "Gutberlet, J.; Carenzo, S.",
+      "database": "ubiquity press",
+      "source": "Worldwide Waste: Journal of Interdisciplinary Studies",
+      "source_site": "https://www.whp-journals.co.uk/",
+      "title": "Waste pickers at the heart of the circular economy: a perspective of inclusive recycling from the Global South",
+      "url": "https://doi.org/10.5334/wwwj.50",
+      "year": 2020
+    },
+    {
+      "authors": "Miranda, I. T. P.; Fidelis, R.; Fidelis, D. A. S.; Pilatti, L. A.; Picinin, C. T.",
+      "database": "doaj",
+      "source": "Sustainability",
+      "source_site": "https://doaj.org/",
+      "title": "The integration of recycling cooperatives in the formal management of municipal solid waste as a strategy for the circular economy: the case of Londrina, Brazil",
+      "url": "https://doi.org/10.3390/su122410513",
+      "year": 2020
+    },
+    {
+      "authors": "Almeida, M. F. G.; Figueiredo, P. S.; Dantas, J.",
+      "database": "revista de gestao social e ambiental",
+      "source": "Revista de Gestao Social e Ambiental",
+      "source_site": "https://rgsa.openaccesspublications.org/",
+      "title": "The socioeconomic conditions of waste pickers in Bahia, and an evaluation of a workforce restructuring: a multiple case study",
+      "url": "https://doi.org/10.24857/rgsa.v11i1.1253",
+      "year": 2017
+    },
+    {
+      "authors": "Pereira, M. L. A.; Messias, I. A.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Saude Ocupacional",
+      "source_site": "https://www.scielo.br/",
+      "title": "Decent and sustainable work in a recyclable materials cooperative",
+      "url": "https://doi.org/10.1590/2317-6369/16524en2025v50eddsst7",
+      "year": 2025
+    },
+    {
+      "authors": "Silva, P. P. O.; Araujo, L. G. B. R.; van Elk, A. G. H. P.",
+      "database": "periodicos uninove",
+      "source": "Journal of Environmental Management and Sustainability",
+      "source_site": "https://periodicos.uninove.br/",
+      "title": "National Solid Waste Policy instruments and their implications for the infrastructure and operational conditions of recycling cooperatives in the city of Rio de Janeiro",
+      "url": "https://doi.org/10.5585/2024.23557",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A truck leaves the cooperative shed loaded with baled plastic, cardboard and metal. The buyer is a recycling industry reached through a phone application. No travelling middleman weighs the load at the gate. No cash changes hands beside the scale. Two days later, one phone buzzes with a payment notice. The full amount for the whole load has entered a single account. That account belongs to the cooperative treasurer, one member among twenty-four. The other twenty-three members now wait for a second distribution. This article audits that second distribution, inside the cooperative walls.\n\nDirect sale is usually told as a story about the outside of the shed. The villain is the intermediary who buys cheap and sells dear. The hero is the application that connects collectors to industry. Research on a Brazilian metropolis shows why organisation matters for that outside bargain. Street waste pickers gained income when they organised and negotiated collectively [1]. The same research warns that formal schemes can exclude the very workers they name [1]. Global reviews likewise present waste picker organisations as essential recycling actors [2]. They also stress that recognition without fair conditions leaves vulnerability intact [2]. A better price at the factory gate is therefore only half the question. The other half is how the money is divided at the kitchen table.\n\nCooperative organisation has repeatedly been linked to stronger livelihoods. Organised waste pickers in Brazil advanced several development goals when supported [3]. Their gains included income, recognition and a voice in waste governance [3]. Yet a cooperative is not automatically equal inside its own fence. Members collect different weights, work different hours and hold different skills. One member may read spreadsheets easily while another left school early. One member owns a smartphone and a bank account. Another shares a phone with a spouse and keeps cash at home. When the application pays one account, these differences become financial power. The account holder sees the gross amount first. Everyone else sees whatever the account holder chooses to show.\n\nThe problem studied here is precise and narrow. What happens between the industry payment and each member share? Three questions organise the audit that follows. First, how much of the gross amount survives deductions before division? Second, how many members can verify their own share from visible records? Third, how do equal, proportional and hybrid split rules change each payout? A fourth concern runs through all three questions. Waiting time is also a form of payment, because poor households borrow while they wait. A share paid on day five is worth less than the same share on day one. The gap is filled with shop credit, favours and anxiety.\n\nThis article uses a declared invented composite, not field data. Its cooperative has 24 members and sells 12,000 kilograms in one month. The application sale grosses 18,000 units of account. Transport, an application fee and a reserve fund deduct 3,240 units. The distributable remainder is 14,760 units. Every number is stated so readers can recompute each step. The composite cannot describe any real cooperative in Brazil or elsewhere. It can expose mechanisms that real cooperatives may recognise and test. That distinction is maintained in the tables and declarations.\n\nThe contribution of this article is an inside-the-shed audit framework. Most platform debates stop at the moment the buyer pays. This framework continues until each member can verify and spend a share. It separates five stages that are often collapsed into one word, payment. The stages are gross receipt, deduction visibility, kilogram records, split rule and waiting. Each stage can fail while the others succeed. A fair split rule cannot repair invisible deductions. A visible receipt cannot repair a five-day cash queue. Naming the stages lets a cooperative repair the exact weak link. It also gives application designers a concrete list of features to build.\n\nThe argument proceeds in four moves. The theoretical background links cooperative self-management, policy inclusion and digital money. The approach states the composite, the formulas and the audit criteria. The development section computes deductions, verification, waiting and split rules. The conclusion proposes a minimum payout standard for app-mediated sales. That standard is deliberately modest and cheap. It asks for four visible documents, one published split rule and a dated queue. None of these requires new legislation or expensive software. All of them protect the trust that makes collective selling possible.\n\nA concrete scene clarifies why the inside distribution deserves attention. The treasurer announces that the industry has paid. Members gather around a notebook after the sorting shift. Someone asks whether the amount was the full price. Someone else asks why transport cost more than last month. A third member asks when cash will reach her hands. None of these questions challenges the direct sale itself. All of them challenge the visibility of its proceeds. If answers depend on one person's memory, tension grows quietly. If answers sit on a wall sheet, tension has somewhere to go. Documents absorb suspicion that would otherwise attach to people. That protective function is easy to underestimate from outside. Cooperative research repeatedly shows organisation changing worker outcomes [1][3]. The payout sheet is organisation at its smallest scale.\n\nThe application also changes who counts as financially literate. A member fluent in phone menus becomes a gatekeeper. A member fluent in material grades may become dependent. Skill hierarchies inside the shed are rearranged by software. That rearrangement can empower younger members usefully. It can also sideline elders who built the cooperative. Global waste picker organisations fight for recognition as knowledge holders [2]. Recognition should include knowledge of scales, grades and routes. A payout system that only the phone holder understands wastes that knowledge. Designing for shared verification respects every form of expertise present."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three bodies of literature frame the single-account payout problem. The first concerns cooperatives as instruments of social inclusion. The second concerns public policy and the recycling chain. The third concerns digital money inside groups built on trust. Together they explain why a payment design is never merely technical. Money arriving in one name tests self-management in public. It also tests whether inclusion survives contact with a bank interface.\n\nBrazilian waste picker cooperatives grew as an answer to exclusion. Magni and Gunther describe cooperatives formed by former waste pickers and homeless people [4]. Their account emphasises self-management as a route to work and citizenship [4]. Self-management means members govern the enterprise they jointly own. A payout that only one member can see strains that principle. The strain does not require dishonesty or bad intent. It only requires information to pool where the money pools. Other members then depend on trust instead of records. Trust is a real cooperative asset, but it is not an audit.\n\nPolicy research adds a second layer to the picture. Brazil's national solid waste policy recognised waste pickers as chain partners [5]. Cooperative networks emerged to expand their role in recycling markets [5]. Yet structural problems continued to threaten organisational viability [5]. Silva and Bolson reach a compatible conclusion from another case [6]. Joining a cooperative improved social, economic and political conditions [6]. Structural limits of the production chain nevertheless persisted [6]. An application that removes one intermediary addresses only one structural limit. It does not repair weak bookkeeping, low schooling or cash-flow fragility. Those weaknesses decide whether a better price becomes better income.\n\nDigital money research supplies the third and sharpest lens. A study of women's cooperatives examined mobile money adoption in rural Nigeria [7]. Adoption could alter trust, bonding and peer monitoring inside cooperatives [7]. Private transfers made financial recording and accountability harder to sustain [7]. The setting differs from Brazilian recycling, but the mechanism travels. Group finance depends on members seeing money move. A phone balance is visible to its holder alone. Paper cash on a table is visible to everyone present. Moving from table to phone therefore changes the politics of proof. The change can be beneficial, neutral or corrosive. Design decides which outcome dominates.\n\nInclusive recycling scholarship connects these layers to value chains. Waste pickers sit at the heart of the circular economy in the global south [8]. Their organisations provide collection services and resource recovery together [8]. Contracts and payment terms shape whether that contribution is rewarded [8]. A direct industry contract improves the cooperative bargaining position. It also concentrates a larger sum in fewer hands at payment time. Concentration is the price of scale in many collective enterprises. The sociological question is how concentration is governed. Rotation, dual signatures and published ledgers are classic answers. A single application account with no ledger is the opposite answer.\n\nFairness inside cooperatives has at least three rival meanings. Equality says every member receives the same share. Proportionality says shares follow kilograms or hours contributed. Need says shares should protect members in sickness or crisis. Real cooperatives often mix these meanings without naming them. An unnamed mixture is hard to audit and easy to dispute. A member who collected little during a funeral week feels the rule personally. A member who collected double feels equal division as a tax. Both feelings can be legitimate under different fairness principles. The audit therefore computes all three rules side by side. It treats the choice as a democratic decision, not a technical default.\n\nWaiting time belongs in the same theoretical frame. Informal workers rarely hold savings that smooth a delayed payout. A five-day queue can force borrowing at shop-credit prices. It can also force selling the next load quickly and cheaply. Liquidity is thus a hidden component of the effective price. Two cooperatives receiving identical gross amounts may earn different real incomes. The one paying members on day one protects household budgets. The one paying on day five taxes the poorest members hardest. Members with bank accounts can receive transfers instantly. Members without accounts wait for cash to be withdrawn and carried. Digital inclusion and payout speed are therefore the same problem.\n\nFinally, records themselves are a form of recognition. A kilogram ledger names each member contribution in writing. A split sheet converts that contribution into a public claim. A deduction list explains why the gross amount shrank. A dated queue shows whose turn comes next and why. Together these documents say that every member counts. Their absence says that members must ask and hope. The theoretical claim of this article follows directly. Payout architecture is cooperative governance by other means. Auditing it is a sociological task, not only an accounting task.\n\nTrust theory helps explain why visibility matters beyond arithmetic. Trust grows when expectations are repeatedly confirmed in public. A published receipt confirms the gross amount for everyone simultaneously. A private balance confirms it for one person only. Other members must then trust a report about the balance. Each retelling adds a layer where doubt can enter. Doubt is not evidence of theft or even of error. It is evidence that the system asks too much of trust. Well-designed cooperatives ration trust demands carefully. They reserve personal trust for judgement calls and emergencies. Routine money movement is handled by routine proof. That division protects relationships from accounting friction.\n\nGender and care responsibilities also shape payout experience. Women members often manage food purchases on tight daily cycles. A delayed share therefore lands first on the kitchen budget. Care duties can reduce collection hours in a given month. Proportional rules then convert care into lower income. Equal rules cushion care but may frustrate high collectors. Hybrid rules acknowledge both realities in one formula. Decent-work analysis of cooperatives foregrounds such lived conditions [8]. Payout design should ask who waits, who borrows and who absorbs. Those questions are sociological before they are financial. They reveal whether solidarity survives the payment calendar.\n\nScale introduces a further theoretical tension worth naming. Larger loads win better prices from industry buyers. Larger sums also raise the stakes of every internal decision. A two percent deduction dispute is trivial at small scale. The same dispute equals 360 units in this composite cycle. That amount exceeds a low contributor proportional share. Growth therefore demands stronger governance, not weaker. Cooperative networks were created partly to manage such scale [5]. Network support could include shared bookkeeping templates and training. An application provider could supply split-payment features as standard. Neither support removes the assembly duty to choose rules. External tools work best when internal democracy is explicit."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows a stated protocol and procedure. Each step uses explicit criteria for selection, inclusion and exclusion. The sample is the invented composite dataset, and each data source is declared. The analysis will compare split rules, review verification stages and search for members who cannot recompute a share. This is a theoretical audit of an invented composite dataset. No real cooperative, member, buyer, application or account was studied. No interviews, records, observations or personal data were used. The composite is declared here, in the tables and in the declarations. Its purpose is to expose arithmetic and organisational mechanisms clearly. It cannot estimate payout fairness in any actual cooperative. Real cooperatives must replace every invented count with audited local counts. The definitions and formulas, however, can travel to real audits. They are stated so that another analyst can reproduce each result.\n\nThe setting is a cooperative shed in an unnamed Brazilian city. The catalogue variant behind this article concerns app-based direct sale. Collectors use an application to sell recyclables directly to industry. The sale bypasses the traditional middleman at the shed gate. In the composite, 24 members work one monthly cycle together. They deliver 12,000 kilograms of mixed recyclable material. The industry buyer pays 18,000 units into one member account. That account belongs to the elected treasurer. The treasurer then distributes shares in cash over five days. Nine members lack an individual account or smartphone. Fifteen members could receive an instant transfer if offered. These proportions are assumptions, not measurements.\n\nContribution groups simplify the kilogram distribution for audit purposes. Six high contributors deliver 800 kilograms each, totalling 4,800 kilograms. Twelve middle contributors deliver 500 kilograms each, totalling 6,000 kilograms. Six low contributors deliver 200 kilograms each, totalling 1,200 kilograms. The three groups sum to 24 members and 12,000 kilograms. Low contribution may reflect illness, caring duties or broken equipment. The audit does not judge why contributions differ. It only traces how split rules reward or cushion the difference. Real ledgers would show individual weights rather than three groups. Grouping keeps every calculation checkable by hand.\n\nDeductions are defined before any split rule is applied. Transport to the industry gate costs 1,800 units, or 10 percent of gross. The application fee costs 540 units, or 3 percent of gross. A reserve fund contribution retains 900 units, or 5 percent of gross. Total deductions equal 3,240 units, or 18 percent of gross. The distributable remainder is therefore 14,760 units. Each deduction has a different social meaning. Transport is a visible physical cost members can debate. The application fee is a digital cost members may never see. The reserve fund is collective saving that members own together. Treating all three as one silent subtraction hides those differences.\n\nVerification is audited as a four-stage chain across the 24 members. Stage one asks who has seen the gross payment receipt. Stage two asks who has seen the itemised deduction list. Stage three asks who can check their own kilogram record. Stage four asks who can recompute their exact share unaided. The composite counts are 18, 15, 12 and 9 members respectively. Full verification closure is the final count divided by 24. Sensitivity tests repair one stage at a time. This design mirrors closure audits used in other service chains. Studies of cooperative integration show organisational practice shapes outcomes [9]. Business-model research likewise links structure to member income [10]. The present audit applies that lesson to the payout moment.\n\nWaiting time is recorded as a dated cash distribution queue. Eight members receive cash on day one after payment. Six receive cash on day two, and five on day three. Three receive cash on day four, and two on day five. The queue sums to all 24 members. The audit reports the median waiting day and the tail beyond day three. It also compares cash distribution with instant split transfers. An extra application split fee of 1 percent of gross is assumed. That fee equals 180 units for the whole cycle. The comparison includes members who cannot receive transfers at all. Exclusion is counted as a cost, not treated as a footnote.\n\nThree split rules are computed on the same 14,760 units. The equal rule divides the remainder by 24 members. The proportional rule divides the remainder by 12,000 kilograms. The hybrid rule pays half the pool equally and half by kilogram. Each rule is applied to the three contribution groups. The audit reports group payouts and the ratio between highest and lowest. It also tests a recording error of 50 kilograms for three members. Error cost is valued at the proportional rate per kilogram. A ledger-keeper cost is estimated separately. Four hours weekly for four weeks at 25 units hourly equals 400 units.\n\nLimitations are substantial and stated plainly. The composite uses one cycle, one buyer and one price. It ignores material price differences between plastic, paper and metal. It ignores taxes, social contributions and municipal service payments. Contribution groups hide variation inside each group of members. Verification counts are invented to display a mechanism. Waiting days are invented to display a queue. None of these numbers estimates any real cooperative. Their function is to make a protocol and a warning concrete. Empirical references supply context, while composite numbers supply arithmetic.\n\nThree audit indicators summarise the composite for comparison. The deduction ratio is total deductions divided by gross revenue. The verification closure rate is recomputing members divided by all members. The waiting tail is members paid after day three divided by all members. Each indicator has a plain-language meaning for an assembly. Members can debate targets without statistical training. A deduction ratio target might cap fees while protecting the reserve. A verification target might require every member to check kilograms. A waiting target might promise cash within two days. Targets turn the audit from description into governance. They also let members judge the treasurer fairly. Performance becomes visible against agreed standards, not rumours.\n\nCounterfactual channels are compared under explicit assumptions. Cash distribution through one account is the base case. Instant application split is the first alternative. A cooperative bank account with dual signatures is the second. Wall-sheet publication with cash distribution is the third. Each alternative is scored on cost, speed and inclusion. Cost includes fees and paid ledger time. Speed counts days until the last member is paid. Inclusion counts members able to receive and verify. No alternative wins on every dimension simultaneously. The audit therefore presents trade-offs rather than a single prescription. Local conditions should decide which trade-off a cooperative accepts. Organisational practice, not technology alone, drives such outcomes [9][10]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the distance between gross revenue and member income. The industry pays 18,000 units for the monthly load. Members collectively receive 14,760 units after deductions. The difference is 3,240 units, or 18 percent of gross. A member hearing only the gross figure overexpects by nearly one fifth. A member hearing only the net figure cannot judge the deductions. Transport at 1,800 units is the largest single deduction. Members can see the truck and debate its price. The application fee of 540 units leaves no physical trace. The reserve retention of 900 units remains collective property. Lumping these together as costs misdescribes the reserve. Separating them is the first act of payout transparency.\n\nConcentration risk follows from the single receiving account. The treasurer briefly holds 18,000 units of collective money. That sum equals about 29 median member shares of 615 units. No accusation is implied by stating the ratio. Illness, a lost phone or a frozen account would delay everyone. A personal debt dispute could entangle collective funds. Rotation of the account holder spreads knowledge but not risk. Dual control spreads risk but slows urgent payments. A cooperative account in the organisation name is the cleaner solution. Where that is impossible, a published receipt is the minimum safeguard. The receipt converts private knowledge into collective knowledge.\n\nVerification closure is the second major result. Eighteen of 24 members have seen the gross receipt. Fifteen have seen the itemised deduction list. Twelve can check their own kilogram record. Only nine can recompute their exact share unaided. Full verification closure is therefore 37.5 percent. Each stage looks respectable when reported alone. Gross visibility reaches 75 percent of members. Deduction visibility reaches 62.5 percent of members. Kilogram checking reaches exactly half the membership. Multiplication across stages produces the low final figure. The pattern mirrors other chains where responsibility fades between steps. A cooperative can thus be honest and still unverifiable. Honesty without verifiability depends entirely on personal trust.\n\nSensitivity tests show why single repairs disappoint. Repairing gross visibility alone raises full verification to 12 members. Repairing deduction visibility alone raises it to about 11 members. Repairing kilogram checking alone raises it to 18 members. Repairing recomputation support alone also reaches 12 members. Only repairing every stage lets all 24 members verify. The cheapest bundle is four documents shown together. A wall sheet can carry receipt, deductions, kilograms and split rule. A photograph of that sheet can circulate in the member group. Members without smartphones can read the wall version. Members with low literacy need a reader and a worked example. Verification is therefore a literacy practice, not only a data release.\n\nWaiting time is the third result, and it is unevenly shared. Eight members are paid on day one. Six more are paid on day two, reaching 14 members. Five more are paid on day three, reaching 19 members. Three wait until day four and two until day five. The median member waits two days for cash. Five members, or 20.8 percent, wait more than three days. Those five are assumed to be cash-dependent members. They cannot bridge the queue with a bank balance. Shop credit and borrowed food fill the gap instead. The queue order is thus a distributive decision. Paying the most liquidity-poor members first is defensible. Paying the account holder circle first is corrosive. A published queue makes the order contestable before resentment hardens.\n\nInstant split payment by the application changes the trade-off. An extra fee of 1 percent costs 180 units per cycle. Spread across 24 members, that is 7.5 units each. Fifteen account-holding members could be paid on day zero. Nine members without accounts would still need cash. A hybrid channel could transfer to fifteen and queue nine. The cash queue would then finish within two days. Exclusion would shrink but not disappear. Application design that assumes universal banking repeats an old error. Formalisation schemes have excluded street pickers before [1]. Decent-work research in cooperatives stresses inclusion in practice [11]. Payment inclusion must be designed, not presumed.\n\nSplit rules produce the fourth and most contested result. The equal rule pays every member 615 units. The proportional rate is 1.23 units per kilogram. High contributors then receive 984 units each. Middle contributors receive 615 units, matching the equal rule. Low contributors receive only 246 units each. The highest-to-lowest ratio under proportionality is four to one. The hybrid rule pays half the pool equally. Its equal component is 307.5 units per member. Its proportional component is 0.615 units per kilogram. High contributors receive 799.5 units under the hybrid. Middle contributors again receive 615 units. Low contributors receive 430.5 units, cushioning a bad month. The hybrid ratio falls to about 1.86 to one.\n\nNo arithmetic can choose among these rules legitimately. Equality protects solidarity and recognises shared shed work. Proportionality rewards collection effort and discourages free riding. The hybrid balances insurance against incentive. A cooperative assembly should choose with these numbers visible. Choosing before the sale prevents suspicion after the payment. Publishing the rule beside the receipt prevents reinterpretation. Rio de Janeiro research shows allocation criteria affect cooperative capacity [12]. The same principle operates inside one cooperative shed. Criteria decided in advance distribute legitimacy along with money. Criteria invented afterwards distribute suspicion along with money.\n\nRecording errors reveal another quiet transfer. Suppose three members each lose 50 kilograms in the ledger. At 1.23 units per kilogram, each loses 61.5 units. Together they lose 184.5 units to the remaining members. The error equals 10 percent of a low contributor share. Small ledger mistakes are therefore large for the poorest members. A correction window before payment is essential. Members should check kilograms before the truck leaves. After payment, corrections require clawing money back. Clawbacks damage trust far beyond their monetary value. Prevention through a visible scale ticket is cheaper. Photographing each bale ticket creates a shared memory.\n\nThe ledger itself has a cost that should be acknowledged. Four hours weekly of record keeping equals 16 hours monthly. At 25 units hourly, the cost is 400 units per cycle. That equals 16.7 units per member, or 2.7 percent of net. Unpaid ledger work usually falls on one literate member. That member gains knowledge and loses collection time. Paying the ledger keeper openly is fairer than hiding the subsidy. Rotating the role spreads skill across the membership. Training a second keeper protects against absence. Cooperative governance research links such practices to resilience [3][8]. Bookkeeping is governance, not clerical decoration.\n\nThe reserve fund deserves separate democratic treatment. Retaining 900 units monthly builds 10,800 units in a year. That sum could repair a baler or replace a cart fleet. It could also become an opaque pool controlled by few hands. Members should vote the retention rate and its purpose. Withdrawals should require two signatures and a wall notice. A reserve that members cannot see feels like another deduction. A reserve that members govern feels like collective insurance. The difference is documentation and decision rights. Application statements should label reserve money distinctly. Net payout screens should never merge reserve with fees.\n\nA minimum payout standard emerges from these results. First, publish the gross receipt within one day. Second, publish deductions as separate named lines. Third, publish kilograms and the split rule before distribution. Fourth, publish the payment queue with dates and order criteria. Fifth, open a correction window before money moves. Sixth, pay the ledger keeper and train a deputy. Seventh, offer instant transfer where accounts exist. Eighth, keep a cash channel for members without accounts. None of these steps requires abandoning the application. Together they stop the application creating an inside middleman. The outside middleman took a margin in price. The inside risk is a margin in information, time and trust.\n\nThe counterfactual comparison sharpens the policy choice. Cash through one account costs no extra fee. It leaves five members waiting beyond day three. It leaves fifteen members unable to recompute shares. Instant application split costs 180 extra units. It pays fifteen account holders immediately. It still queues nine cash-dependent members. A cooperative account with dual signatures costs administrative effort. It removes personal-account concentration risk entirely. It does not by itself publish deductions or kilograms. Wall-sheet publication costs paper, time and a reader. It raises verification without changing payment speed. Combining wall sheet, dual control and hybrid channels costs most effort. That combination also repairs every stage of the chain. Partial repairs leave predictable residues of doubt.\n\nApplication designers should read these results as feature requirements. A split-payment button should accept member lists and percentages. A receipt screen should be shareable as an image. Deduction lines should carry names, not one net figure. Kilogram records should attach to member identities before sale. Queue dates should be visible to every listed member. Correction requests should freeze only the disputed line. Reserve balances should display separately from operating money. Offline access matters where connectivity is expensive or absent. Portuguese-language interfaces matter for Brazilian cooperatives specifically. None of these features is technically exotic. Their absence reflects whose convenience designers imagined first. Buyer convenience and platform fees are usually imagined first. Member verification is imagined later, if at all.\n\nMunicipalities and support organisations also have a role. Training budgets often cover sorting, safety and sales negotiation. Bookkeeping training is treated as secondary administration. This audit suggests bookkeeping is core cooperative infrastructure. A trained deputy treasurer prevents single-person dependency. Simple ledger templates prevent improvisation under pressure. Periodic external review can normalise questions about money. Review should support members, not police them from above. Policy instruments already shape cooperative infrastructure and conditions [12]. Adding payout transparency to support programmes is inexpensive. It protects the income gains that direct sale creates. Without it, better prices can coexist with worse trust.\n\nA final sensitivity concerns price improvement itself. Suppose direct sale raises gross revenue by 20 percent. Gross becomes 21,600 units in the composite. Proportional deductions at 18 percent leave 17,712 units. The equal share rises from 615 to 738 units. That gain is real and worth pursuing. Yet verification closure remains 37.5 percent without document repair. Five members still wait beyond day three. The split-rule gap widens in absolute units. High contributors gain more than low contributors under proportionality. Price success therefore raises the governance stakes again. Celebrating the gross figure alone would miss the distribution story. The audit framework keeps both stories in one frame."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The application removed the middleman at the shed gate. It did not automatically remove mediation inside the cooperative. In the invented composite, 18,000 gross units became 14,760 distributable units. Deductions consumed 3,240 units, or 18 percent of gross. Only 9 of 24 members could recompute their own share. Full verification closure was therefore 37.5 percent. Five members waited more than three days for cash. The median member waited two days. These composite numbers describe no real cooperative. They expose where a real audit should look first.\n\nSplit rules changed member income as much as the sale itself. Equal division paid every member 615 units. Proportional division paid high contributors 984 units. The same rule paid low contributors only 246 units. The hybrid rule paid 799.5, 615 and 430.5 units across groups. Choosing among these outcomes is democratic work. Arithmetic can display the consequences honestly. It cannot supply the legitimacy that an assembly vote supplies. The original contribution of this article is that separation. Gross receipt, deductions, kilograms, rule and waiting are distinct stages. Each stage needs its own document, owner and deadline.\n\nThe conclusion is therefore practical rather than nostalgic. Keep the direct sale and the better industry price. Refuse the silent single-account payout that can accompany it. Publish four documents before distributing any money. Date the queue and protect cash-dependent members. Pay for ledger work instead of extracting it invisibly. These disciplines cost little beside the trust they preserve. Cooperative inclusion was built by members governing together [4][6]. Digital payment should extend that self-management, not bypass it. A share every member can verify is the real direct sale.\n\nFuture audits should replace every composite number with local records. Members themselves should define verification in their own words. Queue order should be examined against gender, age and account access. Split-rule debates should be recorded before sales occur. Reserve governance should be reviewed with the same care. Application contracts should be read for split-payment features. Each step converts this theoretical warning into situated knowledge. The framework travels; the numbers must not. That humility is part of the contribution offered here. Direct sale deserves celebration when members can verify its fruits. Until then, the last middleman may be hiding inside the payout.\n\nA last word concerns the treasurer, who deserves fairness too. Single-account designs expose one member to suspicion. Every delay looks personal when records are private. Every deduction looks invented when lines are unnamed. Publishing documents protects the honest treasurer most of all. It converts personal credibility into institutional credibility. Rotation then becomes possible without losing continuity. Deputies can learn from visible sheets rather than private memory. Assemblies can thank officers with evidence in hand. Good payout architecture is therefore an act of care. It cares for low contributors waiting for cash. It cares for high contributors checking kilograms. It cares for officers carrying collective money alone. It cares for elders whose knowledge built the shed. The application should serve all of them equally. When it does, direct sale finally means what it promises. Industry pays the cooperative, and the cooperative pays its members. Each member can see, check, contest and receive. That closed loop is the standard this audit proposes. Anything shorter leaves the story unfinished at the phone screen."
+    }
+  ],
+  "slug": "waste-picker-cooperative-app-single-account-payout-split-ledger-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite payout chain for one monthly app direct sale by a 24 member waste picker cooperative.",
+      "rows": [
+        [
+          "Stage",
+          "Amount or members",
+          "Share",
+          "Note"
+        ],
+        [
+          "Gross industry payment",
+          "18,000 units",
+          "100 percent",
+          "Paid into one member account"
+        ],
+        [
+          "Transport deduction",
+          "1,800 units",
+          "10 percent of gross",
+          "Visible physical cost"
+        ],
+        [
+          "Application fee",
+          "540 units",
+          "3 percent of gross",
+          "Digital cost, no physical trace"
+        ],
+        [
+          "Reserve fund retention",
+          "900 units",
+          "5 percent of gross",
+          "Collective saving, not a fee"
+        ],
+        [
+          "Distributable remainder",
+          "14,760 units",
+          "82 percent of gross",
+          "Divided among 24 members"
+        ],
+        [
+          "Members seeing gross receipt",
+          "18 of 24",
+          "75 percent",
+          "Verification stage one"
+        ],
+        [
+          "Members seeing deduction list",
+          "15 of 24",
+          "62.5 percent",
+          "Verification stage two"
+        ],
+        [
+          "Members checking own kilograms",
+          "12 of 24",
+          "50 percent",
+          "Verification stage three"
+        ],
+        [
+          "Members recomputing own share",
+          "9 of 24",
+          "37.5 percent",
+          "Full verification closure"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real cooperative, member, buyer or application."
+    },
+    {
+      "caption": "Split rules and waiting queue in the invented composite cooperative payout audit.",
+      "rows": [
+        [
+          "Group or rule",
+          "Members",
+          "Kilograms each",
+          "Payout each"
+        ],
+        [
+          "Equal rule, all groups",
+          "24",
+          "200 to 800",
+          "615 units"
+        ],
+        [
+          "Proportional, high contributors",
+          "6",
+          "800",
+          "984 units"
+        ],
+        [
+          "Proportional, middle contributors",
+          "12",
+          "500",
+          "615 units"
+        ],
+        [
+          "Proportional, low contributors",
+          "6",
+          "200",
+          "246 units"
+        ],
+        [
+          "Hybrid, high contributors",
+          "6",
+          "800",
+          "799.5 units"
+        ],
+        [
+          "Hybrid, middle contributors",
+          "12",
+          "500",
+          "615 units"
+        ],
+        [
+          "Hybrid, low contributors",
+          "6",
+          "200",
+          "430.5 units"
+        ],
+        [
+          "Cash queue day one",
+          "8 members",
+          "not applicable",
+          "Paid first"
+        ],
+        [
+          "Cash queue days two to three",
+          "11 members",
+          "not applicable",
+          "Median wait two days"
+        ],
+        [
+          "Cash queue days four to five",
+          "5 members",
+          "not applicable",
+          "20.8 percent wait over three days"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "The App Paid One Account: Payout Split, Ledger Visibility and Waiting Time in a Waste Picker Cooperative"
+}
