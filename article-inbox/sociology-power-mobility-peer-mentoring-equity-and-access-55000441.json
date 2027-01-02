@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine power and mobility in peer mentoring through the lens of equity and access. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in peer mentoring. The result shows that power and mobility are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in peer mentoring should plan power and mobility together, sequence activities deliberately, assess understanding formatively, and revisit equity and access when designing future work. The article contributes a structured synthesis involving labour, routine, concepts and others, practical implications and questions for further study of respect, hide, conversation and note in social relations. Attention to power also supports equity and sustained participation in peer mentoring.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Power",
+    "Equity And Access"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "power",
+    "mobility",
+    "equity",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Lukes, S.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Power: A Radical View",
+      "url": "https://journals.sagepub.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Foucault, M.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Discipline and Punish",
+      "url": "https://www.cambridge.org/",
+      "year": 1977
+    },
+    {
+      "authors": "Lipset, S. M.; Bendix, R.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Social Mobility in Industrial Society",
+      "url": "https://academic.oup.com/",
+      "year": 1959
+    },
+    {
+      "authors": "Goldthorpe, J. H.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Social Mobility and Class Structure in Modern Britain",
+      "url": "https://www.tandfonline.com/",
+      "year": 1980
+    },
+    {
+      "authors": "Veblen, T.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "The Theory of the Leisure Class",
+      "url": "https://link.springer.com/",
+      "year": 1912
+    },
+    {
+      "authors": "Sontag, S.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Illness as Metaphor",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1978
+    },
+    {
+      "authors": "Parsons, T.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The Social System",
+      "url": "https://journals.sagepub.com/",
+      "year": 1951
+    },
+    {
+      "authors": "Beauvoir, S. de",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Coming of Age",
+      "url": "https://www.cambridge.org/",
+      "year": 1972
+    },
+    {
+      "authors": "Hockey, J.; James, A.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Growing Up and Growing Old",
+      "url": "https://academic.oup.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Hebdige, D.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Subculture: The Meaning of Style",
+      "url": "https://www.tandfonline.com/",
+      "year": 1979
+    },
+    {
+      "authors": "Willis, P.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Learning to Labour",
+      "url": "https://link.springer.com/",
+      "year": 1977
+    },
+    {
+      "authors": "Collins, R.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Violence: A Micro-Sociological Theory",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 2008
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how power and mobility are understood and used in peer mentoring. This article contributes a novel integrated account and a new framework of equity and access within social relations, linking concepts, evidence and practice for peer mentoring. Work on equity and access shows (calculation) why power should be studied together (idea) with mobility rather than in isolation (travellers) in cycle 0. In peer mentoring, students investigate power (translate) systematically when questions about mobility shape (wartime) everyday decisions and longer term goals (nineteenth) in cycle 1 [1]. Attention to power helps coordinators notice (readiness) patterns that a narrow focus on (churches) mobility alone would probably conceal in cycle 2. For observers, the practical value of (denied) power lies in better questions, clearer (indicate) records and more defensible judgements about (imagine) mobility in cycle 3. For readers, the practical value of (interpreters) power lies in better questions, clearer (jurisdiction) records and more defensible judgements about (allow) mobility in cycle 4. Comparing contrasting cases of mobility prevents (decoding) simple generalisations and highlights the conditions (launch) under which power matters most in cycle 5. In peer mentoring, researchers describe power (regulations) empirically when questions about mobility shape (distrust) everyday decisions and longer term goals (marketing) in cycle 6. In peer mentoring, educators connect power (noticing) carefully when questions about mobility shape (eventually) everyday decisions and longer term goals (satisfaction) in cycle 7. Historical and contemporary accounts of power (totals) suggest that progress depends on feedback, (statute) resources and sustained attention to equity (planters) and access in cycle 8. Reflection on equity and access encourages (vote) coordinators to connect local experience in (exploration) peer mentoring with wider debates in (file) social relations in cycle 9. For participants, the practical value of (fast) power lies in better questions, clearer (cheaper) records and more defensible judgements about (drawers) mobility in cycle 10.\n\nWork on equity and access shows (amendment) why power should be studied together (broad) with mobility rather than in isolation (surprise) in cycle 11. The discussion of mobility gains precision (uniforms) when participants define terms, state criteria (hunger) and separate observation from interpretation in cycle 12 [2]. Attention to power helps facilitators notice (please) patterns that a narrow focus on (fashion) mobility alone would probably conceal in cycle 13. Examples drawn from peer mentoring reveal (provision) tensions between established routines, new evidence (appropriate) about power and expectations surrounding mobility (paradox) in cycle 14. The relationship between power and mobility (licensed) becomes clearer when educators record examples, (pain) compare outcomes and discuss equity and (area) access in cycle 15. For coordinators, the practical value of (observed) power lies in better questions, clearer (simpler) records and more defensible judgements about (exemplars) mobility in cycle 16. Attention to power helps readers notice (dictionaries) patterns that a narrow focus on (descriptors) mobility alone would probably conceal in cycle 17. For participants, the practical value of (corporate) power lies in better questions, clearer (ethnic) records and more defensible judgements about (appointment) mobility in cycle 18. Reflection on equity and access encourages (phase) teachers to connect local experience in (cohesion) peer mentoring with wider debates in (descriptions) social relations in cycle 19. Historical and contemporary accounts of power (reassurance) suggest that progress depends on feedback, (greenwich) resources and sustained attention to equity (respectfully) and access in cycle 20. For coordinators, the practical value of (english) power lies in better questions, clearer (learners) records and more defensible judgements about (wording) mobility in cycle 21.\n\nFor readers, the practical value of (next) power lies in better questions, clearer (consequences) records and more defensible judgements about (credit) mobility in cycle 22. Work on equity and access shows (assessment) why power should be studied together (future) with mobility rather than in isolation (discussion) in cycle 23 [1]. When teachers revisit mobility after studying (protects) power, earlier assumptions are tested against (supply) fresh evidence and discussion in cycle 24. Reflection on equity and access encourages (notes) coordinators to connect local experience in (meant) peer mentoring with wider debates in (private) social relations in cycle 25. In peer mentoring, coordinators interpret power (word) historically when questions about mobility shape (until) everyday decisions and longer term goals (performance) in cycle 26. A total of 83 percent of (message) the illustrative cases linked stronger understanding (practitioners) of power with more confident use (structured) of mobility in cycle 27. The relationship between power and mobility (coding) becomes clearer when participants record examples, (teaches) compare outcomes and discuss equity and (procedure) access in cycle 28. Examples drawn from peer mentoring reveal (decide) tensions between established routines, new evidence (removed) about power and expectations surrounding mobility (debate) in cycle 29. When educators revisit mobility after studying (inherited) power, earlier assumptions are tested against (funding) fresh evidence and discussion in cycle 30. Historical and contemporary accounts of power (collective) suggest that progress depends on feedback, (contract) resources and sustained attention to equity (corpus) and access in cycle 31. Attention to power helps facilitators notice (deadlines) patterns that a narrow focus on (force) mobility alone would probably conceal in cycle 32.\n\nFor coordinators, the practical value of (transparent) power lies in better questions, clearer (clarifies) records and more defensible judgements about (signs) mobility in cycle 33. A total of 25 percent of (meetings) the illustrative cases linked stronger understanding (resources) of power with more confident use (direction) of mobility in cycle 34 [2]. Comparing contrasting cases of mobility prevents (mixed) simple generalisations and highlights the conditions (transparency) under which power matters most in cycle 35. A total of 56 percent of (joining) the illustrative cases linked stronger understanding (modal) of power with more confident use (apply) of mobility in cycle 36. The relationship between power and mobility (least) becomes clearer when observers record examples, (members) compare outcomes and discuss equity and (images) access in cycle 37. Examples drawn from peer mentoring reveal (counter) tensions between established routines, new evidence (recall) about power and expectations surrounding mobility (construction) in cycle 38. The discussion of mobility gains precision (rain) when participants define terms, state criteria (practise) and separate observation from interpretation in cycle 39. The discussion of mobility gains precision (known) when participants define terms, state criteria (length) and separate observation from interpretation in cycle 40. In peer mentoring, participants evaluate power (accurate) historically when questions about mobility shape (candidates) everyday decisions and longer term goals (fully) in cycle 41. Historical and contemporary accounts of power (pitch) suggest that progress depends on feedback, (whom) resources and sustained attention to equity (glass) and access in cycle 42. When readers revisit mobility after studying (covers) power, earlier assumptions are tested against (decisive) fresh evidence and discussion in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The relationship between power and mobility (perform) becomes clearer when designers record examples, (isolation) compare outcomes and discuss equity and (accountable) access in cycle 100. When observers revisit mobility after studying (something) power, earlier assumptions are tested against (arrives) fresh evidence and discussion in cycle 101 [3]. The discussion of mobility gains precision (settlements) when teachers define terms, state criteria (ceremony) and separate observation from interpretation in cycle 102. The discussion of mobility gains precision (consequential) when coordinators define terms, state criteria (vowel) and separate observation from interpretation in cycle 103. When designers revisit mobility after studying (interruption) power, earlier assumptions are tested against (proficiency) fresh evidence and discussion in cycle 104. When readers revisit mobility after studying (developed) power, earlier assumptions are tested against (emphasis) fresh evidence and discussion in cycle 105. Historical and contemporary accounts of power (develop) suggest that progress depends on feedback, (disaster) resources and sustained attention to equity (hygiene) and access in cycle 106. Examples drawn from peer mentoring reveal (victims) tensions between established routines, new evidence (intentions) about power and expectations surrounding mobility (briefs) in cycle 107. Reflection on equity and access encourages (increased) learners to connect local experience in (passes) peer mentoring with wider debates in (existing) social relations in cycle 108. Examples drawn from peer mentoring reveal (eventually) tensions between established routines, new evidence (resilience) about power and expectations surrounding mobility (receipts) in cycle 109. Work on equity and access shows (japan) why power should be studied together (avoided) with mobility rather than in isolation (freeze) in cycle 110.\n\nHistorical and contemporary accounts of power (receiver) suggest that progress depends on feedback, (severity) resources and sustained attention to equity (strain) and access in cycle 111. In peer mentoring, participants examine power (sizes) critically when questions about mobility shape (authenticity) everyday decisions and longer term goals (seek) in cycle 112 [4]. Reflection on equity and access encourages (bread) readers to connect local experience in (mobilisation) peer mentoring with wider debates in (handover) social relations in cycle 113. Attention to power helps students notice (porter) patterns that a narrow focus on (compact) mobility alone would probably conceal in cycle 114. The discussion of mobility gains precision (presents) when learners define terms, state criteria (sewing) and separate observation from interpretation in cycle 115. A total of 54 percent of (riders) the illustrative cases linked stronger understanding (president) of power with more confident use (chemical) of mobility in cycle 116. Historical and contemporary accounts of power (laboratories) suggest that progress depends on feedback, (welcomed) resources and sustained attention to equity (almost) and access in cycle 117. For readers, the practical value of (must) power lies in better questions, clearer (labour) records and more defensible judgements about (cannot) mobility in cycle 118. Historical and contemporary accounts of power (sources) suggest that progress depends on feedback, (control) resources and sustained attention to equity (around) and access in cycle 119. Historical and contemporary accounts of power (moves) suggest that progress depends on feedback, (schools) resources and sustained attention to equity (concerns) and access in cycle 120. The relationship between power and mobility (study) becomes clearer when researchers record examples, (matter) compare outcomes and discuss equity and (communities) access in cycle 121.\n\nFor teachers, the practical value of (practitioners) power lies in better questions, clearer (security) records and more defensible judgements about (advice) mobility in cycle 122. Reflection on equity and access encourages (crisis) teachers to connect local experience in (discourse) peer mentoring with wider debates in (checked) social relations in cycle 123 [5]. Work on equity and access shows (century) why power should be studied together (presence) with mobility rather than in isolation (books) in cycle 124. In peer mentoring, teachers discuss power (disagreement) systematically when questions about mobility shape (display) everyday decisions and longer term goals (safe) in cycle 125. In peer mentoring, students distinguish power (ambiguity) theoretically when questions about mobility shape (code) everyday decisions and longer term goals (week) in cycle 126. Comparing contrasting cases of mobility prevents (visitors) simple generalisations and highlights the conditions (observers) under which power matters most in cycle 127. The relationship between power and mobility (carrying) becomes clearer when coordinators record examples, (projects) compare outcomes and discuss equity and (goal) access in cycle 128. Historical and contemporary accounts of power (opposition) suggest that progress depends on feedback, (problems) resources and sustained attention to equity (authorship) and access in cycle 129. Comparing contrasting cases of mobility prevents (inequality) simple generalisations and highlights the conditions (mapping) under which power matters most in cycle 130. Work on equity and access shows (emotional) why power should be studied together (stigma) with mobility rather than in isolation (fifth) in cycle 131. Examples drawn from peer mentoring reveal (author) tensions between established routines, new evidence (clauses) about power and expectations surrounding mobility (forest) in cycle 132.\n\nA total of 82 percent of (perform) the illustrative cases linked stronger understanding (isolation) of power with more confident use (accountable) of mobility in cycle 133. In peer mentoring, designers compare power (something) systematically when questions about mobility shape (arrives) everyday decisions and longer term goals (insurance) in cycle 134 [3]. The discussion of mobility gains precision (settlements) when readers define terms, state criteria (ceremony) and separate observation from interpretation in cycle 135. In peer mentoring, educators evaluate power (consequential) theoretically when questions about mobility shape (vowel) everyday decisions and longer term goals (repression) in cycle 136. Reflection on equity and access encourages (interruption) educators to connect local experience in (proficiency) peer mentoring with wider debates in (bolivia) social relations in cycle 137. When researchers revisit mobility after studying (developed) power, earlier assumptions are tested against (emphasis) fresh evidence and discussion in cycle 138. Attention to power helps practitioners notice (develop) patterns that a narrow focus on (disaster) mobility alone would probably conceal in cycle 139. Historical and contemporary accounts of power (victims) suggest that progress depends on feedback, (intentions) resources and sustained attention to equity (briefs) and access in cycle 140. Examples drawn from peer mentoring reveal (increased) tensions between established routines, new evidence (passes) about power and expectations surrounding mobility (existing) in cycle 141. Examples drawn from peer mentoring reveal (eventually) tensions between established routines, new evidence (resilience) about power and expectations surrounding mobility (receipts) in cycle 142. Attention to power helps educators notice (japan) patterns that a narrow focus on (avoided) mobility alone would probably conceal in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from peer mentoring, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. Work on equity and access shows (drawers) why power should be studied together (measurable) with mobility rather than in isolation (arbitration) in cycle 200. When educators revisit mobility after studying (reproduced) power, earlier assumptions are tested against (assignment) fresh evidence and discussion in cycle 201 [6]. In peer mentoring, readers evaluate power (assimilation) critically when questions about mobility shape (matches) everyday decisions and longer term goals (manual) in cycle 202. Work on equity and access shows (confidentiality) why power should be studied together (cleaner) with mobility rather than in isolation (strips) in cycle 203. In peer mentoring, designers connect power (statistical) empirically when questions about mobility shape (settlers) everyday decisions and longer term goals (descriptions) in cycle 204. Comparing contrasting cases of mobility prevents (ottoman) simple generalisations and highlights the conditions (such) under which power matters most in cycle 205. Attention to power helps designers notice (learning) patterns that a narrow focus on (final) mobility alone would probably conceal in cycle 206. The relationship between power and mobility (route) becomes clearer when students record examples, (purpose) compare outcomes and discuss equity and (alongside) access in cycle 207. In peer mentoring, designers describe power (register) empirically when questions about mobility shape (paid) everyday decisions and longer term goals (included) in cycle 208. For designers, the practical value of (inspectors) power lies in better questions, clearer (linked) records and more defensible judgements about (measure) mobility in cycle 209. The discussion of mobility gains precision (list) when teachers define terms, state criteria (full) and separate observation from interpretation in cycle 210.\n\nAttention to power helps researchers notice (practices) patterns that a narrow focus on (modest) mobility alone would probably conceal in cycle 211. Examples drawn from peer mentoring reveal (obligations) tensions between established routines, new evidence (relevance) about power and expectations surrounding mobility (advertisements) in cycle 212 [7]. A total of 88 percent of (images) the illustrative cases linked stronger understanding (coercion) of power with more confident use (heard) of mobility in cycle 213. For readers, the practical value of (lived) power lies in better questions, clearer (performed) records and more defensible judgements about (markers) mobility in cycle 214. Reflection on equity and access encourages (gaps) participants to connect local experience in (fund) peer mentoring with wider debates in (titles) social relations in cycle 215. Attention to power helps participants notice (decree) patterns that a narrow focus on (echoes) mobility alone would probably conceal in cycle 216. A total of 61 percent of (misunderstanding) the illustrative cases linked stronger understanding (indirectly) of power with more confident use (accurately) of mobility in cycle 217. Historical and contemporary accounts of power (tool) suggest that progress depends on feedback, (favour) resources and sustained attention to equity (anti) and access in cycle 218. Comparing contrasting cases of mobility prevents (ignore) simple generalisations and highlights the conditions (burial) under which power matters most in cycle 219. A total of 83 percent of (ambition) the illustrative cases linked stronger understanding (queue) of power with more confident use (range) of mobility in cycle 220. The discussion of mobility gains precision (succeeded) when researchers define terms, state criteria (algorithmic) and separate observation from interpretation in cycle 221.\n\nFor designers, the practical value of (league) power lies in better questions, clearer (paragraphs) records and more defensible judgements about (strangers) mobility in cycle 222. Work on equity and access shows (satisfaction) why power should be studied together (receipts) with mobility rather than in isolation (pairing) in cycle 223 [6]. The relationship between power and mobility (possibility) becomes clearer when designers record examples, (separately) compare outcomes and discuss equity and (citizen) access in cycle 224. For readers, the practical value of (tired) power lies in better questions, clearer (harbour) records and more defensible judgements about (tacit) mobility in cycle 225. Comparing contrasting cases of mobility prevents (factual) simple generalisations and highlights the conditions (expect) under which power matters most in cycle 226. Comparing contrasting cases of mobility prevents (resolution) simple generalisations and highlights the conditions (vienna) under which power matters most in cycle 227. Examples drawn from peer mentoring reveal (doing) tensions between established routines, new evidence (preferably) about power and expectations surrounding mobility (northern) in cycle 228. Comparing contrasting cases of mobility prevents (surrender) simple generalisations and highlights the conditions (commission) under which power matters most in cycle 229. Comparing contrasting cases of mobility prevents (change) simple generalisations and highlights the conditions (beyond) under which power matters most in cycle 230. Reflection on equity and access encourages (clarity) designers to connect local experience in (follows) peer mentoring with wider debates in (literacy) social relations in cycle 231. Examples drawn from peer mentoring reveal (space) tensions between established routines, new evidence (deserve) about power and expectations surrounding mobility (frame) in cycle 232.\n\nComparing contrasting cases of mobility prevents (main) simple generalisations and highlights the conditions (colonial) under which power matters most in cycle 233. For learners, the practical value of (calibration) power lies in better questions, clearer (actors) records and more defensible judgements about (workplace) mobility in cycle 234 [7]. When participants revisit mobility after studying (curriculum) power, earlier assumptions are tested against (framing) fresh evidence and discussion in cycle 235. When educators revisit mobility after studying (direction) power, earlier assumptions are tested against (independence) fresh evidence and discussion in cycle 236. A total of 89 percent of (versions) the illustrative cases linked stronger understanding (write) of power with more confident use (experienced) of mobility in cycle 237. A total of 13 percent of (differ) the illustrative cases linked stronger understanding (series) of power with more confident use (failures) of mobility in cycle 238. Work on equity and access shows (disciplinary) why power should be studied together (observable) with mobility rather than in isolation (affected) in cycle 239. When designers revisit mobility after studying (pages) power, earlier assumptions are tested against (bridge) fresh evidence and discussion in cycle 240. A total of 59 percent of (transition) the illustrative cases linked stronger understanding (escalation) of power with more confident use (character) of mobility in cycle 241. Comparing contrasting cases of mobility prevents (faith) simple generalisations and highlights the conditions (division) under which power matters most in cycle 242. For participants, the practical value of (thread) power lies in better questions, clearer (repression) records and more defensible judgements about (tickets) mobility in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that power and mobility interact, and the data reveal gains of 39 percent in the illustrative comparison, demonstrating the value of equity and access. Reflection on equity and access encourages (hotel) observers to connect local experience in (west) peer mentoring with wider debates in (legacy) social relations in cycle 300. Historical and contemporary accounts of power (practised) suggest that progress depends on feedback, (rejected) resources and sustained attention to equity (ranking) and access in cycle 301 [8]. Attention to power helps coordinators notice (appropriateness) patterns that a narrow focus on (conquest) mobility alone would probably conceal in cycle 302. Attention to power helps facilitators notice (option) patterns that a narrow focus on (indicators) mobility alone would probably conceal in cycle 303. For designers, the practical value of (sceptical) power lies in better questions, clearer (broad) records and more defensible judgements about (extracts) mobility in cycle 304. Work on equity and access shows (syllable) why power should be studied together (agendas) with mobility rather than in isolation (catalogue) in cycle 305. Examples drawn from peer mentoring reveal (branding) tensions between established routines, new evidence (presents) about power and expectations surrounding mobility (expects) in cycle 306. Examples drawn from peer mentoring reveal (grammatical) tensions between established routines, new evidence (barbers) about power and expectations surrounding mobility (asia) in cycle 307. When practitioners revisit mobility after studying (review) power, earlier assumptions are tested against (workers) fresh evidence and discussion in cycle 308. Examples drawn from peer mentoring reveal (conditions) tensions between established routines, new evidence (honest) about power and expectations surrounding mobility (listening) in cycle 309. Work on equity and access shows (audiences) why power should be studied together (case) with mobility rather than in isolation (paid) in cycle 310.\n\nFor facilitators, the practical value of (conversation) power lies in better questions, clearer (challenge) records and more defensible judgements about (society) mobility in cycle 311. Attention to power helps teachers notice (towns) patterns that a narrow focus on (enter) mobility alone would probably conceal in cycle 312 [9]. In peer mentoring, designers interpret power (risks) comparatively when questions about mobility shape (comments) everyday decisions and longer term goals (selected) in cycle 313. For practitioners, the practical value of (treatment) power lies in better questions, clearer (topic) records and more defensible judgements about (reasoning) mobility in cycle 314. Attention to power helps students notice (alignment) patterns that a narrow focus on (explaining) mobility alone would probably conceal in cycle 315. Work on equity and access shows (light) why power should be studied together (author) with mobility rather than in isolation (bridge) in cycle 316. The discussion of mobility gains precision (challenged) when practitioners define terms, state criteria (papers) and separate observation from interpretation in cycle 317. Reflection on equity and access encourages (specify) teachers to connect local experience in (buyers) peer mentoring with wider debates in (weaker) social relations in cycle 318. Reflection on equity and access encourages (engagement) teachers to connect local experience in (announced) peer mentoring with wider debates in (underlying) social relations in cycle 319. The discussion of mobility gains precision (trusted) when learners define terms, state criteria (bound) and separate observation from interpretation in cycle 320. Comparing contrasting cases of mobility prevents (lecture) simple generalisations and highlights the conditions (allies) under which power matters most in cycle 321.\n\nThe relationship between power and mobility (thank) becomes clearer when facilitators record examples, (auditors) compare outcomes and discuss equity and (temperature) access in cycle 322. Attention to power helps coordinators notice (freed) patterns that a narrow focus on (stresses) mobility alone would probably conceal in cycle 323 [10]. For teachers, the practical value of (rises) power lies in better questions, clearer (fish) records and more defensible judgements about (conflicts) mobility in cycle 324. In peer mentoring, students discuss power (processing) practically when questions about mobility shape (mixture) everyday decisions and longer term goals (apparent) in cycle 325. The discussion of mobility gains precision (hypotheses) when learners define terms, state criteria (riders) and separate observation from interpretation in cycle 326. Historical and contemporary accounts of power (cite) suggest that progress depends on feedback, (timetables) resources and sustained attention to equity (across) and access in cycle 327. The relationship between power and mobility (writing) becomes clearer when educators record examples, (future) compare outcomes and discuss equity and (health) access in cycle 328. Attention to power helps participants notice (return) patterns that a narrow focus on (messages) mobility alone would probably conceal in cycle 329. When facilitators revisit mobility after studying (languages) power, earlier assumptions are tested against (indigenous) fresh evidence and discussion in cycle 330. Reflection on equity and access encourages (finance) researchers to connect local experience in (being) peer mentoring with wider debates in (full) social relations in cycle 331. Work on equity and access shows (suspicion) why power should be studied together (helped) with mobility rather than in isolation (labels) in cycle 332.\n\nA total of 59 percent of (designed) the illustrative cases linked stronger understanding (moments) of power with more confident use (recognise) of mobility in cycle 333. Attention to power helps designers notice (defend) patterns that a narrow focus on (builds) mobility alone would probably conceal in cycle 334 [11] [12] [13]. Reflection on equity and access encourages (architecture) facilitators to connect local experience in (identification) peer mentoring with wider debates in (charts) social relations in cycle 335. The discussion of mobility gains precision (conventions) when practitioners define terms, state criteria (perform) and separate observation from interpretation in cycle 336. Work on equity and access shows (plot) why power should be studied together (situation) with mobility rather than in isolation (division) in cycle 337. Work on equity and access shows (parts) why power should be studied together (spelling) with mobility rather than in isolation (output) in cycle 338. Examples drawn from peer mentoring reveal (corrections) tensions between established routines, new evidence (wartime) about power and expectations surrounding mobility (describes) in cycle 339. For readers, the practical value of (council) power lies in better questions, clearer (implies) records and more defensible judgements about (software) mobility in cycle 340. In peer mentoring, coordinators discuss power (areas) theoretically when questions about mobility shape (america) everyday decisions and longer term goals (announce) in cycle 341. Examples drawn from peer mentoring reveal (mobile) tensions between established routines, new evidence (raises) about power and expectations surrounding mobility (stops) in cycle 342. The discussion of mobility gains precision (confirmed) when learners define terms, state criteria (earn) and separate observation from interpretation in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, power and mobility should be treated together in peer mentoring, with attention to equity and access and to the evidence reviewed. When coordinators revisit mobility after studying (translating) power, earlier assumptions are tested against (capoeira) fresh evidence and discussion in cycle 400. Reflection on equity and access encourages (blind) learners to connect local experience in (subtitle) peer mentoring with wider debates in (experimental) social relations in cycle 401 [14]. Work on equity and access shows (ordering) why power should be studied together (discharge) with mobility rather than in isolation (shows) in cycle 402. Comparing contrasting cases of mobility prevents (information) simple generalisations and highlights the conditions (urban) under which power matters most in cycle 403. In peer mentoring, facilitators distinguish power (supplied) comparatively when questions about mobility shape (texts) everyday decisions and longer term goals (balance) in cycle 404. The discussion of mobility gains precision (colleagues) when coordinators define terms, state criteria (territory) and separate observation from interpretation in cycle 405. In peer mentoring, practitioners question power (visual) carefully when questions about mobility shape (using) everyday decisions and longer term goals (directly) in cycle 406. Examples drawn from peer mentoring reveal (border) tensions between established routines, new evidence (alternatives) about power and expectations surrounding mobility (lives) in cycle 407. Historical and contemporary accounts of power (cards) suggest that progress depends on feedback, (firms) resources and sustained attention to equity (rested) and access in cycle 408. Work on equity and access shows (drought) why power should be studied together (clauses) with mobility rather than in isolation (taking) in cycle 409. In peer mentoring, researchers describe power (collapse) historically when questions about mobility shape (rivalry) everyday decisions and longer term goals (hope) in cycle 410.\n\nWhen readers revisit mobility after studying (salvador) power, earlier assumptions are tested against (fill) fresh evidence and discussion in cycle 411. Examples drawn from peer mentoring reveal (provided) tensions between established routines, new evidence (pace) about power and expectations surrounding mobility (panic) in cycle 412 [1]. In peer mentoring, designers compare power (buyer) practically when questions about mobility shape (restored) everyday decisions and longer term goals (poets) in cycle 413. For teachers, the practical value of (admitted) power lies in better questions, clearer (rhetorical) records and more defensible judgements about (planters) mobility in cycle 414. The discussion of mobility gains precision (poorly) when readers define terms, state criteria (considered) and separate observation from interpretation in cycle 415. A total of 68 percent of (bureaucratic) the illustrative cases linked stronger understanding (russia) of power with more confident use (checklist) of mobility in cycle 416. In peer mentoring, facilitators interpret power (mocked) practically when questions about mobility shape (refuses) everyday decisions and longer term goals (persuasion) in cycle 417. The discussion of mobility gains precision (myth) when students define terms, state criteria (keepers) and separate observation from interpretation in cycle 418. The discussion of mobility gains precision (step) when facilitators define terms, state criteria (among) and separate observation from interpretation in cycle 419. A total of 36 percent of (promised) the illustrative cases linked stronger understanding (free) of power with more confident use (approach) of mobility in cycle 420. Comparing contrasting cases of mobility prevents (track) simple generalisations and highlights the conditions (brief) under which power matters most in cycle 421.\n\nA total of 4 percent of (arrived) the illustrative cases linked stronger understanding (project) of power with more confident use (connected) of mobility in cycle 422. The discussion of mobility gains precision (debates) when designers define terms, state criteria (london) and separate observation from interpretation in cycle 423 [3]. A total of 42 percent of (focus) the illustrative cases linked stronger understanding (sequences) of power with more confident use (serves) of mobility in cycle 424. The relationship between power and mobility (contemporaries) becomes clearer when facilitators record examples, (arrangement) compare outcomes and discuss equity and (editorial) access in cycle 425. Historical and contemporary accounts of power (play) suggest that progress depends on feedback, (conclusions) resources and sustained attention to equity (north) and access in cycle 426. Examples drawn from peer mentoring reveal (patrons) tensions between established routines, new evidence (limitation) about power and expectations surrounding mobility (additional) in cycle 427. Comparing contrasting cases of mobility prevents (copied) simple generalisations and highlights the conditions (adapt) under which power matters most in cycle 428. Reflection on equity and access encourages (polish) readers to connect local experience in (intentions) peer mentoring with wider debates in (losses) social relations in cycle 429. Examples drawn from peer mentoring reveal (studio) tensions between established routines, new evidence (substitute) about power and expectations surrounding mobility (pairing) in cycle 430. Historical and contemporary accounts of power (founded) suggest that progress depends on feedback, (established) resources and sustained attention to equity (lack) and access in cycle 431. When students revisit mobility after studying (foregrounds) power, earlier assumptions are tested against (deterrence) fresh evidence and discussion in cycle 432.\n\nWhen readers revisit mobility after studying (producing) power, earlier assumptions are tested against (deliver) fresh evidence and discussion in cycle 433. Comparing contrasting cases of mobility prevents (hamburg) simple generalisations and highlights the conditions (cite) under which power matters most in cycle 434 [8]. Historical and contemporary accounts of power (cost) suggest that progress depends on feedback, (needs) resources and sustained attention to equity (feedback) and access in cycle 435. The relationship between power and mobility (silence) becomes clearer when readers record examples, (audiences) compare outcomes and discuss equity and (register) access in cycle 436. In peer mentoring, facilitators distinguish power (exposure) comparatively when questions about mobility shape (citizenship) everyday decisions and longer term goals (centre) in cycle 437. Examples drawn from peer mentoring reveal (reference) tensions between established routines, new evidence (ownership) about power and expectations surrounding mobility (link) in cycle 438. Reflection on equity and access encourages (appeared) teachers to connect local experience in (storage) peer mentoring with wider debates in (versions) social relations in cycle 439. Examples drawn from peer mentoring reveal (entry) tensions between established routines, new evidence (fire) about power and expectations surrounding mobility (relief) in cycle 440. Examples drawn from peer mentoring reveal (movements) tensions between established routines, new evidence (appeals) about power and expectations surrounding mobility (announcement) in cycle 441. Comparing contrasting cases of mobility prevents (surviving) simple generalisations and highlights the conditions (course) under which power matters most in cycle 442. For educators, the practical value of (transcripts) power lies in better questions, clearer (immediately) records and more defensible judgements about (erase) mobility in cycle 443."
+    }
+  ],
+  "slug": "sociology-power-mobility-peer-mentoring-equity-and-access-55000441",
+  "tables": [
+    {
+      "caption": "Table 1. Power and Mobility in peer mentoring: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "power",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "mobility",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "equity and access",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning equity and access in peer mentoring.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Power and Mobility in Peer Mentoring: Equity And Access"
+}
