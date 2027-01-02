@@ -1,0 +1,279 @@
+{
+  "abstract": "The objective of this article is to audit how the delay between a feminicide occurring and the case entering an official registry can move counts across a month boundary. The approach builds a declared invented composite, not an observation: a state registry receiving 120 occurrences in a 30-day month, four per day, with an assumed registration lag averaging 1.35 days. Results show that under steady conditions about 5.4 cases cross each boundary in each direction, so the registration-month total stays at 120 even though individual cases are displaced. When the mean lag rises to 4.5 days for one month, the published total falls to 107.4, a false improvement of 10.5 percent with no change in occurrences. The following catch-up month rises to 132.6, producing an apparent December-to-January surge of 23.5 percent that is entirely administrative. Tabulating by occurrence date and revising after a declared window removes the boundary shift under the assumed maximum lag. The finding is that a change in lag, not only its level, manufactures the apparent trend. The conclusion is that monthly feminicide bulletins should publish occurrence date, registration date, lag percentiles and revision status together. Without those four fields, a calendar artefact can be read as policy success or failure.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS606",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the state registry, months, occurrences, lags and queues are invented composite teaching constructions declared as such in the text and tables, and no real victim or agency is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Mean lag = 0.40 x 0 + 0.30 x 1 + 0.20 x 2.5 + 0.10 x 5.5 = 1.35 days",
+    "Expected boundary crossings = occurrences per day x mean lag = 4 x 1.35 = 5.4 cases",
+    "Registration-month total = occurrences - crossings out + crossings in",
+    "Slowdown month: 120 - 18.0 + 5.4 = 107.4, an apparent fall of 10.5 percent",
+    "Catch-up month: 120 - 5.4 + 18.0 = 132.6, an apparent rise of 23.5 percent over 107.4",
+    "Apparent monthly change from lag alone = change in mean lag / days in month = 3.15 / 30 = 10.5 percent",
+    "Year boundary transfer in the slowdown regime: 18.0 - 5.4 = 12.6 expected cases carried into January"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "feminicide registry",
+    "registration lag",
+    "occurrence date",
+    "month boundary",
+    "Brazilian society in data",
+    "data quality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:04:00Z",
+  "references": [
+    {
+      "authors": "Perrone, J.",
+      "database": "taylor francis",
+      "source": "The Routledge International Handbook of Femicide and Feminicide",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Feminicide in Brazil",
+      "url": "https://doi.org/10.4324/9781003202332-18",
+      "year": 2023
+    },
+    {
+      "authors": "Macaulay, F.",
+      "database": "emerald publishing",
+      "source": "Transforming State Responses to Feminicide: Women's Movements, Law and Criminal Justice Institutions in Brazil",
+      "source_site": "https://www.emerald.com/",
+      "title": "Recording, Recognising, and Investigating Feminicide",
+      "url": "https://doi.org/10.1108/978-1-80071-565-320211003",
+      "year": 2021
+    },
+    {
+      "authors": "Margarites, A. F.; Meneghel, S. N.; Ceccon, R. F.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Epidemiologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "Feminicídios na cidade de Porto Alegre: Quantos são? Quem são?",
+      "url": "https://doi.org/10.1590/1980-5497201700020004",
+      "year": 2017
+    },
+    {
+      "authors": "Souza, E. R.; Meira, K. C.; Ribeiro, A. P.; Santos, J.; Guimarães, R. M.; Borges, L. F.; Oliveira, L. V.; Simões, T. C.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Homicídios de mulheres nas distintas regiões brasileiras nos últimos 35 anos: análise do efeito da idade-período e coorte de nascimento",
+      "url": "https://doi.org/10.1590/1413-81232017229.12392017",
+      "year": 2017
+    },
+    {
+      "authors": "Leite, F. M. C.; Mascarello, K. C.; Almeida, A. P. S. C.; Fávero, J. L.; Santos, A. S.; Silva, I. C. M.; Wehrmeister, F. C.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Análise da tendência da mortalidade feminina por agressão no Brasil, estados e regiões",
+      "url": "https://doi.org/10.1590/1413-81232017229.25702016",
+      "year": 2017
+    },
+    {
+      "authors": "Monteiro, M. F. G.; Romio, J. A. F.; Drezett, J.",
+      "database": "scielo",
+      "source": "Journal of Human Growth and Development",
+      "source_site": "https://www.scielo.br/",
+      "title": "Is there race/color differential on femicide in Brazil? The inequality of mortality rates for violent causes among white and black women",
+      "url": "https://doi.org/10.36311/jhgd.v31.12257",
+      "year": 2021
+    },
+    {
+      "authors": "Coelho, S. F.; Conceição, H. N.; Rufino, A. C.; Madeiro, A.",
+      "database": "scielo",
+      "source": "Epidemiologia e Serviços de Saúde",
+      "source_site": "https://www.scielo.br/",
+      "title": "Homicídios femininos no Maranhão, Brasil, 2000-2019: estudo ecológico",
+      "url": "https://doi.org/10.1590/S2237-96222022000200007",
+      "year": 2022
+    },
+    {
+      "authors": "Labiak, F. P.; Araújo, P. H. M.",
+      "database": "crossref",
+      "source": "International Journal of Human Sciences Research",
+      "source_site": "https://doi.org/",
+      "title": "Feminicide and physical violence against women: when do these crimes occur?",
+      "url": "https://doi.org/10.22533/at.ed.558332309011",
+      "year": 2023
+    },
+    {
+      "authors": "Sousa, C. M. S.; Mascarenhas, M. D. M.; Lima, P. V. C.; Rodrigues, M. T. P.",
+      "database": "scielo",
+      "source": "Cadernos Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Incompleteness of filling of the compulsory notifications of violence - Brazil, 2011-2014",
+      "url": "https://doi.org/10.1590/1414-462X202028040139",
+      "year": 2020
+    },
+    {
+      "authors": "Rosenbaum, J. E.; Stillo, M.; Graves, N.; Rivera, R.",
+      "database": "springer",
+      "source": "Journal of Public Health Policy",
+      "source_site": "https://link.springer.com/",
+      "title": "Timeliness of provisional United States mortality data releases during the COVID-19 pandemic: delays associated with electronic death registration system and weekly mortality",
+      "url": "https://doi.org/10.1057/s41271-021-00309-7",
+      "year": 2021
+    },
+    {
+      "authors": "Sordo, A. A.; Do, A. A.; Irwin, M. J.; Muscatello, D. J.",
+      "database": "oxford academic",
+      "source": "International Journal of Epidemiology",
+      "source_site": "https://academic.oup.com/",
+      "title": "Development of a registration interval correction model for enhancing excess all-cause mortality surveillance during the COVID-19 pandemic",
+      "url": "https://doi.org/10.1093/ije/dyae145",
+      "year": 2024
+    },
+    {
+      "authors": "Gomes, R.; Murta, D.; Facchini, R.; Meneghel, S. N.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://www.scielo.br/",
+      "title": "Gênero, direitos sexuais e suas implicações na saúde",
+      "url": "https://doi.org/10.1590/1413-81232018236.04872018",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A monthly bulletin announces that feminicide fell by ten percent in December. A women's movement answers that January then rose by almost a quarter. Both sides quote the same registry. Both sides may be describing paperwork rather than violence. This article examines that possibility in a deliberately simple setting. The registry, the state, the months and every count are invented. They are declared as invented here, in the Approach and in the tables. No real victim, family, police station or public agency was observed. The invented composite exists so that one mechanism can be isolated and checked. That mechanism is the distance between two dates. The first date is when the killing occurred. The second date is when the case entered the registry. A bulletin must choose which date assigns the case to a month. That choice looks technical. It is sociological, because it decides what the public sees as change.\n\nFeminicide is not a natural category that records itself. Brazilian law gave the crime a specific legal name in 2015. Scholarship on Brazil stresses that naming, counting and classifying are institutional achievements, not automatic reflections of deaths [1]. A case becomes a feminicide in statistics only after someone recognises the gendered character of the killing. That recognition can happen at the first police report. It can also happen later, after investigation, forensic work or review. Research on state responses in Brazil therefore treats recording as part of the response itself, not as a neutral container placed after it [2]. When recording is slow, uneven or revised, the statistical series carries the rhythm of institutions. It also carries the rhythm of violence. Separating those two rhythms is the audit problem addressed here.\n\nThe difficulty is visible even in careful local studies. Researchers who counted feminicides in Porto Alegre had to ask how many there were and who the victims were, because official sources did not answer either question cleanly [3]. That question remains necessary wherever death certificates, police reports and specialised services describe the same death in different vocabularies. A death certificate may record aggression by a firearm. A police report may record homicide. A later investigation may record feminicide. Each document has its own date. Each date can pull the case into a different month, a different year or a different ranking of states. The public usually receives only the final monthly number. The path that produced the number stays hidden.\n\nThis article isolates one narrow part of that path. It does not estimate how many feminicides Brazil really has. It does not rank states, municipalities or police forces. It does not claim that registration lag explains any real December or January. Its question is smaller and prior to those claims. If occurrences are perfectly stable, how large a monthly change can registration lag alone manufacture? The answer matters because monthly percentages are politically loud. A fall of ten percent invites celebration and budget claims. A rise of twenty percent invites alarm, blame and emergency announcements. If an administrative delay can produce movements of that size, then interpretation must wait for date fields that many bulletins do not publish.\n\nThe argument proceeds in four steps. First, the theoretical background separates occurrence, recognition, registration and publication as distinct social acts. Second, the Approach defines an invented registry with transparent arithmetic that any reader can reproduce. Third, the discussion follows a one-month slowdown and the catch-up month that follows it. Fourth, the conclusion proposes a minimum publication standard. That standard is modest: occurrence date, registration date, lag distribution and revision status in every monthly release. The standard costs little compared with the cost of misreading a calendar artefact as a change in women's safety. It also protects honest officials. A real improvement should not need an artefact to look real, and a real deterioration should not hide behind one.\n\nThe contribution of this article is a novel boundary audit for a familiar indicator. It offers a new framework with three questions that any reader can ask of a monthly bulletin. Which date assigned each case to the month? How long did cases wait between occurrence and registration? How many cases in the published total actually occurred before the month began? Those questions extend the recording debate in the Brazilian literature [1][2] into a reproducible arithmetic test. The test needs no privileged access and no real microdata. It needs only the lag distribution that a well run registry already holds. For students meeting this theme through EM13CHS606, the lesson is concrete. Brazilian society appears in data through institutions that name, classify and date each death. Reading the date fields is therefore part of reading society itself, not a clerical afterthought.\n\nA second contribution is a rule for proportionate alarm. Monthly percentages should be compared with the size of the administrative flow that crosses the boundary. In the composite, a one day rise in mean lag manufactures a fall of about 3.3 percent. A rise of 3.15 days manufactures the 10.5 percent fall examined below. Any celebrated improvement smaller than the boundary flow deserves a pause before celebration. Any alarming surge that follows a slow month deserves the same pause. The pause is not indifference to violence. It is respect for evidence. Prevention policy, shelter funding and police staffing are too important to be steered by a queue. The audit protects urgency by separating it from artefact."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sociology has long treated official statistics as products of institutions. A count is made by rules about what qualifies, by workers who apply those rules and by deadlines that close a file. Feminicide statistics concentrate all three elements. The event is a killing. The qualification depends on the relationship, the motive or contempt for the condition of being a woman. The worker may be a police officer, a forensic physician, a health professional or a data clerk. The deadline may be the end of a month, the closing of a yearbook or the date of a press conference. Brazilian research using mortality records shows why proxies are often necessary. Female deaths by aggression have been used to approximate feminicide where the death certificate does not name it [4]. That proxy is reasonable for long trends. It is weaker for judging one month against the next, because classification and registration can move faster than the underlying violence.\n\nLong series and monthly bulletins answer different questions. Studies of female homicide in Brazilian regions across 35 years can absorb small timing displacements inside age, period and cohort patterns [4]. A trend analysis of female mortality by assault from 2002 to 2012 likewise works at a scale where a few days rarely change the conclusion [5]. Monthly monitoring is more fragile. The denominator is one month. The public comparison is usually the previous month or the same month last year. A handful of cases crossing a boundary can dominate the percentage, especially in a small state or municipality. The same registry can therefore be adequate for history and misleading for headlines. Quality is not a property of a database in the abstract. Quality depends on the decision the number is asked to support.\n\nInequality makes the timing problem sharper. Brazilian evidence shows higher violent mortality among Black women than among white women in the age groups studied [6]. If registration is slower where services are thinner, then delay is not randomly sprinkled over the map. It may concentrate exactly where risk is highest and where specialised stations, forensic services and transport are scarcest. A state study in Maranhão, using mortality records over two decades, found rising female homicide and warned about underreporting and invisibility [7]. Underreporting is usually discussed as missing cases. Delay is a quieter cousin. The case is not missing forever. It is missing from the month in which the woman died, and present in a month when she did not. For a family, that distinction is administrative. For a monthly indicator, it is the whole signal.\n\nSeasonality adds another temptation. A Santa Catarina study of police reports from 2014 to 2020 asked in which months feminicide and physical violence against women occurred most often [8]. Such questions are legitimate for prevention, staffing and campaigns. They are also exposed to boundary effects. December contains holidays, reduced administrative staffing in some services and intense public attention to family violence. January contains catch-up work, new budgets and annual comparisons. If occurrence dates and registration dates are mixed, a seasonal peak may partly describe the calendar of offices. The remedy is not to abandon monthly analysis. The remedy is to state which date is being counted and how complete the count is when published.\n\nData quality research on violence notification in Brazil reinforces that caution. Incompleteness in compulsory notifications has been measured directly, showing that fields essential for interpretation are not always filled [9]. A missing relationship field delays classification. A missing occurrence date forces the analyst to use the registration date. A missing municipality of occurrence shifts geography as well as time. Each missing field converts a social fact into an administrative default. The default is rarely announced in the bulletin. Readers then compare months as if the same measurement had been taken twice. Sometimes it has. Sometimes the instrument changed while nobody was looking, because a queue grew, a system migrated or a specialised unit closed for a holiday.\n\nMortality statistics outside Brazil show that delay can be measured and corrected. In the United States during the COVID-19 pandemic, provisional mortality counts took weeks to become complete, and electronic registration was associated with faster completion [10]. In New South Wales, a registration-interval model estimated near-complete weekly deaths from partially complete registrations, with acceptable accuracy after a few weeks [11]. Those settings differ from a Brazilian feminicide registry. The lesson that travels is methodological, not numerical. Timeliness is a measurable property of a system. A bulletin can report how complete it is, just as it reports how many cases it contains. Publishing a count without its completeness is like publishing a rate without its denominator. The number looks exact while hiding the condition that makes it interpretable.\n\nGender theory explains why this technical point carries political weight. Work on gender, sexual rights and health in Brazil situates violence against women inside unequal relations, not inside isolated incidents [12]. A monthly fall produced by delay can therefore do double harm. It can relax pressure on services that women still need. It can also discredit the registry when the catch-up month arrives and the public concludes that somebody manipulated the numbers. Trust is a resource for prevention. Women report violence, families cooperate with investigations and movements demand policy partly because records are believed to mean something. Protecting the date fields protects that trust. The audit that follows is thus not an attack on registries. It is a defence of the conditions under which their numbers deserve belief.\n\nThree distinct delays should not be collapsed into one word. Occurrence to discovery delay concerns when the death becomes known. Discovery to registration delay concerns when the known case enters the system. Registration to classification delay concerns when the case receives the feminicide label. Each delay has different causes and different remedies. Notification incompleteness mainly affects the second and third delays, because missing fields block entry and classification [9]. Provisional mortality practice abroad addresses the second delay by estimating completeness and revising on a declared schedule [10]. Registration interval modelling addresses it by correcting partially complete counts before they harden into headlines [11]. A feminicide bulletin needs all three clocks named separately. Otherwise a forensic improvement, a software migration and a genuine change in violence all speak with the same monthly voice."
+    },
+    {
+      "title": "Approach",
+      "text": "The composite is invented and declared as such. Imagine a Brazilian state registry that receives feminicide occurrences at a perfectly stable rate. Each month has 30 days. Exactly 120 occurrences happen in each month. They are spread evenly, four per day, with no weekend effect, no holiday effect and no real trend. This stability is unrealistic by design. It removes every genuine cause of monthly change. Any movement in the published series must then come from the counting rule. That is the point of an audit composite, in the spirit of treating recording itself as part of the state response [2]. It behaves like a control experiment for arithmetic. If the bulletin moves while occurrences do not, the movement belongs to the instrument.\n\nEach case has an occurrence date and a registration date. The lag is the number of days between them. In the baseline regime, 40 percent of cases are registered on the day of occurrence. Thirty percent are registered after one day. Twenty percent take two or three days, represented by a mean of 2.5 days. Ten percent take four to seven days, represented by a mean of 5.5 days. The weighted mean lag is therefore 1.35 days. No case takes longer than seven days in the baseline. These percentages are assumptions for teaching, not measurements from any real registry. They are plausible enough to expose the mechanism and simple enough to check by hand. A reader who prefers another lag distribution can substitute it into the same equations. Real notification systems show why such substitution matters, because essential fields are not always complete when first published [9].\n\nThe bulletin in the composite counts cases by registration month. A case that occurs on 29 December and is registered on 2 January belongs to January. A case that occurs on 2 January and is registered the same day also belongs to January. The registration-month total equals occurrences in the month, minus cases that cross into the next month, plus cases that cross in from the previous month. With four occurrences per day and a mean lag of 1.35 days, the expected number crossing each boundary is 5.4 cases. The intuition is direct. Each day of average delay pushes roughly one day of occurrences across the line. In a steady state, 5.4 cases leave December and 5.4 cases enter December from November. The published December total remains 120. Displacement is real for individual cases but invisible in the total.\n\nThree departures from the baseline are then examined. In the slowdown regime, the mean lag rises to 4.5 days for one month only. The story behind it could be a system migration, a strike, a holiday roster or a forensic backlog. The composite does not choose among those causes, because the arithmetic does not need one. Expected crossings out of the slow month rise to 18 cases. Crossings into it remain at the baseline 5.4. The published total falls to 107.4. In the catch-up regime, the next month returns to the baseline lag. Crossings out fall back to 5.4, but crossings in are the delayed 18. The published total rises to 132.6. In the mild regime, the mean lag rises by only one day, to 2.35 days, for one month. Crossings out become 9.4 and the published total becomes 116.0, followed by 124.0 in the recovery month.\n\nTwo alternative publication rules are compared with registration-month counting. The first rule tabulates by occurrence date and revises the month after a declared window. Because the assumed maximum lag is seven days, a revision ten days after the month ends is complete inside the composite. A preliminary occurrence-date release three days after the month ends is also examined. Its expected missing cases equal four occurrences per day multiplied by the expected lag beyond three days. Only the slowest group contributes, giving about 1.0 missing case, or 0.8 percent of the month. The second rule keeps registration-month counting but publishes the lag distribution beside the total. That rule does not remove the artefact. Provisional mortality systems elsewhere publish completeness beside the count for exactly this reason [10][11]. It makes the artefact visible, which allows journalists and movements to refuse a naive reading.\n\nA small-municipality variant completes the design. Suppose a municipality has six occurrences in a month. One case crossing the boundary changes the monthly total by 16.7 percent. Expected values still describe the average, but real bulletins publish integers. A single delayed registration can therefore create a local headline that no percentage should carry alone. The composite uses expected values with one decimal place to keep the mechanism exact. Real registries should publish integer counts, three-month moving totals for small places and the lag fields that explain boundary movement. The audit criteria are fixed before the discussion. A regime fails if stable occurrences produce a monthly change that a reasonable reader would interpret as a change in violence. A publication rule passes if it either removes that change or labels it clearly enough to prevent the misreading.\n\nThe method follows a fixed protocol with explicit criteria at each step. Step one defines the sample as invented occurrence days, not real cases, so no selection of victims or agencies occurs. Step two states the data source as the declared assumptions in this section, with no search of police or health records. Step three applies inclusion criteria for regimes: only the mean lag, the publication rule or the place size may change. Step four applies exclusion criteria: occurrence rates never change inside a comparison, so real trends cannot contaminate the audit. Step five repeats the analysis for each regime with the same equations. Step six compares each published total with the stable occurrence total of 120. A regime is recorded as failing when stable occurrences yield a monthly change above one percent. That threshold is a declared audit criterion, not a statistical significance test. The procedure is deliberately reviewable by hand, because a bulletin reader should not need specialist software to check the claim.\n\nSensitivity checks bound the result before any policy language is used. If the daily rate doubles to eight occurrences, crossings double, but the apparent percentage fall stays at 10.5 percent. If the daily rate halves to two occurrences, crossings halve and the percentage again stays unchanged. The percentage depends on the change in mean lag divided by the days in the month. A one day change in a 30 day month therefore moves the total by about 3.3 percent. In a 31 day month with 124 occurrences, the same slowdown publishes 111.4 cases, a fall of about 10.2 percent. Rounding is kept to one decimal place throughout, because expected values are being compared. Real bulletins must publish integers, but they should also publish the carry in count that explains the integer. Every number in the tables can be reproduced from the assumptions above without further data."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The baseline result is reassuring and dangerous at the same time. With a mean lag of 1.35 days, about 5.4 of 120 cases cross each month boundary. That is 4.5 percent of the month displaced in each direction. Because the flows cancel, the published total is exactly 120. An auditor who only checks the total would pronounce the system healthy. Yet the composition of December is wrong by more than a twentieth. Some women who died in November are counted in December. Some who died in December will be counted in January. For annual totals, the error mostly washes out except at the year boundary. Local counting exercises show how hard such composition errors are to see from outside the registry [3]. For monthly accountability, the cancellation depends on the lag staying constant. The moment the lag changes, the hidden displacement becomes a visible trend.\n\nThe slowdown regime shows how quickly that happens. When the mean lag rises from 1.35 to 4.5 days for one month, expected crossings out rise from 5.4 to 18. The published total falls from 120 to 107.4. Nothing about violence improved. Occurrences remained at 120, four per day, exactly as before. Nevertheless, the bulletin can truthfully say that registered feminicides fell by 10.5 percent. The sentence is arithmetically correct and socially false. It invites a governor to claim success, a secretary to defend a budget cut and a newsroom to move the story off the front page. The women whose cases are waiting in the queue have not been protected by the delay. They have been postponed in the record, and the postponement is being read as prevention.\n\nJanuary then punishes the same system. The lag returns to normal, so only 5.4 January cases cross into February. But 18 December cases arrive in the January register. The published January total becomes 132.6. Compared with December, the increase is 23.5 percent. Compared with the stable occurrence level, it is 10.5 percent too high. A movement that warned about December complacency now faces an apparent explosion. Officials who celebrated in December may accuse the registry of inconsistency. Journalists may search for a January cause, such as heat, alcohol, holidays or a copycat effect. Seasonal readings of police reports are especially exposed to that temptation [8]. Inside the composite, none of those causes exists. The surge is the echo of the earlier delay. A one-month administrative event has manufactured a two-month political story, first of success and then of crisis.\n\nThe mild regime matters because real systems rarely announce a dramatic slowdown. A mean lag increase of one day is easy to miss. It could follow a new form, a software update, a vacant post or a week of heavy rain that slows document transport. In the composite, that single day moves the published total from 120 to 116.0. The apparent fall is 3.3 percent. The recovery month rises to 124.0, an apparent increase of 6.9 percent over the slow month. Those percentages are small enough to be believed and large enough to be quoted. They sit in the range where monthly commentary usually lives. An audit that only looks for gross manipulation will miss them. The relevant question is not whether someone intended to deceive. The relevant question is whether the publication format allows an ordinary queue to speak in the voice of violence.\n\nOccurrence-date tabulation removes the boundary shift inside the composite. December occurrences are counted in December whenever they are registered, provided the bulletin waits or revises. With a maximum lag of seven days, a revision ten days after the month ends recovers all 120 cases. The cost is delay in the final number. That cost is real, because prevention and public debate need timely information. The composite therefore also examines a preliminary release three days after the month ends. Its expected missing count is about 1.0 case. A preliminary December total of 119, labelled as 99.2 percent complete under the stated lag assumption, is far safer than a registration-month total of 107.4 labelled as final. Timeliness and accuracy are not enemies. The enemy is unlabelled incompleteness.\n\nPublishing the lag distribution is the minimum reform when occurrence-date revision is impossible. A bulletin that reports a median lag, a 90th percentile lag and the share of cases crossing the boundary gives readers the means to discount an artefact. In the slowdown month, the mean lag of 4.5 days would sit beside the total of 107.4. A careful reader would see that the queue grew while the count fell. In the catch-up month, the inflow of 18 earlier cases would explain the total of 132.6. Transparency does not require the public to perform the algebra. It requires the registry to perform it and show the result. A short note can state how many cases in the month occurred before the month began. That single field, cases carried in, would prevent most misreadings.\n\nThe small-municipality variant warns against percentage theatre. With six occurrences in a month, one delayed case changes the total by 16.7 percent. Two delayed cases change it by a third. Local rankings built on such percentages reward and punish noise. They also create perverse incentives. A mayor who wants a better month may pressure the local unit to register slowly before an election and quickly afterwards. The composite does not accuse any real mayor of doing so. It shows that the format makes the temptation intelligible. Three-month totals, occurrence dates and carry-in counts reduce that temptation. They make the boundary less profitable to game because the case remains attached to the month in which the woman died.\n\nClassification delay deserves separate attention. Registration lag in this article begins at occurrence and ends at entry into the registry. In real systems, a case may be registered quickly as homicide and reclassified as feminicide weeks later. That second delay can cross a boundary even when the first does not. The arithmetic is identical. What changes is the institutional meaning. Reclassification often represents learning: the relationship, motive or gendered contempt becomes clear through investigation. Punishing that learning by freezing the first classification would harm accuracy. The solution is versioned publication. Each bulletin should state the classification date used, the number of cases reclassified into the month and the number reclassified out. A registry that revises openly is stronger, not weaker, than one that pretends the first count was final.\n\nEquity checks should accompany the lag fields. If slower registration concentrates in poorer municipalities, in rural areas or in cases involving Black women, then monthly comparisons between places inherit that inequality. Brazilian evidence on racial inequality in violent mortality makes that check obligatory, not decorative [6], and state studies warn that invisibility already burdens the places with the thinnest services [7]. The composite assumes one lag for the whole state. Real audits should disaggregate lag by municipality, by place of occurrence and, where lawfully and safely recorded, by race or colour of the victim. The purpose is not to rank grieving communities. The purpose is to find where the state is slow to recognise a death for what it was. Recognition delayed is a form of institutional distance. Measuring it can direct staff, transport and forensic capacity to the places where the record arrives last.\n\nSeveral objections should be answered plainly. One objection says that monthly feminicide numbers are already understood as provisional. If so, the word provisional should appear beside the number, with the expected completeness and revision date. Another objection says that occurrence dates can be uncertain when a body is found later. That uncertainty is real and should be flagged with a date-quality field, not used to justify silent substitution of the registration date. A third objection says that the composite is too stable to resemble reality. Stability is the audit device. Real occurrences fluctuate, which makes the artefact harder, not easier, to see. If lag can manufacture a 23.5 percent swing when nothing else moves, then in noisy reality it can amplify, mask or reverse a genuine change.\n\nThe policy implication is narrow and practical. Do not ask a monthly registration count to prove that a campaign worked. Ask whether occurrences fell, whether registration speed changed and whether classification rules stayed constant. A campaign evaluated across a boundary with changing lag is being graded by the queue. A specialised police station opened in December may initially slow registration while staff learn new routines, then speed it in January. The bulletin could record failure followed by crisis when the service actually improved recognition. Date fields protect good policy from that misreading. They also expose bad policy that hides behind a slow month. Either way, women are better served by a number whose calendar is honest. That honesty is part of situating violence inside unequal relations rather than inside isolated monthly incidents [12].\n\nDecember and January also close annual accounts. In the slowdown regime, December publishes 107.4 instead of 120 occurrences, and the missing 12.6 expected cases enter the following January register. The closing year reports 1427.4 cases against 1440 occurrences, an understatement of about 0.9 percent, while the opening year inherits an unexplained head start. Annual rankings and targets inherit that transfer: a target met in December may be met by the queue. Occurrence date tabulation with a January revision removes the transfer under the stated maximum lag. Without revision, the annual report should state cases carried across the year boundary in both directions.\n\nA reading protocol follows for journalists, movements and managers. Ask which date basis the bulletin used, and for cases carried in and out. Compare the percentage change with the change in mean lag divided by the days in the month. Wait for the revision before ranking places, and prefer three month totals when counts are small. Each step asks the number to carry its own calendar. The composite has clear limitations: real occurrences fluctuate, weekends matter, and discovery can lag occurrence by far more than seven days. Those realities widen uncertainty without rescuing the registration total from boundary arithmetic."
+    },
+    {
+      "title": "Conclusion",
+      "text": "A feminicide registry tells the public when violence happened only if its dates are allowed to speak. In the declared invented composite, stable occurrences of 120 per month produced a published fall to 107.4 and then a rise to 132.6. The entire drama came from a one-month increase in registration lag. No woman was safer in the slow month. No additional woman was killed in the catch-up month. The calendar of offices had been mistaken for the calendar of violence. That mistake is preventable. Occurrence-date tabulation with a declared revision window removes the shift under the stated assumptions. Where that is not yet possible, publishing carry-in cases and lag percentiles makes the artefact visible.\n\nThe minimum standard proposed here has four fields. Every monthly bulletin should give the occurrence date basis, the registration date basis, the lag distribution and the revision status. Small municipalities should add three-month totals so that one delayed case cannot become a percentage headline. Reclassifications should be versioned rather than silently absorbed. Lag should be audited for inequality across places and groups, because slow recognition is itself a finding about the state. These are modest demands compared with the moral weight of the count. Each case is a woman whose death the state has a duty to name correctly and in the right month. A registry that shows its dates honours that duty twice: once by counting her, and once by refusing to let paperwork invent a trend around her death.\n\nImplementation can be sequenced without waiting for a new information system. In the first month, a bulletin can add two fields it already possesses: cases carried in and mean registration lag. In the second month, it can publish the median and 90th percentile lag beside the total. In the third month, it can label the release as preliminary or revised, with the revision date printed beside the headline number. Within one quarter, occurrence date totals can be published in parallel with registration date totals. That parallel publication follows the lesson of provisional mortality systems, where completeness is reported rather than hidden [10]. It also answers the Brazilian recording debate directly, because recognition and registration become visible acts instead of silent defaults [1][2]. Notification quality work shows which fields must be completed for the new bulletin to work [9].\n\nThe contribution claimed here is modest and testable. A novel boundary audit shows that a change in lag, not only a long lag, manufactures monthly trends. A new framework of three questions lets any reader test a bulletin before repeating its percentage. Future work should replace the invented lag distribution with measured lag from a real registry, published with consent and without identifying victims. That study should disaggregate lag by municipality and by classification path. It should also measure discovery delay separately from registration delay. Until then, the safe conclusion stands. A monthly fall is evidence of prevention only when occurrences fell, lag stayed stable and classification rules did not change. A registry that shows its dates lets the public honour each woman in the month she died, and lets policy be judged by violence rather than by paperwork. That discipline costs a few printed fields each month. It returns something larger: a monthly number that families, movements and managers can trust without first asking whether the queue, rather than violence, has changed."
+    }
+  ],
+  "slug": "feminicide-registry-occurrence-registration-lag-month-boundary-count-shift-audit-sociology",
+  "tables": [
+    {
+      "caption": "Registration-month totals in the declared invented composite: 120 occurrences in every 30-day month, four per day, no real trend. Counts are expected values from invented teaching assumptions, not observed cases.",
+      "rows": [
+        [
+          "Regime",
+          "Mean lag (days)",
+          "Crossings in",
+          "Crossings out",
+          "Published total",
+          "Apparent change"
+        ],
+        [
+          "A steady baseline",
+          "1.35",
+          "5.4",
+          "5.4",
+          "120.0",
+          "0.0 percent"
+        ],
+        [
+          "B one-month slowdown",
+          "4.50",
+          "5.4",
+          "18.0",
+          "107.4",
+          "-10.5 percent"
+        ],
+        [
+          "C catch-up month",
+          "1.35",
+          "18.0",
+          "5.4",
+          "132.6",
+          "+23.5 percent over B"
+        ],
+        [
+          "D mild slowdown",
+          "2.35",
+          "5.4",
+          "9.4",
+          "116.0",
+          "-3.3 percent"
+        ],
+        [
+          "E mild recovery",
+          "1.35",
+          "9.4",
+          "5.4",
+          "124.0",
+          "+6.9 percent over D"
+        ],
+        [
+          "F occurrence date, revised day 10",
+          "1.35",
+          "not applicable",
+          "not applicable",
+          "120.0",
+          "0.0 percent"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real registry, victim or agency was observed."
+    },
+    {
+      "caption": "Minimum monthly publication standard proposed for a feminicide registry bulletin, derived from the audit criteria in the Approach. Fields are a protocol proposal, not data from a real bulletin.",
+      "rows": [
+        [
+          "Field to publish",
+          "What it shows",
+          "Misreading it prevents"
+        ],
+        [
+          "Occurrence-date total",
+          "Cases by month of death",
+          "Delay read as prevention"
+        ],
+        [
+          "Registration-date total",
+          "Cases by month of entry",
+          "Workload hidden from managers"
+        ],
+        [
+          "Cases carried in",
+          "Earlier occurrences in this register",
+          "Catch-up read as a surge"
+        ],
+        [
+          "Median and 90th percentile lag",
+          "Speed and tail of recognition",
+          "Slow month read as success"
+        ],
+        [
+          "Completeness and revision date",
+          "How final the number is",
+          "Preliminary count read as final"
+        ],
+        [
+          "Reclassifications in and out",
+          "Learning after investigation",
+          "Revision read as manipulation"
+        ]
+      ],
+      "source": "Author's protocol proposal based on the declared invented composite and the cited literature on recording, incompleteness and registration timeliness."
+    }
+  ],
+  "title": "The Month That Moved: Occurrence-to-Registration Lag in a Feminicide Registry"
+}
