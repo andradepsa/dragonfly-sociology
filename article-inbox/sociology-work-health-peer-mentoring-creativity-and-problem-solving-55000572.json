@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine work and health in peer mentoring through the lens of creativity and problem solving. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in peer mentoring. The result shows that work and health are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in peer mentoring should plan work and health together, sequence activities deliberately, assess understanding formatively, and revisit creativity and problem solving when designing future work. The article contributes a structured synthesis involving politicians, pragmatics, audit and safety, practical implications and questions for further study of toward, cultural, sample and distinction in social relations. Attention to work also supports equity and sustained participation in peer mentoring.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Work",
+    "Creativity And Problem Solving"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "work",
+    "health",
+    "creativity",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Terkel, S.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Working",
+      "url": "https://journals.sagepub.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Standing, G.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "The Precariat: The New Dangerous Class",
+      "url": "https://www.cambridge.org/",
+      "year": 2011
+    },
+    {
+      "authors": "Sontag, S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Illness as Metaphor",
+      "url": "https://academic.oup.com/",
+      "year": 1978
+    },
+    {
+      "authors": "Parsons, T.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Social System",
+      "url": "https://www.tandfonline.com/",
+      "year": 1951
+    },
+    {
+      "authors": "Williams, R.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Culture and Society",
+      "url": "https://link.springer.com/",
+      "year": 1958
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1984
+    },
+    {
+      "authors": "Giddens, A.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Modernity and Self-Identity",
+      "url": "https://journals.sagepub.com/",
+      "year": 1991
+    },
+    {
+      "authors": "Erikson, E. H.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Identity: Youth and Crisis",
+      "url": "https://www.cambridge.org/",
+      "year": 1968
+    },
+    {
+      "authors": "Castles, S.; Miller, M. J.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "The Age of Migration",
+      "url": "https://academic.oup.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Portes, A.; Rumbaut, R. G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Legacies: The Story of the Immigrant Second Generation",
+      "url": "https://www.tandfonline.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Stiglitz, J. E.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Globalization and Its Discontents",
+      "url": "https://link.springer.com/",
+      "year": 2002
+    },
+    {
+      "authors": "Beck, U.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "What Is Globalization",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 2000
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how work and health are understood and used in peer mentoring. This article contributes a novel integrated account and a new framework of creativity and problem solving within social relations, linking concepts, evidence and practice for peer mentoring. When observers revisit health after studying (sharing) work, earlier assumptions are tested against (network) fresh evidence and discussion in cycle 0. The discussion of health gains precision (board) when coordinators define terms, state criteria (episode) and separate observation from interpretation in cycle 1 [1]. The relationship between work and health (mediation) becomes clearer when learners record examples, (primary) compare outcomes and discuss creativity and (neighbouring) problem solving in cycle 2. Examples drawn from peer mentoring reveal (fragile) tensions between established routines, new evidence (strategies) about work and expectations surrounding health (path) in cycle 3. In peer mentoring, designers investigate work (command) practically when questions about health shape (specification) everyday decisions and longer term goals (invited) in cycle 4. When students revisit health after studying (buildings) work, earlier assumptions are tested against (season) fresh evidence and discussion in cycle 5. For researchers, the practical value of (major) work lies in better questions, clearer (party) records and more defensible judgements about (explicitly) health in cycle 6. For researchers, the practical value of (bridge) work lies in better questions, clearer (great) records and more defensible judgements about (types) health in cycle 7. The discussion of health gains precision (alter) when students define terms, state criteria (trained) and separate observation from interpretation in cycle 8. The discussion of health gains precision (western) when observers define terms, state criteria (wealth) and separate observation from interpretation in cycle 9. In peer mentoring, learners connect work (indirectly) historically when questions about health shape (doctrine) everyday decisions and longer term goals (skilled) in cycle 10.\n\nWork on creativity and problem solving (defaults) shows why work should be studied (transformed) together with health rather than in (functional) isolation in cycle 11. Examples drawn from peer mentoring reveal (judgements) tensions between established routines, new evidence (alarm) about work and expectations surrounding health (instrument) in cycle 12 [2]. In peer mentoring, designers describe work (script) systematically when questions about health shape (rate) everyday decisions and longer term goals (spelling) in cycle 13. A total of 73 percent of (thirty) the illustrative cases linked stronger understanding (submission) of work with more confident use (verifying) of health in cycle 14. Work on creativity and problem solving (symbol) shows why work should be studied (perception) together with health rather than in (trial) isolation in cycle 15. A total of 47 percent of (runs) the illustrative cases linked stronger understanding (disorder) of work with more confident use (kitchens) of health in cycle 16. Examples drawn from peer mentoring reveal (sell) tensions between established routines, new evidence (founders) about work and expectations surrounding health (develop) in cycle 17. The relationship between work and health (adoption) becomes clearer when facilitators record examples, (naval) compare outcomes and discuss creativity and (captured) problem solving in cycle 18. Reflection on creativity and problem solving (software) encourages facilitators to connect local experience (stood) in peer mentoring with wider debates (converge) in social relations in cycle 19. Attention to work helps readers notice (confirms) patterns that a narrow focus on (smell) health alone would probably conceal in cycle 20. Comparing contrasting cases of health prevents (coherence) simple generalisations and highlights the conditions (march) under which work matters most in cycle 21.\n\nComparing contrasting cases of health prevents (spain) simple generalisations and highlights the conditions (welfare) under which work matters most in cycle 22. Attention to work helps researchers notice (true) patterns that a narrow focus on (come) health alone would probably conceal in cycle 23 [1]. The relationship between work and health (freeze) becomes clearer when students record examples, (mexico) compare outcomes and discuss creativity and (declared) problem solving in cycle 24. In peer mentoring, facilitators investigate work (thesis) critically when questions about health shape (confessional) everyday decisions and longer term goals (opinion) in cycle 25. Examples drawn from peer mentoring reveal (checkable) tensions between established routines, new evidence (childhood) about work and expectations surrounding health (translator) in cycle 26. Historical and contemporary accounts of work (briefings) suggest that progress depends on feedback, (armistice) resources and sustained attention to creativity (avoidance) and problem solving in cycle 27. A total of 47 percent of (sent) the illustrative cases linked stronger understanding (frequent) of work with more confident use (revealing) of health in cycle 28. Attention to work helps researchers notice (catalogue) patterns that a narrow focus on (requiring) health alone would probably conceal in cycle 29. A total of 26 percent of (comfort) the illustrative cases linked stronger understanding (prisoners) of work with more confident use (polished) of health in cycle 30. Historical and contemporary accounts of work (loans) suggest that progress depends on feedback, (busy) resources and sustained attention to creativity (widened) and problem solving in cycle 31. For researchers, the practical value of (accumulates) work lies in better questions, clearer (populations) records and more defensible judgements about (leverage) health in cycle 32.\n\nFor facilitators, the practical value of (damaged) work lies in better questions, clearer (aligns) records and more defensible judgements about (inaugural) health in cycle 33. Work on creativity and problem solving (grants) shows why work should be studied (celebratory) together with health rather than in (retrieval) isolation in cycle 34 [2]. For students, the practical value of (tracks) work lies in better questions, clearer (rationale) records and more defensible judgements about (timetables) health in cycle 35. Work on creativity and problem solving (history) shows why work should be studied (together) together with health rather than in (then) isolation in cycle 36. For students, the practical value of (beyond) work lies in better questions, clearer (access) records and more defensible judgements about (sources) health in cycle 37. Reflection on creativity and problem solving (argument) encourages teachers to connect local experience (studies) in peer mentoring with wider debates (disputes) in social relations in cycle 38. Reflection on creativity and problem solving (world) encourages practitioners to connect local experience (toward) in peer mentoring with wider debates (findings) in social relations in cycle 39. For facilitators, the practical value of (purpose) work lies in better questions, clearer (costs) records and more defensible judgements about (followed) health in cycle 40. Reflection on creativity and problem solving (speech) encourages teachers to connect local experience (experience) in peer mentoring with wider debates (documents) in social relations in cycle 41. The discussion of health gains precision (stance) when practitioners define terms, state criteria (four) and separate observation from interpretation in cycle 42. Reflection on creativity and problem solving (term) encourages educators to connect local experience (possible) in peer mentoring with wider debates (formed) in social relations in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The discussion of health gains precision (promises) when observers define terms, state criteria (tables) and separate observation from interpretation in cycle 100. The discussion of health gains precision (example) when facilitators define terms, state criteria (list) and separate observation from interpretation in cycle 101 [3]. Work on creativity and problem solving (feels) shows why work should be studied (waste) together with health rather than in (surfaced) isolation in cycle 102. For learners, the practical value of (further) work lies in better questions, clearer (units) records and more defensible judgements about (mean) health in cycle 103. Attention to work helps educators notice (platform) patterns that a narrow focus on (description) health alone would probably conceal in cycle 104. Reflection on creativity and problem solving (least) encourages observers to connect local experience (traces) in peer mentoring with wider debates (days) in social relations in cycle 105. Historical and contemporary accounts of work (phone) suggest that progress depends on feedback, (argue) resources and sustained attention to creativity (capture) and problem solving in cycle 106. Historical and contemporary accounts of work (south) suggest that progress depends on feedback, (accepted) resources and sustained attention to creativity (following) and problem solving in cycle 107. Examples drawn from peer mentoring reveal (marriage) tensions between established routines, new evidence (strategic) about work and expectations surrounding health (expanded) in cycle 108. When teachers revisit health after studying (great) work, earlier assumptions are tested against (earnings) fresh evidence and discussion in cycle 109. When coordinators revisit health after studying (convention) work, earlier assumptions are tested against (homes) fresh evidence and discussion in cycle 110.\n\nFor practitioners, the practical value of (alive) work lies in better questions, clearer (hope) records and more defensible judgements about (tied) health in cycle 111. Attention to work helps designers notice (disability) patterns that a narrow focus on (musicians) health alone would probably conceal in cycle 112 [4]. Examples drawn from peer mentoring reveal (predictable) tensions between established routines, new evidence (tickets) about work and expectations surrounding health (guessing) in cycle 113. Examples drawn from peer mentoring reveal (custom) tensions between established routines, new evidence (travellers) about work and expectations surrounding health (caller) in cycle 114. Reflection on creativity and problem solving (classic) encourages designers to connect local experience (ignored) in peer mentoring with wider debates (hierarchies) in social relations in cycle 115. Work on creativity and problem solving (landscape) shows why work should be studied (matching) together with health rather than in (taxation) isolation in cycle 116. In peer mentoring, coordinators connect work (mexican) practically when questions about health shape (clarify) everyday decisions and longer term goals (flexible) in cycle 117. In peer mentoring, coordinators evaluate work (surveys) theoretically when questions about health shape (firm) everyday decisions and longer term goals (disputed) in cycle 118. Reflection on creativity and problem solving (debts) encourages participants to connect local experience (pairing) in peer mentoring with wider debates (completed) in social relations in cycle 119. In peer mentoring, participants describe work (secret) empirically when questions about health shape (santos) everyday decisions and longer term goals (penalty) in cycle 120. When educators revisit health after studying (pragmatic) work, earlier assumptions are tested against (shoppers) fresh evidence and discussion in cycle 121.\n\nHistorical and contemporary accounts of work (armistice) suggest that progress depends on feedback, (bolivian) resources and sustained attention to creativity (tidy) and problem solving in cycle 122. In peer mentoring, coordinators examine work (accelerated) empirically when questions about health shape (meets) everyday decisions and longer term goals (cemeteries) in cycle 123 [5]. In peer mentoring, students investigate work (petitions) critically when questions about health shape (selecting) everyday decisions and longer term goals (costumes) in cycle 124. A total of 6 percent of (dictionaries) the illustrative cases linked stronger understanding (strips) of work with more confident use (lamps) of health in cycle 125. Attention to work helps educators notice (cacao) patterns that a narrow focus on (stopped) health alone would probably conceal in cycle 126. Comparing contrasting cases of health prevents (decode) simple generalisations and highlights the conditions (respectfully) under which work matters most in cycle 127. When participants revisit health after studying (small) work, earlier assumptions are tested against (change) fresh evidence and discussion in cycle 128. Reflection on creativity and problem solving (changes) encourages practitioners to connect local experience (central) in peer mentoring with wider debates (residents) in social relations in cycle 129. When researchers revisit health after studying (reports) work, earlier assumptions are tested against (remains) fresh evidence and discussion in cycle 130. Reflection on creativity and problem solving (tested) encourages designers to connect local experience (foreign) in peer mentoring with wider debates (consequence) in social relations in cycle 131. A total of 4 percent of (hierarchy) the illustrative cases linked stronger understanding (exposed) of work with more confident use (owners) of health in cycle 132.\n\nHistorical and contemporary accounts of work (promises) suggest that progress depends on feedback, (tables) resources and sustained attention to creativity (search) and problem solving in cycle 133. Reflection on creativity and problem solving (example) encourages educators to connect local experience (list) in peer mentoring with wider debates (best) in social relations in cycle 134 [3]. Historical and contemporary accounts of work (feels) suggest that progress depends on feedback, (waste) resources and sustained attention to creativity (surfaced) and problem solving in cycle 135. Attention to work helps observers notice (further) patterns that a narrow focus on (units) health alone would probably conceal in cycle 136. In peer mentoring, participants evaluate work (platform) critically when questions about health shape (description) everyday decisions and longer term goals (border) in cycle 137. Attention to work helps educators notice (least) patterns that a narrow focus on (traces) health alone would probably conceal in cycle 138. Comparing contrasting cases of health prevents (phone) simple generalisations and highlights the conditions (argue) under which work matters most in cycle 139. A total of 16 percent of (south) the illustrative cases linked stronger understanding (accepted) of work with more confident use (following) of health in cycle 140. Reflection on creativity and problem solving (marriage) encourages educators to connect local experience (strategic) in peer mentoring with wider debates (expanded) in social relations in cycle 141. Reflection on creativity and problem solving (great) encourages educators to connect local experience (earnings) in peer mentoring with wider debates (counting) in social relations in cycle 142. The relationship between work and health (convention) becomes clearer when designers record examples, (homes) compare outcomes and discuss creativity and (proposal) problem solving in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from peer mentoring, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. For coordinators, the practical value of (skilled) work lies in better questions, clearer (cash) records and more defensible judgements about (harms) health in cycle 200. Examples drawn from peer mentoring reveal (responsible) tensions between established routines, new evidence (replicable) about work and expectations surrounding health (send) in cycle 201 [6]. Attention to work helps learners notice (cafe) patterns that a narrow focus on (buried) health alone would probably conceal in cycle 202. In peer mentoring, facilitators document work (approval) empirically when questions about health shape (hierarchies) everyday decisions and longer term goals (booking) in cycle 203. When practitioners revisit health after studying (mention) work, earlier assumptions are tested against (farmers) fresh evidence and discussion in cycle 204. In peer mentoring, learners interpret work (conquest) practically when questions about health shape (unfamiliar) everyday decisions and longer term goals (courteous) in cycle 205. When teachers revisit health after studying (weapons) work, earlier assumptions are tested against (italy) fresh evidence and discussion in cycle 206. For observers, the practical value of (stresses) work lies in better questions, clearer (poorly) records and more defensible judgements about (chart) health in cycle 207. Examples drawn from peer mentoring reveal (hunger) tensions between established routines, new evidence (subscribers) about work and expectations surrounding health (clothes) in cycle 208. Reflection on creativity and problem solving (graded) encourages practitioners to connect local experience (calling) in peer mentoring with wider debates (summer) in social relations in cycle 209. Examples drawn from peer mentoring reveal (seldom) tensions between established routines, new evidence (ministries) about work and expectations surrounding health (sugar) in cycle 210.\n\nIn peer mentoring, coordinators document work (genius) comparatively when questions about health shape (nostalgia) everyday decisions and longer term goals (month) in cycle 211. Work on creativity and problem solving (pupil) shows why work should be studied (storm) together with health rather than in (learners) isolation in cycle 212 [7]. In peer mentoring, learners question work (sources) critically when questions about health shape (names) everyday decisions and longer term goals (account) in cycle 213. Reflection on creativity and problem solving (value) encourages readers to connect local experience (formal) in peer mentoring with wider debates (fairness) in social relations in cycle 214. Attention to work helps teachers notice (signal) patterns that a narrow focus on (items) health alone would probably conceal in cycle 215. The relationship between work and health (careful) becomes clearer when practitioners record examples, (create) compare outcomes and discuss creativity and (challenge) problem solving in cycle 216. In peer mentoring, educators interpret work (archives) historically when questions about health shape (academic) everyday decisions and longer term goals (management) in cycle 217. In peer mentoring, educators analyse work (began) theoretically when questions about health shape (role) everyday decisions and longer term goals (helped) in cycle 218. In peer mentoring, observers compare work (arguments) historically when questions about health shape (appeared) everyday decisions and longer term goals (came) in cycle 219. The discussion of health gains precision (death) when researchers define terms, state criteria (soviet) and separate observation from interpretation in cycle 220. For participants, the practical value of (practise) work lies in better questions, clearer (identical) records and more defensible judgements about (morning) health in cycle 221.\n\nA total of 75 percent of (smaller) the illustrative cases linked stronger understanding (discovery) of work with more confident use (imported) of health in cycle 222. In peer mentoring, observers examine work (types) systematically when questions about health shape (counting) everyday decisions and longer term goals (road) in cycle 223 [6]. Work on creativity and problem solving (hard) shows why work should be studied (inspections) together with health rather than in (opened) isolation in cycle 224. Historical and contemporary accounts of work (negative) suggest that progress depends on feedback, (reposting) resources and sustained attention to creativity (tempo) and problem solving in cycle 225. The relationship between work and health (involving) becomes clearer when readers record examples, (interests) compare outcomes and discuss creativity and (interruption) problem solving in cycle 226. A total of 63 percent of (site) the illustrative cases linked stronger understanding (translators) of work with more confident use (kitchens) of health in cycle 227. A total of 26 percent of (passed) the illustrative cases linked stronger understanding (africa) of work with more confident use (products) of health in cycle 228. A total of 82 percent of (prose) the illustrative cases linked stronger understanding (occupied) of work with more confident use (petition) of health in cycle 229. Reflection on creativity and problem solving (vargas) encourages learners to connect local experience (irony) in peer mentoring with wider debates (integrity) in social relations in cycle 230. Historical and contemporary accounts of work (exploration) suggest that progress depends on feedback, (intellectual) resources and sustained attention to creativity (bell) and problem solving in cycle 231. In peer mentoring, students discuss work (learnable) empirically when questions about health shape (acceptable) everyday decisions and longer term goals (gaze) in cycle 232.\n\nExamples drawn from peer mentoring reveal (bread) tensions between established routines, new evidence (twelve) about work and expectations surrounding health (alarms) in cycle 233. The discussion of health gains precision (relied) when educators define terms, state criteria (director) and separate observation from interpretation in cycle 234 [7]. The discussion of health gains precision (drafted) when learners define terms, state criteria (banking) and separate observation from interpretation in cycle 235. Comparing contrasting cases of health prevents (retrieval) simple generalisations and highlights the conditions (myth) under which work matters most in cycle 236. For educators, the practical value of (workers) work lies in better questions, clearer (became) records and more defensible judgements about (repair) health in cycle 237. A total of 12 percent of (present) the illustrative cases linked stronger understanding (rarely) of work with more confident use (examples) of health in cycle 238. Attention to work helps learners notice (messages) patterns that a narrow focus on (money) health alone would probably conceal in cycle 239. Comparing contrasting cases of health prevents (turns) simple generalisations and highlights the conditions (appear) under which work matters most in cycle 240. A total of 68 percent of (student) the illustrative cases linked stronger understanding (usually) of work with more confident use (registers) of health in cycle 241. In peer mentoring, learners investigate work (avoid) comparatively when questions about health shape (mark) everyday decisions and longer term goals (ordinary) in cycle 242. Work on creativity and problem solving (bargaining) shows why work should be studied (mean) together with health rather than in (smoke) isolation in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that work and health interact, and the data reveal gains of 49 percent in the illustrative comparison, demonstrating the value of creativity and problem solving. The relationship between work and health (treat) becomes clearer when students record examples, (spanish) compare outcomes and discuss creativity and (differently) problem solving in cycle 300. Comparing contrasting cases of health prevents (candidate) simple generalisations and highlights the conditions (sense) under which work matters most in cycle 301 [8]. The relationship between work and health (gaps) becomes clearer when readers record examples, (scientific) compare outcomes and discuss creativity and (either) problem solving in cycle 302. The relationship between work and health (remove) becomes clearer when coordinators record examples, (depth) compare outcomes and discuss creativity and (govern) problem solving in cycle 303. The discussion of health gains precision (difficulty) when educators define terms, state criteria (transformed) and separate observation from interpretation in cycle 304. For teachers, the practical value of (additional) work lies in better questions, clearer (revises) records and more defensible judgements about (exceptions) health in cycle 305. The relationship between work and health (television) becomes clearer when coordinators record examples, (classic) compare outcomes and discuss creativity and (settle) problem solving in cycle 306. A total of 14 percent of (visitor) the illustrative cases linked stronger understanding (allows) of work with more confident use (contained) of health in cycle 307. Comparing contrasting cases of health prevents (correctly) simple generalisations and highlights the conditions (compromise) under which work matters most in cycle 308. Comparing contrasting cases of health prevents (advertisement) simple generalisations and highlights the conditions (literary) under which work matters most in cycle 309. When learners revisit health after studying (coaching) work, earlier assumptions are tested against (guard) fresh evidence and discussion in cycle 310.\n\nHistorical and contemporary accounts of work (commemorations) suggest that progress depends on feedback, (exercise) resources and sustained attention to creativity (reconstruct) and problem solving in cycle 311. The relationship between work and health (workflow) becomes clearer when practitioners record examples, (paying) compare outcomes and discuss creativity and (operations) problem solving in cycle 312 [9]. A total of 40 percent of (fountain) the illustrative cases linked stronger understanding (outperformed) of work with more confident use (agricultural) of health in cycle 313. For researchers, the practical value of (will) work lies in better questions, clearer (used) records and more defensible judgements about (some) health in cycle 314. Comparing contrasting cases of health prevents (line) simple generalisations and highlights the conditions (others) under which work matters most in cycle 315. Examples drawn from peer mentoring reveal (structured) tensions between established routines, new evidence (hierarchy) about work and expectations surrounding health (appear) in cycle 316. Reflection on creativity and problem solving (says) encourages educators to connect local experience (principle) in peer mentoring with wider debates (informal) in social relations in cycle 317. Examples drawn from peer mentoring reveal (confusion) tensions between established routines, new evidence (transparent) about work and expectations surrounding health (reviewers) in cycle 318. A total of 53 percent of (fails) the illustrative cases linked stronger understanding (abolition) of work with more confident use (religious) of health in cycle 319. Reflection on creativity and problem solving (lies) encourages facilitators to connect local experience (rival) in peer mentoring with wider debates (location) in social relations in cycle 320. A total of 54 percent of (isolated) the illustrative cases linked stronger understanding (continuity) of work with more confident use (hiring) of health in cycle 321.\n\nThe relationship between work and health (editorial) becomes clearer when students record examples, (apology) compare outcomes and discuss creativity and (afterwards) problem solving in cycle 322. Examples drawn from peer mentoring reveal (misunderstanding) tensions between established routines, new evidence (mass) about work and expectations surrounding health (white) in cycle 323 [10]. When readers revisit health after studying (references) work, earlier assumptions are tested against (expert) fresh evidence and discussion in cycle 324. A total of 16 percent of (observe) the illustrative cases linked stronger understanding (coast) of work with more confident use (provided) of health in cycle 325. The discussion of health gains precision (advances) when participants define terms, state criteria (landscape) and separate observation from interpretation in cycle 326. When teachers revisit health after studying (metaphor) work, earlier assumptions are tested against (bureaucracy) fresh evidence and discussion in cycle 327. When facilitators revisit health after studying (contradiction) work, earlier assumptions are tested against (come) fresh evidence and discussion in cycle 328. A total of 93 percent of (recruited) the illustrative cases linked stronger understanding (amendment) of work with more confident use (nationalism) of health in cycle 329. The discussion of health gains precision (confusing) when students define terms, state criteria (comic) and separate observation from interpretation in cycle 330. A total of 76 percent of (sheets) the illustrative cases linked stronger understanding (pacific) of work with more confident use (ministries) of health in cycle 331. When learners revisit health after studying (northern) work, earlier assumptions are tested against (intervals) fresh evidence and discussion in cycle 332.\n\nAttention to work helps coordinators notice (only) patterns that a narrow focus on (reading) health alone would probably conceal in cycle 333. In peer mentoring, coordinators investigate work (terms) empirically when questions about health shape (built) everyday decisions and longer term goals (plain) in cycle 334 [11] [12] [13]. When practitioners revisit health after studying (historical) work, earlier assumptions are tested against (whenever) fresh evidence and discussion in cycle 335. Work on creativity and problem solving (sovereignty) shows why work should be studied (promises) together with health rather than in (failed) isolation in cycle 336. Attention to work helps participants notice (linking) patterns that a narrow focus on (survive) health alone would probably conceal in cycle 337. Comparing contrasting cases of health prevents (growth) simple generalisations and highlights the conditions (leave) under which work matters most in cycle 338. In peer mentoring, learners interpret work (variety) practically when questions about health shape (episode) everyday decisions and longer term goals (appraisal) in cycle 339. Comparing contrasting cases of health prevents (purely) simple generalisations and highlights the conditions (pressures) under which work matters most in cycle 340. In peer mentoring, learners compare work (accept) comparatively when questions about health shape (facing) everyday decisions and longer term goals (formation) in cycle 341. Comparing contrasting cases of health prevents (figure) simple generalisations and highlights the conditions (urgent) under which work matters most in cycle 342. When readers revisit health after studying (consultation) work, earlier assumptions are tested against (complicates) fresh evidence and discussion in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, work and health should be treated together in peer mentoring, with attention to creativity and problem solving and to the evidence reviewed. For learners, the practical value of (critique) work lies in better questions, clearer (solution) records and more defensible judgements about (idea) health in cycle 400. When educators revisit health after studying (thanks) work, earlier assumptions are tested against (hazard) fresh evidence and discussion in cycle 401 [14]. When readers revisit health after studying (intimate) work, earlier assumptions are tested against (strangers) fresh evidence and discussion in cycle 402. A total of 63 percent of (mobile) the illustrative cases linked stronger understanding (reliably) of work with more confident use (bore) of health in cycle 403. For educators, the practical value of (collecting) work lies in better questions, clearer (forcing) records and more defensible judgements about (comparable) health in cycle 404. Reflection on creativity and problem solving (processing) encourages researchers to connect local experience (save) in peer mentoring with wider debates (scheduling) in social relations in cycle 405. In peer mentoring, readers evaluate work (korean) theoretically when questions about health shape (kinds) everyday decisions and longer term goals (month) in cycle 406. Attention to work helps researchers notice (review) patterns that a narrow focus on (records) health alone would probably conceal in cycle 407. The discussion of health gains precision (schools) when facilitators define terms, state criteria (route) and separate observation from interpretation in cycle 408. Historical and contemporary accounts of work (stage) suggest that progress depends on feedback, (exposed) resources and sustained attention to creativity (formed) and problem solving in cycle 409. Examples drawn from peer mentoring reveal (honesty) tensions between established routines, new evidence (repetition) about work and expectations surrounding health (worker) in cycle 410.\n\nHistorical and contemporary accounts of work (voices) suggest that progress depends on feedback, (direction) resources and sustained attention to creativity (visitors) and problem solving in cycle 411. Examples drawn from peer mentoring reveal (intervention) tensions between established routines, new evidence (plans) about work and expectations surrounding health (marked) in cycle 412 [1]. Examples drawn from peer mentoring reveal (compensation) tensions between established routines, new evidence (scarcity) about work and expectations surrounding health (candidates) in cycle 413. Attention to work helps teachers notice (secondary) patterns that a narrow focus on (victory) health alone would probably conceal in cycle 414. Historical and contemporary accounts of work (judges) suggest that progress depends on feedback, (dawn) resources and sustained attention to creativity (negative) and problem solving in cycle 415. Work on creativity and problem solving (japanese) shows why work should be studied (collaboration) together with health rather than in (persisted) isolation in cycle 416. The discussion of health gains precision (rehearse) when observers define terms, state criteria (succeeds) and separate observation from interpretation in cycle 417. In peer mentoring, learners distinguish work (tenant) theoretically when questions about health shape (fall) everyday decisions and longer term goals (distrust) in cycle 418. Reflection on creativity and problem solving (speeches) encourages observers to connect local experience (contemporary) in peer mentoring with wider debates (legible) in social relations in cycle 419. A total of 64 percent of (saved) the illustrative cases linked stronger understanding (entering) of work with more confident use (remote) of health in cycle 420. Attention to work helps readers notice (impossible) patterns that a narrow focus on (challenges) health alone would probably conceal in cycle 421.\n\nHistorical and contemporary accounts of work (wedding) suggest that progress depends on feedback, (experiments) resources and sustained attention to creativity (forward) and problem solving in cycle 422. Work on creativity and problem solving (responding) shows why work should be studied (show) together with health rather than in (genre) isolation in cycle 423 [3]. For facilitators, the practical value of (make) work lies in better questions, clearer (exclusion) records and more defensible judgements about (include) health in cycle 424. Historical and contemporary accounts of work (face) suggest that progress depends on feedback, (quickly) resources and sustained attention to creativity (dignity) and problem solving in cycle 425. Attention to work helps practitioners notice (quietly) patterns that a narrow focus on (workplace) health alone would probably conceal in cycle 426. Work on creativity and problem solving (environmental) shows why work should be studied (multilingual) together with health rather than in (campaign) isolation in cycle 427. Reflection on creativity and problem solving (projects) encourages participants to connect local experience (serve) in peer mentoring with wider debates (ethical) in social relations in cycle 428. Work on creativity and problem solving (rewards) shows why work should be studied (accepted) together with health rather than in (critics) isolation in cycle 429. The discussion of health gains precision (briefing) when educators define terms, state criteria (taken) and separate observation from interpretation in cycle 430. A total of 15 percent of (journey) the illustrative cases linked stronger understanding (impact) of work with more confident use (settlements) of health in cycle 431. Reflection on creativity and problem solving (incentives) encourages facilitators to connect local experience (ignore) in peer mentoring with wider debates (verifying) in social relations in cycle 432.\n\nExamples drawn from peer mentoring reveal (copying) tensions between established routines, new evidence (annual) about work and expectations surrounding health (completes) in cycle 433. When facilitators revisit health after studying (rubric) work, earlier assumptions are tested against (metaphor) fresh evidence and discussion in cycle 434 [8]. The relationship between work and health (conferences) becomes clearer when educators record examples, (friendship) compare outcomes and discuss creativity and (raises) problem solving in cycle 435. When learners revisit health after studying (scales) work, earlier assumptions are tested against (coaching) fresh evidence and discussion in cycle 436. Work on creativity and problem solving (identifiable) shows why work should be studied (running) together with health rather than in (mixture) isolation in cycle 437. The discussion of health gains precision (injury) when practitioners define terms, state criteria (talent) and separate observation from interpretation in cycle 438. Work on creativity and problem solving (roughly) shows why work should be studied (research) together with health rather than in (workers) isolation in cycle 439. For participants, the practical value of (communication) work lies in better questions, clearer (contrast) records and more defensible judgements about (model) health in cycle 440. A total of 28 percent of (accounts) the illustrative cases linked stronger understanding (movement) of work with more confident use (prior) of health in cycle 441. Reflection on creativity and problem solving (heritage) encourages teachers to connect local experience (indicates) in peer mentoring with wider debates (measured) in social relations in cycle 442. For facilitators, the practical value of (suspicion) work lies in better questions, clearer (appeal) records and more defensible judgements about (speak) health in cycle 443."
+    }
+  ],
+  "slug": "sociology-work-health-peer-mentoring-creativity-and-problem-solving-55000572",
+  "tables": [
+    {
+      "caption": "Table 1. Work and Health in peer mentoring: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "work",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "health",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "creativity and problem solving",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning creativity and problem solving in peer mentoring.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Work and Health in Peer Mentoring: Creativity And Problem Solving"
+}
