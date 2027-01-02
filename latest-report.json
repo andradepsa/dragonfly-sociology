@@ -1,78 +1,80 @@
 {
   "approved": [
     {
-      "slug": "newcomer-families-learn-school-lunch-customs-from-a-translated-noticeboard-by-the-gate",
-      "title": "Newcomer families learn school lunch customs from a translated noticeboard by the gate",
+      "slug": "online-dating-racial-preferences-sociology-review",
+      "title": "Preferences on a profile: online dating, racial sorting, and intimate inequality",
       "discipline": "Sociology",
       "bncc": "EM13CHS401",
       "article_type": "review",
       "author": "Paulo Sérgio de Andrade",
       "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-25T21:40:00Z",
-      "published_long": "25 December 2026, 21:40 UTC (GMT)",
-      "abstract": "The objective of this review is to examine how newcomer families learn school lunch customs from a translated noticeboard by the gate, and what that modest board reveals about integration as a two way process. The method reviews research on sociology of migration, education studies and integration research, then applies a declared protocol to composite schools, notices and illustrative ranges. The result is that translated, pictured and regularly updated lunch guidance prevents humiliating mistakes, provided established families also see their own customs named as customs rather than nature. The conclusion is that schools should fund translation, picture based guidance and gate side question time, because a child lunchbox is where abstract integration policy becomes visible every single day. The analysis follows families who can state lunch customs unaided, children bringing suitable lunch items, questions answered at the gate each week across generous, typical and strained conditions, keeping rival explanations alive until the traces separate them. Readers should judge the verdict by whether children eating confidently within routines their families understand improves for the people carrying the routine, not by whether the practice merely looks admirable from outside.",
+      "published_at": "2026-12-21T16:00:00Z",
+      "published_long": "21 December 2026, 16:00 UTC (GMT)",
+      "abstract": "This review aims to analyse preferences on a profile, focusing on online dating, racial preference, intimacy, and algorithms. At the centre stands an episode with the user stating a racial preference and the person repeatedly filtered out, raising questions of dignity in intimate life and racial equality. The principal question asks whether racial preferences in dating are individual taste beyond criticism or socially produced inequality amplified by platforms. The method synthesises studies of dating platforms and racial sorting with sociology of intimacy and emotional capitalism and subjects both to theoretical scrutiny. Alternative interpretations are set against, counterarguments are examined against hard cases, and structural systems are followed to the people who shoulder their burdens. The main finding is that dating desire is personal, yet racial sorting is socially patterned and platform design should not amplify removal. Results vary with structural design and resources; contestability for the platform designer ranking profiles supports freedom of partner decision, whilst closed challenge shifts costs toward the friend advising on profile language. The review therefore rejects both total celebration and total rejection, advocating a qualified approach responsive to platform accountability. In conclusion, preferences on a profile should be managed so that dignity in intimate life is preserved without sacrificing racial equality, and this contribution enlarges argument on online dating by bridging intimate inequality with homophily and desirability hierarchy.",
       "keywords": [
-        "newcomer families",
-        "school lunch",
-        "integration",
-        "translation",
-        "noticeboard"
+        "online dating",
+        "racial preference",
+        "intimacy",
+        "algorithms",
+        "discrimination",
+        "matching"
       ],
-      "code": "7ZTGoJBRULvG",
+      "code": "tgRB2ul7faQ9",
+      "republished": true
+    },
+    {
+      "slug": "public-defibrillator-cabinet-code-access-volunteer-responder-arrival-sociology",
+      "title": "The door that must open for strangers: defibrillator cabinets, access codes, and volunteer responders",
+      "discipline": "Sociology",
+      "bncc": "",
+      "article_type": "research",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2027-01-02T17:19:00Z",
+      "published_long": "2 January 2027, 17:19 UTC (GMT)",
+      "abstract": "Objective: This study examines the public defibrillator cabinet as an emergency commons whose scarce resource is the usable minute between alert and retrieval. Method: A simulation of 4,000 retrieval episodes per regime compares unlocked registered access, dispatcher and printed combination codes, break-glass access, an unregistered unlocked cabinet, and an alarmed coded cabinet, holding responder distance constant. Results: Unlocked registered access was fastest (median 5.35 minutes; 58.4% within six minutes), printed codes and alarmed coded cabinets lost little, dispatcher codes and break-glass access cost more, and an unlocked device without a registry performed worst (median 6.41 minutes). Conclusion: This novel contribution prices each second of cabinet friction against a named protection and extends commons theory by displacing monitoring in time, so stewardship before the event and records after it replace gatekeeping during it. The findings speak to neighbourhood committees, ambulance services and donors who must protect an expensive device without interrogating the rescuer, and they offer a short audit of visibility, permission, timing, registry accuracy and named stewardship that any local scheme can perform before the next emergency arrives.",
+      "keywords": [
+        "public access defibrillation",
+        "volunteer responders",
+        "locked cabinets",
+        "collective efficacy",
+        "emergency commons"
+      ],
+      "code": "9YK0wH8Cjavh"
+    },
+    {
+      "slug": "theatre-ushers-seat-latecomers-during-applause-between-musical-numbers",
+      "title": "Theatre ushers seat latecomers during applause between musical numbers",
+      "discipline": "Sociology",
+      "bncc": "EM13CHS303",
+      "article_type": "review",
+      "author": "Paulo Sérgio de Andrade",
+      "orcid": "0009-0007-6299-2008",
+      "published_at": "2026-12-25T23:05:00Z",
+      "published_long": "25 December 2026, 23:05 UTC (GMT)",
+      "abstract": "The objective of this review is to examine how theatre ushers seat latecomers during applause between musical numbers, and what that routine reveals about welcoming audiences without spoiling the performance. The method reviews research on cultural consumption, audience studies and the sociology of performance, then applies a declared protocol to composite cases, records and illustrative ranges in the auditorium doors and aisles of a musical theatre. The result is that seating latecomers during applause turns a sound of approval into practical infrastructure for welcome. Evidence also shows that admission windows protect performers and seated patrons far better than either open doors or total exclusion. The conclusion is that venues should publish latecomer windows and interval admission in plain language before purchase. Therefore ushers should be trained and paid for musical timing, accessibility and de-escalation skill. This contribution offers a new framework linking seating latecomers during applause, timing, trust and late admissions, complaints and disturbance reported by seated patrons in one account. It is an original advance because it follows theatre ushers through ordinary repetition until larger questions of fairness and access become visible.",
+      "keywords": [
+        "theatre ushers",
+        "latecomers",
+        "audience behaviour",
+        "cultural consumption",
+        "front of house"
+      ],
+      "code": "oWUjIQUiVswj",
       "republished": true
     }
   ],
-  "rejected": [
-    {
-      "file": "night-bus-drivers-log-unpaid-waiting-time-between-split-shifts-on-a-shared-spreadsheet.json",
-      "reasons": [
-        "theme already published or too similar to published 'women-waiting-unlit-bus-stops-night-shifts-lighting-audits' title 'Women waiting at unlit bus stops after night shifts and lighting audits' (title word overlap 40%/22%, must be under 40%; shared words: ['bus', 'night', 'shifts', 'waiting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: night-bus-drivers-log-unpaid-waiting-time-between-split-shifts-on-a-shared-spreadsheet | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'women-waiting-unlit-bus-stops-night-shifts-lighting-audits' title 'Women waiting at unlit bus stops after night shifts and lighting audits' (title word overlap 40%/22%, must be under 40%; shared words: ['bus', 'night', 'shifts', 'waiting']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "night-shift-nurses-hospital-time-sociology-review.json",
-      "reasons": [
-        "theme already published or too similar to published 'night-bakers-loading-ovens-while-a-town-sleeps' title 'Night bakers loading ovens while a town sleeps' (title word overlap 43%/21%, must be under 40%; shared words: ['night', 'sleeps', 'while']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: night-shift-nurses-hospital-time-sociology-review | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'night-bakers-loading-ovens-while-a-town-sleeps' title 'Night bakers loading ovens while a town sleeps' (title word overlap 43%/21%, must be under 40%; shared words: ['night', 'sleeps', 'while']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-mobility-religion-peer-mentoring-evidence-and-practice-55000152.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' title 'Class and Religion in Vocational Training: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'practice', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-mobility-religion-peer-mentoring-evidence-and-practice-55000152 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' title 'Class and Religion in Vocational Training: Evidence And Practice' (title word overlap 50%/33%, must be under 40%; shared words: ['evidence', 'practice', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-movements-religion-peer-mentoring-concepts-and-misconceptions-55000154.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' title 'Globalisation and Religion in Project Weeks: Concepts And Misconceptions' (title word overlap 50%/33%, must be under 40%; shared words: ['concepts', 'misconceptions', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-movements-religion-peer-mentoring-concepts-and-misconceptions-55000154 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[2]', '[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' title 'Globalisation and Religion in Project Weeks: Concepts And Misconceptions' (title word overlap 50%/33%, must be under 40%; shared words: ['concepts', 'misconceptions', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-networks-religion-peer-mentoring-concepts-and-misconceptions-55000153.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "theme already published or too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' title 'Globalisation and Religion in Project Weeks: Concepts And Misconceptions' (title word overlap 50%/33%, must be under 40%; shared words: ['concepts', 'misconceptions', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-networks-religion-peer-mentoring-concepts-and-misconceptions-55000153 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 3/14 references count on this theme (theme 3, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[4]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. theme already published or too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' title 'Globalisation and Religion in Project Weeks: Concepts And Misconceptions' (title word overlap 50%/33%, must be under 40%; shared words: ['concepts', 'misconceptions', 'religion']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n3. abstract too similar to published 'sociology-globalisation-religion-project-weeks-concepts-and-misconceptions-15' (abstract similarity 0.55, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 289003,
+  "batch_inbox_bytes": 136872,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
   "code_check": [
-    "Dragonfly-7ZTGoJBRULvG"
+    "Dragonfly-tgRB2ul7faQ9",
+    "Dragonfly-9YK0wH8Cjavh",
+    "Dragonfly-oWUjIQUiVswj"
   ]
 }
