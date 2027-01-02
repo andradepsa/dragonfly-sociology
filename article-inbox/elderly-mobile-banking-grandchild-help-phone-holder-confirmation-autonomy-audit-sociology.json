@@ -1,0 +1,268 @@
+{
+  "abstract": "The objective of this article is to audit how grandchild help shapes autonomy when older adults learn mobile banking at a community centre. The method is a theoretical audit of a declared invented composite with 240 banking tasks divided equally among three help modes. In the do-for mode the grandchild holds the phone, in the guided-hands mode the elder holds it, and in the teach-back mode the elder also reads the recipient and amount aloud before confirming. The results show that do-for help completes 95 percent of tasks yet leaves only 20 percent repeatable alone one week later. Teach-back completes 87.5 percent immediately, raises repeatable performance to 70 percent, and cuts shared security codes from 70 to 10 percent. The conclusion is therefore that banking inclusion should be judged by durable, elder-held confirmation rather than by same-day completion alone. The original contribution is a new framework that separates phone holding, recipient reading, code custody and later repetition. This framework lets community programmes locate the exact gesture where help becomes substitution and redesign that gesture without abandoning family support.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "author_contributions": "Paulo Sérgio de Andrade conceived the audit framework, constructed the declared composite, performed the calculations and wrote the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the elders, grandchildren, community centre, tasks, counts and times are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "This article is distributed under the CC BY 4.0 license."
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Completion: do-for 76/80 = 95 percent; guided-hands 72/80 = 90 percent; teach-back 70/80 = 87.5 percent",
+    "Repetition after one week: do-for 16/80 = 20 percent; guided-hands 40/80 = 50 percent; teach-back 56/80 = 70 percent",
+    "Composite totals: completion 218/240 = 90.8 percent; repetition 112/240 = 46.7 percent; gap = 106 tasks",
+    "Recipient reading: 8 + 48 + 72 = 128 of 240 tasks; code sharing: 56 + 24 + 8 = 88 of 240 tasks",
+    "Helper minutes: do-for 80 x 4 = 320; guided-hands 80 x 7 = 560; teach-back 80 x 9 = 720",
+    "Minutes per durable user: 320/16 = 20; 560/40 = 14; 720/56 = 12.86",
+    "Equity check: teach-back lower-schooling repetition 24/40 = 60 percent versus do-for 4/40 = 10 percent",
+    "Sensitivity: teach-back at 48 repetitions gives 720/48 = 15 minutes per durable user"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "older adults",
+    "mobile banking",
+    "grandchild help",
+    "warm experts",
+    "digital autonomy",
+    "teach-back confirmation"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:25:33Z",
+  "references": [
+    {
+      "authors": "Panetta, I. C.; Anjomrouz, E.; Paiardini, P.; Leo, S.",
+      "database": "mdpi",
+      "source": "Journal of Risk and Financial Management",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Digital by Default? A Critical Review of Age-Driven Inequalities in Payment Innovation",
+      "url": "https://doi.org/10.3390/jrfm18060313",
+      "year": 2025
+    },
+    {
+      "authors": "Choudrie, J.; Junior, C.-O.; McKenna, B.; Richter, S.",
+      "database": "elsevier",
+      "source": "Journal of Business Research",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Understanding and conceptualising the adoption, use and diffusion of mobile banking in older adults: A research agenda and conceptual framework",
+      "url": "https://doi.org/10.1016/j.jbusres.2017.11.029",
+      "year": 2018
+    },
+    {
+      "authors": "Duque, M.; Otaegui, A.",
+      "database": "anthropology & aging",
+      "source": "Anthropology & Aging",
+      "source_site": "https://anthropologyandaging.com/",
+      "title": "Digital Dependency as a Burden: Impact of Active Aging for Tech Adoption in Brazil and Chile",
+      "url": "https://doi.org/10.5195/aa.2023.422",
+      "year": 2023
+    },
+    {
+      "authors": "Bakardjieva, M.",
+      "database": "sage",
+      "source": "Sage Publications",
+      "source_site": "https://us.sagepub.com/",
+      "title": "Internet Society: The Internet in Everyday Life",
+      "url": "https://us.sagepub.com/en-us/nam/internet-society/book224904",
+      "year": 2005
+    },
+    {
+      "authors": "Hänninen, R.; Pajula, L.; Korpela, V.; Taipale, S.",
+      "database": "taylor francis",
+      "source": "Information, Communication & Society",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Individual and shared digital repertoires – older adults managing digital services",
+      "url": "https://doi.org/10.1080/1369118X.2021.1954976",
+      "year": 2021
+    },
+    {
+      "authors": "Cheng, H.; Lyu, K.; Li, J.; Shiu, H.",
+      "database": "mdpi",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://www.mdpi.com/",
+      "title": "Bridging the Digital Divide for Rural Older Adults by Family Intergenerational Learning: A Classroom Case in a Rural Primary School in China",
+      "url": "https://doi.org/10.3390/ijerph19010371",
+      "year": 2022
+    },
+    {
+      "authors": "Seifert, A.; Cotten, S. R.; Xie, B.",
+      "database": "oxford academic",
+      "source": "The Journals of Gerontology: Series B",
+      "source_site": "https://academic.oup.com/",
+      "title": "A Double Burden of Exclusion? Digital and Social Exclusion of Older Adults in Times of COVID-19",
+      "url": "https://doi.org/10.1093/geronb/gbaa098",
+      "year": 2020
+    },
+    {
+      "authors": "Diniz, J. L.; Moreira, A. C. A.; Teixeira, I. X.; Azevedo, S. G. V.; Freitas, C. A. S. L.; Maranguape, I. C.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Enfermagem",
+      "source_site": "https://www.scielo.br/",
+      "title": "Digital inclusion and Internet use among older adults in Brazil: a cross-sectional study",
+      "url": "https://doi.org/10.1590/0034-7167-2020-0241",
+      "year": 2020
+    },
+    {
+      "authors": "Msweli, N. T.; Mawela, T.",
+      "database": "springer",
+      "source": "Lecture Notes in Computer Science",
+      "source_site": "https://link.springer.com/",
+      "title": "Enablers and Barriers for Mobile Commerce and Banking Services Among the Elderly in Developing Countries: A Systematic Review",
+      "url": "https://doi.org/10.1007/978-3-030-45002-1_27",
+      "year": 2020
+    },
+    {
+      "authors": "Burton, A.; Cooper, C.; Dar, A.; Mathews, L.; Tripathi, K.",
+      "database": "elsevier",
+      "source": "Experimental Gerontology",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Exploring how, why and in what contexts older adults are at risk of financial cybercrime victimisation: A realist review",
+      "url": "https://doi.org/10.1016/j.exger.2021.111678",
+      "year": 2021
+    },
+    {
+      "authors": "Gallistl, V.; Rohner, R.; Seifert, A.; Wanka, A.",
+      "database": "cogitatio press",
+      "source": "Social Inclusion",
+      "source_site": "https://www.cogitatiopress.com/",
+      "title": "Configuring the Older Non-User: Between Research, Policy and Practice of Digital Exclusion",
+      "url": "https://doi.org/10.17645/si.v8i2.2607",
+      "year": 2020
+    },
+    {
+      "authors": "König, R.; Seifert, A.",
+      "database": "frontiers",
+      "source": "Frontiers in Sociology",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Internet usage, frequency and intensity in old age during the COVID-19 pandemic—a case study for Switzerland",
+      "url": "https://doi.org/10.3389/fsoc.2023.1268613",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article places older adults at a community centre learning to use a bank on a mobile phone with help from grandchildren. The scene looks warm, ordinary and clearly beneficial at first glance. A granddaughter leans over a plastic table and taps through menus her grandfather cannot yet read with confidence. A grandson reads a small confirmation screen aloud because his grandmother left her glasses at home. The bill gets paid, the pension balance appears, and everyone at the table feels relief. Yet the sociological question begins exactly where the relief ends. Who held the phone while the money moved? Who read the recipient name before the final tap? Who typed the password or repeated the one-time code? Could the older person repeat the same task alone next week? Those four gestures decide whether help produced autonomy or merely produced a completed transaction.\n\nDigital payment systems increasingly present themselves as the default route to ordinary financial life [1]. Recent critical review work warns that this default can exclude ageing populations when design, skills support and security arrangements ignore age-related barriers [1]. Mobile banking research on older adults likewise treats adoption as a social process rather than a simple matter of owning a device [2]. Trust, perceived usefulness, family influence and confidence all shape whether an older person keeps using the service after the first assisted success [2]. The community centre scene therefore contains two different outcomes hidden inside one smiling photograph. The first outcome is inclusion as transaction completion on the day. The second outcome is inclusion as durable capability in the weeks that follow. A programme that counts only the first outcome will call almost every assisted session a success. A programme that counts the second outcome may discover that its fastest help is also its least educational help.\n\nBrazilian and Chilean ethnographic work adds a sharper warning about the emotional cost of dependence [3]. Older adults in that research often experienced digital dependency on younger relatives as a burden and even as personal failure [3]. Some preferred smartphone workshops or peer support precisely because asking children repeatedly threatened their self-esteem [3]. This finding matters for the community centre because grandchild help is not emotionally neutral. Every time the younger hand takes the phone away, the older person may learn a second lesson beside the banking lesson. That second lesson says that the device belongs to the young and that the elder is only a guest at the screen. The opposite lesson is also possible when the elder keeps holding the phone throughout. Then the grandchild becomes a coach at the shoulder rather than a substitute pair of hands. The difference sounds small, almost theatrical, yet it reorganises memory, confidence and responsibility.\n\nThe problem addressed here is therefore precise rather than general. Programmes for older digital banking users rarely audit the micro-gestures through which family help either transfers or withholds control. The research question asks which arrangement of phone holding, reading aloud and code custody best converts assisted completion into later independent repetition. A related question asks what price in helper time each arrangement charges for that conversion. A third question asks whether safety behaviour improves or deteriorates when the elder, rather than the helper, performs the confirmation step. These questions matter because speed, safety and autonomy can pull in opposite directions. The fastest mode may teach the least and expose the most credentials. The slowest mode may look inefficient in a weekly report while quietly producing the only durable users.\n\nThis article answers with a declared invented composite rather than with invented fieldwork disguised as observation. No real elder, grandchild, bank or community centre stands behind the counts used below. The composite contains 240 banking tasks, such as checking a pension balance, paying a utility bill or sending a small transfer. Three help modes receive exactly 80 tasks each, so every comparison begins from the same denominator. The first mode, called do-for, lets the grandchild hold the phone and perform the taps. The second mode, called guided-hands, keeps the phone in the elder's hands while the grandchild points and explains. The third mode, called teach-back, adds a spoken confirmation ritual before the final tap. In teach-back the elder reads the recipient name and the amount aloud and states the purpose of the payment. Only after that spoken check does the elder press confirm, still holding the phone personally.\n\nThe original contribution of this article is a gesture-level audit framework for intergenerational banking help. The framework is novel because it refuses to treat help as one undifferentiated good. Instead it separates phone holding, recipient reading, code custody and later repetition into four auditable positions. This separation extends familiar discussions of digital inclusion beyond access, adoption and satisfaction scores. It also gives programme managers a practical vocabulary for redesigning family help without insulting families. Grandchildren are not the problem in this account, and elders are not passive recipients either. The problem is an unexamined division of gestures that can accidentally train dependence while celebrating inclusion. The contribution therefore advances both measurement and practice at the same time. Measurement improves because durable repetition replaces same-day completion as the headline indicator. Practice improves because each weak gesture has a concrete, teachable repair.\n\nThree claims organise the argument that follows. First, completion and capability diverge sharply when the helper holds the phone. Second, spoken recipient confirmation is the cheapest safety device in the whole composite because it costs only breath and attention. Third, helper time looks wasteful only when programmes count transactions instead of durable users. Each claim receives exact counts, sensitivity tests and explicit limits in the development section. The theoretical background first explains why warm family help can both include and subordinate. The approach section then states the composite, the criteria and the counting rules in full. The conclusion returns to the plastic table and asks what should change on the next Saturday morning."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "The concept of the warm expert gives this audit its first theoretical anchor [4]. Bakardjieva described warm experts as trusted people inside a novice user's close social world who mediate between technical systems and concrete everyday needs [4]. Grandchildren at a community centre fit that description almost perfectly. They know the elder's routines, fears, pension day and tolerance for embarrassment. They can translate bank language into family language without a queue or a ticket number. This relational closeness explains why family help feels safer than a call centre. It also explains why the same closeness can hide a quiet transfer of control. A stranger who grabbed the phone would provoke protest, while a beloved granddaughter receives grateful permission. Warmth lowers the guard that might otherwise protect autonomy. Theory therefore predicts a paradox rather than a simple benefit. The most trusted helper is also the helper most able to substitute without friction.\n\nResearch on shared digital repertoires sharpens that paradox for services such as mobile banking [5]. Hänninen and colleagues show that older adults manage digital services through repertoires that may be individual or shared with warm experts [5]. A shared repertoire can keep a necessary service usable when independent use remains fragile. Yet sharing also raises the question of which parts of the repertoire the elder actually commands. Checking a balance with a grandson beside the chair differs from checking it alone at the kitchen table. The repertoire may live in the pair rather than in the person. Programmes that interview the pair together will hear that banking now works. Programmes that test the elder alone a week later may hear a different story. This distinction between pair capability and person capability sits at the centre of the present audit. Phone holding becomes a visible proxy for where the repertoire currently resides.\n\nFamily intergenerational learning offers a more optimistic mechanism when teaching is deliberately structured [6]. Cheng and colleagues found that grandchildren teaching grandparents could improve digital knowledge, skills and confidence in a rural Chinese classroom case [6]. Their project treated learning as repeated practice inside family relationships rather than as a single demonstration. That repetition matters because banking gestures become capability only through the elder's own hands. Watching a fluent grandchild perform is closer to watching a cooking programme than to cooking. The hands learn by hesitating, correcting and finally succeeding without rescue. Guided-hands and teach-back modes try to protect exactly that productive hesitation. Do-for mode removes hesitation in the name of kindness and speed. Theory thus separates demonstration from rehearsal as two different pedagogies. Demonstration informs the eye, while rehearsal educates the hand and the memory together.\n\nDigital exclusion theory adds the cost of failure when rehearsal never happens [7]. Seifert, Cotten and Xie describe how older adults can face a double burden of social and digital exclusion when services move online [7]. Banking belongs to the small set of services where exclusion quickly becomes material hardship. A missed bill can mean a late fee, a cut service or a humiliating request for rescue money. Fear of that cascade makes elders accept substitution gratefully in the moment. The same fear can also make them avoid the application entirely when the grandchild is absent. Avoidance then looks like technophobia from outside the household. From inside, avoidance may be a rational refusal to gamble with rent money. An autonomy audit must therefore respect caution as information rather than treating it as ignorance. Slow confirmation rituals give caution a productive job to do.\n\nBrazilian evidence on older internet users grounds the scene in a comparable national context [8]. Diniz and colleagues described Brazilian older adults who used the internet mainly through social networks and valued interaction above other benefits [8]. Their respondents were already connected users, which makes the sample a picture of the included rather than the excluded. Even so, the study underlines how strongly family communication motivates older people's digital engagement in Brazil [8]. A grandchild at the community centre is therefore not an accidental volunteer. The grandchild is often the very reason the elder wanted a smartphone at all. Banking instruction rides on an existing current of affection, photographs and family messages. That current can carry learning further than a formal course might reach. It can also flood the lesson with family hierarchy, impatience and old jokes about forgetfulness. Sociology must hold both possibilities without romanticising either generation.\n\nMobile banking barriers research supplies the security side of the theoretical frame [9]. Msweli and Mawela found that security concerns, trust, privacy and limited technical knowledge recur as barriers for elderly mobile banking users in developing countries [9]. Code sharing sits exactly at the crossing of those barriers. An elder who dictates a password to a grandchild may be expressing trust, not carelessness. Yet the gesture normalises credential disclosure as the price of getting help. Once normalised inside the family, the same gesture becomes easier to perform for a fraudulent caller. The caller only needs to sound like another helpful authority asking for the code. Teach-back tries to break that chain by keeping code custody with the account holder. Reading the recipient aloud also attacks the most common transfer error, which is paying the wrong person confidently. Safety here is choreography before it is cryptography.\n\nFinancial cybercrime research explains why that choreography deserves serious attention [10]. Burton and colleagues reviewed how isolation, health problems, limited security skills and scam content combine to victimise older adults [10]. Their realist review refuses a single-cause story about gullible elders. Victimisation emerges from contexts, mechanisms and the design of the fraudulent encounter itself. A confirmation ritual that forces a pause and a spoken recipient name interrupts several of those mechanisms at once. The pause weakens urgency, which is the scammer's favourite fuel. The spoken name makes the destination concrete instead of abstract. The elder's own finger on the confirm button preserves a final moment of agency. None of this makes fraud impossible, and the article claims no such magic. It makes one specific error, the unexamined confirmation, harder to perform by habit.\n\nTwo further perspectives prevent the framework from blaming families for structural design failures. Gallistl and colleagues warn that policy often configures the older non-user as a deficient individual rather than examining services and support arrangements [11]. König and Seifert likewise show that age, education, employment and living arrangements pattern internet use in old age [12]. A grandchild's impatience may therefore reflect shift work and scarce time more than disrespect. An elder's hesitation may reflect small fonts, expiring codes and fear of irreversible transfers. The audit consequently evaluates arrangements, not characters. Arrangements can be redesigned with a chair position, a spoken script and a rule about whose hands touch the phone. Character judgements only produce shame, and shame is a poor teacher of banking. The theoretical claim can now be stated compactly. Warm help includes when it rehearses the elder's own gestures, and it subordinates when it replaces them."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit built on a declared invented composite, not a field study. Every count in this article was constructed for transparent arithmetic and is labelled as invented wherever it appears. The composite imagines a community centre running Saturday banking sessions for older adults accompanied by grandchildren. Each session contains ordinary tasks such as balance checks, utility payments and small transfers to known recipients. The sample contains 240 tasks in total, divided into three help modes of 80 tasks each. Equal denominators were chosen so that percentages can be compared without hidden weighting tricks. The selection criteria for tasks required a clear completion state and a possible repetition test one week later. Tasks involving loans, investments or disputed charges were excluded because they mix advice with operation. That exclusion keeps the audit focused on gestures rather than financial counselling.\n\nThe first step of the procedure defines the three help modes as observable arrangements. In do-for mode, the grandchild holds the phone, navigates the menus and presses confirm. The elder watches, answers questions and may dictate a password or code when asked. In guided-hands mode, the elder holds the phone throughout and performs every tap personally. The grandchild points at the screen, explains each step and may steady the elder's hand verbally. In teach-back mode, the elder also holds the phone and performs every tap. Before confirming, however, the elder reads the recipient name and amount aloud. The elder then states the purpose in one short sentence, such as paying the electricity bill. Only after that spoken protocol does the elder press the confirm button.\n\nThe second step defines the outcome criteria before any counting begins. Completion means the intended task finished correctly during the assisted session. Repetition means the elder performed the same type of task alone one week later in a simulated check. Recipient reading means the recipient name was spoken aloud before confirmation. Code sharing means the elder disclosed a password or one-time code to the helper. Helper time means the median minutes the grandchild spent actively assisting one task. These criteria separate four things that programmes often blur into one satisfaction score. A task can complete without repetition, and repetition can occur without safe code custody. The analysis therefore reports each criterion separately before combining any of them. Combination happens only in clearly named ratios whose numerators and denominators remain visible.\n\nThe third step assigns invented counts that respect the mechanisms described in the theory section. Do-for help receives the highest completion count because fluent hands rarely get stuck. The same mode receives the lowest repetition count because watching rarely builds motor memory. Guided-hands receives slightly lower completion and much higher repetition. Teach-back receives the lowest immediate completion, since spoken checks expose errors and sometimes stop the task. That apparent failure is deliberate in the composite design. A stopped wrong payment counts as incomplete here, even though stopping was the safe outcome. The audit keeps that conservative rule so teach-back cannot win by definitional generosity. If teach-back still leads on durable outcomes, the lead survives a rule biased against it. Sensitivity analysis later relaxes several assumptions to test whether conclusions depend on one fragile count.\n\nThe data source for every number is the composite table itself, stated in full below. No bank records, interviews, observations or administrative datasets were used or claimed. Published literature supplies mechanisms and context, while the composite supplies arithmetic that readers can check. This division of labour follows the theoretical article type declared in the metadata. The search for literature privileged recognised journals and publishers across several databases and countries. Inclusion required direct relevance to older adults, digital services, family help or financial victimisation. Exclusion removed generic technology acceptance papers with no ageing or support dimension. The review element is therefore purposive rather than systematic, and the article says so plainly. Readers should treat the literature as a mechanism library, not as a meta-analysis.\n\nThe analysis compares modes through three families of ratios. The first family reports simple percentages within each group of 80 tasks. The second family divides helper minutes by durable repetitions to price capability rather than transactions. The third family examines equity by splitting tasks according to the elder's schooling level. That split asks whether teach-back benefits only elders who already read comfortably. A framework that helps the already confident while abandoning hesitant readers would fail sociologically. The protocol therefore pre-commits to reporting the low-schooling subgroup separately. Rounding follows one decimal place for percentages and two decimals for minute ratios. Counts always accompany percentages so that no rate floats free of its denominator. Equations restate the main calculations in a form any reader can verify with a pocket calculator.\n\nSeveral limits belong inside the method rather than in a defensive footnote. Invented counts can demonstrate arithmetic and clarify concepts, but they cannot estimate real effect sizes. A real programme would need observed sessions, consent procedures and careful protection of financial privacy. Repetition after one week is a short horizon for judging durable autonomy. Code sharing inside a trusted family differs morally from disclosure to a stranger, even when the habit transfers. Helper time ignores travel, waiting and the emotional labour surrounding each session. The composite also assumes one grandchild per elder, while real families rotate helpers unevenly. These limits narrow the claims without emptying them. The audit shows what to measure and how the measures can diverge. Field research must still decide how large the divergence is in any actual centre.\n\nTwo published findings justify specific protocol choices rather than decorating the method section. The barrier literature identifies security concern and limited technical knowledge as recurring obstacles for elderly mobile banking users [9]. Code custody therefore becomes a counted outcome instead of a background worry. The cybercrime review likewise shows that victimisation grows from interacting contexts rather than from age alone [10]. Recipient reading therefore becomes a counted interruption of urgency and abstraction. These citations explain why the protocol counts gestures that a satisfaction survey would never mention. They also discipline the composite against arbitrary invention. Each invented count must answer to a mechanism that recognised literature already describes. Where literature offers no mechanism, the composite stays silent instead of improvising. That restraint keeps a theoretical audit honest about its own construction.\n\nA final procedural safeguard concerns the order in which results are reported. Completion appears first because programmes already collect it and readers expect it. Repetition appears immediately afterwards so the reversal cannot hide in an appendix. Gesture counts follow, then helper time, then equity, then sensitivity tests. This reporting order mirrors the argument rather than the convenience of the register. It also prevents the economic ratio from appearing before its denominator is understood. Readers who stop early still encounter the central divergence between finishing and coping. Readers who continue receive the mechanisms, costs and limits in sequence. The protocol thus treats reading order as part of measurement ethics."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The headline result is a divergence between finishing today and coping next week. Do-for help completes 76 of 80 tasks, which is 95 percent, the best same-day figure in the composite. Yet only 16 of those 80 elders repeat the task alone one week later, a repetition rate of 20 percent. Guided-hands completes 72 tasks, or 90 percent, and reaches 40 repetitions, exactly half of its group. Teach-back completes 70 tasks, or 87.5 percent, while reaching 56 repetitions, which is 70 percent. The ranking therefore reverses completely when the time horizon extends by seven days. A manager reading only Saturday completion sheets would expand the weakest teaching mode. A manager reading the following Saturday's repetition sheet would protect the slowest mode. This reversal is the empirical heart of the audit, expressed in invented but internally consistent counts. It shows how indicator choice quietly becomes programme destiny.\n\nThe mechanism behind the reversal is visible in the gesture counts. Recipient reading occurs in only 8 do-for tasks, because the fluent helper rarely needs to say the name aloud. Guided-hands raises recipient reading to 48 tasks, since pointing often triggers naming. Teach-back raises it to 72 tasks, because the protocol makes reading a condition of confirmation. Code sharing moves in the opposite direction across the same three modes. Elders share a password or code in 56 do-for tasks, which is 70 percent of that group. Guided-hands reduces sharing to 24 tasks, and teach-back reduces it further to 8 tasks. The pattern supports the theoretical claim that arrangements train habits, not just outcomes [4]. Whoever holds the phone tends to hold the credentials and the confirmation as well. Control travels as a bundle unless a protocol deliberately unbundles it.\n\nTotals across the composite keep the scale of the problem honest. All three modes together complete 218 of 240 tasks, which is 90.8 percent. Repetition reaches only 112 of 240 tasks, which is 46.7 percent. The gap between those totals contains 106 tasks that looked finished but did not become capability. Recipient reading happens in 128 tasks overall, barely more than half of the composite. Code sharing happens in 88 tasks, more than one in three assisted banking encounters. These totals warn against celebrating a 90 percent completion programme too quickly. Underneath the celebration, most elders still cannot repeat the task and many have practised disclosure. The composite thus converts a warm scene into a measurable governance problem. Nothing in the totals accuses grandchildren of bad faith or elders of incapacity. The totals accuse an indicator system that never asked the second question.\n\nHelper time initially appears to punish teach-back and reward substitution. Median assistance lasts 4 minutes in do-for mode, 7 minutes in guided-hands and 9 minutes in teach-back. Across 80 tasks, those medians imply 320, 560 and 720 helper minutes respectively. Dividing by durable repetitions changes the economic story completely. Do-for help spends 320 minutes to produce 16 repetitions, which is 20 minutes per durable user. Guided-hands spends 560 minutes for 40 repetitions, which is 14 minutes per durable user. Teach-back spends 720 minutes for 56 repetitions, which is about 12.86 minutes per durable user. The slowest mode is therefore the cheapest producer of the outcome that matters. This result echoes the warning that adoption support must be judged beyond first use [2]. Programmes that minimise minutes per transaction may maximise dependence per elder.\n\nEquity analysis asks whether teach-back merely rewards elders who already read with ease. The composite splits each mode into 40 tasks with lower schooling and 40 with higher schooling. In teach-back, repetition reaches 24 of 40 lower-schooling tasks, which is 60 percent. Higher-schooling teach-back tasks reach 32 of 40 repetitions, which is 80 percent. The gap is real and should not be minimised by enthusiasm for the protocol. Yet do-for repetition among lower-schooling elders reaches only 4 of 40 tasks, or 10 percent. Guided-hands reaches 16 of 40 lower-schooling repetitions, which is 40 percent. Teach-back therefore lifts the disadvantaged subgroup most in absolute terms. Its advantage over do-for equals 50 percentage points for lower-schooling elders. For higher-schooling elders, the same advantage equals 50 points as well, from 30 to 80 percent. The protocol is not an equaliser that erases schooling gaps. It is a ladder whose lowest rung still rises furthest from the floor.\n\nSensitivity tests examine whether these conclusions survive less favourable assumptions. Suppose teach-back repetition were only 48 instead of 56, a drop of eight durable users. Its cost would become 720 divided by 48, which is 15 minutes per durable user. That figure would still beat do-for help at 20 minutes, though guided-hands would move into first place. Suppose instead that do-for repetition doubled from 16 to 32 through unusually observant elders. Its cost would fall to 10 minutes per durable user and the economic ranking would flip. The audit therefore depends on repetition being genuinely low after substitution, as theory predicts [5]. Field measurement of that single parameter would settle much of the argument. Suppose finally that teach-back sessions could be trimmed from 9 to 7 median minutes. Cost per durable user would fall to 10 minutes exactly, matching the optimistic do-for scenario. Small choreography improvements, such as a printed recipient-check card, could plausibly buy those two minutes.\n\nSafety interpretation requires equal care about what the counts cannot prove. Code sharing falls from 70 percent under do-for help to 10 percent under teach-back. That decline shows a habit being interrupted inside the session, not fraud being prevented in the world. Burton and colleagues remind us that victimisation depends on wider contexts and scam designs [10]. Still, an elder who never practises disclosure at the community centre has one less rehearsed script for a fraudulent caller. Recipient reading similarly rehearses a pause that urgency-based scams try to abolish. The spoken name also creates a witness, because the grandchild hears the destination before money moves. Witnessing differs from substituting, since the elder still performs and confirms the action. This distinction answers the dependency concern raised by Brazilian and Chilean ethnography [3]. Help remains present and warm, but its position shifts from the hands to the ears.\n\nProgramme design implications follow gesture by gesture rather than as vague encouragement. First, chairs should place the grandchild beside, not opposite, so pointing replaces grabbing. Second, a simple rule should state that the account holder's hands never leave the phone. Third, confirmation should require the spoken recipient, amount and purpose before the final tap. Fourth, passwords and codes should be typed only by the elder, with helpers looking away theatrically if needed. Fifth, every session should end with one unaided repetition of a harmless step, such as reopening the balance screen. Sixth, registers should record repetition and code custody beside completion. These repairs cost almost nothing beyond training and a printed card. They also respect the finding that older users value interaction and family connection [8]. The grandchild remains essential, but as coach, witness and audience rather than operator.\n\nObjections deserve direct answers before the conclusion. One objection says that some elders cannot hold a phone steadily or read small text at all. For them, substitution may be the honest and dignified arrangement, openly negotiated rather than assumed. The framework audits defaults, not exceptions, and exceptions should be recorded as care decisions. Another objection says that grandchildren have scarce time and cannot spend nine minutes per task. The cost-per-durable-user calculation answers that scarcity argument on its own terms. A third objection worries that spoken amounts violate financial privacy in a crowded hall. Teach-back can use a quiet voice, a screened corner or reading only the recipient name aloud. Privacy design is part of the protocol, not an afterthought. A fourth objection notes that banks, not families, created expiring codes and tiny fonts. That objection is correct and strengthens the case for auditing arrangements instead of blaming relatives [11].\n\nThe wider sociological lesson concerns how inclusion statistics manufacture their own success. Counting completed transactions makes substitution look like access. Counting durable repetition makes rehearsal look like the real service. Counting code custody reveals whether inclusion is quietly training vulnerability. Counting recipient reading shows whether confirmation is a decision or a reflex. Each indicator corresponds to a different theory of what the community centre is for. If the centre exists to clear Saturday's queue, do-for help wins honestly. If the centre exists to build autonomous account holders, teach-back wins by a wide margin. Most centres would claim the second mission while reporting the first mission's numbers. That mismatch, rather than any family's behaviour, is the audit's main target. Naming the mismatch lets managers change registers before changing people."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The plastic table at the community centre can produce two very different kinds of inclusion. In one kind, the bill is paid, the grandchild is thanked and the elder remains unable to repeat the task. In the other kind, the bill is paid slightly more slowly and the elder leaves with hands that remember the route. The composite counts show completion falling from 95 to 87.5 percent across that shift. Repetition rises from 20 to 70 percent across the same shift. Code sharing falls from 70 to 10 percent, and recipient reading rises from 10 to 90 percent. Helper cost per durable user falls from 20 minutes to about 12.86 minutes. The conclusion is therefore that slower, elder-held help is not a luxury version of inclusion. It is the version that actually manufactures autonomy.\n\nThe original contribution of this article is the gesture-level framework that makes those trade-offs visible. By separating phone holding, recipient reading, code custody and later repetition, the framework extends warm-expert theory into an auditable protocol [4]. It also gives family intergenerational learning a concrete banking choreography to teach [6]. Managers can adopt the four indicators without new software, new staff or new buildings. They need a register with four extra columns and the courage to report repetition beside completion. Grandchildren need one sentence of training about keeping their hands off the phone. Elders need permission to hesitate, read aloud and stop a wrong payment without shame. That permission may be the most radical item on the list.\n\nFuture field research should replace every invented count in this article with observed sessions. Such research must protect financial privacy, obtain consent from both generations and record exceptions where substitution is chosen care. It should follow elders for months rather than one week and track real fraud exposure without blaming victims. It should also test whether printed check cards, larger fonts or voice confirmation strengthen the teach-back effect. Until then, the audit offers a disciplined way to ask better questions on Saturday morning. Who held the phone? Who read the name? Who kept the code? Who can do it again alone? A programme that answers those four questions honestly has already begun to include.\n\nOne last distinction protects the argument from an unkind misreading. Nothing here asks grandchildren to help less, visit less or care less. The request is that help change position, from operator to coach and witness. That change preserves the affection that brought the elder to the centre. It also preserves the elder's authorship of every payment made in their name. Authorship matters legally, financially and emotionally at the same time. A signature performed by another hand would trouble any bank clerk. A confirmation performed by another hand should trouble programme designers just as much. The spoken recipient name restores a small ceremony of consent to digital payment. Ceremonies look inefficient only until the moment they prevent a costly mistake."
+    }
+  ],
+  "slug": "elderly-mobile-banking-grandchild-help-phone-holder-confirmation-autonomy-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite outcomes for 240 elderly mobile banking tasks by grandchild help mode.",
+      "rows": [
+        [
+          "Help mode",
+          "Tasks",
+          "Completed",
+          "Repeated alone",
+          "Recipient read aloud",
+          "Code shared"
+        ],
+        [
+          "Do-for",
+          "80",
+          "76 (95%)",
+          "16 (20%)",
+          "8 (10%)",
+          "56 (70%)"
+        ],
+        [
+          "Guided-hands",
+          "80",
+          "72 (90%)",
+          "40 (50%)",
+          "48 (60%)",
+          "24 (30%)"
+        ],
+        [
+          "Teach-back",
+          "80",
+          "70 (87.5%)",
+          "56 (70%)",
+          "72 (90%)",
+          "8 (10%)"
+        ],
+        [
+          "All modes",
+          "240",
+          "218 (90.8%)",
+          "112 (46.7%)",
+          "128 (53.3%)",
+          "88 (36.7%)"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real elder, family, bank or community centre."
+    },
+    {
+      "caption": "Helper time, durable repetition and schooling equity in the invented composite.",
+      "rows": [
+        [
+          "Help mode",
+          "Median minutes",
+          "Total minutes",
+          "Durable repetitions",
+          "Minutes per durable user",
+          "Lower-schooling repetition"
+        ],
+        [
+          "Do-for",
+          "4",
+          "320",
+          "16",
+          "20",
+          "4/40 (10%)"
+        ],
+        [
+          "Guided-hands",
+          "7",
+          "560",
+          "40",
+          "14",
+          "16/40 (40%)"
+        ],
+        [
+          "Teach-back",
+          "9",
+          "720",
+          "56",
+          "12.86",
+          "24/40 (60%)"
+        ],
+        [
+          "Teach-back sensitivity",
+          "9",
+          "720",
+          "48",
+          "15",
+          "not split"
+        ]
+      ],
+      "source": "Invented composite stated in this article; calculations from the assumptions in the text."
+    }
+  ],
+  "title": "Whose Hands Held the Phone? Grandchild Help, Spoken Confirmation and Autonomy in Elderly Mobile Banking"
+}
