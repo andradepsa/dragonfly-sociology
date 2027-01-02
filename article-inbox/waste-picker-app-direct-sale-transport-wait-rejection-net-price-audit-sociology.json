@@ -1,0 +1,269 @@
+{
+  "abstract": "The objective of this article is to test when an app-mediated direct sale to industry raises waste pickers' net income after the middleman is removed. The method is a theoretical net-price audit of a declared invented composite: one cooperative, an eight-hundred-kilogram load, a direct price one third above the middleman price, and explicit costs for transport, waiting, rejection, platform fee, data and payment delay. The result shows the direct route earning about one hundred and thirty-eight units less than the middleman route on the small load, while a pooled two-thousand-four-hundred-kilogram load with pre-sorting and a lower fee earns about six hundred and ten units more. The conclusion is that disintermediation helps only when aggregation, quality control, transport payment, waiting compensation and prompt payment are built into the arrangement. The audit also identifies break-even price and load thresholds, rejection and transport sensitivities, and remedies that assign each cost to the actor best able to control it, including buyer collection, waiting compensation, partial advance payment, transparent rejection appeals and small-lot aggregation points for individual collectors.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS403",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the cooperative, members, middleman, application, buyer, load and amounts are invented teaching constructions declared as such in the Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Apparent gain: 800 kg x (2.40 - 1.80) = 480 units",
+    "Direct accepted weight: 800 x 0.92 = 736 kg; gross = 736 x 2.40 = 1766.4 units",
+    "Direct net: 1766.4 - 53.0 fee - 260 transport - 180 waiting - 20 data = 1253.4 units",
+    "Middleman net: 800 x 0.98 x 1.80 - 20 handling = 1411.2 - 20 = 1391.2 units",
+    "Direct minus middleman: 1253.4 - 1391.2 = -137.8 units",
+    "Break-even direct price: (1391.2 + 460) / (736 x 0.97) = 2.59 units per kg approximately",
+    "Break-even load: (2.14176 - 1.764) x L = 440, so L = 1165 kg approximately",
+    "Pooled accepted revenue: 2400 x 0.97 x 2.40 = 5587.2 units",
+    "Pooled net: 5587.2 - 83.8 fee - 420 transport - 180 waiting - 30 data - 90 pre-sorting = 4783.4 units",
+    "Pooled middleman net: 2400 x 0.98 x 1.80 - 60 = 4173.6 units; pooled gain = 609.8 units"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "waste pickers",
+    "recycling cooperative",
+    "direct sale application",
+    "net price",
+    "middleman",
+    "informal recycling"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T04:33:23Z",
+  "references": [
+    {
+      "authors": "Velis, C. A.",
+      "database": "openalex",
+      "source": "Waste Management & Research",
+      "source_site": "https://doi.org/",
+      "title": "Waste pickers in Global South: Informal recycling sector in a circular economy era",
+      "url": "https://doi.org/10.1177/0734242x17702024",
+      "year": 2017
+    },
+    {
+      "authors": "Gutberlet, J.",
+      "database": "openalex",
+      "source": "Cambridge Prisms: Plastics",
+      "source_site": "https://doi.org/",
+      "title": "Global Plastic Pollution and Informal Waste Pickers",
+      "url": "https://doi.org/10.1017/plc.2023.10",
+      "year": 2023
+    },
+    {
+      "authors": "Da Silva, C. L.; Bolson, C.",
+      "database": "crossref",
+      "source": "Recycling",
+      "source_site": "https://doi.org/",
+      "title": "Public Policy for Solid Waste and the Organization of Waste Pickers: Potentials and Limitations to Promote Social Inclusion in Brazil",
+      "url": "https://doi.org/10.3390/recycling3030040",
+      "year": 2018
+    },
+    {
+      "authors": "Pisano, V.; Demajorovic, J.; Besen, G. R.",
+      "database": "scielo",
+      "source": "Ambiente & Sociedade",
+      "source_site": "https://doi.org/",
+      "title": "The Brazilian National Solid Waste Policy: perspectives of the waste pickers' cooperative networks",
+      "url": "https://doi.org/10.1590/1809-4422asoc20210151r1FT",
+      "year": 2022
+    },
+    {
+      "authors": "Miranda, I. T. P.; Fidelis, R.; Fidelis, D. A. de S.; Pilatti, L. A.; Picinin, C. T.",
+      "database": "crossref",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/",
+      "title": "The Integration of Recycling Cooperatives in the Formal Management of Municipal Solid Waste as a Strategy for the Circular Economy-The Case of Londrina, Brazil",
+      "url": "https://doi.org/10.3390/su122410513",
+      "year": 2020
+    },
+    {
+      "authors": "Rosaldo, M.",
+      "database": "crossref",
+      "source": "Latin American Politics and Society",
+      "source_site": "https://doi.org/",
+      "title": "Dilemmas of Co-production: How Street Waste Pickers Became Excluded from Inclusive Recycling in Sao Paulo",
+      "url": "https://doi.org/10.1017/lap.2022.6",
+      "year": 2022
+    },
+    {
+      "authors": "Coletto, D.; Bisschop, L.",
+      "database": "openalex",
+      "source": "International Journal of Sociology and Social Policy",
+      "source_site": "https://doi.org/",
+      "title": "Waste pickers in the informal economy of the Global South: included or excluded?",
+      "url": "https://doi.org/10.1108/ijssp-01-2016-0006",
+      "year": 2017
+    },
+    {
+      "authors": "Navarrete-Hernandez, P.; Navarrete-Hernandez, N.",
+      "database": "openalex",
+      "source": "World Development",
+      "source_site": "https://doi.org/",
+      "title": "Unleashing Waste-Pickers' Potential: Supporting Recycling Cooperatives in Santiago de Chile",
+      "url": "https://doi.org/10.1016/j.worlddev.2017.08.016",
+      "year": 2018
+    },
+    {
+      "authors": "Cruz, U. R. X. da; Garcia, R. A.; Ferreira, E. R.",
+      "database": "crossref",
+      "source": "Revista Geografias",
+      "source_site": "https://doi.org/",
+      "title": "Plataforma de gestao da informacao e bancarizacao para catadores de materiais reciclaveis autonomos",
+      "url": "https://doi.org/10.35699/2237-549X.2024.52970",
+      "year": 2024
+    },
+    {
+      "authors": "Silva, H.; Lima, F.",
+      "database": "crossref",
+      "source": "Revista ft",
+      "source_site": "https://doi.org/",
+      "title": "Tecnologia da informacao para catadores de materiais reciclaveis: o papel dos softwares para registro e controle de producao distribuida",
+      "url": "https://doi.org/10.69849/revistaft/th1025021612",
+      "year": 2025
+    },
+    {
+      "authors": "Pereira, M. L. A.; Messias, I. A.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Saude Ocupacional",
+      "source_site": "https://doi.org/",
+      "title": "Trabalho decente e sustentavel em cooperativa de materiais reciclaveis",
+      "url": "https://doi.org/10.1590/2317-6369/16524pt2025v50eddsst7",
+      "year": 2025
+    },
+    {
+      "authors": "Veronese, M. V.",
+      "database": "crossref",
+      "source": "Gestao e Desenvolvimento",
+      "source_site": "https://doi.org/",
+      "title": "Associativism among urban waste pickers in Brazil",
+      "url": "https://doi.org/10.25112/rgd.v21i1.3465",
+      "year": 2024
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "An application can promise waste pickers a direct sale to industry. The screen shows a higher price per kilogram and no middleman. That promise sounds like emancipation from an old chain of dependence. Yet a price on a screen is not yet income in a household. Between the quoted price and the payment there may be a hired truck, a long wait at a factory gate, a rejected fraction, a platform fee and three weeks without cash. This article asks when cutting out the middleman actually raises the net income of the people who collected and sorted the material.\n\nThe question is sociological before it is arithmetic. Waste pickers in the Global South perform essential recycling work while occupying a precarious place in the value chain [1]. Their labour recovers material that formal systems often fail to collect. Still, the value created by recovery is divided among collectors, cooperatives, intermediaries, transporters, processors and industry. A digital tool changes that division only if it changes who bears costs and risks. If the tool merely moves transport, waiting and rejection onto the picker, disintermediation can become a new name for an old transfer.\n\nPlastic pollution debates make this tension visible. Informal waste pickers recover large quantities of plastic under hazardous and poorly rewarded conditions [2]. Public praise for circularity can therefore coexist with low earnings at the base of the chain. A direct-sale application enters that setting with a plausible claim. It may shorten the chain, reveal prices and connect a cooperative to buyers who once seemed unreachable. The claim deserves a test stricter than comparing two headline prices.\n\nBrazilian policy gives waste picker organisation a recognised place in solid waste management, although inclusion remains incomplete in practice [3]. Cooperatives and associations can negotiate, sort, bale and store material at a scale that an isolated collector cannot reach. Those capacities matter for any direct sale. Industry usually wants regular volume, predictable quality and delivery at its own gate. The middleman, however exploitative a margin may be, often supplies aggregation, transport, immediate cash and tolerance for mixed loads. Removing that actor without replacing those functions leaves the functions unpaid, not abolished.\n\nThis article develops a novel contribution called a net-price audit for app-mediated direct sales. The new framework follows one declared invented load from the cooperative shed to final payment. It compares the direct route with sale to a local middleman under explicit assumptions. Transport, waiting time, rejected material, platform fees, phone data and payment delay are entered as costs rather than treated as background. The audit then asks which remedies change the result: aggregation across cooperatives, pre-sorting, buyer collection, a price floor, partial advance payment or a smaller platform fee.\n\nThe central finding can be stated early. In the composite, the direct price is one third higher than the middleman price. Even so, the direct route leaves the cooperative about one hundred and thirty-eight units worse off on an eight-hundred-kilogram load. Aggregation to two thousand four hundred kilograms reverses the result under improved conditions. The lesson is not that applications are useless or that middlemen are benign. The lesson is that autonomy has a logistics bill, and justice depends on who is made to pay it.\n\nA useful way to see the problem is to follow a single bale. The bale begins as discarded plastic gathered from streets, bins, shops and households. Hands sort it by type and colour, remove contamination and press it into a transportable block. At that point the material has already absorbed hours of skilled, dirty and often invisible labour. The sale price must reward all of that labour, not only the final transaction. When a platform celebrates a higher price per kilogram, the bale asks a quieter question. How much of that price remains after the bale travels, waits, is inspected and is finally paid for?\n\nThe middleman is an easy villain in stories about informal recycling. Some intermediaries do cheat on scales, depress prices and exploit debt. Those practices are real and should not be romanticised. Yet an intermediary may also advance cash, accept small quantities, collect from the shed and absorb a mixed load. A serious audit separates exploitation from function. It asks which part of the margin is unjust extraction and which part pays for logistics, risk and liquidity. Only then can a cooperative know what a direct route must replace, renegotiate or refuse.\n\nThis distinction matters for policy as well as for one cooperative. If officials promote applications as inclusion while ignoring trucks, storage and working capital, they may digitise disappointment. If buyers demand direct supply while transferring every cost downward, they may green their supply chain on unpaid labour. If cooperatives gain pooled volume, transparent grading and prompt payment, the same technology can strengthen bargaining power. The audit is designed to tell those futures apart before money is spent. It treats the phone as one actor in a material chain, not as magic that dissolves distance, weight or time."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Informal recycling is not a residual activity waiting to disappear. It is a working system through which poor workers recover value from discarded material [1]. That system persists because collection and sorting are labour intensive and because formal services rarely reach every street, dump and household. Waste pickers therefore subsidise urban cleanliness and industrial supply with their bodies and time. Any reform that speaks only of efficiency misses the subsidy already present. A fair digital reform should reduce that subsidy rather than reorganise it under a friendlier interface.\n\nThe plastic chain illustrates the imbalance sharply. Pickers handle contaminated and low-value fractions while brands and processors capture more secure margins [2]. Price signals at the top of the chain do not travel downward automatically. A buyer may pay more for clean, baled and delivered material than for loose material at a shed. The difference is not pure generosity. It is payment for sorting quality, compression, storage, transport and reliability. If an application quotes the delivered price to a cooperative, the cooperative must still produce those conditions. The audit separates the price of material from the price of the services wrapped around it.\n\nBrazilian solid waste policy recognises waste pickers as actors to be included, yet organisational and financial obstacles persist [3]. Legal recognition does not by itself supply a truck, working capital or a warehouse. Cooperatives may win a formal place in selective collection while remaining dependent on buyers for cash flow. This gap between recognition and capacity is where intermediaries thrive. It is also where an application can either help or harm. Price information helps only when the seller can wait, transport, refuse a bad offer and survive a rejected load.\n\nCooperative networks have emerged partly to overcome the limits of isolated organisations [4]. By pooling volume, networks can approach larger buyers and negotiate from a stronger position. Pooling also spreads fixed costs such as transport and administration across more kilograms. That mechanism is central to the present argument. A fixed truck charge is crushing on a small load and manageable on a large one. Digital coordination could make pooling easier across distance and time. It could also fragment sellers into competing individual accounts, each too small to bargain. The technology does not decide between those paths; its rules and fees do.\n\nIntegration of recycling cooperatives into formal municipal management can professionalise work and raise productivity [5]. Formal integration may bring contracts, equipment, payment for environmental services and safer sorting space. Those supports change the economics of a direct sale. A cooperative with a baler, a scale, storage and a municipal contract faces a different audit from a group selling loose material from a pavement. The composite in this article assumes a modest shed and shared labour, not a fully equipped plant. That choice keeps attention on the marginal decision faced by an ordinary cooperative when a buyer appears on a phone.\n\nInclusion programmes can also exclude the very street pickers they claim to help [6]. Formal cooperatives may favour members who can keep schedules, produce documents and work indoors. Street collectors with carts, unstable housing or care obligations may remain outside. An application with minimum lots, bank requirements and smartphone registration can repeat that exclusion digitally. The relevant question is therefore not only whether a cooperative gains. It is also who can enter the route at all. A net-price audit should report the threshold load and the documents, devices and waiting capacity that the route silently requires.\n\nComparative research describes waste pickers as included in waste systems while excluded from secure labour status [7]. That double position explains why a higher gross price can still leave workers worse off. They are included as suppliers of cheap recovered material. They are excluded from credit, insurance, paid waiting time and protection against rejection. A platform that treats waiting at a gate as free reproduces the exclusion. A platform that prices waiting, guarantees a floor and pays an advance begins to alter it. The difference lies in contract design, not in the mere presence of software.\n\nSupport for recycling cooperatives can raise incomes when it addresses organisation, equipment and market access together [8]. That evidence warns against single-tool solutions. An application that only lists buyers leaves the hardest constraints untouched. An application bundled with aggregation points, shared transport, quality training and prompt payment attacks several constraints at once. The audit below therefore compares remedies as bundles rather than as slogans. Each remedy is judged by net income, risk, waiting burden and access for smaller sellers. A remedy that raises the average while excluding the poorest collector is marked as incomplete.\n\nPrice formation in recycling chains is shaped by quality, volume, distance and timing. A clean bale near a factory is a different commodity from loose plastic far from a buyer. The same polymer can therefore carry several prices at once, depending on where and in what condition it is offered. Waste pickers often sell at the point where their bargaining power is weakest. They need cash, lack storage and cannot easily move material to a better market. Intermediaries profit from that weakness, but they also bridge the gap between scattered supply and industrial demand. A platform that only displays the industrial price does not close the gap by itself.\n\nTrust is another hidden input in the chain. A known middleman may accept a load today because past loads were honest. A distant buyer may inspect strictly because the seller is unknown. Rejection can thus reflect both material quality and relational distance. Digital records could build trust over time through weighed quantities, photographs and payment history. They could also harden distrust when a single rejected load lowers a seller rating without appeal. The design of reputation matters. A fair system records buyer behaviour too, including late payment, missed slots and disputed rejections.\n\nGender and care responsibilities shape who can use a direct route. Waiting three hours at a gate is not the same burden for every member. A member who must collect children, cook or care for an older relative pays a higher price for unpredictable time. Travel to a distant buyer may also raise safety concerns, especially when payment is in cash or return happens after dark. An audit that values all waiting at one hourly rate is a simplification. It still improves on valuing waiting at zero. Cooperatives should ask who travels, who waits and who replaces their care work at home.\n\nThe concept of autonomy needs similar care. Selling directly sounds autonomous, but dependence can move rather than vanish. A cooperative may escape a local middleman only to depend on one industrial buyer, one platform fee schedule and one delivery slot. Autonomy grows when sellers have several buyers, transparent grades, storage that lets them wait and cash reserves that let them refuse. It shrinks when a single application controls visibility and payment. The relevant comparison is therefore not direct versus indirect in the abstract. It is the whole bundle of options, risks and exit rights on each route."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite. No real cooperative, waste picker, middleman, application or industrial buyer was observed. The sample is one composite cooperative with twelve members and one load of baled plastic. The selection is deliberate: a single load makes every cost visible and repeatable. The protocol has five steps. First, define the load and both prices. Second, list every cost on each route. Third, compute net income. Fourth, compare remedies. Fifth, judge each remedy against explicit criteria of income, risk, time and access.\n\nThe data source for the argument is published research on waste pickers, cooperatives and digital tools, combined with stated arithmetic assumptions. The source material is cited throughout the article. The invented inputs are not presented as field data. They are a transparent scenario for mechanism comparison. A reader who prefers other prices or costs can substitute them into the same equations. The analysis is therefore closer to a worked example than to an estimate of average earnings. Its claim concerns the structure of the calculation, not the frequency of any outcome.\n\nThe composite load weighs eight hundred kilograms. The middleman pays one unit and eighty hundredths per kilogram and collects at the cooperative shed. The application connects the cooperative to an industrial buyer paying two units and forty hundredths per kilogram delivered to the factory gate. The headline premium is thus sixty hundredths per kilogram, or one third above the middleman price. On eight hundred kilograms, the apparent gain is four hundred and eighty units. That apparent gain is the number most likely to be advertised. The audit asks how much of it survives the journey.\n\nDigital platforms for autonomous collectors can reorganise information, banking and relations with companies [9]. Software for registration and distributed production can also connect cooperatives, autonomous pickers and generators of recyclable material [10]. The composite application is assumed to do three things well. It displays the buyer price, books a delivery slot and records the weighed quantity. It does not supply a truck, guarantee acceptance or advance payment in the base case. Those limits are the point of the exercise. They mirror a thin version of digitalisation in which information moves faster than material, cash or protection.\n\nOn the direct route, the cooperative hires a small truck for two hundred and sixty units. Four members travel or wait at the gate for three hours each. Their time is valued at fifteen units per hour, giving a waiting and travel labour cost of one hundred and eighty units. Phone data and printing cost twenty units. The platform charges three percent of the accepted value. The buyer rejects eight percent of the load as contaminated or wet. Payment arrives after twenty-one days, while the middleman pays on the day of collection.\n\nOn the middleman route, rejection is assumed to be two percent. The lower rate reflects a buyer who knows the cooperative, resells into several outlets and can absorb mixed fractions. Handling and brief waiting at the shed cost twenty units in labour time. There is no truck hire, no platform fee and no payment delay. These assumptions favour neither route by definition. They encode the services that the middleman's margin may partly pay for. If a real middleman rejects more, pays late or cheats on the scale, the comparison must be rerun with those facts entered openly.\n\nThe criteria for judging remedies are stated before the results. A remedy must raise net income per load, not only gross price. It must not shift unpaid waiting onto members without compensation. It must reduce or share rejection risk rather than concentrate it on the seller. It must keep a path open for smaller collectors, alone or through aggregation. It must also be negotiable in calm time, before a truck is loaded. A remedy that depends on heroic unpaid effort fails the audit even when its cash total looks attractive.\n\nThree sensitivity checks accompany the base case. The first varies the rejection rate from zero to eight percent. The second removes the truck charge, as when the buyer collects or pays a transport allowance. The third adds a financing cost for the twenty-one-day payment delay. These checks show which assumption carries the conclusion. They also prevent a single invented number from masquerading as a law. The composite is a lens for seeing cost transfers, and the lens is ground to stated specifications.\n\nThe composite cooperative is assumed to have a modest shed, a scale and access to a baler. Members collect and sort material during the week and assemble the eight-hundred-kilogram load for sale. Those background conditions are held constant across both routes. The audit does not charge the direct route for sorting that the middleman route also requires. It charges only the additional costs created by delivering to industry through the application. That boundary keeps the comparison honest. Costs common to both routes affect total livelihood, but they do not decide between the two buyers.\n\nWaiting time is valued at fifteen units per member-hour. That figure is an assumption, not a claim about a legal wage or a market rate. Its purpose is to stop time from entering the calculation as free. A cooperative could substitute its own value, including a higher value for evening, care conflict or unsafe travel. The sensitivity logic remains the same. If waiting is valued at zero, the direct route looks better by one hundred and eighty units. The audit regards that improvement as an accounting illusion. Members' hours are real even when no invoice records them.\n\nRejection is treated as unpaid weight rather than as a fine. Rejected bales may later be re-sorted, sold locally at a lower price or discarded. The base case gives them no salvage value on the day, which is conservative for the direct route. A salvage credit would narrow the gap and should be entered when it is reliable. The important point is timing. Rejection is discovered after transport and waiting have already been spent. Even a later salvage sale cannot refund the truck or the gate hours. Risk discovered late is more expensive than risk priced early.\n\nThe review of remedies follows a simple protocol. Each remedy must identify the cost it removes, the actor who pays instead and the new burden it may create. Aggregation removes fixed-cost pressure but creates coordination work. Pre-sorting reduces rejection but adds labour before loading. Buyer collection removes truck hire but may require stricter scheduling. Advance payment removes financing cost but requires buyer trust or platform guarantee. This protocol prevents remedies from sounding free. It also shows why bundles work better than single features. Scale, quality, transport and cash timing reinforce one another when they are negotiated together."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The result begins with accepted weight rather than loaded weight. Eight percent rejection leaves seven hundred and thirty-six kilograms paid on the direct route. At two units and forty hundredths per kilogram, accepted gross revenue is one thousand seven hundred and sixty-six units and forty hundredths. The platform fee at three percent takes about fifty-three units. Truck hire, waiting labour and data take four hundred and sixty units. Net income on the direct route is therefore about one thousand two hundred and fifty-three units. The higher price has already lost much of its shine.\n\nThe middleman route accepts ninety-eight percent of the same load, or seven hundred and eighty-four kilograms. At one unit and eighty hundredths, gross revenue is one thousand four hundred and eleven units and twenty hundredths. After twenty units of handling time, net income is about one thousand three hundred and ninety-one units. The finding shows a gap of roughly one hundred and thirty-eight units against the direct route. Evidence from the composite demonstrates the core mechanism plainly. A one-third price premium can be consumed by fixed transport, unpaid waiting, rejection and fees on a modest load.\n\nThe swing between promise and outcome is larger than the final gap. The advertised comparison suggests a gain of four hundred and eighty units. The audited comparison shows a loss of about one hundred and thirty-eight units. The difference, roughly six hundred and eighteen units, is the hidden bill. Part of that bill is real resource cost, such as fuel and driving. Part is transferred risk, such as rejected bales that must be hauled back or sold cheaply. Part is time that members could have spent collecting, sorting, resting or caring for family. Naming each part matters because each part has a different remedy.\n\nBreak-even arithmetic sharpens the point. Holding the other assumptions fixed, the direct price would need to reach about two units and fifty-nine hundredths per kilogram. That is roughly forty-four percent above the middleman price, not thirty-three percent. Alternatively, at the quoted direct price, the load would need to reach about one thousand one hundred and sixty-five kilograms before the direct route matched the middleman. That threshold assumes the same truck and waiting cost can carry the larger load. A cooperative that cannot store or bale that quantity is not failing at entrepreneurship. It is facing a scale condition built into the route.\n\nRejection is the most sensitive single assumption. With zero rejection, direct net income rises to about one thousand four hundred and two units. That is only about eleven units above the middleman route. With four percent rejection, direct net income falls to about one thousand three hundred and twenty-eight units. The buyer therefore holds a powerful lever at the gate. A strict moisture or contamination judgement can erase the premium after the cooperative has already paid for transport. Quality standards are legitimate, but their timing and appeal process decide whether they are standards or traps.\n\nTransport is the second lever. If the buyer collects the load or pays a full transport allowance, direct net income rises by two hundred and sixty units. The route then beats the middleman by about one hundred and twenty-two units. If waiting time is halved through a reliable delivery slot, ninety units are saved, yet the direct route still trails by about forty-eight units. The comparison shows why logistics clauses belong in the price negotiation. A buyer who wants delivered, scheduled and quality-assured material is buying a service bundle. The bundle should be priced as a bundle.\n\nPayment delay adds a quieter cost. Members who need cash for food, rent or transport cannot eat a receivable. If the cooperative borrows or buys on credit while waiting twenty-one days, a two percent financing cost on accepted revenue removes about thirty-five units. Direct net income then falls to roughly one thousand two hundred and eighteen units. The middleman's same-day cash is thus not a mere convenience. It is working capital supplied at the point of sale. An application that delays payment while charging a fee asks the poorest actor to finance the chain.\n\nDecent work in a recyclable materials cooperative depends on organisation that improves conditions, not only on selling more material [11]. That finding helps interpret the audit. Waiting unpaid at a gate, absorbing rejection without appeal and financing a buyer for three weeks are working-condition issues. They belong in the same conversation as safety, income stability and social inclusion. A platform dashboard that reports only kilograms and gross price hides those conditions. A dashboard that reports net income per member-hour, rejection rate, waiting minutes and days to payment would make decent work measurable.\n\nAggregation changes the arithmetic because fixed costs are spread over more kilograms. Consider three cooperatives pooling two thousand four hundred kilograms through the application. A larger truck costs four hundred and twenty units in total. Waiting labour remains one hundred and eighty units, data thirty units and pre-sorting ninety units. Better pre-sorting cuts rejection to three percent. A negotiated platform fee of one and a half percent replaces the original three percent. Accepted revenue is about five thousand five hundred and eighty-seven units, and net income is about four thousand seven hundred and eighty-three units.\n\nThe pooled result beats the middleman route for the same quantity by about six hundred and ten units. Per eight hundred kilograms, pooled direct net income is roughly one thousand five hundred and ninety-five units. That is about two hundred and four units above the middleman route. The evidence demonstrates that the application can help when it coordinates scale, quality and fee negotiation. It also shows that the gain comes from organisation around the application. Software that merely introduces a buyer to a small seller does not create the pooled load, the pre-sorting labour or the bargaining power.\n\nAssociativism among urban waste pickers produces knowledge and collective capacity that a price screen cannot supply [12]. Pooling requires trust about weights, quality, timing and division of payment. One cooperative's wet bales can cause rejection for all. Members must agree on who pre-sorts, who travels, who waits and how losses are shared. Those agreements are social infrastructure. An application can record them, but it cannot substitute for the meetings that create them. Public policy and cooperative networks can support that infrastructure with sheds, balers, scales and transport contracts.\n\nAccess for the individual street collector is the hardest test. A collector with one hundred and twenty kilograms cannot meet a five-hundred-kilogram minimum lot. Storage may be impossible without a safe place to keep material overnight. A smartphone, data plan, bank account and tax document may each become a gate. If the application routes only cooperative loads, the collector still sells to an intermediary, perhaps at a worse price if cooperatives bypass local buyers. Inclusion therefore needs aggregation points that accept small quantities at posted net prices. Otherwise digital directness for organisations can mean deeper indirectness for individuals.\n\nSeveral remedies follow directly from the audit. The quoted price should be a delivered net price or should state transport allowance separately. The buyer should publish rejection criteria, photograph rejected bales and allow a rapid appeal or re-sort. The platform fee should fall as volume rises and should never be charged on rejected weight. Payment should include a partial advance on loading and a firm final date. Delivery slots should carry a waiting compensation clause when the buyer misses the slot. Each remedy assigns a cost to the actor best able to control it.\n\nA practical decision rule can be printed on the cooperative wall. Do not load the truck until the net-price sheet is complete. The sheet lists accepted-weight estimate, price, fee, transport, waiting hours, data cost and payment date. It also lists the middleman net for the same load on the same day. If direct net does not beat middleman net by a safety margin, aggregate, renegotiate or sell locally without shame. Refusing a bad direct sale is not rejecting technology. It is using information as the application promised, including information the application did not volunteer.\n\nThe numbers also reveal a distribution question inside the cooperative. Net income per load is shared according to cooperative rules, but waiting and travel are borne by particular members. If four members lose three hours at the gate while all twelve share the revenue equally, the travellers subsidise the group. Rotation can spread that burden across sales. A waiting allowance can compensate it directly. Without either mechanism, the members most willing to travel may quietly become the cooperative's unpaid logistics department. The audit therefore recommends recording member-hours by route, not only cash by load.\n\nA similar distribution question separates cooperatives from individual collectors. Pooled direct sales can raise cooperative income while weakening the local middleman who bought small quantities from street collectors. If that middleman exits, the individual collector may face a longer journey or a lower price. The system-level result could then be mixed even when the cooperative result is positive [6][7]. Aggregation points that buy small lots at posted net prices would guard against that outcome. So would cooperative rules that reserve capacity for non-member collectors during pooled sales. Inclusion must be designed, not assumed from average gains.\n\nThe platform fee deserves separate scrutiny. A three percent fee on accepted revenue equals about fifty-three units in the base case. That amount is smaller than transport or waiting, yet it is charged for the thinnest part of the service: introduction and recording. If the platform also guarantees payment, insures rejection disputes and coordinates pooled transport, a fee may be justified. If it only displays a price, the fee taxes the seller for information. Fee design should therefore follow function. The more risk the platform absorbs, the more defensible its charge becomes.\n\nScale thresholds can become exclusion thresholds. The break-even load of about one thousand one hundred and sixty-five kilograms is beyond a small cooperative without storage. It is far beyond an individual collector with a cart. A minimum lot set by industry may be technically reasonable for a production line. It is not socially neutral. Public aggregation infrastructure can turn a private threshold into a shared capability. Municipal sheds, network warehouses and scheduled collection days all lower the effective threshold. Without them, direct sale rewards those already large enough to be direct.\n\nQuality grading is another place where power hides. Moisture, contamination, colour mixing and bale density can all affect acceptance. Standards protect machinery and product quality, so they cannot simply be abolished. The fairness question concerns measurement and remedy. Sellers should know the standard before loading, see the measurement at the gate and have a chance to re-sort or appeal. Photographs, retained samples and a second weighing would reduce arbitrary rejection. A buyer who rejects without evidence asks the seller to trust the very gate where money is lost.\n\nCash timing shapes bargaining power in ways a price list cannot show. A cooperative with reserves can wait for a better buyer or survive a rejected load. A cooperative without reserves must sell today, even at a poor net price. Same-day payment from a middleman may therefore beat a higher price paid in three weeks. Advance payment is not a favour in that setting. It is part of the price, because it determines whether the seller can keep operating. Platforms that hold funds while charging fees should be judged harshly on this point.\n\nEnvironmental claims should pass the same audit. Direct sale may reduce double handling and send cleaner material to industry. It may also add a long truck journey for a small load, return rejected bales across the city and discourage collection of low-value fractions. The greenest route is not automatically the shortest chain on a diagram. It is the route that recovers more material with decent work and sensible transport [1][2]. A net-price audit can sit beside a carbon and recovery audit. Together they stop a platform from claiming circularity while shifting cost and emissions onto pickers.\n\nThe strongest remedy bundle is therefore organisational before it is digital. Cooperatives pool volume through a network, pre-sort to a published standard and negotiate transport allowance, waiting compensation, fee cap and advance payment together. The application records weights, photographs, slots and payment dates for every actor. Public support supplies sheds, balers, scales and working capital where private margins cannot. That bundle turns the phone into a coordination tool inside a fairer chain. Without the bundle, the phone mainly delivers a higher number and a longer bill."
+    },
+    {
+      "title": "Conclusion",
+      "text": "Cutting out the middleman is not the same as cutting out the middleman's functions. Aggregation, transport, quality tolerance, waiting and immediate cash must be supplied by someone. In the declared invented composite, an eight-hundred-kilogram direct sale at a one-third higher price still leaves the cooperative worse off. The loss comes from truck hire, gate waiting, rejection, platform fee and delayed payment. A pooled load with pre-sorting and a lower fee reverses the result [4][8].\n\nThe conclusion is conditional rather than hostile to digital tools. Applications can reveal prices, coordinate pooled loads, record weights and connect cooperatives to industry [9][10]. They serve waste pickers when their rules price waiting, share rejection risk, advance payment and keep small collectors inside the route. They harm when a headline premium lures a small seller into paying the logistics bill alone. The net-price audit gives cooperatives a calm-time test before the truck is loaded.\n\nFor buyers, the rule is equally clear. If industry wants clean, baled, delivered and scheduled material, it should pay for cleanliness, baling, delivery and scheduling. For platforms, the fee should buy measurable protection, not only an introduction. For public policy, sheds, balers, scales, transport and working capital remain decisive [3][5]. Technology belongs inside that material and organisational support, not in place of it.\n\nA fair direct sale can be recognised by a simple sign. After every cost is named, the people who collected and sorted the material keep more income, wait less without pay and bear less risk than before. When that sign is absent, the middleman has not disappeared. The margin has only changed its address.\n\nThe audit offers a portable question for any direct-sale promise. What is the net price after accepted weight, transport, waiting, fees, data, rejection and payment delay are counted? That question can be asked by a cooperative, a platform designer, a buyer or a public official. It does not require rejecting innovation. It requires pricing the whole journey that innovation sets in motion. A seller who can answer the question can negotiate, aggregate or walk away with evidence.\n\nFuture empirical work should test the audit with real cooperative records. Weighbridge tickets, rejection notes, waiting logs, transport invoices and payment dates would show how often the composite pattern appears. Interviews would show how members value waiting, care conflict and safety beyond a single hourly rate. Platform data would show whether fees buy protection or only visibility. Such evidence would refine the thresholds proposed here. It would not remove the need to count costs that headline prices hide.\n\nThe final sign of fairness remains practical. After the truck returns and the payment lands, the people who recovered the material should keep more, wait less without pay and bear less risk than before. If they do not, the chain has not been shortened for them. It has only been redrawn around their unpaid time."
+    }
+  ],
+  "slug": "waste-picker-app-direct-sale-transport-wait-rejection-net-price-audit-sociology",
+  "tables": [
+    {
+      "caption": "Net-price arithmetic in the declared invented composite of a waste picker cooperative selling one eight-hundred-kilogram load. Values are stated assumptions for mechanism comparison, not observations of any real cooperative, application or buyer.",
+      "rows": [
+        [
+          "Item",
+          "Direct app route",
+          "Middleman route",
+          "Reading"
+        ],
+        [
+          "Headline price",
+          "2.40 per kg",
+          "1.80 per kg",
+          "Direct premium is one third"
+        ],
+        [
+          "Accepted weight",
+          "736 kg",
+          "784 kg",
+          "Rejection differs by route"
+        ],
+        [
+          "Gross revenue",
+          "1766.4 units",
+          "1411.2 units",
+          "Before route costs"
+        ],
+        [
+          "Route costs",
+          "513.0 units",
+          "20 units",
+          "Truck, waiting, fee and data"
+        ],
+        [
+          "Net income",
+          "1253.4 units",
+          "1391.2 units",
+          "Direct route trails by 137.8"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real cooperative was observed."
+    },
+    {
+      "caption": "Remedy comparison in the declared invented composite. Each remedy is judged by net income, waiting burden, rejection risk and access for smaller sellers under the same stated assumptions.",
+      "rows": [
+        [
+          "Remedy",
+          "Net effect",
+          "Risk or burden",
+          "Cost bearer"
+        ],
+        [
+          "Small direct load as quoted",
+          "137.8 units below middleman",
+          "Rejection after transport",
+          "Cooperative"
+        ],
+        [
+          "Buyer collects or pays transport",
+          "122.2 units above middleman",
+          "Waiting and rejection remain",
+          "Buyer"
+        ],
+        [
+          "Reliable delivery slot",
+          "48 units below middleman",
+          "Waiting halved",
+          "Shared by contract"
+        ],
+        [
+          "Pooled 2400 kg with pre-sorting",
+          "609.8 units above middleman",
+          "Coordination required",
+          "Cooperatives and buyer"
+        ],
+        [
+          "Advance payment and fee cap",
+          "Delay cost removed",
+          "Cash-flow risk shared",
+          "Platform and buyer"
+        ],
+        [
+          "Small-lot aggregation point",
+          "Access for 120 kg collector",
+          "Storage and trust required",
+          "Network or municipality"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real sale was observed."
+    }
+  ],
+  "title": "Who Pays the Logistics Bill? Net Price, Waiting and Rejection in App-Mediated Direct Sales by Waste Pickers"
+}
