@@ -1,85 +1,12 @@
 {
-  "approved": [
-    {
-      "slug": "telemedicine-village-prescription-medicine-stockout-pharmacy-trip-audit-sociology",
-      "title": "The Prescription After the Screen: Medicine Stock-Outs and the Unequal Completion of Village Telemedicine",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS202",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-30T01:19:18Z",
-      "published_long": "30 December 2026, 01:19 UTC (GMT)",
-      "abstract": "The objective of this article is to audit what happens after a village telemedicine consultation ends in a prescription, when the prescribed medicine is partly or wholly absent from local stock and the patient must travel, pay, wait or go without. The method is a declared invented composite of 100 scheduled specialist teleconsultations for a village 400 kilometres from the hospital, followed through connection, prescription, local dispensing, travel to an alternative pharmacy and timely obtainment within seven days, with a split by household resources. The result is that a 90.0 percent consultation completion rate falls to 79.0 percent timely completion of the whole care episode, while only 35 of 63 prescriptions are filled in full locally; households with fewer resources reach timely obtainment in 71.9 percent of prescriptions against 93.5 percent for households with more resources, although both groups faced almost the same local stock. The conclusion is that telemedicine indicators should report the prescription cascade, not only the completed screen encounter, because distance removed from the consultation can reappear at the pharmacy shelf, where private resources decide who absorbs the failure.",
-      "keywords": [
-        "telemedicine",
-        "prescription fulfilment",
-        "medicine stock-out",
-        "rural access",
-        "digital divide",
-        "health equity"
-      ],
-      "code": "tN1xWyclrZyQ"
-    },
-    {
-      "slug": "treated-sewage-wet-weather-bypass-rainy-day-load-share-audit-sociology",
-      "title": "The Rainy-Day Remainder: Wet-Weather Bypass Hidden Inside an Annual Treated-Sewage Share",
-      "discipline": "Sociology",
-      "bncc": "EM13CHS606",
-      "article_type": "theoretical",
-      "author": "Paulo Sérgio de Andrade",
-      "orcid": "0009-0007-6299-2008",
-      "published_at": "2026-12-30T01:11:30Z",
-      "published_long": "30 December 2026, 01:11 UTC (GMT)",
-      "abstract": "The objective of this article is to audit how wet-weather bypass can hide inside an annual treated-sewage share, so that a municipality looks well served on average while a rainy-day remainder of untreated load returns again and again. The approach builds a declared invented composite city, with no real municipality, plant, neighbourhood or resident observed, in which 100 units of sewage load arrive every day, storm inflow raises rainy-day flow to 250 units, treatment capacity is 110 units a day, and 60 of 365 days are rainy. The result shows a split indicator: 90.8 percent of the annual sewage load is treated, yet only 44.0 percent is treated on a rainy day, only 62.7 percent in a wet month with 20 rainy days, and 100 percent in a dry month, while the treated share of total flow volume is a different number again, 81.5 percent. The conclusion is that an annual treated-sewage share is a statement about a calendar, not only about a plant: published alone it converts concentrated rainy-day exposure, which falls on whoever lives downstream of the bypass, into a calm municipal average. The contribution is a small audit protocol that reports annual, rainy-day and wet-month load shares together, with bypass days, bypass volume and the downstream population named beside the headline percentage.",
-      "keywords": [
-        "treated sewage",
-        "wet-weather bypass",
-        "sanitation inequality",
-        "Brazilian society in data",
-        "rainy-day exposure",
-        "indicator audit"
-      ],
-      "code": "pitB524ZLApl"
-    }
-  ],
-  "rejected": [
-    {
-      "file": "sociology-ageing-mobility-public-lectures-evidence-and-practice-55001184.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "theme already published or too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' title 'Ageing and Institutions in Public Lectures: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['ageing', 'lectures', 'public']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper",
-        "abstract too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper",
-        "repeated series theme: title starts with 'ageing and' like 2 already published in this discipline ['sociology-ageing-deviance-adult-education-history-and-development-78', 'sociology-ageing-institutions-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-ageing-mobility-public-lectures-evidence-and-practice-55001184 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n3. theme already published or too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' title 'Ageing and Institutions in Public Lectures: Language And Representation' (title word overlap 50%/33%, must be under 40%; shared words: ['ageing', 'lectures', 'public']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n4. abstract too similar to published 'sociology-ageing-institutions-public-lectures-language-and-representation-132' (abstract similarity 0.57, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n5. repeated series theme: title starts with 'ageing and' like 2 already published in this discipline ['sociology-ageing-deviance-adult-education-history-and-development-78', 'sociology-ageing-institutions-public-lectures-language-and-representation-132']; choose an unpublished, strong theme, specific with a real anchor in the discipline, not another item of the same series\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "sociology-health-mobility-public-lectures-evidence-and-practice-55001183.json",
-      "reasons": [
-        "content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)",
-        "abstract too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: sociology-health-mobility-public-lectures-evidence-and-practice-55001183 | discipline: Sociology | article_type: review\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. content quality 98/100 barred (minimum 85 and every criterion >=80% of its max; weak: none; hard: generic/off-topic references: only 2/14 references count on this theme (theme 2, synonym/acronym 0, discipline base 0 max 2, generic repeated []); replace off-topic references ['[1]', '[2]', '[5]', '[6]', '[7]', '[8]', '[9]', '[10]', '[11]', '[12]', '[13]', '[14]'] with references about the exact theme and cite each in the text)\n2. abstract too similar to published 'sociology-class-religion-vocational-training-evidence-and-practice-1' (abstract similarity 0.53, must be under 0.50); choose an unpublished, strong theme, do not reword a repeated paper\n=== END OF CORRECTION REPORT ==="
-    },
-    {
-      "file": "venezuelan-food-fair-handwashing-water-container-refill-queue-audit-sociology.json",
-      "reasons": [
-        "theme already published or too similar to published 'venezuelan-immigrants-food-fair-boa-vista-sociology-review' title 'Arepas in the Square: Venezuelan Immigrants, Food, and Belonging in Boa Vista' (title word overlap 50%/21%, must be under 40%; shared words: ['boa', 'food', 'venezuelan', 'vista']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper"
-      ],
-      "correction_report": "=== DRAGONFLY CORRECTION REPORT - for the Muse that wrote the paper ===\nArticle slug: venezuelan-food-fair-handwashing-water-container-refill-queue-audit-sociology | discipline: Sociology | article_type: theoretical\nFix ONLY the numbered items below. Do not change the slug, discipline or article_type. Do not invent references or DOIs.\nReturn the COMPLETE corrected JSON (not a diff, not an explanation, no markdown fences needed).\nExact targets: total 5500-6200 words (hard range 4900-8600, PDF 10-15 pages); abstract 150-250 words with objective/method/result/conclusion sentences; keywords 3-6 distinct; 5 sections in the required order, each >=120 words, every section except Conclusion citing at least one [n]; references >=8 structured (authors/year/title/source + bare DOI 10.NNNN/suffix or clean https url), >=3 from recognized sources with exact alias in 'database' (examples: 'scielo', 'oxford academic', 'cambridge university press', 'springer', 'elsevier', 'wiley', 'taylor francis', 'sage journals', 'nature', 'science', 'plos one', 'pubmed'), >=2 distinct recognized sources, >=2 journal/publisher/index/database, Theoretical Background citing >=2 distinct recognized, >=2 references from the last 10 years, every reference cited at least once, numbering in first-citation order; sentences average <=25 words and none over 60; paragraphs <=350 words separated by blank lines; no repeated sentence or paragraph; author field exactly 'Paulo Sérgio de Andrade' but that name nowhere in title/abstract/keywords/sections; published_at a past UTC time like 2026-12-20T22:05:00Z; declarations ethics/funding/conflict_of_interest/data_availability/author_contributions/license all filled, license containing 'CC BY 4.0'.\n1. theme already published or too similar to published 'venezuelan-immigrants-food-fair-boa-vista-sociology-review' title 'Arepas in the Square: Venezuelan Immigrants, Food, and Belonging in Boa Vista' (title word overlap 50%/21%, must be under 40%; shared words: ['boa', 'food', 'venezuelan', 'vista']); choose an unpublished, strong theme: specific, with a real anchor in the discipline, not a generic mould, not a repeated series, do not rename a repeated paper\n=== END OF CORRECTION REPORT ==="
-    }
-  ],
+  "approved": [],
+  "rejected": [],
   "deferred": [],
   "test": false,
   "max_per_batch": 500,
-  "batch_inbox_bytes": 232554,
+  "batch_inbox_bytes": 0,
   "github_safety": "one commit/push per batch; >=10 min between pushes; max 6 pushes/hour/repository",
   "showcase_error": "",
   "code_error": "",
-  "code_check": [
-    "Dragonfly-tN1xWyclrZyQ",
-    "Dragonfly-pitB524ZLApl"
-  ]
+  "code_check": []
 }
