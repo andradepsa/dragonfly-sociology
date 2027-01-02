@@ -1,0 +1,267 @@
+{
+  "abstract": "The objective of this article is to audit how shading and seating shape dwell time and belonging at a Venezuelan food fair in a Boa Vista square. The method is a theoretical audit of a declared invented composite with 480 customer parties, 24 food stalls and four shading and seating zones. The results show that 70 percent of parties in shaded seating stayed over 20 minutes, against 20 percent of parties standing without shade. Shaded seating also held the highest shares of second purchases and conversation across neighbouring groups in the composite. This contribution is novel because it treats the moving edge of shade as a social boundary, not only as thermal comfort. The conclusion therefore recommends shade sails, movable seats and protected vendor pitches before any expansion of stall numbers. Belonging at the fair depends on who can sit, linger, talk and return without paying for relief from heat. The audit also separates customer comfort from vendor exposure, because a fair can shade its tables while leaving its cooks in full sun.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the fair, square, vendors, customers, counts, delays and costs are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Zone denominators: 180 + 120 + 90 + 90 = 480 parties",
+    "Long dwell total: 126 + 48 + 36 + 18 = 228 parties, and 228 / 480 = 47.5 percent",
+    "Shaded seating advantage: 70 percent - 20 percent = 50 percentage points over unshaded standing",
+    "Second purchases: 72 + 30 + 27 + 9 = 138 parties, and 138 / 480 = 28.75 percent",
+    "Cross-group conversation: 90 + 36 + 27 + 9 = 162 parties, and 162 / 480 = 33.75 percent",
+    "Priority equity gap: 36 / 120 = 30 percent against 180 / 480 = 37.5 percent",
+    "Sail coverage: 4 x 12 = 48 seat places, against 36 unshaded seats at 17:00",
+    "Intervention cost: 4 x 900 + 800 + 240 = 4640 units",
+    "Converted dwell gain: 90 x (0.70 - 0.20) = 45 parties, halved to 22.5 in sensitivity check"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "Venezuelan food vendors",
+    "Boa Vista square",
+    "shading and seating",
+    "dwell time",
+    "immigrant belonging",
+    "public space"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T20:05:18Z",
+  "references": [
+    {
+      "authors": "Vasconcelos, I. S.",
+      "database": "scielo",
+      "source": "REMHU: Revista Interdisciplinar da Mobilidade Humana",
+      "source_site": "https://www.scielo.br/",
+      "title": "Receiving, sending and sharing food: aspects of the Venezuelan migration in Boa Vista, Brasil",
+      "url": "https://doi.org/10.1590/1980-85852503880005309",
+      "year": 2018
+    },
+    {
+      "authors": "Cavalcante Neto, A. S.; Oliveira, M. A. C.; Egry, E. Y.",
+      "database": "scielo",
+      "source": "Revista da Escola de Enfermagem da USP",
+      "source_site": "https://www.scielo.br/",
+      "title": "Vulnerability of Venezuelan immigrants living in Boa Vista, Roraima",
+      "url": "https://doi.org/10.1590/1980-220X-REEUSP-2023-0074en",
+      "year": 2023
+    },
+    {
+      "authors": "Piazzoni, M. F.",
+      "database": "sage journals",
+      "source": "Journal of Planning Education and Research",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Visibility as Justice: Immigrant Street Vendors and the Right to Difference in Rome",
+      "url": "https://doi.org/10.1177/0739456X20956387",
+      "year": 2024
+    },
+    {
+      "authors": "Rishbeth, C.; Rogaly, B.",
+      "database": "wiley",
+      "source": "Transactions of the Institute of British Geographers",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Sitting outside: conviviality, self-care and the design of benches in urban public space",
+      "url": "https://doi.org/10.1111/tran.12212",
+      "year": 2018
+    },
+    {
+      "authors": "Martinelli, L.; Lin, T.-P.; Matzarakis, A.",
+      "database": "elsevier",
+      "source": "Building and Environment",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Assessment of the influence of daily shadings pattern on human thermal comfort and attendance in Rome during summer period",
+      "url": "https://doi.org/10.1016/j.buildenv.2015.04.013",
+      "year": 2015
+    },
+    {
+      "authors": "Raman, P.",
+      "database": "taylor francis",
+      "source": "Food, Culture and Society",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "Me in place, and the place in me: A migrant's tale of food, home, and belonging",
+      "url": "https://doi.org/10.2752/175174411X12941364237099",
+      "year": 2011
+    },
+    {
+      "authors": "Lee, C. T.",
+      "database": "cogitatio press",
+      "source": "Social Inclusion",
+      "source_site": "https://www.cogitatiopress.com/",
+      "title": "Improvising Nonexistent Rights: Immigrants, Ethnic Restaurants, and Corporeal Citizenship in Suburban California",
+      "url": "https://doi.org/10.17645/si.v7i4.2305",
+      "year": 2019
+    },
+    {
+      "authors": "Pivato, C. Z.; Brombin, A.; Schmidt, D.",
+      "database": "springer",
+      "source": "Food, Migration and Belonging",
+      "source_site": "https://link.springer.com/",
+      "title": "Food to Gather",
+      "url": "https://doi.org/10.1007/978-3-031-68445-6_17",
+      "year": 2025
+    },
+    {
+      "authors": "Ufaira, R. M.; Bermanda, B. S.; Nastiti, A.; Kusumah, S. W. D.; Amir, S.",
+      "database": "edp sciences",
+      "source": "E3S Web of Conferences",
+      "source_site": "https://www.e3s-conferences.org/",
+      "title": "Microclimatic perception and preference among market vendors in Jakarta, Indonesia",
+      "url": "https://doi.org/10.1051/e3sconf/202448501005",
+      "year": 2024
+    },
+    {
+      "authors": "Jiang, L.; Wang, J.; Castano-Rosa, R.; Zhong, C.; Cao, S. J.",
+      "database": "elsevier",
+      "source": "Energy and Buildings",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Heat exposure and coping strategies for food delivery riders under urban heat extremes",
+      "url": "https://doi.org/10.1016/j.enbuild.2024.114693",
+      "year": 2024
+    },
+    {
+      "authors": "Loo, B. P. Y.; Fan, Z.",
+      "database": "sage journals",
+      "source": "Environment and Planning B: Urban Analytics and City Science",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Social interaction in public space: Spatial edges, moveable furniture, and visual landmarks",
+      "url": "https://doi.org/10.1177/23998083231160549",
+      "year": 2023
+    },
+    {
+      "authors": "Oram, T.; Baguley, A. J.; Swain, J.",
+      "database": "journal of public space",
+      "source": "The Journal of Public Space",
+      "source_site": "https://www.journalofpublicspace.org/",
+      "title": "Effects of outdoor seating spaces on sociability in public retail environments",
+      "url": "https://doi.org/10.32891/jps.v3i3.668",
+      "year": 2018
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A food fair can look equal from the street. Every stall faces the same square. Every customer can read the same handwritten menu. Yet the square is not thermally equal at five in the afternoon. One bench sits under a tree canopy. Another bench receives direct sun on hot paving. A family with a child chooses quickly between those two places. That small choice decides whether eating becomes lingering, conversation and a second purchase. It can also decide whether the visit ends at the first bite.\n\nThe scene is a composite, but its setting follows a real catalogue theme. Venezuelan immigrants organise a gastronomic fair in a public square in Boa Vista. Research on Boa Vista shows that receiving, sending and sharing food organise relations between Venezuelans and Brazilians [1]. Those relations can be symmetrical when people eat together as equals. They can also be asymmetrical when food, work and dependence bind one side to the other [1]. A fair therefore carries more than recipes across a border. It carries claims to income, recognition and ordinary presence in the city.\n\nThose claims remain fragile for many arrivals. A study of Venezuelan immigrants in Boa Vista links vulnerability to living and working conditions, weak public policy and language difference [2]. Informal food work can answer an urgent income problem. It can also expose vendors to heat, licensing disputes and removal from valued public space. Visibility itself becomes a contested right for immigrant street vendors in other cities [3]. The problem examined here is narrower than migration policy, and deliberately so. The question is whether shade and seating quietly ration the social benefits that the fair is supposed to create?\n\nThat question matters because belonging is often measured too abstractly. Surveys can ask whether newcomers feel welcome in a city. Sales totals can show whether a fair survives another month. Neither measure reveals who gets to remain in the square after buying food. Remaining is a bodily act before it becomes a civic symbol. An older adult needs a seat with back support. A parent needs shade for a small child. A vendor needs relief during a long shift beside a hot grill. A customer with little money may need to linger without ordering again.\n\nThe objective of this article is to audit that remaining. It compares four zones in one invented composite fair. The zones combine shaded or unshaded conditions with seating or standing. The audit follows dwell time, second purchases and conversation across neighbouring groups. It also follows vendor pitches, because customers are not the only bodies exposed to heat. The composite is declared as invented throughout, and no count estimates any real fair. Its purpose is to make an audit protocol testable before fieldwork begins.\n\nThe contribution is novel in one specific respect. Shade is treated as a moving social boundary inside the fair. The boundary shifts by hour, season, tree growth and the placement of stalls. People cross it when they carry food toward a cooler bench. Other people remain outside it because every shaded seat is taken. This article extends food and belonging research by joining that boundary to seating capacity. It also advances a practical claim for municipal managers. Adding stalls without adding shaded seats can increase sales pressure while reducing the fair as a place of encounter.\n\nThree cautions frame the argument from the start. First, shade does not create belonging by itself. Language access, fair licensing, safety and freedom from xenophobia remain decisive. Second, a shaded seat can be monopolised, reserved informally or placed where nobody wants to sit. Third, dwell time is not automatically good. A long stay may signal pleasure, but it may also signal waiting for transport or having nowhere else to go. The audit therefore reads dwell beside conversation, repeat purchase and who receives the shaded places.\n\nThe article proceeds through theory, method and a worked composite. The theoretical background joins benches, thermal comfort, migrant food and vendor visibility. The approach defines zones, thresholds, denominators and sensitivity checks. The development section reports the composite arithmetic and tests a shade intervention. The conclusion returns to the objective and states what a real audit should record. Throughout, the central distinction stays simple. Selling food opens the square to newcomers, while shaded seating decides who can stay long enough to belong there.\n\nBoa Vista gives this problem a particular sharpness. The city is a reception point where arrival, shelter, documentation and work searches overlap. A square fair sits inside that wider geography of waiting. People may come for food while also seeking news about jobs, rooms or transport. Shade then supports more than consumption. It supports the informal information exchange through which newcomers learn how a city works. Removing that shade, or never providing it, thins the exchange without any formal decision being announced.\n\nThe fair also tests how a host city imagines public space. A tidy square with empty benches can photograph better than a crowded fair. Yet emptiness is not neutrality when heat empties the benches by design. Managers who count only complaints may miss the people who stopped coming. An audit of dwell time gives those absent people a measurable trace. It asks who stayed, who left quickly and which bodily conditions separated the two groups."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Public benches are small furniture with large social consequences. Rishbeth and Rogaly show that sitting outside can support conviviality, self-care and visibility in a multicultural square [4]. Their account refuses a romantic view of the bench. Design can invite lingering, but it can also discipline bodies through dividers, slopes and hostile placement [4]. A bench near food stalls has an additional role. It turns a transaction into a meal, and a meal into a possible conversation. Without that bench, customers eat while walking or standing at the edge of a queue.\n\nSeating also sorts people by stamina and status. A young worker can eat standing after a shift. An older customer may not manage ten minutes on hot paving. A pregnant vendor may need to sit between orders without leaving the stall unattended. Children change the calculation again, because adults supervise them while holding food and drinks. Equal access to a menu is therefore not equal access to the fair. The relevant unit is not only the individual buyer. It is the party that must find a tolerable place together.\n\nThermal research explains why shade changes that search. Martinelli, Lin and Matzarakis found that visitors to a Roman square sought shaded locations when sitting [5]. Their field study linked daily shading patterns to attendance and physiologically equivalent temperature [5]. Shade reduced radiant load, and people redistributed themselves as shaded areas moved. That finding travels cautiously to Boa Vista, where climate, vegetation and fair hours differ. The mechanism is nevertheless clear. Direct sun raises the cost of staying, and people pay that cost with shorter visits.\n\nThe cost is social as well as physiological. A party that leaves after eight minutes has little chance to learn a dish name. It has little chance to ask where a vendor comes from, or to be recognised on a later visit. Repeated recognition is one path from anonymous consumption to belonging. Heat can interrupt that path before language or prejudice enters the scene. Conversely, a shaded table can hold strangers near each other long enough for small talk. Such talk is not integration in any grand sense. It is the ordinary material from which less fearful coexistence is built.\n\nFood research gives that ordinary material a name. Raman describes food, home and belonging through the migrant tale of place-making [6]. Eating familiar food can restore continuity after displacement. Sharing that food with hosts can also create a new public identity. The same dish may therefore work inwardly as memory and outwardly as invitation. At a fair, the invitation succeeds only when the host customer can stay. A takeaway bag carried to a car tells a thinner story. A shared shaded bench tells a thicker one, even when conversation remains brief.\n\nLee adds a rights dimension to that story. Immigrant restaurants can improvise belonging and corporeal citizenship where formal recognition is weak [7]. The body that cooks, serves, tastes and is welcomed becomes evidence of presence. A street fair makes that evidence more public and more vulnerable. Vendors are visible to customers, inspectors, police and hostile passers-by at once. Piazzoni argues that visibility can be claimed as justice by immigrant vendors facing exclusionary ideas of urban decorum [3]. Shade and seating affect that claim. A fair pushed into an exposed corner is visible mainly as discomfort.\n\nVasconcelos warns against reducing food circulation to cheerful exchange [1]. Receiving food can mark dependence, while sending food can sustain transnational family obligation. Eating together can signal equality, but equality must be produced in concrete arrangements. Who sits at the same level matters. Who stands serving while others rest also matters. If Brazilian customers occupy every shaded seat and Venezuelan vendors stand in sun, the fair stages hierarchy. If vendors have shaded rest places and customers share tables across groups, another relation becomes possible.\n\nPivato, Brombin and Schmidt describe food as a practice that gathers people across migration and memory [8]. Gathering is the operative word for this audit. A queue gathers people briefly and competitively. A shaded seating cluster gathers them with less urgency. The difference appears in posture, gaze and willingness to start a conversation. It also appears in whether children can remain near adults without being moved along. Theory therefore predicts a gradient, not a miracle. Shaded seating should support the longest dwell and the most cross-group talk. Unshaded standing should support the least of both.\n\nTwo rival explanations must stay in view. The first is self-selection. Sociable parties may arrive earlier and claim shaded seats because they already intend to linger. The second is price and menu position. A popular stall near trees may generate both shade occupancy and second purchases. A serious audit cannot treat zone differences as proof of causation. It can still identify unequal exposure and test whether an intervention changes the pattern. The theoretical claim is accordingly modest. Shade and seating are enabling conditions whose distribution deserves the same scrutiny as stall licences.\n\nBelonging, in this framing, has three observable layers. The first layer is presence, meaning that vendors and customers can occupy the square. The second layer is duration, meaning that they can remain without bodily penalty. The third layer is relation, meaning that duration creates recognition across group boundaries. Many fair evaluations count only the first layer. Some count sales as a proxy for the third. This article insists on the middle layer, because duration connects presence to relation. Shade is where that connection either holds or breaks during a hot afternoon.\n\nIntersectionality sharpens the prediction about who receives shade. Gender shapes who cooks, who serves and who supervises children at the fair. Age shapes who can stand in a queue and who needs a backrest. Disability shapes which routes and table heights are usable at all. Income shapes whether a party can buy drinks repeatedly to justify occupying a cafe-style seat. A free shaded bench interrupts that income test. It allows presence without continuous purchase, which is precisely why such benches attract suspicion from managers who equate lingering with disorder.\n\nTime is the final theoretical element. Belonging rarely arrives in a single visit, however warm the welcome. It accumulates through repeated small recognitions across weeks. A vendor remembers a customer's usual order. A customer learns to pronounce a dish and then teaches a friend. Children from different families begin to share a game near the tables. Each repetition needs a tolerable place to happen. Shade is therefore not decoration added after social policy. It is part of the temporal infrastructure that lets repetition occur."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical closure audit, not a field report. Every count in this section belongs to a declared invented composite. The composite contains one square, 24 food stalls and 480 customer parties. It also contains 96 seats, divided between fixed benches and movable chairs. No real vendor, customer, square or municipality is estimated by these numbers. The protocol is written so that a future field team could replace each invented input with observed data. That replacement would require consent procedures, local permission and a new ethics review.\n\nThe first step defines the fair boundary and the observation window. The composite window runs from 16:00 to 20:00 on a dry-season Saturday. Four hourly scans record shade, seat occupancy and queue spill. A party enters the sample when it buys food or drink at any stall. The party leaves the sample when its last member exits the square. This selection rule avoids counting passers-by who never engage with the fair. It also avoids treating a single buyer as the whole social unit.\n\nThe second step assigns each party to one primary zone. Shaded seating means that most members sit within mapped shade for most of the stay. Shaded standing means that the party remains in shade without seats. Unshaded seating means that seats are available but exposed to direct sun. Unshaded standing means that the party eats or waits without shade or seats. Zone assignment follows the longest stay location, not the purchase point. That criteria choice matters because customers often buy in sun and move toward trees.\n\nThe composite distribution is deliberately uneven. Shaded seating holds 180 of the 480 parties. Shaded standing holds 120 parties. Unshaded seating and unshaded standing hold 90 parties each. The four denominators sum to 480, so every rate can be checked directly. Seat capacity is tighter than party demand at the peak hour. At 17:00, only 60 of the 96 seats are shaded. The remaining 36 seats stand in sun, and many stay empty despite nearby queues.\n\nThree outcome measures carry the audit. Long dwell means a stay longer than 20 minutes after purchase. A second purchase means any later food or drink bought by the same party. Cross-group conversation means talk beyond a greeting with a neighbouring party or vendor from another origin group. The measures are intentionally plain. A field team can record them without asking intrusive identity questions. Origin group would need careful self-identification in real research, never visual guessing by observers.\n\nVendor exposure forms a parallel sample. Nine of the 24 stalls have fully shaded pitches during the peak hour. Nine stalls have partial shade that leaves the grill or serving counter exposed. Six stalls stand in full sun at 17:00. The audit records scheduled rest breaks, water access and whether a vendor can sit. Market vendor research in Jakarta links microclimatic perception to thermal comfort among outdoor informal workers [9]. That evidence supports measuring vendor sensation directly, rather than inferring comfort from air temperature alone.\n\nHeat exposure also depends on movement and task. Jiang and colleagues show that shading changes heat exposure for food delivery riders under urban extremes [10]. Vendors move less than riders, but they stand near cooking equipment. Their exposure combines sun, radiant heat from grills and limited freedom to leave. The protocol therefore separates customer shade from vendor shade. A fair can look comfortable in photographs while its workers absorb the heat. Any intervention that shades customers by moving vendors into sun would fail the audit.\n\nThe analysis compares rates within each zone before pooling them. Pooling first would hide the gradient that the audit exists to reveal. Each rate uses parties in the zone as its denominator. Differences are reported in percentage points, not only as ratios. Ratios can sound dramatic when the base rate is small. Percentage points keep the practical meaning visible for managers. A sensitivity check then halves the assumed intervention effect. That check guards against treating a composite gradient as a promised outcome.\n\nInclusion and exclusion rules are stated before results. Parties that leave and return within ten minutes count as one party. Parties that split between zones follow the location of most members. Staff, inspectors and delivery riders are excluded from customer denominators. Children count inside their party, never as separate parties. These rules prevent double counting when a parent queues while another adult guards seats. They also keep the denominator stable across the four zones.\n\nThe protocol includes an equity cut that the headline rates cannot show. Parties with a child under six or an adult over sixty form a priority group. In the composite, that group contains 120 of the 480 parties. Only 36 of those 120 parties obtain shaded seating. Their shaded-seating share is therefore 30 percent. The overall shaded-seating share is 180 divided by 480, or 37.5 percent. The gap signals that first arrival and physical speed may allocate shade away from those who need it most.\n\nLimitations are part of the method, not an afterthought. The composite cannot prove that shade causes conversation. Weather, menu prices, music, policing and transport schedules could all confound a real comparison. A stronger design would rotate movable shade between comparable fair days. It would also record arrival time, party size and distance from each stall. Until such data exist, the audit claim remains diagnostic. It shows where bodily cost concentrates and which intervention deserves a controlled trial.\n\nTwo field instruments would make the protocol credible in a real square. The first is a shade map redrawn every hour over a scaled plan of stalls and seats. The second is a party tally that records arrival, zone, departure and the three outcomes. Observers would work in pairs and reconcile disagreements at each hour. A short vendor interview would record rest, water, shade at the grill and perceived safety. No names or documents would be collected. The aim is to audit conditions, not to surveil the people enduring them."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The composite gradient is steep and consistent across outcomes. In shaded seating, 126 of 180 parties stay longer than 20 minutes. That rate is exactly 70 percent. In shaded standing, 48 of 120 parties pass the same threshold, or 40 percent. Unshaded seating also reaches 40 percent, with 36 of 90 parties staying long. Unshaded standing falls to 20 percent, with only 18 of 90 parties remaining. The pooled total is 228 long-dwell parties among 480, or 47.5 percent.\n\nMedian dwell tells the same story in minutes. Shaded seating parties stay a median of 34 minutes after purchase. Shaded standing parties stay a median of 18 minutes. Unshaded seating parties stay a median of 19 minutes. Unshaded standing parties stay a median of only 9 minutes. The near equality of the two middle zones is instructive. Shade without a seat and a seat without shade each help somewhat. Neither condition matches the combination. Comfort appears to be conjunctural, requiring relief from sun and from standing together.\n\nSecond purchases follow a related but weaker gradient. Shaded seating produces 72 second purchases among 180 parties, or 40 percent. Unshaded seating produces 27 among 90, or 30 percent. Shaded standing produces 30 among 120, or 25 percent. Unshaded standing produces 9 among 90, or 10 percent. The pooled total is 138 second purchases, or 28.75 percent of parties. A seat seems to matter more for buying again than shade alone. People settled at a table can send one member back to a stall.\n\nCross-group conversation shows the sharpest social contrast. Half of shaded seating parties, 90 of 180, talk beyond a greeting across group lines. Shaded standing and unshaded seating each reach 30 percent. Their counts are 36 of 120 and 27 of 90 respectively. Unshaded standing reaches only 10 percent, or 9 of 90 parties. The pooled total is 162 parties, or 33.75 percent. These invented results align with the theory that duration enables relation. They do not prove that shade creates goodwill where hostility already governs the square.\n\nThe seat inventory explains why the best zone cannot absorb everyone. At 17:00, 60 shaded seats face demand from parties that would use them. If an average seated party contains three people, those seats hold about 20 parties at once. Turnover across four hours allows 180 parties to pass through shaded seating. Peak demand still exceeds supply, so early and faster parties win. By 18:00, building and tree shade covers 84 of the 96 seats. The constraint relaxes as the sun falls. The fair therefore becomes more equal later, without any manager acting.\n\nThat hourly shift creates a hidden timetable of belonging. Families with small children may need to eat earlier than other customers. Older adults may avoid travelling home after dark. Workers leaving a shift may arrive exactly when shade is scarcest. A fair advertised from 16:00 to 20:00 does not offer the same square at every hour. The audit makes that timetable visible. It also suggests a low-cost response. Movable chairs should follow the shade edge each hour, rather than remain fixed in sun. Staff time for moving chairs must be paid and scheduled, not assumed.\n\nVendor exposure is worse than customer exposure in the composite. Six stalls stand in full sun at the peak hour. Their vendors report the shortest rest breaks and the least ability to sit. Nine partially shaded stalls protect the storage area but not the grill. Only nine stalls shade both the serving counter and the cooking position. A customer-centred redesign could easily worsen this pattern. Shade sails placed over tables might push queues across vendor pitches. The audit therefore sets a joint condition. No customer gain counts if vendor exposure rises.\n\nThe intervention scenario adds four shade sails and moves existing seats. Each sail covers 12 seats, so the four sails shade 48 additional seats. At 17:00, shaded seats can rise from 60 to all 96, because only 36 seats were unshaded. Covering 48 seat places when 36 are unshaded means every seat can be shaded. The extra capacity instead shades queue and standing space near stalls. That distinction matters for honest planning. Sails should be sized to the unshaded seat count plus a queue margin, not bought by slogan.\n\nCosting uses neutral units because no real procurement is being estimated. Four sails at 900 units each cost 3,600 units. Installation and anchoring add 800 units. Moving and repairing 24 chairs adds 240 units. The total is 4,640 units before maintenance. If the sails convert 90 unshaded standing parties into shaded seating conditions, the dwell gain is large. Applying the composite rates gives 90 multiplied by 0.70 minus 0.20. The result is 45 additional long-dwell parties per fair day.\n\nThat headline gain must be discounted before any manager uses it. Self-selection may explain part of the zone gradient. Some converted parties would have lingered anyway, and some will still leave early. The sensitivity check halves the effect to 22.5 additional long-dwell parties. Even that cautious figure changes the character of an afternoon. Twenty-two more parties staying past 20 minutes means more chances for recognition. It also means more pressure on toilets, water points and waste collection. Shade planning that ignores those services merely moves the bottleneck.\n\nConversation gains require the same discount. Moving 90 parties from a 10 percent conversation rate to a 50 percent rate implies 36 additional conversations. Halving the effect gives 18 additional cross-group conversations. The composite cannot promise either number. It can show why a trial should measure conversation directly. Sales data alone would miss the social outcome that justifies public support. Loo and Fan find that movable furniture and spatial edges attract social interaction in public space [11]. Movable seats under moving shade fit that finding closely.\n\nOram, Baguley and Swain likewise link outdoor seating design to sociability in public retail space [12]. Their warning is relevant here. Seating arranged only for circulation produces weaker social use. A fair layout that protects pedestrian flow but leaves no place to settle will underperform. The design task is to hold both goods together. Queues need clear paths, wheelchair users need unobstructed routes, and seated parties need shade. Treating those needs as rivals usually means the least powerful users lose.\n\nEquity remains the hardest test for the intervention. Priority parties hold shaded seating at 30 percent, below the 37.5 percent overall share. Adding shade without allocation rules may simply reward the same early arrivals. Reserved shaded tables for older adults and families could correct that pattern. Reservation must be handled without stigma or identity checks. A simple sign inviting priority use, backed by a fair host, may work better than enforcement. The host role also helps newcomers read menus and find toilets, water and transport.\n\nThere is also a risk that comfort raises commercial pressure. Longer dwell can increase second purchases, as the composite gradient suggests. Higher sales may attract higher pitch fees or demands for a more polished fair. Those changes could expel the very vendors whose food created the gathering. Piazzoni's visibility argument warns that decorum can become a tool of exclusion [3]. Municipal support should therefore lock in affordable pitches for immigrant vendors. Shade investment must not become a beautification prelude to displacement.\n\nThe results show a coherent mechanism rather than a single correlation. Shade and seating jointly extend dwell. Extended dwell raises the chance of second purchase and conversation. Scarce shaded seats allocate those chances unequally by hour and party type. Vendor exposure follows a parallel gradient that customer measures can hide. Each link is observable with modest field instruments. A tape measure, shade map, tally sheet and short vendor interview would suffice for a first real audit. The expensive part is not measurement. It is deciding that lingering by newcomers counts as a public good.\n\nThe hourly pattern deserves separate attention because averages conceal it. At 16:00, only 36 of the 96 seats are shaded in the composite. Parties arriving then compete for a small cool island near the trees. Queues spill into sun, and seated parties guard places for relatives still buying food. By 19:00, shade covers nearly every seat and the competition fades. A daily average would call the fair moderately shaded. Families who must eat early experience a different fair from couples arriving after sunset. Policy should be judged at the hardest hour, not at the average hour.\n\nQueue design interacts with seating in ways a stall count cannot capture. A long queue in sun shortens the patience available for eating afterwards. Customers who waited standing in heat often choose takeaway even when seats exist. Shading the queue may therefore raise dwell indirectly. The composite assigns 24 of the 48 sail-covered places to seats and the rest to queue edges. That split protects both waiting and eating. It also keeps the serving counter visible, which matters for vendors whose trade depends on being seen [3].\n\nWater and toilets decide whether longer dwell remains dignified. A shaded party that cannot find drinking water will still leave early. Parents will not linger where no toilet is open or affordable. The composite assumes one free water point and toilets within a two-minute walk. If those services fail, the shade effect should shrink in a real trial. Managers sometimes fund visible sails while neglecting plumbing. The audit treats that order as a category error. Comfort is a chain, and shade is only its most photogenic link.\n\nMusic and programming can either support or distort the gradient. A performance near shaded seating may hold parties longer for reasons unrelated to temperature. The protocol therefore records programmed events by hour. In the composite, no performance occurs during the observation window. That simplification keeps the arithmetic readable. A real fair with music would need comparison across matched hours. The point is not to strip the fair of joy. It is to avoid crediting shade for dwell that a concert produced."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective of this article was to audit shading, seating, dwell time and belonging at a Venezuelan food fair in a Boa Vista square. The method used a declared invented composite with 480 parties, 24 stalls and four zones. The results show a clear gradient in that composite. Shaded seating held 70 percent long dwell, while unshaded standing held only 20 percent. Conversation across neighbouring groups reached 50 percent in shaded seating and 10 percent without shade or seats.\n\nThis contribution is novel because it names the moving shade edge as a social boundary. It extends bench and thermal comfort research into migrant food settings [4] [5]. It also keeps faith with Boa Vista evidence that food circulation can bind people unequally or as equals [1]. The conclusion therefore favours shade sails, movable seats, priority shaded tables and protected vendor pitches. Those measures should arrive before stall expansion, not after displacement pressure grows.\n\nBelonging at the fair depends on duration as much as presence. A vendor who can rest in shade and a customer who can sit without buying again both remain in public view. Their remaining creates the chance of recognition across difference. The next step is a real audit with observed shade maps and consent-based interviews. Until then, the composite offers a disciplined warning. A square can welcome immigrant food while its sun quietly tells immigrant people not to stay.\n\nThree practical priorities follow for any municipality tempted to copy the intervention. First, map shade at the hardest hour and count seats inside it. Second, protect vendor pitches and rest shade in the same design brief as customer tables. Third, measure conversation and priority-party access, not only sales and attendance. Those steps cost little beside the price of sails and chairs. They also prevent a familiar failure. Public money improves a square, rents rise, and the immigrant fair that justified the improvement is moved elsewhere.\n\nThe wider lesson reaches beyond one fair or one city. Integration policy often speaks in documents, courses and ceremonies. Newcomers also integrate, or fail to integrate, through benches, queues, water points and the angle of afternoon sun. Sociology should attend to those humble arrangements without embarrassment. They are where abstract welcome becomes bodily possible. A shaded seat will not settle immigration status or guarantee a livelihood. It can, however, give a family twenty unhurried minutes in which a strange city feels briefly like a place to stay.\n\nA final word concerns evidence and humility. This article invents its numbers openly so that its reasoning can be inspected. Real fairs will differ in climate, layout, licensing, language and the histories vendors carry. Those differences are reasons to audit locally, not reasons to ignore shade. The protocol travels even when the percentages do not. Count the shaded seats at the hardest hour. Follow who stays and who leaves. Ask vendors where the heat falls on their own bodies. Then decide whether the square is truly open to the people whose food fills it.\n\nThat discipline protects both science and policy. It stops a pleasing story about food and welcome from hiding an unequal distribution of heat. It also gives vendors evidence they can carry into a municipal meeting. Numbers about shaded seats are harder to dismiss than general appeals for inclusion. Used carefully, they turn comfort from a favour into a measurable condition of equal presence in the square."
+    }
+  ],
+  "slug": "venezuelan-food-fair-boa-vista-shade-seating-dwell-belonging-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite outcomes by shading and seating zone at a Venezuelan food fair in a Boa Vista square.",
+      "rows": [
+        [
+          "Zone",
+          "Parties",
+          "Long dwell over 20 minutes",
+          "Second purchase",
+          "Cross-group conversation"
+        ],
+        [
+          "Shaded seating",
+          "180",
+          "126 (70 percent)",
+          "72 (40 percent)",
+          "90 (50 percent)"
+        ],
+        [
+          "Shaded standing",
+          "120",
+          "48 (40 percent)",
+          "30 (25 percent)",
+          "36 (30 percent)"
+        ],
+        [
+          "Unshaded seating",
+          "90",
+          "36 (40 percent)",
+          "27 (30 percent)",
+          "27 (30 percent)"
+        ],
+        [
+          "Unshaded standing",
+          "90",
+          "18 (20 percent)",
+          "9 (10 percent)",
+          "9 (10 percent)"
+        ],
+        [
+          "All zones",
+          "480",
+          "228 (47.5 percent)",
+          "138 (28.75 percent)",
+          "162 (33.75 percent)"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real fair, vendor, customer or square."
+    },
+    {
+      "caption": "Invented composite shade inventory and intervention arithmetic for the same fair.",
+      "rows": [
+        [
+          "Item",
+          "Composite value",
+          "Check"
+        ],
+        [
+          "Seats at 17:00",
+          "60 shaded of 96",
+          "36 unshaded seats"
+        ],
+        [
+          "Seats at 18:00",
+          "84 shaded of 96",
+          "12 unshaded seats"
+        ],
+        [
+          "Vendor pitches at 17:00",
+          "9 shaded, 9 partial, 6 exposed",
+          "24 stalls in total"
+        ],
+        [
+          "Shade sails",
+          "4 sails covering 12 seats each",
+          "48 seat places covered"
+        ],
+        [
+          "Intervention cost",
+          "3600 + 800 + 240 units",
+          "4640 units before maintenance"
+        ],
+        [
+          "Priority parties in shaded seating",
+          "36 of 120",
+          "30 percent against 37.5 percent overall"
+        ]
+      ],
+      "source": "Invented composite stated in this article; costs are neutral units, not procurement estimates."
+    }
+  ],
+  "title": "Where the Shade Falls: Seating, Dwell Time and Belonging at a Venezuelan Food Fair in a Boa Vista Square"
+}
