@@ -1,0 +1,293 @@
+{
+  "abstract": "The objective of this article is to audit how the name on a menu board mediates an ingredient substitution at a Venezuelan food fair, comparing silent substitution, disclosed substitution under the original dish name, and a renamed local version in a declared invented composite. The method holds the dish, portion, price, stall position and customer mix constant across 360 invented offers, 120 under each naming strategy, and codes purchase, complaint and repeat purchase on the following Saturday, separately for Venezuelan and Brazilian customers. The result is a reversal over time: silent substitution sells most on the first day, 102 of 120 offers against 96 with disclosure and 90 with renaming, but it produces 18 complaints against 5 and 3, and only 41 repeat purchases against 67 and 63, so two-week revenue is lowest where the first day looked best. The conclusion is that a familiar name is a promise about memory as much as about ingredients, and that honest disclosure under the original name protects repeat custom better than either silence or renaming, because it lets the customer consent to adaptation instead of discovering it.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the stalls, cooks, customers, dish, prices and counts are invented teaching constructions declared as such in the Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "First-day purchase = 102 / 120 = 85.0 percent silent; 96 / 120 = 80.0 percent disclosed; 90 / 120 = 75.0 percent renamed",
+    "Complaint rate among buyers = 18 / 102 = 17.6 percent silent; 5 / 96 = 5.2 percent disclosed; 3 / 90 = 3.3 percent renamed",
+    "Repeat purchase rate = 41 / 102 = 40.2 percent silent; 67 / 96 = 69.8 percent disclosed; 63 / 90 = 70.0 percent renamed",
+    "First-day revenue at 18 reais = 102 x 18 = 1836 silent; 96 x 18 = 1728 disclosed; 90 x 18 = 1620 renamed",
+    "Repeat revenue at 18 reais = 41 x 18 = 738 silent; 67 x 18 = 1206 disclosed; 63 x 18 = 1134 renamed",
+    "Two-week revenue = 1836 + 738 = 2574 silent; 1728 + 1206 = 2934 disclosed; 1620 + 1134 = 2754 renamed; disclosed minus silent = 360 reais = 20 dishes",
+    "Venezuelan purchase = 48 / 60 silent, 50 / 60 disclosed, 42 / 60 renamed; Brazilian purchase = 54 / 60 silent, 46 / 60 disclosed, 48 / 60 renamed"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "Venezuelan food fair",
+    "migrant food",
+    "ingredient substitution",
+    "menu disclosure",
+    "authenticity",
+    "repeat custom"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T01:38:05Z",
+  "references": [
+    {
+      "authors": "Vasconcelos, I. S.",
+      "database": "scielo",
+      "source": "Revista Interdisciplinar da Mobilidade Humana",
+      "source_site": "https://www.scielo.br/",
+      "title": "Receiving, sending and sharing food: aspects of the Venezuelan migration in Boa Vista, Brasil",
+      "url": "https://doi.org/10.1590/1980-85852503880005309",
+      "year": 2018
+    },
+    {
+      "authors": "Cavalcante Neto, A. S.; Oliveira, M. A. C.; Egry, E. Y.",
+      "database": "europe pmc",
+      "source": "Revista da Escola de Enfermagem da USP",
+      "source_site": "https://europepmc.org/",
+      "title": "Vulnerability of Venezuelan immigrants living in Boa Vista, Roraima",
+      "url": "https://doi.org/10.1590/1980-220x-reeusp-2023-0074en",
+      "year": 2023
+    },
+    {
+      "authors": "Lugosi, P.; Allis, T.",
+      "database": "crossref",
+      "source": "Revista Brasileira de Pesquisa em Turismo",
+      "source_site": "https://www.crossref.org/",
+      "title": "Migrant entrepreneurship, value-creation practices and urban transformation in São Paulo, Brazil",
+      "url": "https://doi.org/10.7784/rbtur.v13i1.1538",
+      "year": 2019
+    },
+    {
+      "authors": "Bailey, A.",
+      "database": "crossref",
+      "source": "Appetite",
+      "source_site": "https://www.crossref.org/",
+      "title": "The migrant suitcase: Food, belonging and commensality among Indian migrants in The Netherlands",
+      "url": "https://doi.org/10.1016/j.appet.2016.12.013",
+      "year": 2017
+    },
+    {
+      "authors": "Veen, E. J.; Smaal, S. A. L.; Sefu, Y.; Korn, M.",
+      "database": "crossref",
+      "source": "Societies",
+      "source_site": "https://www.crossref.org/",
+      "title": "Cooking Across Cultures: Everyday Food Provisioning in Multicultural Almere",
+      "url": "https://doi.org/10.3390/soc15030055",
+      "year": 2025
+    },
+    {
+      "authors": "Brons, A.; Oosterveer, P. J. M.; Wertheim-Heck, S. C. O.",
+      "database": "crossref",
+      "source": "Agriculture and Human Values",
+      "source_site": "https://www.crossref.org/",
+      "title": "Feeding the melting pot: inclusive strategies for the multi-ethnic city",
+      "url": "https://doi.org/10.1007/s10460-020-10031-x",
+      "year": 2020
+    },
+    {
+      "authors": "Kwon, E.",
+      "database": "crossref",
+      "source": "Canadian Review of Sociology",
+      "source_site": "https://www.crossref.org/",
+      "title": "Considering the role of integration experiences in shaping immigrants' post-migration food choices and eating practices",
+      "url": "https://doi.org/10.1111/cars.12456",
+      "year": 2023
+    },
+    {
+      "authors": "Premordia, I.; Gál, T.",
+      "database": "europe pmc",
+      "source": "PLOS ONE",
+      "source_site": "https://europepmc.org/",
+      "title": "Food neophilics' choice of an ethnic restaurant: The moderating role of authenticity",
+      "url": "https://doi.org/10.1371/journal.pone.0281453",
+      "year": 2023
+    },
+    {
+      "authors": "Sattarzadeh, N.; Tsiami, A.; Maxim, C.; Iordanova, E.",
+      "database": "crossref",
+      "source": "International Journal of Gastronomy and Food Science",
+      "source_site": "https://www.crossref.org/",
+      "title": "Awareness and perceptions of ethnic restaurant managers towards authenticity and sensory strategies – A case study of Persian ethnic restaurants in the UK",
+      "url": "https://doi.org/10.1016/j.ijgfs.2023.100679",
+      "year": 2023
+    },
+    {
+      "authors": "Chhabra, D.; Lee, W.; Zhao, S.; Scott, K.",
+      "database": "crossref",
+      "source": "Journal of Heritage Tourism",
+      "source_site": "https://www.crossref.org/",
+      "title": "Marketing of ethnic food experiences: Authentication analysis of Indian cuisine abroad",
+      "url": "https://doi.org/10.1080/1743873X.2013.767816",
+      "year": 2013
+    },
+    {
+      "authors": "Ram, M.; Jones, T.; Abbas, T.; Sanghera, B.",
+      "database": "crossref",
+      "source": "International Journal of Urban and Regional Research",
+      "source_site": "https://www.crossref.org/",
+      "title": "Ethnic Minority Enterprise in its Urban Context: South Asian Restaurants in Birmingham",
+      "url": "https://doi.org/10.1111/1468-2427.00361",
+      "year": 2002
+    },
+    {
+      "authors": "Delaisse, A.-C.; Carswell, G.; Pagdin, K.; Huot, S.",
+      "database": "scielo",
+      "source": "Cadernos Brasileiros de Terapia Ocupacional",
+      "source_site": "https://www.scielo.br/",
+      "title": "'I will eat the whole world': exploring how mobilities shape migrants' food-related occupations",
+      "url": "https://doi.org/10.1590/2526-8910.cto413440612",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A menu board at a food fair makes a small promise in large letters. The name of a dish tells a passer-by what will arrive on the plate. It also tells a migrant customer something less tangible: that a taste remembered from elsewhere has survived the journey, that the person behind the stall knows how it should be. Buying it is also a way of being recognised without having to explain oneself. When one ingredient cannot be obtained and a local substitute goes into the pan, that promise is quietly renegotiated. The cook must decide, usually in the few minutes before the fair opens, whether the board will say anything about the change. This article examines that decision. It asks what happens to purchase, complaint and repeat custom when the same substituted dish is sold under three different descriptions. The first keeps the original name with no mention of the change. The second keeps the original name and discloses the substitution on the board. The third uses a new local name that announces the dish as a version made here.\n\nThe setting is the kind of gastronomic fair organised by Venezuelan immigrants in a public square in Boa Vista, in the Brazilian state of Roraima, close to the border through which many Venezuelans have entered Brazil. Research on Venezuelan migration in Boa Vista has shown that food is never only nutrition in this context. Receiving, sending and sharing food organise obligations between those who left and those who stayed. Selling food is one of the productive activities through which newcomers try to generate income under precarious conditions [1]. The vulnerability documented among Venezuelan immigrants living in Boa Vista, including insecure work and housing, is the background against which a single Saturday of stall sales matters far beyond its modest takings [2]. A stall that loses its regulars does not merely lose a margin; it may lose the fragile routine that pays for transport, documents, telephone credit and the next week's ingredients.\n\nMigrant food businesses are therefore sociologically interesting precisely because they convert cultural knowledge into livelihood in public. Studies of migrant entrepreneurship in Brazilian cities describe how dishes, recipes and migration histories become valued resources. Authentication is the work of making a food experience count as genuinely from somewhere. It is one of the practices through which that value is created [3]. Authentication, however, is usually discussed as presentation: decoration, storytelling, the visible performance of origin. The substitution problem is authentication at its least theatrical and most consequential. Nothing on the stall changes except one ingredient and, possibly, a line of chalk. Yet that line decides whether adaptation is experienced as care, as honesty, as loss or as deceit.\n\nThe problem addressed here can be stated plainly. Ingredient substitution is unavoidable in migrant cooking, because supply chains, prices, seasons and regulations differ from the place where a recipe was learned, but the social cost of substitution depends on how it is named. Silent substitution protects the first sale and risks the relationship. Disclosure risks the first sale and may protect the relationship. Renaming creates a new object whose relationship to memory must be built from zero. Which of these effects dominates, and for whom? The answer matters differently for Venezuelan customers, who can judge the substitution against memory, and for Brazilian customers, who more often judge it against curiosity, price and trust in the seller. An audit that pools both groups into a single sales figure would hide exactly the mechanism that makes the fair a site of integration or of quiet disappointment.\n\nThis article contributes a small, replicable audit design for that mechanism. It constructs a declared invented composite. Three matched stalls sell the same dish with the same substitution at the same price to the same invented customer mix. They differ only in what the board says. The audit follows the consequences across two Saturdays rather than one. The composite is invented, and it is declared as invented wherever its numbers appear; no real stall, cook or customer was observed. Its purpose is not to estimate what any actual fair does. It makes the trade-offs arithmetically visible. Real observation, when it is done, then knows which quantities to record: offers as well as sales, complaints as well as purchases, repeat custom as well as first-day revenue, and each of these separately for customers who carry the memory of the dish and customers who are meeting it for the first time.\n\nThree findings organise the argument. First, silence wins the day and loses the fortnight: it converts the most offers into sales on the substitution Saturday, then converts the fewest buyers into returning customers. Second, disclosure under the original name is the strongest strategy over two weeks, not because it is the most honest in the abstract. It preserves the recognisable name while transferring the decision about adaptation to the customer. The customer rewards that respect with return visits. Third, renaming performs respectably and generates the fewest complaints, yet it taxes Venezuelan customers in particular, because the new name asks them to accept that the dish they remember has officially become something else. The sections that follow ground these claims in the literature on migrant food, belonging and authenticity, state the composite and its assumptions in full, develop the arithmetic and its sensitivities, and close with the limits of what an invented audit can and cannot establish."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Food carried across borders does work that luggage cannot. The migrant suitcase, in Bailey's study of Indian migrants in the Netherlands, is a metaphor for the norms, ingredients and eating practices that travel with people. They are transformed in the travelling. Belonging, in that account, is intrinsically related to food from home and to the memories it generates, and commensality with co-ethnics strengthens community bonds [4]. A fair stall extends that suitcase into commerce. The customer who buys a familiar dish is purchasing commensality without needing an invitation, and the cook who sells it is offering a fragment of home to strangers as well as to compatriots. That double address, inward to memory and outward to curiosity, is what makes the naming of a substituted dish so delicate: the same board is read by two audiences with different standards of fidelity.\n\nEveryday provisioning research complicates any romantic picture of that fidelity. Veen and colleagues, studying food provisioning among people with a migration background in the Dutch city of Almere, argue that food choices are shaped not only by identity and emotion. Practical realities of availability, price and routine also shape them. Eating patterns therefore balance cultural traditions against the constraints of modern life [5]. Substitution, in other words, is not a fall from an original purity; it is the normal condition of cooking after migration. The sociological question is therefore not whether a recipe changes, since it will. It is who gets to know about the change. It is who decides whether the changed dish still counts as the dish. It is also who bears the cost when the answer differs between cook and customer.\n\nPractice-theoretical work on migrant food in multi-ethnic cities makes a related point about environments. Brons, Oosterveer and Wertheim-Heck show, among Syrian migrants in the Netherlands, that inclusiveness in food practices takes different forms as competences, materials and meanings change over time, and that performances of food practice cannot be read as simply inclusive or exclusive [6]. A chalk line disclosing a substitution belongs to that material environment of practice. It changes what a customer can competently do at the stall: ask a question, adjust an expectation, choose a different dish for a child or an elderly parent, or deliberately endorse the adaptation. Silence removes those competences and leaves only the moment of tasting, when the discovery arrives too late to be a choice and can only be a judgement.\n\nIntegration experiences shape that judgement before the customer reaches the stall. Kwon's interviews with recent immigrants in two Ontario cities show that post-migration food choices are bounded by socioeconomic status and cultural difference. Structural inequalities in settlement also bound them. Dietary acculturation is therefore partly a record of how the receiving society has treated the newcomer [7]. Transposed to the fair, the point is that a Venezuelan customer who has experienced precarious work, document queues and occasional hostility may read an undisclosed substitution through that history, as one more place where what was promised was not what arrived. A Brazilian customer with no such history may read the same mouthful as a minor variation. The audit design below therefore separates the two groups rather than assuming a single palate.\n\nOn the demand side, authenticity is known to move choices even among customers with no memory of the dish. Premordia and Gal found that authenticity moderates how food neophilics, consumers who actively seek novelty, choose an ethnic restaurant, which means that the promise of the genuine article is part of what adventurous outsiders are buying [8]. If authenticity is part of the product for the curious, then silent substitution sells them a description as much as a dish, and disclosure, paradoxically, may reassure them that the stall takes its own standards seriously enough to announce a deviation. The customer who came for the real thing may prefer an honest version to a counterfeit original.\n\nSellers understand this negotiation from the other side of the counter. Sattarzadeh and colleagues studied how managers of Persian ethnic restaurants perceive authenticity and deploy sensory strategies, showing that authenticity is actively managed rather than simply inherited [9]. Management, however, usually means emphasis: what to display, what to narrate, which senses to recruit. The substitution case adds the ethics of omission. A manager who says nothing about a changed ingredient is also managing authenticity, by betting that the senses will not detect the difference or that politeness will suppress the complaint. The audit treats that bet as a measurable quantity: it has a first-day payoff and a second-week price, and the two need not point in the same direction.\n\nAuthentication can also be analysed as a marketing and heritage practice. Chhabra, Lee, Zhao and Scott examined how ethnic food experiences are marketed abroad through authentication analysis, in their case Indian cuisine, showing that claims of genuineness are constructed for audiences who cannot verify them from memory [10]. At a border-city fair, part of the audience can verify from memory, and that asymmetry is decisive. Brazilian customers may accept the board's word; Venezuelan customers carry an independent standard in their own biography. A strategy that works on the unverifying audience while alienating the verifying audience trades the stall's most loyal segment for its most fickle one, a trade that a single day's takings will always flatter and a fortnight's takings will expose.\n\nThe structural position of ethnic enterprise reinforces the warning against short horizons. Ram, Jones, Abbas and Sanghera, studying South Asian restaurants in Birmingham, argued that ethnic minority business is embedded in urban spatial and market structures, so that survival depends on position and networks rather than on cultural essence alone [11]. A fair stall's network is its regulars: the families who return each Saturday, bring neighbours, order for celebrations and defend the stall's reputation in conversations the cook never hears. Repeat custom is therefore not a soft indicator trailing behind revenue; for an embedded micro-enterprise it is the asset itself, and any naming strategy should be judged by what it does to that asset.\n\nFinally, the mobility of food practices themselves deserves emphasis. Delaisse and colleagues trace how migrants' transnational mobilities shape food-related occupations, with themes of routine, adaptation, social connection and power, including discrimination encountered through food practices [12]. Adaptation, in that framing, is a competence exercised under unequal conditions, not a betrayal of origin. The board that discloses a substitution can be read as claiming that competence publicly: we know what this dish should be, we know what the market gave us this week, and we are telling you exactly how we bridged the gap. That claim, the composite below suggests, is worth more over two Saturdays than the unbroken surface of the original name."
+    },
+    {
+      "title": "Approach",
+      "text": "The audit uses a declared invented composite. Every stall, cook, customer, dish, price and count in this section and the next is an invented teaching construction. Each is stated as an assumption so that the arithmetic can be checked. Nothing was observed at any real fair. No real person is described. The composite is set at a Saturday gastronomic fair in a public square in Boa Vista, with three stalls run by Venezuelan cooks selling the same signature dish: a grilled corn cake, arepa, filled with shredded beef and white cheese. On the audited Saturday, the imported white cheese used in the cooks' home recipe is unavailable in the city, and all three stalls substitute a local fresh cheese of similar colour but saltier taste and softer texture. Portion size, filling quantity, cooking method and price, 18 reais, are identical at the three stalls. The only difference is the board.\n\nStall A keeps the original name, arepa de carne y queso, and says nothing about the substitution. Stall B keeps the same original name and adds a chalk line in Portuguese and Spanish stating that today the cheese is the local cheese. Stall C renames the dish as a local version, arepa boa-vistense, with the same chalk line explaining the cheese. The three descriptions thus separate two variables that are often confused: disclosure, present at B and C and absent at A, and continuity of name, present at A and B and surrendered at C. Comparing A with B isolates disclosure under a constant name; comparing B with C isolates the name under constant disclosure; comparing A with C shows the combined effect of honesty and renaming against silence.\n\nEach stall receives 120 invented offers on the substitution Saturday, where an offer means a customer who stops, reads the board, and is in a position to buy. The customer mix is held constant by construction: 60 Venezuelan and 60 Brazilian customers at each stall, similar in age and party size, arriving across the same hours, with no stall enjoying a better pitch, louder music or a shorter queue. These equalities are not claims about real fairs, where pitch and queue matter enormously [11]; they are controls that let the naming strategy carry the whole explanatory weight inside the composite, so that the mechanism can be seen without noise. A real audit would record pitch, weather, competing stalls and queue length, and would need many Saturdays to separate those influences from the board.\n\nFour outcomes are coded for each stall. Purchase records how many of the 120 offers become sales on the day. Complaint records how many buyers return to the counter, object to the taste or the description, or ask for a refund or replacement; silent disappointment is not counted as complaint, which makes the measure conservative. Repeat purchase records how many of the day's buyers come back on the following Saturday, when the imported cheese is again available at all three stalls, and buy the dish at the same price. Revenue is computed for the substitution day, for the repeat purchases on the following Saturday, and for the two combined, at the constant price of 18 reais. Each outcome is also split between Venezuelan and Brazilian customers, because the literature reviewed above predicts that memory-bearing and curiosity-bearing customers will respond differently to the same board [4][8].\n\nThe assumed counts are as follows, and they are assumptions, chosen to be plausible in direction and modest in size rather than to dramatise the argument. At stall A, 102 of 120 offers become purchases, 48 of 60 Venezuelan and 54 of 60 Brazilian; 18 buyers complain, 14 Venezuelan and 4 Brazilian; and 41 buyers return the next Saturday, 15 Venezuelan and 26 Brazilian. At stall B, 96 offers become purchases, 50 Venezuelan and 46 Brazilian; 5 buyers complain, 3 Venezuelan and 2 Brazilian; and 67 buyers return, 36 Venezuelan and 31 Brazilian. At stall C, 90 offers become purchases, 42 Venezuelan and 48 Brazilian; 3 buyers complain, 2 Venezuelan and 1 Brazilian; and 63 buyers return, 28 Venezuelan and 35 Brazilian. The internal logic of these assumptions has three parts. Disclosure deters some Brazilian curiosity buyers who wanted the unaltered original. It reassures Venezuelan buyers who appreciate being told. Renaming deters Venezuelan buyers who read the new name as surrender, while attracting Brazilian buyers who enjoy a local hybrid.\n\nThree methodological cautions belong to the design itself. First, the composite is deterministic arithmetic, not sampling: there are no confidence intervals, because there is no sample, and the percentages describe the assumptions exactly rather than estimating a population. Second, repeat purchase is measured over a single following Saturday. That understates lifetime custom and therefore understates the cost of alienating regulars. A longer window would widen, not narrow, the gaps reported below. The exception is eventual forgiveness, which the sensitivity discussion examines. Third, complaint is an imperfect proxy for disappointment, since many dissatisfied customers simply never return, and the design deliberately lets repeat purchase carry that silent verdict instead of forcing it into the complaint count [9][10].\n\nThe audit protocol is replicable in a real fair without expensive instruments. An observer at each stall tallies offers, purchases and complaints by the customer's self-identified origin only where that is volunteered in conversation, never by appearance or accent. A simple return token, a stamped card given with the dish, identifies repeat buyers the following week without recording names. Boards are photographed at opening to fix the exact wording. Ingredient availability and price are logged from the cooks' own purchase notes. Such a protocol respects the precarious position of the vendors documented in Boa Vista [1][2]: it asks for tallies, not documents, and it returns the results to the cooks first, since the knowledge produced is about their livelihood. What the invented composite contributes to that future fieldwork is the list of quantities worth tallying and the warning that first-day revenue, the easiest number to collect, is the most misleading one.\n\nThe procedure follows five steps. Selection fixes the three board descriptions before any counting begins. Inclusion criteria define an offer, and exclusion removes passers-by who never read the board. Data recording uses tallies, and analysis compares coded outcomes against the stated source assumptions by the method above."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that silence is commercially rational for exactly one day. Stall A converts 102 of 120 offers into sales, 85.0 percent, against 96 of 120, 80.0 percent, at the disclosing stall B and 90 of 120, 75.0 percent, at the renaming stall C. At 18 reais per dish, first-day revenue is 1,836 reais at A, 1,728 at B and 1,620 at C. A cook who judged the morning's chalk decision by the evening's cash box would conclude that saying nothing was correct, and that honesty cost 108 reais while renaming cost 216. That conclusion is the trap the audit is built to expose, because every quantity that measures the relationship rather than the transaction points the other way.\n\nComplaints already signal the reversal. Eighteen of stall A's 102 buyers complain, 17.6 percent, against 5 of 96 at B, 5.2 percent, and 3 of 90 at C, 3.3 percent. The split by origin shows where the silence is discovered: 14 of the 18 complaints at A come from Venezuelan buyers, who taste the saltier, softer cheese against memory and understand immediately that the board withheld something. Only 4 Brazilian buyers complain at A, not because they were better served, but because most of them lack the reference taste that would turn a variation into a detection [4][8]. Silence, in other words, is not a uniform deception; it is a deception that the memory-bearing customer is equipped to catch and the curiosity-bearing customer is not, which means its cost is concentrated precisely on the segment most likely to become regulars.\n\nRepeat purchase completes the reversal. Of stall A's 102 buyers, only 41 return the following Saturday, 40.2 percent. Of stall B's 96 buyers, 67 return, 69.8 percent. Of stall C's 90 buyers, 63 return, 70.0 percent. The disclosure and renaming stalls, which sold less on the day, retain their buyers at a rate roughly thirty percentage points higher. Converted into money at the same 18 reais, repeat revenue is 738 reais at A, 1,206 at B and 1,134 at C. Two-week revenue, the sum of the substitution day and the repeat purchases, is therefore 2,574 reais at A, 2,934 at B and 2,754 at C. The stall that won the first day finishes last over the fortnight, 360 reais behind the disclosing stall, a gap equal to twenty dishes, produced entirely by the wording on the board since dish, price and pitch were held constant.\n\nThe mechanism behind the numbers deserves careful statement, because it is easy to misread the result as a generic lesson that honesty pays. Disclosure at stall B does not merely avoid offence; it actively recruits the customer's consent. The chalk line converts the substitution from a fact the customer discovers into a decision the customer makes, and a decision made with open eyes creates a small commitment to the stall that offered it. This is consistent with the provisioning literature, where adaptation to practical constraints is normal and expected, provided the adaptation is visible enough to be negotiated [5][6]. The Venezuelan figures show the effect most clearly: 50 of 60 Venezuelan customers buy at B, more than the 48 who buy at A, even though B announces the very substitution that A conceals. For the memory-bearing audience, the announcement is not a warning that lowers the product; it is evidence that the cook shares their standard, knows the difference, and respects them enough to name it. Disclosure, for this audience, is itself an authenticity signal, stronger than the unbroken name.\n\nBrazilian customers behave in the opposite direction on the day and converge afterwards. Only 46 of 60 buy at B, against 54 at A, because the chalk line tells the curiosity buyer that today's dish is not quite the original they came to try, and some defer the experience to a week when it will be. Yet 31 of those 46 buyers return, 67.4 percent, against 26 of 54 at A, 48.1 percent. The Brazilian buyers who accepted the disclosed version appear to have bought into the stall rather than only into the dish; having been trusted with the truth once, they extend trust in return. This pattern fits the finding that authenticity moderates ethnic restaurant choice among novelty seekers [8]: what such customers value is a credible claim to the genuine, and a stall that announces its own deviation makes its other claims more credible, not less. The managers studied by Sattarzadeh and colleagues manage authenticity through sensory emphasis [9]; the composite suggests that candour about a sensory compromise is another, underused instrument in the same repertoire.\n\nRenaming at stall C is the most interesting failure, because it is honest and still underperforms disclosure under the original name. It generates the fewest complaints, 3, and retains its buyers as well as B does, 70.0 percent, yet it starts from a smaller base, 90 purchases, and its two-week revenue of 2,754 reais trails B by 180. The origin split explains why. Only 42 of 60 Venezuelan customers buy the renamed dish, the lowest Venezuelan figure of the three stalls, while 48 of 60 Brazilian customers buy it, more than at B. The new name, arepa boa-vistense, reads to many Brazilian customers as an appealing local hybrid, a dish that belongs to the city they share. To many Venezuelan customers it reads as an official announcement that the remembered dish has been retired, and that what is sold now is something else that happens to share its shape. Authentication research warns that claims of genuineness are constructed for audiences who cannot verify them [10]; renaming constructs a new genuineness, local rather than origin-based, and the audience that carried the old genuineness experiences the construction as loss. The name, it turns out, is not packaging around the promise. For the migrant customer, the name is a large part of the promise itself, the part that can be read from across the square before any tasting begins.\n\nThese results speak directly to how integration at a fair should be evaluated. If a municipality or a support organisation judged the three stalls by first-day sales, it would rank silence first and might even advise vendors, in the name of commercial realism, not to advertise their compromises. Judged by repeat custom, the ranking inverts, and the advice inverts with it. The embeddedness argument of Ram and colleagues implies that the second ranking is the one that predicts survival, because a stall's network of regulars is its protection against a bad pitch, a rainy Saturday or a rise in ingredient prices [11]. Repeat custom is also the better integration indicator: a Brazilian customer who returns weekly to a Venezuelan stall, greets the cook by name and brings a neighbour is enacting the commensality that the literature identifies with belonging [4][12], whereas a one-off curiosity purchase, however enthusiastic, integrates nobody. Programmes that support migrant food enterprise should therefore measure return visits and complaint handling, not only takings, and should treat honest boards as infrastructure worth encouraging, for example by providing chalkboards and bilingual sign-writing help as part of fair licensing.\n\nSensitivity analysis shows how much of the conclusion depends on the assumed counts. Suppose the alienated customers at stall A forgive quickly. Half of the gap in repeat purchases then closes by the third Saturday. Even then, A must recover 20 dishes of revenue, 360 reais, merely to draw level with B, and it must do so from the very customers it disappointed, while B continues to accumulate regulars from a larger returning base. Suppose instead that disclosure deters twice as many Brazilian buyers as assumed, so that B sells 88 rather than 96 on the day; at the same retention rate its two-week revenue falls by roughly 245 reais and still exceeds A's 2,574. Suppose renaming is paired with a small price reduction to 16 reais. C then needs 184 dish sales across the two weeks to match B's revenue. It achieves only 153 in the composite. The discount would therefore have to raise volume by a fifth merely to stand still. The ranking of B first and A last is robust to these variations because it rests on the retention gap, which is large, rather than on the first-day gap, which is small. Only if silent substitution produced almost no complaints and almost no defection would silence win over the fortnight. That is the world where customers neither notice nor care. In that world the substitution is socially costless by definition. The naming question would not arise.\n\nThree qualifications keep the argument honest. First, the composite assumes the substitution is benign: a saltier cheese, not an allergen, a religiously prohibited ingredient or a cheaper filling sold at the original weight. Where substitution touches health, faith or quantity, disclosure is not a strategy to be audited but a duty to be met, and silence is fraud rather than marketing. Second, the composite holds the cooks' skill and warmth constant. In a real fair, a beloved cook may be forgiven a silent substitution that a stranger would be punished for. Accumulated trust absorbs single disappointments, which is another way of saying that trust is a stock that silence spends and disclosure replenishes. Third, the direction of adaptation matters: substituting toward the host country's ingredients, as here, is read differently from substituting away from them. A Brazilian dish sold by a Brazilian stall with a Venezuelan ingredient would raise a mirror-image set of questions that this composite does not answer [7][12].\n\nWhat, then, should the cook write on the board on the morning the imported cheese does not arrive? The composite's answer is specific: keep the name, add the line. Keep the name because the name carries the memory that brings the regulars across the square; add the line because the regulars, above all, deserve to consent to the change rather than detect it. That combination treats adaptation as the competence the literature shows it to be [5][12], respects the verifying audience without abandoning the curious one [8][10], and converts a supply failure into a demonstration of the very standard the stall exists to uphold. The chalk line costs nothing and takes a minute. In the arithmetic of the composite it is worth 360 reais over two Saturdays. For a precarious stall in Boa Vista that sum is not a metaphor. It is rent, transport and ingredients for the week after next [1][2]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "This article set out to audit a small decision with large consequences: what a Venezuelan food stall in Boa Vista should write on its board when an ingredient must be substituted. In the declared invented composite, silent substitution under the original name sold the most on the day, 102 of 120 offers, and finished last over two Saturdays, with 18 complaints, 41 repeat purchases and 2,574 reais of combined revenue. Disclosure under the original name sold less at first, 96 offers, and finished first, with 5 complaints, 67 repeat purchases and 2,934 reais. Renaming the dish as a local version was honest and calm, with only 3 complaints, but surrendered the name that memory-bearing customers came for, and finished between the two.\n\nThe conclusion is that a dish's name at a migrant food fair is a promise about memory as much as about ingredients, and that the promise is best kept not by pretending nothing changed, nor by announcing that everything has, but by naming the change under the name that still holds. Disclosure lets the customer consent to adaptation, and consent, in the composite, is what converts a buyer into a regular. That finding aligns with research showing that food from home carries belonging [4], that adaptation to practical constraints is the normal condition of migrant cooking [5], and that migrant enterprise survives through embedded networks of repeat custom rather than single transactions [3][11].\n\nThe limits are plain. The composite is invented, its counts are assumptions, and its deterministic arithmetic estimates nothing about any real fair. Its value is the audit design it makes explicit: count offers, purchases, complaints and repeat purchases, split them between customers who carry the memory of the dish and customers meeting it for the first time, and judge naming strategies over at least two Saturdays. Fieldwork with real stalls, conducted with the cooks' consent and returning results to them first, could replace every assumed count in this article with an observed one. Until then, the chalk line remains the cheapest piece of integration infrastructure at the fair: a minute of honesty that protects the regulars on whom everything else depends [1]."
+    }
+  ],
+  "slug": "venezuelan-food-fair-ingredient-substitution-menu-name-disclosure-repeat-customer-audit-sociology",
+  "tables": [
+    {
+      "caption": "Naming strategy outcomes in the declared invented composite: three matched Venezuelan food stalls in Boa Vista, same substituted dish, portion and 18-reais price, 120 invented offers each on the substitution Saturday, repeat purchase counted the following Saturday. Counts are stated assumptions, not observations.",
+      "rows": [
+        [
+          "Outcome",
+          "A silent, original name",
+          "B disclosed, original name",
+          "C disclosed, renamed local",
+          "Reading"
+        ],
+        [
+          "Offers",
+          "120",
+          "120",
+          "120",
+          "60 Venezuelan, 60 Brazilian each"
+        ],
+        [
+          "Purchases day one",
+          "102 (85.0 percent)",
+          "96 (80.0 percent)",
+          "90 (75.0 percent)",
+          "Silence wins the day"
+        ],
+        [
+          "Complaints among buyers",
+          "18 (17.6 percent)",
+          "5 (5.2 percent)",
+          "3 (3.3 percent)",
+          "Discovery concentrated at A"
+        ],
+        [
+          "Repeat purchases next Saturday",
+          "41 (40.2 percent)",
+          "67 (69.8 percent)",
+          "63 (70.0 percent)",
+          "Disclosure retains buyers"
+        ],
+        [
+          "Revenue day one",
+          "1836 reais",
+          "1728 reais",
+          "1620 reais",
+          "At 18 reais per dish"
+        ],
+        [
+          "Repeat revenue",
+          "738 reais",
+          "1206 reais",
+          "1134 reais",
+          "At 18 reais per dish"
+        ],
+        [
+          "Two-week revenue",
+          "2574 reais",
+          "2934 reais",
+          "2754 reais",
+          "B first, A last, gap 360 reais"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real stall, cook, customer or fair was observed."
+    },
+    {
+      "caption": "Origin split and sensitivity cases in the declared invented composite. Venezuelan customers carry the memory of the dish; Brazilian customers meet it mainly through curiosity. Sensitivity rows are modelled assumptions about mechanism, not forecasts.",
+      "rows": [
+        [
+          "Case",
+          "Venezuelan 60 offers",
+          "Brazilian 60 offers",
+          "Two-week revenue",
+          "Reading"
+        ],
+        [
+          "A silent purchase / repeat",
+          "48 bought, 15 returned",
+          "54 bought, 26 returned",
+          "2574 reais",
+          "Memory audience defects"
+        ],
+        [
+          "B disclosed purchase / repeat",
+          "50 bought, 36 returned",
+          "46 bought, 31 returned",
+          "2934 reais",
+          "Consent converts to regulars"
+        ],
+        [
+          "C renamed purchase / repeat",
+          "42 bought, 28 returned",
+          "48 bought, 35 returned",
+          "2754 reais",
+          "New name taxes memory"
+        ],
+        [
+          "Sensitivity: B deters twice as many Brazilian buyers",
+          "50 bought assumed unchanged",
+          "38 bought instead of 46",
+          "about 2689 reais",
+          "Still above silent A"
+        ],
+        [
+          "Sensitivity: C discounted to 16 reais",
+          "42 bought assumed unchanged",
+          "48 bought assumed unchanged",
+          "2448 reais at same volume",
+          "Needs 184 sales to match B"
+        ],
+        [
+          "Sensitivity: A customers half forgive by week three",
+          "Gap closes by half assumed",
+          "Gap closes by half assumed",
+          "Must recover 360 reais",
+          "Recovery from disappointed buyers"
+        ]
+      ],
+      "source": "Author's arithmetic and modelled sensitivity cases from the declared invented composite stated in the Approach; no real customer behaviour was measured."
+    }
+  ],
+  "title": "Keep the Name, Add the Line: Ingredient Substitution, Menu Disclosure and Repeat Custom at a Venezuelan Food Fair"
+}
