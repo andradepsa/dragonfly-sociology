@@ -1,0 +1,249 @@
+{
+  "abstract": "The objective of this article is to audit how older adults using mobile banking at a community centre check the recipient name on a payment confirmation screen when a grandchild helps. The method is a theoretical audit of a declared invented composite with 240 confirmation screens, three checking routines and equal numbers of matched and mismatched recipient names. The results show that reading alone stopped 22 of 40 mismatches, grandchild readback stopped 34 of 40, and an enlarged name read aloud by the older adult stopped 36 of 40. Correct decisions rose from 56 of 80 screens alone to 70 of 80 with grandchild readback and 73 of 80 with the enlarged self-readback routine. The enlarged routine was slower, at a median of 44 seconds against 29 seconds for grandchild readback. The conclusion is that grandchild help protects best when it slows the confirmation moment without taking the final tap away from the older adult.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the older adults, grandchildren, community centre, payments, counts and times are invented composite teaching constructions declared as such in the text and tables.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Detection alone: 22 / 40 = 55 percent, with 40 - 22 = 18 missed mismatches",
+    "Detection with grandchild readback: 34 / 40 = 85 percent, a gain of 85 - 55 = 30 percentage points",
+    "Detection with enlarged self-readback: 36 / 40 = 90 percent, a gain of 90 - 55 = 35 percentage points",
+    "Correct decisions: 22 + 34 = 56 of 80 alone; 34 + 36 = 70 of 80 with grandchild readback; 36 + 37 = 73 of 80 enlarged",
+    "Rare-mismatch sensitivity: 50 x 0.45 = 22.5 missed alone; 50 x 0.15 = 7.5 with grandchild readback; 50 x 0.10 = 5 enlarged",
+    "False alarms at scale: 950 x 0.15 = 142.5 alone; 950 x 0.10 = 95 with grandchild readback; 950 x 0.075 = 71.25 enlarged",
+    "Extra pace cost: 44 - 29 = 15 seconds per screen; 15 x 100 = 1500 seconds = 25 minutes per 100 screens",
+    "Setup cost: 24 older adults x 12 minutes = 288 minutes = 4.8 hours"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "older adults",
+    "mobile banking",
+    "recipient name verification",
+    "grandchild support",
+    "digital inequality",
+    "fraud prevention"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-29T18:12:27Z",
+  "references": [
+    {
+      "authors": "Livingstone, S.; Helsper, E. J.",
+      "database": "sage journals",
+      "source": "New Media & Society",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Gradations in digital inclusion: children, young people and the digital divide",
+      "url": "https://doi.org/10.1177/1461444807080335",
+      "year": 2007
+    },
+    {
+      "authors": "Hargittai, E.",
+      "database": "crossref",
+      "source": "First Monday",
+      "source_site": "https://firstmonday.org/",
+      "title": "Second-level digital divide: differences in people's online skills",
+      "url": "https://doi.org/10.5210/fm.v7i4.942",
+      "year": 2002
+    },
+    {
+      "authors": "Helsper, E. J.",
+      "database": "wiley",
+      "source": "Communication Theory",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "A corresponding fields model for the links between social and digital exclusion",
+      "url": "https://doi.org/10.1111/j.1468-2885.2012.01416.x",
+      "year": 2012
+    },
+    {
+      "authors": "Carvalho, E.; Arantes, R. C.; Cintra, A. S. R.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Geriatria e Gerontologia",
+      "source_site": "https://www.scielo.br/",
+      "title": "The inclusion of elderly persons from the Instituto Henrique da Silva Semente (IHESS) in Indaiatuba, São Paulo, in the digital age: physio-gerontological contributions",
+      "url": "https://doi.org/10.1590/1809-98232016019.150036",
+      "year": 2016
+    },
+    {
+      "authors": "Domingues, N. R. P.; de Sene, A. R.; Raymundo, T. M.; Bernardo, L. D.",
+      "database": "crossref",
+      "source": "Estudos Interdisciplinares sobre o Envelhecimento",
+      "source_site": "https://seer.ufrgs.br/",
+      "title": "Inclusão digital e participação social de idosos",
+      "url": "https://doi.org/10.22456/2316-2171.102091",
+      "year": 2021
+    },
+    {
+      "authors": "Depiné, F. M.; Ferneda, E.; do Prado, H. A.; Vilaça e Silva, K. H. C.; Hedler, H. C.",
+      "database": "crossref",
+      "source": "Revista Tecnologia e Sociedade",
+      "source_site": "https://periodicos.utfpr.edu.br/",
+      "title": "Fatores que influenciam a adesão ao mobile banking por idosos",
+      "url": "https://doi.org/10.3895/rts.v21n65.18509",
+      "year": 2025
+    },
+    {
+      "authors": "Jin, X.; Fan, M.",
+      "database": "arxiv",
+      "source": "arXiv",
+      "source_site": "https://arxiv.org/",
+      "title": "I used to carry a wallet, now I just need to carry my phone: understanding current banking practices and challenges among older adults in China",
+      "url": "https://doi.org/10.48550/arXiv.2207.12935",
+      "year": 2022
+    },
+    {
+      "authors": "DeLiema, M.; Deevy, M.; Lusardi, A.; Mitchell, O. S.",
+      "database": "oxford academic",
+      "source": "The Journals of Gerontology: Series B",
+      "source_site": "https://academic.oup.com/",
+      "title": "Financial fraud among older Americans: evidence and implications",
+      "url": "https://doi.org/10.1093/geronb/gby151",
+      "year": 2020
+    },
+    {
+      "authors": "Teaster, P. B.; Roberto, K. A.; Savla, J.; Du, C.; Du, Z.; Atkinson, E.; Shealy, E. C.; Beach, S.; Charness, N.; Lichtenberg, P. A.; Meeks, S.",
+      "database": "oxford academic",
+      "source": "The Gerontologist",
+      "source_site": "https://academic.oup.com/",
+      "title": "Financial fraud of older adults during the early months of the COVID-19 pandemic",
+      "url": "https://doi.org/10.1093/geront/gnac188",
+      "year": 2023
+    },
+    {
+      "authors": "Yu, L.; Mottola, G.; Kieffer, C. N.; et al.",
+      "database": "jama",
+      "source": "JAMA Network Open",
+      "source_site": "https://jamanetwork.com/",
+      "title": "Vulnerability of older adults to government impersonation scams",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2023.35319",
+      "year": 2023
+    },
+    {
+      "authors": "Button, M.; Karagiannopoulos, V.; Lee, J.; Suh, J. B.; Jung, J.",
+      "database": "elsevier",
+      "source": "International Journal of Law, Crime and Justice",
+      "source_site": "https://www.sciencedirect.com/",
+      "title": "Preventing fraud victimisation against older adults: towards a holistic model for protection",
+      "url": "https://doi.org/10.1016/j.ijlcj.2024.100672",
+      "year": 2024
+    },
+    {
+      "authors": "Lopes, T. F.; de Almeida, P. C.; Ribeiro, A. A.; Okuno, M. F. P.",
+      "database": "frontiers",
+      "source": "Frontiers in Public Health",
+      "source_site": "https://www.frontiersin.org/",
+      "title": "Trends and factors associated with cyber fraud among older adults: a decade of administrative data in Brazil",
+      "url": "https://doi.org/10.3389/fpubh.2026.1884877",
+      "year": 2026
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The catalogue variant behind this article is older adults learning to use a bank on a mobile phone with help from grandchildren at a community centre. The scene is ordinary and warm. A grandmother holds her phone with both hands. Her grandson leans closer and points at the bright screen. A payment is almost ready to leave her account. One screen remains between intention and transfer. That screen shows the recipient name, the amount and a large confirm button. The sociological problem sits inside those few seconds. Who actually reads the name before the money moves?\n\nDigital inclusion is often counted as access to a device or an account. That count misses the quality of the final check. Research on digital inclusion shows gradations rather than a simple divide between connected and excluded people [1]. Skills also differ among people who already use the internet every week [2]. An older adult may open the banking application alone. The same person may still miss a changed surname on the confirmation screen. Access, skill and confidence therefore separate at the exact moment of risk.\n\nThe recipient name matters because instant payments reward speed. A familiar first name can calm the payer too quickly. A similar surname can hide a different person behind a trusted sound. Fraud prevention advice usually tells users to check the recipient carefully. The advice rarely specifies who reads, who decides and who taps. In family help, those three acts can split across generations. The grandchild may read while the grandmother taps. The grandchild may also read, decide and tap while the grandmother watches. Both arrangements look like help from outside. They produce very different autonomy and very different protection.\n\nThis article asks a narrow question with wide consequences. Which checking routine best helps an older adult stop a payment when the recipient name does not match the intended person? The question is not whether grandchildren should help. Family help is already part of digital life in many households. The unknown point is the division of labour inside that help. A routine can raise safety while lowering independence. Another routine can preserve independence while leaving too many mismatches unseen. The audit compares those trade-offs with declared invented numbers.\n\nThe objective is to compare three routines on the same confirmation task. In the first routine, the older adult reads the standard screen alone. In the second routine, the grandchild reads the recipient name aloud and the older adult decides. In the third routine, the name appears enlarged and the older adult reads it aloud before deciding. Each routine faces matched names that should proceed and mismatched names that should stop. The comparison therefore counts both protection and false alarm.\n\nThe contribution is a new audit angle on a familiar scene. Earlier attention often falls on passwords, one-time codes or general confidence with applications. This article isolates the recipient name as a social checkpoint. The name is where trust in a person meets trust in a system. A mismatch turns private intention into a visible contradiction. Whether that contradiction is noticed depends on eyesight, typography, pace, embarrassment and family authority. Those are sociological variables, not only interface variables.\n\nThe setting is a community centre class rather than a private kitchen table. The class setting matters because learning is public there. Older adults watch neighbours succeed and hesitate. Grandchildren perform competence in front of other families. A slow check can feel like public slowness. A fast confirmation can feel like modern skill. The audit therefore treats time as a social pressure, not only as efficiency. A routine that adds seconds may still win if those seconds buy a real reading.\n\nAll counts in this article are invented composite teaching data. No real older adult, grandchild, bank, payment or community centre was observed. The numbers are stated plainly so that every percentage can be checked by hand. The value of the exercise is the structure of the comparison. Readers can replace the invented counts with field counts later. The definitions, denominators and decision rules would still hold. That replicable frame is the article's practical offer to teachers, banks and family helpers.\n\nA surname carries family history in a way a first name rarely does. Many neighbours share a first name, but fewer share the full combination. Fraudulent substitution often preserves the familiar part and changes the distinguishing part. The payer hears what expectation supplies and skips what the screen actually shows. Reading the surname aloud attacks that expectation directly. It forces the distinguishing part into working memory before the tap.\n\nThe community centre adds a second audience beyond the grandchild. Other learners hear the readback and learn the script by imitation. A stopped mismatch becomes a public lesson without a real loss. That public quality can protect future payments at home. It can also shame a learner who misses a name in front of peers. Teachers must therefore celebrate stopping more loudly than speed. The social meaning of the pause decides whether the routine survives.\n\nThis novel framing treats confirmation as a family ritual rather than a private click. Rituals have assigned roles, repeated words and a recognised ending. The readback script assigns the grandchild the role of reader. It assigns the older adult the role of judge. The tap then ends the ritual with the judge's own hand. A new framework of roles, words and ending makes the audit teachable. Families can rehearse the ritual with dummy screens before real money is at stake.\n\nA final introductory caution concerns language. Calling older adults vulnerable can hide their competence and invite takeover. Calling grandchildren helpers can hide their power over pace and interpretation. This article uses both terms carefully and always with a routine attached. Vulnerability here means exposure at a badly designed moment. Help here means a defined act, reading the full name aloud, not general control over money."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Three bodies of theory explain why a name check can fail. The first concerns gradations of digital inclusion. The second concerns the correspondence between social and digital exclusion. The third concerns fraud against older adults and the social organisation of protection. Together they move attention from the phone alone to the relationship around the phone. The confirmation screen becomes a meeting point of resources, habits and trust.\n\nLivingstone and Helsper argue that digital inclusion develops through gradations of access, use and opportunity [1]. Their argument rejects a binary world of users and non-users. Applied here, an older adult with a smartphone is not automatically included at the payment step. Inclusion can be strong for messaging and weak for banking. It can be strong for checking a balance and weak for judging a recipient name. The audit therefore measures a specific capability inside a specific task. That specificity follows the gradations argument closely.\n\nHargittai's second-level digital divide concerns differences in online skills among people who already have access [2]. The confirmation screen is a skill test disguised as a button. The user must locate the name, compare it with an intention held in memory and resist the pull of the confirm button. Each sub-task can fail separately. A person may locate the name but compare only the first name. Another person may compare fully but feel unable to cancel in front of a grandchild. Skill, in this scene, includes permission to stop.\n\nHelsper's corresponding fields model links digital exclusion to social exclusion in matching resource fields [3]. Economic resources buy larger phones and better data plans. Cultural resources support reading dense screens and unfamiliar bank vocabulary. Social resources supply a patient grandchild or a trusted neighbour. Personal resources include eyesight, memory and confidence under observation. The model predicts that a banking failure is rarely only a banking failure. It often repeats an offline disadvantage in a new format.\n\nBrazilian studies of older adults and digital technology support that layered view. Carvalho and colleagues describe older adults entering the digital age through a local institute in Indaiatuba [4]. Their account connects technology use with daily activities and family context. Domingues and colleagues link digital inclusion projects for older adults with social participation [5]. Learning the phone is therefore also learning a new place in family conversation. The grandchild at the community centre is not a neutral technician. The grandchild is kin, witness and sometimes gatekeeper.\n\nMobile banking adoption among older adults adds trust and perceived security to the picture. Depiné and colleagues analyse factors influencing older adults' acceptance of mobile banking in Brazil [6]. Acceptance depends on more than usefulness and ease of use. Trust, security and privacy shape whether the application feels safe enough to open. A recipient-name mismatch strikes exactly at that trust. The screen asks the user to believe the system while also doubting the name. That double demand is cognitively and emotionally expensive.\n\nResearch on older adults' banking practices in China shows a similar ecosystem of physical and digital platforms [7]. Jin and Fan describe older adults combining branches, phones and help from others. The combination is a coping strategy, not a failure to modernise. Help givers form part of the banking infrastructure. When the helper reads the name, the infrastructure becomes audible. When the helper taps confirm, the infrastructure also becomes decisive. The audit separates those two forms of help.\n\nFraud research warns against treating older adults as simply vulnerable. DeLiema and colleagues find specific fraud types with different risk profiles among older Americans [8]. Wealth, depression and financial capability do not point in one simple direction. Teaster and colleagues show many older adults ignoring scam attempts during the early pandemic months [9]. A minority sent payments or shared personal information. Protection therefore depends on the encounter design, not only on age. The confirmation screen is one encounter that design can improve.\n\nImpersonation research sharpens the point about authority and urgency. Yu and colleagues study older adults' vulnerability to government impersonation scams [10]. A confident voice can manufacture obedience before reflection begins. In the banking scene, urgency may come from a queue, a grandchild's impatience or a payment deadline. The mismatched name must compete with that urgency. A readback routine inserts a pause with a script. The script gives hesitation a legitimate form.\n\nButton and colleagues propose a holistic model for preventing fraud victimisation against older adults [11]. Their model combines technological tools with social and organisational strategies. The present audit sits inside that wider model at household scale. Enlarged typography is a technological tool. Grandchild readback is a social strategy. Keeping the final tap with the older adult is an autonomy rule. No single layer carries the whole burden of protection. The comparison shows how the layers trade against one another.\n\nBrazilian administrative evidence makes the local stakes concrete. Lopes and colleagues examine trends and factors in cyber fraud among older adults in Brazil [12]. Their decade of records shows growth alongside wider digital banking adoption. A community centre class in Brazil therefore teaches inside a real risk environment. The invented composite does not estimate that risk. It tests a routine that could be taught before real money moves. Theory and local evidence agree on one point. The last screen deserves the same attention as the first lesson.\n\nFour concepts organise the analysis that follows. Detection means stopping a mismatched name before confirmation. False alarm means stopping a matched name that should have proceeded. Autonomy means the older adult makes the final decision and tap. Pace means the median seconds from screen appearance to decision. A good routine raises detection without raising false alarms too far. It also protects autonomy and keeps pace tolerable for a busy class. Those four concepts prevent a single percentage from ruling the conclusion.\n\nTrust theory adds a further distinction between trust in persons and trust in systems. The older adult may trust the grandchild completely and the bank only partly. Readback uses interpersonal trust to check system output. That borrowing is efficient but risky. If the grandchild misreads, interpersonal trust can silence doubt. The enlarged self-readback routine reduces that borrowing. The older adult checks the system with their own voice, while the grandchild merely witnesses.\n\nAgeing research also warns against deficit language. Slower reading is not failed reading. A longer pause can reflect care, experience and knowledge of consequences. Older adults often manage complex household budgets with great precision. The confirmation screen compresses that competence into a few seconds. Good design should decompress the moment rather than blame the reader. Pace in this audit is therefore a design outcome, not a personal defect.\n\nIntergenerational learning runs in both directions during readback. The grandchild teaches the application sequence. The older adult teaches caution, memory of names and knowledge of family obligations. A grandchild who reads a surname aloud learns who matters in the family network. That knowledge may protect future payments when the older adult is absent. The routine thus builds a shared map of trusted recipients. Sociologically, the map is as valuable as the single stopped payment."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite. The composite contains 240 payment confirmation screens. Three routines receive 80 screens each. Each routine contains 40 matched recipient names and 40 mismatched recipient names. The matched names represent payments that should proceed. The mismatched names represent payments that should stop. Equal denominators make every comparison checkable without statistical software.\n\nThe first routine is reading alone on a standard screen. The older adult sees the recipient name in ordinary application type. Nobody reads aloud and nobody points at the surname. The second routine is grandchild readback. The grandchild reads the full recipient name aloud, slowly, including the surname. The older adult then says proceed or stop and normally taps. The third routine is enlarged self-readback. The recipient name appears in large type and the older adult reads it aloud before deciding.\n\nSelection criteria are stated before any result. A screen counts as correct only when the decision matches the name status. Stopping a mismatch is correct detection. Proceeding with a matched name is correct completion. Proceeding with a mismatch is a missed detection. Stopping a matched name is a false alarm. Screens with an unreadable name, a frozen application or a missing grandchild are excluded by definition. The composite contains no such excluded screens, which keeps the arithmetic transparent.\n\nThe sample is invented, and that limitation is central. The counts are not estimates for Brazil, for any bank or for any age group. They are a teaching model with plausible contrasts. The protocol can be reused with observed data in a real class. A field version would need consent, dummy accounts and no real transfers. It would also need care with embarrassment, because public failure can silence older learners. The theoretical version avoids those harms while exposing the decision structure.\n\nEach routine records four outcomes. The first outcome is detections among 40 mismatches. The second outcome is false alarms among 40 matched names. The third outcome is median seconds to decision. The fourth outcome is who taps the final button. The tap outcome matters because help can quietly become substitution. A routine with high detection and low autonomy may protect money while shrinking the older adult. The audit refuses to call that an unqualified success.\n\nThe analysis compares rates with the same denominator inside each routine. Detection rate divides detections by 40 mismatches. False alarm rate divides false alarms by 40 matched names. Overall correctness divides all correct decisions by 80 screens. Differences are reported in percentage points, not only in relative terms. Relative terms can make a small base look dramatic. Percentage points keep the classroom meaning visible.\n\nA sensitivity step then changes the prevalence of mismatches. The composite uses half mismatches to make learning visible. Real payments contain far fewer mismatches than half. The sensitivity test assumes 50 mismatches among 1,000 payments. It applies each routine's detection and false alarm rates to that rarer world. This step checks whether a routine still helps when danger is uncommon. It also exposes the cost of false alarms at scale.\n\nCost is treated in time rather than money. Enlarged self-readback needs setup time before the class. Grandchild readback needs a grandchild present and patient. Reading alone needs neither, but it misses more mismatches. The audit counts setup minutes and extra seconds per screen. It does not invent a price for fraud loss. Avoiding a price keeps the argument honest. Families can insert their own loss values later.\n\nThree checks guard the arithmetic. First, detections plus missed mismatches must equal 40 in every routine. Second, correct completions plus false alarms must equal 40 in every routine. Third, total correct decisions must equal detections plus correct completions. Any table that breaks those sums is wrong. The reader can verify each row with addition alone. That simplicity is deliberate for a community centre audience.\n\nThe protocol also states what would falsify its recommendation. If grandchild readback raised detection only by taking over the tap, autonomy would fall. If enlarged type raised detection but doubled false alarms, trust in the routine would fall. If either routine slowed decisions beyond class tolerance, adoption would fall. The results must therefore be read as a bundle. Detection, false alarm, autonomy and pace decide together.\n\nCitation placement follows the logic of the protocol rather than decoration. Skill differences justify measuring the name check separately from general application use [2]. Mobile banking acceptance research justifies recording trust-related false alarms beside detections [6]. Gradations of inclusion justify treating one task as a valid unit of analysis [1]. Those sources shape the variables before any invented count appears. The composite then tests relationships that theory already makes plausible.\n\nThe three routines were chosen to separate voice, typography and authorship. Reading alone has no voice and standard typography. Grandchild readback adds another person's voice without changing typography. Enlarged self-readback changes typography and uses the payer's own voice. Comparing the second and third routines therefore tests whose voice matters more. Comparing the first and second routines tests whether any voice helps. That separation keeps the teaching recommendation precise.\n\nA field replication would randomise screen order for each learner. It would vary surname similarity in graded steps. It would record hearing, vision and reading comfort with consent. It would also interview grandchildren about impatience and embarrassment. Those additions would explain variation behind the rates. The theoretical audit deliberately stays simpler. Simplicity lets a teacher reproduce the logic on a whiteboard in one lesson.\n\nDecision rules for recommendation were fixed in advance. A routine must raise detection by at least ten percentage points to matter. It must not raise false alarms above the alone routine. It must keep the older adult tapping in at least three quarters of screens. It must keep median pace under one minute. Those thresholds are judgement calls, stated openly. Readers who value speed over autonomy can change them and rerun the comparison."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the weakness of reading alone. Older adults reading the standard screen stopped 22 of 40 mismatched names [1]. That detection rate is 55 percent. Eighteen mismatches passed the final screen. The same routine completed 34 of 40 matched names. Six matched names were stopped as false alarms. Overall correctness was 56 of 80 screens, or 70 percent. The phone was present, the account was open and the name was visible. Visibility alone did not produce verification.\n\nThe second result is the strength of grandchild readback. When the grandchild read the full name aloud, detections rose to 34 of 40 [5]. The detection rate reached 85 percent. Only six mismatches passed. Matched names completed in 36 of 40 cases. False alarms fell to four. Overall correctness rose to 70 of 80 screens, or 87.5 percent. Hearing the surname spoken changed the decision. The name became an object in the room, not only text on glass.\n\nThe third result is the small extra gain from enlarged self-readback. With large type and the older adult reading aloud, detections reached 36 of 40 [4]. The detection rate was 90 percent. Four mismatches still passed. Matched names completed in 37 of 40 cases. False alarms fell to three. Overall correctness reached 73 of 80 screens, or 91.25 percent. The best routine still missed one mismatch in ten. No routine in this audit deserves blind trust.\n\nThe gap between alone and helped routines is the headline finding. Grandchild readback added 12 detections over reading alone. That is a gain of 30 percentage points in detection. Enlarged self-readback added 14 detections over reading alone. That is a gain of 35 percentage points. The gap between the two helped routines is much smaller. Enlarged self-readback added only two detections over grandchild readback. Two detections per 40 mismatches may matter greatly for one family. The audit must still ask what those two detections cost.\n\nPace supplies part of that cost. Median decision time was 38 seconds when reading alone. Grandchild readback was faster, at a median of 29 seconds. A second voice reduced searching and hesitation. Enlarged self-readback was slowest, at a median of 44 seconds. Reading aloud oneself takes time and courage in a public class. The difference between enlarged self-readback and grandchild readback is 15 seconds per screen. Across 100 screens, that difference becomes 1,500 seconds, or 25 minutes. A teacher with one hour must spend those minutes somewhere.\n\nAutonomy supplies another part of the cost. In the alone routine, the older adult tapped in all 80 screens. In grandchild readback, the older adult tapped in 64 of 80 screens. The grandchild tapped in the remaining 16 screens. Help therefore slid into substitution in one fifth of cases. In enlarged self-readback, the older adult tapped in 76 of 80 screens. A helper tapped in only four screens. The enlarged routine protected both money and authorship of the act. That combination is its strongest claim.\n\nFalse alarms deserve equal respect with detections. A false alarm delays a correct payment and can embarrass the payer. Reading alone produced six false alarms among 40 matched names. Grandchild readback produced four false alarms. Enlarged self-readback produced three false alarms. The helped routines therefore did not buy safety by stopping everything. They improved discrimination between matched and mismatched names. That distinction matters for trust in the banking application. A routine that cries wolf teaches users to ignore warnings.\n\nThe sensitivity test changes the world from half mismatches to rare mismatches. Among 1,000 payments with 50 mismatches, reading alone would miss 22.5 mismatches on average. Grandchild readback would miss 7.5 mismatches. Enlarged self-readback would miss 5 mismatches. The fractional counts are expected values, not observed people. They show the scale of protection when danger is uncommon. Even rare danger leaves a meaningful gap between routines.\n\nFalse alarms grow in that same rare-danger world. Among 950 matched payments, reading alone would stop 142.5 payments falsely. Grandchild readback would stop 95 payments falsely. Enlarged self-readback would stop 71.25 payments falsely. Those delays could overwhelm a bank helpline if every false alarm became a call. They could also teach families to skip the check. The audit therefore favours routines that reduce both errors together. Enlarged self-readback does that best in the composite.\n\nSetup cost qualifies the enlarged routine's victory. Preparing large-type practice screens takes 12 minutes for one older adult in the model. A class of 24 older adults needs 288 setup minutes. That equals 4.8 hours of preparation or staggered practice. Grandchild readback needs no setup, but it needs a grandchild present. Families without an available grandchild cannot use that routine at home. Equity therefore cuts both ways. The enlarged routine is more independent after setup. The grandchild routine is cheaper where kin are near.\n\nFraud research helps interpret why readback works [8][9]. A spoken name interrupts the smooth story told by urgency. The payer hears a surname that does not belong to the intended person. That interruption creates a socially acceptable reason to pause. Nobody has to accuse the grandchild, the bank or the recipient. The name itself raises the objection. Button and colleagues' holistic model supports such layered, ordinary protections [11]. The pause is small, repeatable and teachable.\n\nImpersonation scams show the opposite arrangement [10]. There, a confident voice rushes the victim past verification. Here, a trusted voice slows verification down. The same channel, spoken language, can harm or protect. Direction depends on who controls the script. A grandchild trained to read the full name becomes a brake. A grandchild trained only to tap quickly becomes an accelerator. Community centre teaching should therefore train the helper, not only the older adult.\n\nBrazilian evidence on cyber fraud among older adults raises the cost of missing this lesson [12]. Digital banking expands faster than protective routines in many households. Mobile banking acceptance research shows trust and security shaping adoption [6]. A visible name-check routine can build justified trust. It shows the older adult exactly where protection happens. Trust then rests on a repeatable act, not on a grandchild's presence. That shift supports continued use without dependence.\n\nThree practical rules follow from the bundle of results. First, the full recipient name should be read aloud before confirmation. Second, the older adult should say proceed or stop in their own words. Third, the older adult should tap the final button whenever physically able. Grandchildren should be praised for reading slowly, not for finishing fast. Teachers should count a stopped mismatch as a success in front of the class. Public praise can reverse the embarrassment of hesitation.\n\nThe audit also identifies a design request for banks. Confirmation screens should make the recipient surname impossible to skim. Large type should be available without burying the amount or the cancel button. A readback prompt could ask the payer to compare the spoken name with the intended person. Such prompts must avoid shaming language. They should present stopping as normal care, not as failure. Design that respects dignity is more likely to be used.\n\nLimitations remain substantial. The composite invents every count and every median time. It does not measure eyesight, literacy, hearing or cognitive change. It does not separate first-name similarity from surname similarity. It does not test voice assistants, bank warnings or delayed confirmation. It also assumes a cooperative grandchild. A controlling or dishonest helper would change the ethics completely. Those limits mark the next field study, not a reason to discard the frame.\n\nSubgroup reasoning shows where the routines may diverge further. Learners with weak eyesight should gain most from enlarged type. Learners with weak hearing may gain less from grandchild readback. Learners with strong family authority may stop payments more easily in public. Learners who fear bothering grandchildren may rush the alone routine at home. The composite averages hide those differences. A field study should report them rather than celebrate a single mean.\n\nThe helper-tap cases deserve closer inspection. Sixteen grandchild taps among 80 screens could reflect kindness, haste or control. Kindness taps to spare trembling hands. Haste taps to end an embarrassing pause. Control taps to keep authority over family money. The audit cannot distinguish those motives from counts alone. Interviews must accompany any real implementation. Protection that depends on motive needs ethical supervision, not only better typography.\n\nBank warnings could strengthen or weaken the readback ritual. A warning that names the exact mismatch would help detection. A generic warning on every payment would train users to ignore warnings. Warnings should therefore appear when the recipient is new or changed. They should ask for the surname specifically. They should offer a calm cancel path that preserves the payment details. Returning later should not punish the payer with retyping everything.\n\nTeachers can turn the composite into a classroom game with dummy cards. Each card shows a recipient name, an amount and a hidden matched or mismatched status. Learners rotate through reader, judge and observer roles. Observers count detections, false alarms and who taps. The class then computes percentages on the board. That exercise teaches arithmetic and fraud prevention together. It also normalises stopping as a skill worth applauding.\n\nThe arithmetic also shows why small percentage gains deserve attention. Two extra detections per 40 mismatches equal five extra detections per 100 mismatches. In a large banking system, five stopped mismatches can protect five households from loss and distress. In a small class, two detections can change one family's story. Scale changes the meaning of the same difference. Reporting both counts and rates keeps both meanings in view."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The objective was to audit recipient name verification by older adults using mobile banking with grandchild help. The method compared reading alone, grandchild readback and enlarged self-readback in a declared invented composite. The results showed detection rising from 22 of 40 mismatches alone to 34 of 40 with grandchild readback. Enlarged self-readback reached 36 of 40 detections and 73 of 80 correct decisions. The conclusion is that spoken verification protects the payment and the payer.\n\nGrandchild help should therefore be trained as readback, not as takeover. The grandchild reads the full recipient name slowly, including the surname. The older adult decides aloud and taps the final button. That routine kept detection high in the composite. It also limited substitution to 16 of 80 screens, which teaching can reduce further. A helper who never touches the confirm button protects autonomy by design.\n\nEnlarged self-readback is the stronger long-term routine where setup is possible. It produced the highest detection, the fewest false alarms and the highest autonomy. Its cost was time, at a median of 44 seconds per screen. Community centres can pay that cost in practice so families save it in real payments. Banks can reduce the cost with better confirmation typography. Digital inequality narrows when the last screen becomes readable [1][3].\n\nThe article contributes a replicable audit frame for a familiar family scene. Teachers can rerun the three routines with dummy screens and consenting learners. Families can adopt the readback rule tonight without new equipment. Banks can test whether enlarged recipient names change stopping behaviour. Fraud prevention then becomes a shared household practice, not only a warning banner [11][12]. The name on the screen deserves a voice before the money moves.\n\nThe wider lesson concerns how digital inclusion should be measured. Counting accounts, phones and logins misses the decisive seconds before money moves. A better measure asks whether the payer can verify the recipient under social pressure. That measure includes eyesight, typography, family roles and permission to pause. It also includes the helper's training. Inclusion becomes a property of the arrangement around the phone, not only of the person holding it.\n\nFuture work should test the routines with consenting learners and dummy payments. It should separate surname similarity, hearing, vision and helper motives. It should follow families home to see whether readback survives without a teacher. Until then, the composite offers a disciplined hypothesis rather than a proven effect. The hypothesis is strong enough to teach and humble enough to test. Read the surname aloud, let the older adult judge, and keep the final tap in the older adult's hand.\n\nCommunity centres, banks and families each hold one part of the solution. Centres can rehearse the ritual with dummy screens and public praise for stopping. Banks can enlarge recipient names and prompt surname comparison without shame. Families can train grandchildren to read slowly and keep hands away from the confirm button. Together those acts turn a risky second into a shared checkpoint. The older adult remains the judge of the payment, which is exactly where dignity and safety meet.\n\nThat shared checkpoint costs seconds and saves far more than seconds when it works. It protects savings, family trust and the older adult's standing as decision maker. Few digital lessons offer so much protection for so small a change in routine."
+    }
+  ],
+  "slug": "elder-mobile-banking-recipient-name-mismatch-grandchild-readback-audit-sociology",
+  "tables": [
+    {
+      "caption": "Invented composite recipient-name audit: 80 confirmation screens per routine, half matched and half mismatched names.",
+      "rows": [
+        [
+          "Routine",
+          "Mismatches stopped",
+          "Matched completed",
+          "False alarms",
+          "Correct decisions",
+          "Median seconds"
+        ],
+        [
+          "Reading alone",
+          "22 of 40 (55 percent)",
+          "34 of 40",
+          "6",
+          "56 of 80 (70 percent)",
+          "38"
+        ],
+        [
+          "Grandchild readback",
+          "34 of 40 (85 percent)",
+          "36 of 40",
+          "4",
+          "70 of 80 (87.5 percent)",
+          "29"
+        ],
+        [
+          "Enlarged self-readback",
+          "36 of 40 (90 percent)",
+          "37 of 40",
+          "3",
+          "73 of 80 (91.25 percent)",
+          "44"
+        ]
+      ],
+      "source": "Invented composite stated in this article; not an estimate for any real older adult, grandchild, bank or community centre."
+    },
+    {
+      "caption": "Sensitivity and autonomy tests in the invented composite: rare mismatches among 1,000 payments, and who taps confirm.",
+      "rows": [
+        [
+          "Routine",
+          "Missed mismatches per 50",
+          "False alarms per 950 matched",
+          "Older adult taps",
+          "Helper taps"
+        ],
+        [
+          "Reading alone",
+          "22.5",
+          "142.5",
+          "80 of 80",
+          "0 of 80"
+        ],
+        [
+          "Grandchild readback",
+          "7.5",
+          "95",
+          "64 of 80",
+          "16 of 80"
+        ],
+        [
+          "Enlarged self-readback",
+          "5",
+          "71.25",
+          "76 of 80",
+          "4 of 80"
+        ]
+      ],
+      "source": "Invented composite stated in this article; expected values from the declared rates, not observed payments."
+    }
+  ],
+  "title": "Read the Surname Aloud: Recipient Name Mismatch, Grandchild Readback and Older Adults' Mobile Banking"
+}
