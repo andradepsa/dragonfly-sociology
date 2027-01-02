@@ -1,0 +1,309 @@
+{
+  "abstract": "The objective of this article is to examine who pays for, who may enter, and who governs a support point where app-based delivery riders rest, drink water, use a toilet, and charge phones at a petrol station. The method is a theoretical audit of a declared invented composite with one hundred and twenty riders, a monthly facility cost of four thousand eight hundred reais, and three regimes: rider cooperative funding, full platform funding with account-gated access, and co-funding with open access and rider-majority governance. The result shows that the facility costs about twelve cents of a real per delivery, that rider self-provision burdens riders with ninety-three point seven five percent of the cost and excludes eighteen riders, that platform funding excludes thirty-six riders and yields the highest cost per served rider, and that co-funding serves all one hundred and twenty riders at the lowest cost per served rider. The conclusion is that support points should be treated as urban work infrastructure, funded by a small shared per-delivery levy and municipal contribution, with open access independent of account standing and a published cost-transfer ledger.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the support point, petrol station, riders, platform, municipality and amounts are invented teaching constructions declared as such in the Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Monthly facility cost: 1800 space + 1200 cleaning + 400 water + 350 electricity + 300 consumables + 450 maintenance + 100 internet + 200 insurance/admin = 4800 reais",
+    "Visits per month: 120 riders x 22 days x 2 stops = 5280 visits; cost per visit 4800 / 5280 = 0.91 reais",
+    "Deliveries per month: 120 riders x 22 days x 15 deliveries = 39600; cost per delivery 4800 / 39600 = 0.121 reais",
+    "Cost per catchment rider: 4800 / 120 = 40 reais per month; rider receipts 15 x 22 x 8.50 = 2805 reais per month",
+    "Regime A burden: rider cash 3600 + rider unpaid labour 900 + station in kind 300 = 4800; rider share 4500 / 4800 = 93.75 percent",
+    "Regime A unpaid labour: 900 reais / 10 reais per hour = 90 hours per month, 0.75 hours per catchment rider",
+    "Regime B burden: platform 4800 = 100 percent; levy 4800 / 39600 = 0.121 reais per delivery",
+    "Regime C burden: platform 2400 (50 percent) + municipality 1440 (30 percent) + station 480 (10 percent) + riders 480 (10 percent) = 4800",
+    "Regime C platform levy: 2400 / 39600 = 0.061 reais per delivery; rider dues 480 / 120 = 4 reais per rider per month",
+    "Access: A 102/120 = 85 percent; B 84/120 = 70 percent; C 120/120 = 100 percent",
+    "Social cost per served rider: A 4800/102 = 47.06 reais; B 4800/84 = 57.14 reais; C 4800/120 = 40 reais",
+    "Time saved per served rider: (18 - 4) minutes x 2 stops x 22 days = 616 minutes = 10.27 hours per month",
+    "Time saved totals: A 102 x 10.27 = 1047 hours; B 84 x 10.27 = 862 hours; C 120 x 10.27 = 1232 hours per month",
+    "Capped platform offer: 0.05 reais x 39600 deliveries = 1980 reais = 41.25 percent of 4800; residual gap 2820 reais"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "platform work",
+    "delivery riders",
+    "support point",
+    "cost transfer",
+    "urban infrastructure",
+    "occupational health"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:15:27Z",
+  "references": [
+    {
+      "authors": "Bajwa, U.; Gastaldo, D.; Di Ruggiero, E.; Knorr, L.",
+      "database": "biomed central",
+      "source": "Globalization and Health",
+      "source_site": "https://doi.org/",
+      "title": "The health of workers in the global gig economy",
+      "url": "https://doi.org/10.1186/s12992-018-0444-8",
+      "year": 2018
+    },
+    {
+      "authors": "Schor, J. B.; Attwood-Charles, W.; Cansoy, M.; Ladegaard, I.; Wengronowitz, R.",
+      "database": "springer",
+      "source": "Theory and Society",
+      "source_site": "https://doi.org/",
+      "title": "Dependence and precarity in the platform economy",
+      "url": "https://doi.org/10.1007/s11186-020-09408-y",
+      "year": 2020
+    },
+    {
+      "authors": "Wood, A. J.; Graham, M.; Lehdonvirta, V.; Hjorth, I.",
+      "database": "sage journals",
+      "source": "Work, Employment and Society",
+      "source_site": "https://doi.org/",
+      "title": "Good Gig, Bad Gig: Autonomy and Algorithmic Control in the Global Gig Economy",
+      "url": "https://doi.org/10.1177/0950017018785616",
+      "year": 2019
+    },
+    {
+      "authors": "de Camargo, C. C.; de Lucca, S. R.",
+      "database": "europe pmc",
+      "source": "Revista Brasileira de Medicina do Trabalho",
+      "source_site": "https://doi.org/",
+      "title": "Delivery app workers: working conditions and resistance to the control of digital platforms",
+      "url": "https://doi.org/10.47626/1679-4435-2025-1493",
+      "year": 2025
+    },
+    {
+      "authors": "Vignola, E. F.; Baron, S.; Abreu Plasencia, E.; Hussein, M.; Cohen, N.",
+      "database": "europe pmc",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/",
+      "title": "Workers' Health under Algorithmic Management: Emerging Findings and Urgent Research Questions",
+      "url": "https://doi.org/10.3390/ijerph20021239",
+      "year": 2023
+    },
+    {
+      "authors": "Mbare, B.",
+      "database": "taylor francis",
+      "source": "International Journal of Qualitative Studies on Health and Well-being",
+      "source_site": "https://doi.org/",
+      "title": "Psychosocial work environment and mental wellbeing of food delivery platform workers in Helsinki, Finland: A qualitative study",
+      "url": "https://doi.org/10.1080/17482631.2023.2173336",
+      "year": 2023
+    },
+    {
+      "authors": "Siqueira, J. S.; Werneck, G. L.; Pena, P. G. L.; Fernandes, R. C. P.",
+      "database": "scielo",
+      "source": "Cadernos de Saude Publica",
+      "source_site": "https://doi.org/",
+      "title": "Delivery workers' subordinate work in delivery platform companies and street accidents: magnitude and associated factors",
+      "url": "https://doi.org/10.1590/0102-311xen204723",
+      "year": 2025
+    },
+    {
+      "authors": "Rodrigues, C. M. L.; Cruz, L. A. G.",
+      "database": "europe pmc",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/",
+      "title": "Climate-Related Heat Stress and Psychological Outcomes in Self-Employed Delivery Workers: Evidence from Brasília, Brazil",
+      "url": "https://doi.org/10.3390/ijerph22111666",
+      "year": 2025
+    },
+    {
+      "authors": "Lee, Y. M.; Kim, J. Y.; Yoo, H.; Kang, M. Y.",
+      "database": "europe pmc",
+      "source": "Industrial Health",
+      "source_site": "https://doi.org/",
+      "title": "Association of workplace toilet access with urinary tract symptoms and productivity loss among female workers",
+      "url": "https://doi.org/10.2486/indhealth.2024-0160",
+      "year": 2025
+    },
+    {
+      "authors": "Wang, Q.; Churchill, B.",
+      "database": "crossref",
+      "source": "Journal of Sociology",
+      "source_site": "https://doi.org/",
+      "title": "Risky business: How food-delivery platform riders understand and manage safety at work",
+      "url": "https://doi.org/10.1177/14407833241246571",
+      "year": 2024
+    },
+    {
+      "authors": "Boniardi, L.; Campo, L.; Prudenzi, S.; Fasano, L.; Natale, P.; Consonni, D.; Carugno, M.; Pesatori, A. C.; Fustinoni, S.",
+      "database": "europe pmc",
+      "source": "La Medicina del Lavoro",
+      "source_site": "https://doi.org/",
+      "title": "Occupational Safety and Health of Riders Working for Digital Food Delivery Platforms in the City of Milan, Italy",
+      "url": "https://doi.org/10.23749/mdl.v115i5.16278",
+      "year": 2024
+    },
+    {
+      "authors": "Margerison, C. E.; Joachim, G. E.; Michling, T. R.; Johnson, C. Y.",
+      "database": "wiley",
+      "source": "American Journal of Industrial Medicine",
+      "source_site": "https://doi.org/",
+      "title": "Platform-Mediated Gig Work and Health: A Scoping Review",
+      "url": "https://doi.org/10.1002/ajim.70007",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "At the edge of a petrol station forecourt in a large Brazilian city, behind the air pump and beside the car wash, there is a small roofed corner that does not appear in any delivery application. It has a bench, a tap with drinking water, eight power outlets, a microwave, a noticeboard, and a toilet whose door actually locks. Between the lunch peak and the dinner peak, motorcycle and bicycle couriers gather there to charge phones, refill bottles, eat food brought from home, use the toilet without buying anything, and wait for the next order in shade rather than on a kerb. The corner looks modest. Sociologically, it is not modest at all, because it supplies, in physical form, part of the workplace that platform delivery work officially does not have.\n\nA factory, an office, or a restaurant kitchen normally provides toilets, drinking water, rest space, electricity, and cleaning as part of the cost of employing people. App-based delivery dissolves that bundle. The platform coordinates the work, sets the fee, allocates the orders, monitors the route, and can deactivate the worker, yet the bodily maintenance that makes the work possible is treated as a private problem. Research on the health of workers in the global gig economy has long noted that this transfer of risk and cost to the worker is a defining feature of the model, not an accident of its early years [1]. The support point at the petrol station is where that transferred cost becomes visible, because somebody has to pay for the water, the electricity, the toilet paper, and the cleaning.\n\nThis article asks a deceptively simple question about that corner: who pays for it, who may enter it, and who decides its rules? The three questions are usually separated. Funding is treated as charity or corporate social responsibility, access as a practical matter of keys and opening hours, and governance as an internal detail of whoever runs the space. The argument developed here is that the three questions form a single distributive arrangement. A point paid for entirely by riders, a point paid for entirely by a platform, and a point co-funded by platform, municipality, station, and riders may contain identical benches and outlets, yet they are different institutions, because they distribute cost, exclusion, and voice differently.\n\nThe contribution of this article is a novel cost-transfer ledger for platform support infrastructure. The new framework records, for the same physical facility, three things that public debate usually keeps apart. The first ledger is monetary and temporal: cash contributions plus unpaid labour, valued explicitly, from each party that bears the cost. The second ledger is access: how many of the riders who would use the point are actually eligible under each funding rule. The third ledger is governance: who can change the rules, exclude a user, or close the space. The framework is applied to a declared invented composite, so that the arithmetic is fully checkable and no real station, platform, or rider group is described.\n\nDependence is the background condition that makes the ledger matter. Platform economy research distinguishes workers who use an application occasionally for supplementary income from workers who depend on it for rent and food, and shows that dependence, more than the technology itself, predicts precarity [2]. A dependent rider cannot treat a toilet, a charged phone, or thirty minutes of shade as optional comforts. The phone is the tool that receives the work, the body is the vehicle that performs it, and both require maintenance during the working day. When that maintenance has no recognised place, it happens in petrol station queues, in shopping centre corridors, in bushes and alleys, or it does not happen at all, with consequences for health and dignity.\n\nAutonomy is the other background condition, because platform work is publicly justified by freedom: no boss, no fixed shift, no workplace. Studies of autonomy and algorithmic control in the gig economy show that this freedom coexists with detailed digital direction of pace, route, and availability [3]. The support point sits exactly on that contradiction. It is a workplace facility for workers who are said to have no workplace, built by the workers themselves, on borrowed land, at the edge of a business that sells fuel. Whether it remains a mutual-aid corner, becomes a branded platform amenity, or is recognised as urban infrastructure depends on the funding and governance rule chosen for it.\n\nThree findings preview the analysis. First, the full monthly cost of the composite point, four thousand eight hundred reais, equals only about twelve cents of a real per delivery completed by its users, so the facility is cheap at the scale of the delivery system even though it is expensive at the scale of an individual rider. Second, the regime in which riders pay for everything excludes the fewest people but burdens precisely those with the least income, while the regime in which the platform pays for everything can exclude the most people if access is tied to an active account. Third, a co-funded regime with open access and rider-majority governance dominates the alternatives on cost per served rider, not because it is cheaper in total, but because it wastes none of the facility on exclusion."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Brazilian research on delivery application workers describes working conditions marked by long hours, income instability, exposure to traffic and weather, and continuous digital control, together with forms of resistance that range from collective stoppages to everyday mutual aid [4]. The support point belongs to that second register. It is resistance in the form of infrastructure: riders pooling resources to create the rest space that the organisation of their work denies them. Understanding it only as a welfare amenity misses its political content. The point is also where riders meet without an application mediating the encounter, compare fees and deactivations, learn which restaurants make them wait, and discover that individual problems are shared.\n\nThe sociology of platform work often begins with the algorithm, and for good reason. Algorithmic management allocates tasks, evaluates performance, and disciplines workers through ratings, acceptance rates, and opaque penalties, with documented consequences for workers' health [5]. Yet the algorithm governs only the informational layer of the job. Beneath it lies a physical layer of bladders, batteries, hunger, heat, and fatigue that no software update can abolish. A rider whose phone battery dies is invisible to the system. A rider who cannot find a toilet rations drinking water on a hot day. The physical layer is where the costs of the informational layer are paid, and it is systematically undercounted because it appears in no platform dashboard.\n\nPsychosocial research with food delivery platform workers shows that the work environment includes isolation, time pressure, customer conflict, and the absence of colleagues, all of which weigh on mental wellbeing [6]. The support point answers several of these at once. It converts waiting time, which the platform treats as free and therefore abundant, into social time among peers. That conversion has value beyond comfort. Information about dangerous addresses, roadworks, police operations, and fee changes circulates at the bench faster than through any official channel. A funding regime that ties access to a single platform's active accounts fragments that peer network along company lines, although the risks riders face do not respect those lines.\n\nRoad safety gives the argument its hardest edge. Brazilian evidence on delivery workers in platform companies links subordinate, tightly controlled work organisation to street accidents and their associated factors [7]. Fatigue, haste, and long exposure hours are not private lifestyle choices in this setting; they are outputs of a payment system that rewards completed deliveries and penalises pauses. A rest point cannot by itself reform that payment system. It can, however, change the price of a pause. Where stopping means losing a place in an informal queue, searching for a toilet, and watching a phone battery fall, riders postpone rest. Where stopping means shade, water, a socket, and colleagues, the same pause becomes feasible between peaks.\n\nHeat is the second hard edge, and it is growing. Research with self-employed delivery workers in a Brazilian capital associates climate-related heat stress with psychological outcomes, in a workforce that spends the working day outdoors, often in protective clothing, beside hot engines [8]. Shade and drinking water are therefore occupational health controls, not hospitality. In a conventional workplace, an employer who provided neither shade nor water to outdoor workers would face inspection and sanction. In platform delivery, the same absence is normalised by the fiction that the street is nobody's workplace. The support point partially corrects that fiction, and the ledger proposed here asks who is paying for the correction.\n\nToilet access deserves separate treatment because it is the facility riders mention first and planners mention last. Occupational health research associates restricted workplace toilet access with urinary symptoms and productivity loss, particularly among women workers [9]. For delivery riders, the problem is compounded by the geography of the job: restaurants may refuse entry, shopping centres may require consumption or uniform-free appearance, and petrol stations may reserve toilets for customers. Women riders, older riders, riders with medical conditions, and riders menstruating face the sharpest version of the constraint. A support point with a clean, lockable, free toilet is thus an equality measure inside the workforce, not merely a convenience for its average member.\n\nThree theoretical distinctions organise the rest of the article. The first is between the cost of a facility and the burden of a facility. The same four thousand eight hundred reais can be a trivial per-delivery levy, a noticeable share of a rider's monthly receipts, or a rounding error in a municipal budget, depending on who bears it. The second distinction is between provision and access. A facility that exists but excludes a third of its natural users provides less welfare than its budget suggests, and its cost per served person rises accordingly. The third distinction is between funding and control. Money usually arrives with conditions, and the conditions attached to platform funding, such as branding, account checks, and data collection, can transform a mutual-aid space into an instrument of workforce management.\n\nThese distinctions connect the support point to a wider sociological theme: the externalisation of the reproduction of labour. Every labour system must somehow feed, rest, clean, and repair the bodies that work in it. Industrial employment internalised much of that cost in canteens, toilets, sick pay, and rest breaks, however imperfectly. Platform delivery externalises it onto households, public space, small businesses such as petrol stations, and the riders themselves. The support point is a small, visible site where that externalisation can be measured in reais and hours, instead of remaining a general claim about precarity. Measurement matters because it converts a moral argument, which platforms can absorb with publicity, into an accounting argument, which they must answer with numbers.\n\nIt also matters who is recognised as a party to the account. In platform publicity, the relevant parties are the platform, the restaurant, and the customer, with the rider appearing as an independent entrepreneur who has chosen flexibility. In the ledger developed here, the parties include the municipality, whose streets and pavements host the waiting workforce; the petrol station, whose land, water, and electricity are consumed; and the riders as a collective, whose unpaid cleaning and organising labour keeps the facility running. The naming of these parties constitutes an analytical act in itself. Costs that are borne by unnamed parties are treated as free, and arrangements that depend on free inputs look more efficient than they are.\n\nWaiting time is the hidden subsidy that connects all of these themes. In conventional employment, waiting imposed by the organisation of work is generally paid, because the worker's time has been purchased for the shift. In platform delivery, waiting between orders is unpaid, although the rider must remain available, nearby, charged, and ready to move. The city therefore hosts a standing reserve of labour whose maintenance costs are borne privately. Pavements, petrol station forecourts, and the edges of shopping centres become the waiting rooms of the delivery system. Recognising the support point as infrastructure is, in part, recognising that this waiting is work, and that work requires a place [2][5]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite, designed so that every number can be checked by hand. The composite support point stands at a petrol station in a large Brazilian city and serves a catchment of one hundred and twenty riders who would use it regularly. It offers a toilet, drinking water, shade, benches, eight power outlets, a microwave, and a noticeboard. The scenario is invented, the riders are invented, and no real station, platform, municipality, or rider association was observed. The purpose of the invention is comparison of funding and governance mechanisms under identical demand, not estimation of any real facility.\n\nThe first step of the protocol defines the full monthly cost of the facility, because a ledger that omits items will flatter whichever regime hides them. Space contributed by the station is valued at one thousand eight hundred reais per month. Paid cleaning costs one thousand two hundred reais. Water and sewage cost four hundred reais, electricity three hundred and fifty, consumables such as toilet paper and soap three hundred, a maintenance reserve four hundred and fifty, internet one hundred, and insurance and administration two hundred. The total is four thousand eight hundred reais per month. Valuing the contributed space is essential, since a regime that treats land as free understates the station's subsidy and overstates its own efficiency.\n\nThe second step defines the user population and its work volume, using round assumptions stated before any result. Each of the one hundred and twenty riders works twenty-two days per month, completes fifteen deliveries per day, and stops at the point twice per day. The point therefore receives five thousand two hundred and eighty visits per month, and its users complete thirty-nine thousand six hundred deliveries per month. Average rider receipts are assumed to be eight reais and fifty cents per delivery, giving monthly receipts of two thousand eight hundred and five reais per rider. These are scenario assumptions, not measurements, and the sensitivity analysis later tests the conclusions against less favourable values.\n\nThe third step specifies three funding and governance regimes with explicit selection criteria. Regime A is a rider cooperative: riders fund the point through dues and unpaid labour, the station contributes a small in-kind share, and access is limited to dues-paying members. Regime B is platform funding: a single platform pays the full cost, brands the space, and limits access to riders with an active account on that platform in good standing. Regime C is co-funding with open access: the platform pays half, the municipality thirty percent, the station ten percent, and riders ten percent, while a governance board with a rider majority sets rules and access is open to any delivery rider regardless of application.\n\nThe data source for the audit is the stated composite itself, disciplined by published research on rider safety and occupational health. Studies of how food-delivery platform riders understand and manage safety at work inform the treatment of rest as a safety practice rather than idleness [10]. Occupational safety and health research on riders working for digital food delivery platforms informs the cost items included in the facility, particularly cleaning, water, and rest space [11]. The review of that literature also disciplines the access assumptions, since eligibility rules tied to accounts, ratings, or dues are a recurring mechanism by which nominally available support fails to reach the most exposed workers.\n\nThe analysis procedure compares the regimes on four criteria. The first criterion is burden: cash plus valued unpaid labour borne by each party, expressed in reais, as a share of the total, and per rider per month. The second criterion is access: how many of the one hundred and twenty catchment riders are eligible, and the resulting social cost per served rider. The third criterion is time: hours of detour and searching avoided by served riders, relative to a baseline in which each stop requires an eighteen-minute search for toilet, water, and charging instead of a four-minute stop at the point. The fourth criterion is governance: who can change rules, exclude users, or close the facility, and what conditions travel with the money.\n\nAssumed access outcomes are stated before results so that the reader can dispute them. Under Regime A, one hundred and two of one hundred and twenty riders pay dues and are members, while eighteen, assumed to be the lowest-earning and most intermittent riders, remain outside. Under Regime B, eighty-four riders hold an active account in good standing with the funding platform, while thirty-six are excluded because they work mainly for rival applications, were deactivated, or are between accounts. Under Regime C, all one hundred and twenty are eligible. Unpaid labour in Regime A is valued at ten reais per hour, so a nine-hundred-real share corresponds to ninety hours of cleaning and organising per month, or forty-five minutes per catchment rider.\n\nTwo further protocol choices deserve statement. First, the audit counts the full social cost of the facility as identical across regimes, four thousand eight hundred reais, so that differences in results come from burden, access, and governance rather than from assuming that one regime runs a better facility. Second, time saved is reported in hours without converting it into money, because a monetary conversion would require a wage assumption that understates the value of rest for riders whose alternative is unpaid waiting. Both choices are conservative. They deny the co-funded regime any credit for better maintenance or longer hours, and they deny every regime the rhetorical advantage of a large monetised benefit figure."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is the scale of the facility relative to the delivery system it supports. Four thousand eight hundred reais divided by five thousand two hundred and eighty visits gives a cost of about ninety-one cents of a real per visit. Divided by thirty-nine thousand six hundred deliveries, the cost is about twelve cents of a real per delivery. Divided by one hundred and twenty riders, it is forty reais per rider per month. The same facility is therefore simultaneously cheap, moderate, and expensive, depending on the denominator chosen. Public debate usually selects the denominator that suits the speaker. Platforms emphasise the total budget, riders feel the per-person dues, and nobody quotes the per-delivery figure, which is the denominator that matches how the system's revenue is actually generated.\n\nRegime A, the rider cooperative, shows what self-provision costs the people least able to pay. Riders contribute three thousand six hundred reais in cash dues, thirty reais per catchment rider, plus unpaid cleaning and organising labour valued at nine hundred reais. Their total burden is four thousand five hundred reais, ninety-three point seven five percent of the full cost, or thirty-seven reais and fifty cents per rider per month. The station contributes three hundred reais in kind, and the platform and municipality contribute nothing. Measured against assumed monthly receipts of two thousand eight hundred and five reais, the rider burden equals about one point three four percent of receipts. That share sounds small until it is remembered that receipts are gross, before fuel, maintenance, phone data, and the unpaid waiting time that the payment system does not recognise [2][4].\n\nAccess under Regime A reaches one hundred and two of one hundred and twenty riders, eighty-five percent of the catchment. The eighteen excluded riders are, by the stated assumption, the lowest-earning and most intermittent, which is the usual pattern when a welfare good is financed by flat dues: those who most need the facility are least able to prepay for it. The social cost per served rider rises to about forty-seven reais and six cents, because the same four thousand eight hundred reais of facility serves fewer people. The finding shows a familiar paradox of mutual aid under precarity. Self-organisation is real, dignified, and politically valuable, and it still reproduces exclusion at its boundary, because poverty is the condition it is trying to relieve.\n\nRegime B, full platform funding, reverses the burden and introduces a different exclusion. The platform pays all four thousand eight hundred reais, equivalent to a levy of about twelve cents per delivery completed by catchment riders, and riders pay nothing in cash or unpaid labour. On burden alone, this is the best regime for riders. On access, it is the worst. Only eighty-four of one hundred and twenty riders, seventy percent, hold an active account in good standing with the funding platform. Thirty-six riders are turned away from a toilet and a power outlet because of their contractual status with a company that does not employ them. The social cost per served rider rises to about fifty-seven reais and fourteen cents, the highest of the three regimes, although the platform's publicity would report the full budget as evidence of generosity.\n\nThe governance ledger explains why that exclusion is not a design error that better intentions would fix. A platform that funds a facility for its own riders gains three assets beyond welfare: a branded presence in the street, a reason for riders to remain attached to its application rather than rivals, and a new disciplinary lever, since access can be withdrawn when an account is suspended. Each asset depends on the boundary being enforced. Open access would dissolve the competitive and disciplinary value of the investment. Research on algorithmic control shows how platform power operates through exactly such conditional access to the means of working [3][5]. A support point governed on those terms extends the application's logic into physical space, so that even rest becomes a function of account standing.\n\nRegime C, co-funding with open access, distributes the burden across all parties that benefit from the delivery system. The platform pays two thousand four hundred reais, fifty percent, equivalent to about six cents per delivery. The municipality pays one thousand four hundred and forty reais, thirty percent, recognising that its streets host the waiting workforce and that public toilets and shade are urban infrastructure. The station contributes four hundred and eighty reais, ten percent, roughly the value of the space and utilities it already supplies informally. Riders pay four hundred and eighty reais in total, four reais per rider per month, a contribution small enough to preserve membership and voice without excluding the poorest. Access reaches all one hundred and twenty riders, and the social cost per served rider falls to forty reais, the lowest of the three regimes.\n\nThe time ledger reinforces the ordering. Without the point, each stop is assumed to require eighteen minutes of searching for a toilet, water, and charging; with the point, the stop takes four minutes. The saving is fourteen minutes per stop, twenty-eight minutes per day, and about ten point two seven hours per rider per month. Multiplied by served riders, Regime A saves about one thousand and forty-seven hours per month, Regime B about eight hundred and sixty-two hours, and Regime C about one thousand two hundred and thirty-two hours. The evidence demonstrates that exclusion is not only unjust but wasteful: the platform-funded regime spends the most money per served rider and buys the fewest saved hours, because a third of the natural users are kept outside the door.\n\nHealth effects follow the same pattern, although the composite does not pretend to measure them. A rider who can drink water freely, use a toilet without negotiation, sit in shade between peaks, and charge a phone without guarding it against theft is exposed to less heat stress, less urinary postponement, and less fatigue than a rider who cannot. The literature connecting heat, toilet access, and rider safety to health outcomes supports the direction of these effects [7][8][9]. What the ledger adds is the distributional point: health protection that depends on account standing protects the already attached and abandons the deactivated, the multi-application rider, and the newcomer, who are plausibly at highest risk. A scoping review of platform-mediated gig work and health similarly emphasises that protections tied to a single platform miss the structure of the work [12].\n\nSensitivity checks test whether the conclusions depend on favourable assumptions. Suppose the catchment is only sixty riders instead of one hundred and twenty, with the same facility cost. The cost per rider doubles to eighty reais, and the per-delivery levy doubles to about twenty-four cents, still small relative to delivery fees, while flat dues of thirty reais would cover only half the rider-cooperative budget and force either higher dues or a worse facility. Suppose instead that costs rise by twenty-five percent, to six thousand reais. The co-funded platform share rises to three thousand reais, about eight cents per delivery, and rider dues rise to five reais. The ordering of regimes is unchanged in both cases, because it is driven by access and burden shares, not by the exact total.\n\nSuppose, in the other direction, that a platform offers funding capped at five cents per delivery. At thirty-nine thousand six hundred deliveries, that cap raises one thousand nine hundred and eighty reais, forty-one point two five percent of the facility cost. The cap is therefore not a trivial contribution, but it leaves a gap of two thousand eight hundred and twenty reais that must fall on riders, the municipality, or the station. Naming the gap is the purpose of the ledger. Without it, a capped contribution can be publicised as full support, and the residual burden disappears into unpaid cleaning rotas and a station owner's goodwill. With it, negotiation can proceed over explicit shares, and each party's contribution can be compared with the benefit it draws from the delivery system.\n\nThree limitations bound the claims. First, the composite is invented, so its figures illustrate mechanisms and must not be quoted as measurements of any real support point. Second, the audit holds the facility constant across regimes, whereas real funding changes quality, opening hours, and maintenance in ways that could strengthen or weaken the conclusions. Third, the analysis treats the catchment as fixed, although a good support point may attract riders from neighbouring areas and change local waiting patterns. These limits argue for field audits that record, for real facilities, the full cost items, the bearer of each item, eligibility rules, actual users, and governance arrangements. At present, such facilities are usually described anecdotally, which allows every party to claim credit and none to be assigned cost [4][12].\n\nThe gender composition of the catchment, although not separated in the composite, would likely sharpen every result. Women riders face the toilet constraint in its sharpest form, greater safety concerns when waiting in isolated places after dark, and the same flat dues from often lower and more interrupted earnings [9]. A dues-financed point therefore risks excluding women disproportionately, while an account-gated point adds the threat that a complaint about harassment by a customer could endanger both income and access to rest space. Open access with rider-majority governance, lighting, a lockable toilet, and a published code of conduct is not an embellishment of Regime C. It is the part of the design that determines whether the facility serves the whole workforce or only its most secure segment.\n\nThere is also a question of recognition that arithmetic alone cannot settle. Riders who built a support point with their own money and labour may reasonably resist a co-funded regime that arrives with municipal forms, platform logos, and a governance board, if they experience it as appropriation of their achievement. The history of mutual aid contains many cases in which institutional funding converted a workers' space into an administered service and drained its political content [4][6]. Regime C is designed against that risk: rider dues remain, however small, the board has a rider majority, access does not depend on any application, and funding shares are published. Whether those safeguards suffice is a political question for each real facility, not a theorem of this audit.\n\nThe policy implication is compact. Treat rider support points as urban work infrastructure, not as charity. Publish a cost-transfer ledger for each facility, naming every bearer including unpaid labour and contributed space. Fund the facility through a small per-delivery levy shared across platforms, a municipal contribution, and a modest rider contribution that preserves voice. Make access open to any delivery rider, independent of account standing, because toilets, water, shade, and charging are health controls, not loyalty rewards. A delivery system that can move a meal across a city in thirty minutes can afford twelve cents per delivery to maintain the bodies that move it, and the ledger shows exactly where those cents currently come from [1][12].\n\nA multi-platform city complicates the levy without defeating it. Riders in the catchment work for several applications, sometimes in the same day, so no single platform can claim the whole benefit of a rested and charged workforce, and each has an incentive to let rivals pay. That free-rider problem is precisely why the levy should be shared and, if necessary, collected through a municipal rule rather than left to voluntary corporate programmes. The arithmetic remains small: six cents per delivery from platforms collectively in Regime C, divided among however many applications operate locally. What changes is the politics, because a shared levy converts a branding opportunity into a common obligation, and common obligations are harder to withdraw when publicity cycles move on [3][12].\n\nThe petrol station's incentives also deserve explicit treatment, because contributed space is the input most likely to be withdrawn. A station gains some custom from riders who buy fuel, food, and phone credit, and it gains a reputation among a workforce that passes daily. It also bears noise, litter, toilet wear, and the occasional conflict at the bench. In Regime A the station's three hundred reais of in-kind contribution is informal and revocable at will, so the cooperative's facility rests on goodwill. In Regime C the station's four hundred and eighty reais share is recognised in a written arrangement, which protects both sides: the station is compensated for a real cost, and riders gain security of tenure that mutual aid alone cannot guarantee."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The support point at the petrol station is a small facility with a large diagnostic value. It shows, in benches, outlets, and a lockable toilet, the physical workplace that platform delivery work requires and officially denies. This article has shown that the full cost of that workplace in the declared composite, four thousand eight hundred reais per month, equals about twelve cents per delivery, forty reais per rider, and ninety-one cents per visit. Which of those figures governs public debate determines whether the facility looks unaffordable, burdensome, or trivially cheap [1][2].\n\nThe three regimes distribute that cost very differently. Rider self-provision places ninety-three point seven five percent of the burden on riders and excludes the poorest eighteen of one hundred and twenty. Full platform funding removes the rider burden but, when access follows account standing, excludes thirty-six riders and produces the highest cost per served rider. Co-funding with open access shares the burden across platform, municipality, station, and riders, serves all one hundred and twenty, and buys the most saved time and health protection from the same facility [3][12].\n\nThe conclusion is that funding, access, and governance must be audited together. A support point is not adequately described by its budget, its opening hours, or its photograph in a corporate report. It is described by who pays, in cash and in unpaid labour; by who may enter, and who is turned away; and by who decides, when money arrives with conditions. The cost-transfer ledger proposed here makes those three questions answerable in public, for any facility, with arithmetic that riders themselves can check [4][5].\n\nFor researchers, the immediate task is to document real support points with the same care given to applications and algorithms: cost items, bearers, eligibility, users, and governance. For policymakers, the lesson is that a small per-delivery levy, shared across platforms and combined with municipal recognition of waiting space as infrastructure, can fund rest, water, toilets, and charging without tying them to account standing. The riders at the bench have already built the institution. The remaining question is whether the system that profits from their work will pay its share of maintaining it [7][8].\n\nNone of this requires romanticising the bench at the petrol station. Support points can be noisy, contested, and imperfectly maintained, and riders themselves disagree about rules, dues, and who belongs. The claim of this article is narrower and stronger: whatever rules a facility adopts, its costs are currently transferred to the parties least able to bear them and least visible in public accounts. Making the transfer visible, in reais, hours, eligibility counts, and governance rights, is the first step toward a delivery system that maintains the bodies it depends on [6][9]."
+    }
+  ],
+  "slug": "app-worker-support-point-platform-subsidy-cost-transfer-ledger-audit-sociology",
+  "tables": [
+    {
+      "caption": "Declared invented composite: monthly cost, burden bearers and access by funding regime. Values are stated assumptions for mechanism comparison, not observations of any real support point, station, platform or municipality.",
+      "rows": [
+        [
+          "Item",
+          "Regime A rider cooperative",
+          "Regime B platform funded",
+          "Regime C co-funded open access"
+        ],
+        [
+          "Full monthly cost (reais)",
+          "4800",
+          "4800",
+          "4800"
+        ],
+        [
+          "Rider cash contribution (reais)",
+          "3600",
+          "0",
+          "480"
+        ],
+        [
+          "Rider unpaid labour valued (reais)",
+          "900",
+          "0",
+          "0"
+        ],
+        [
+          "Platform contribution (reais)",
+          "0",
+          "4800",
+          "2400"
+        ],
+        [
+          "Municipality contribution (reais)",
+          "0",
+          "0",
+          "1440"
+        ],
+        [
+          "Station contribution (reais)",
+          "300",
+          "0",
+          "480"
+        ],
+        [
+          "Rider share of total burden",
+          "93.75 percent",
+          "0 percent",
+          "10 percent"
+        ],
+        [
+          "Platform levy per delivery (reais)",
+          "0",
+          "0.121",
+          "0.061"
+        ],
+        [
+          "Riders eligible of 120",
+          "102",
+          "84",
+          "120"
+        ],
+        [
+          "Social cost per served rider (reais)",
+          "47.06",
+          "57.14",
+          "40.00"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real facility record was observed."
+    },
+    {
+      "caption": "Time saved and governance under the stated assumptions. Time saved compares an eighteen-minute search for toilet, water and charging with a four-minute stop at the point.",
+      "rows": [
+        [
+          "Measure",
+          "Regime A rider cooperative",
+          "Regime B platform funded",
+          "Regime C co-funded open access"
+        ],
+        [
+          "Time saved per served rider (hours/month)",
+          "10.27",
+          "10.27",
+          "10.27"
+        ],
+        [
+          "Total time saved (hours/month)",
+          "1047",
+          "862",
+          "1232"
+        ],
+        [
+          "Access rule",
+          "Dues-paying members",
+          "Active account in good standing",
+          "Any delivery rider"
+        ],
+        [
+          "Riders excluded",
+          "18 lowest-earning",
+          "36 rival-app, deactivated or between accounts",
+          "0"
+        ],
+        [
+          "Who can close the facility",
+          "Cooperative and station",
+          "Platform",
+          "Board decision, rider majority"
+        ],
+        [
+          "Conditions travelling with money",
+          "Dues and cleaning rota",
+          "Branding, account checks, withdrawal on suspension",
+          "Published shares, open access, rider-majority board"
+        ],
+        [
+          "Main risk",
+          "Exclusion of the poorest",
+          "Rest tied to account standing",
+          "Institutional appropriation of mutual aid"
+        ]
+      ],
+      "source": "Author's arithmetic and mechanism comparison from the declared invented composite stated in the Approach; no real platform was observed."
+    }
+  ],
+  "title": "Who Pays for the Bench? Cost Transfer, Access and Governance at a Delivery Riders' Support Point"
+}
