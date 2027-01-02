@@ -1,0 +1,288 @@
+{
+  "abstract": "The objective of this article is to examine how the booking rule for scarce specialist telemedicine slots distributes access in a village four hundred kilometres from the hospital, when patients differ in clinical urgency, phone connectivity, and distance from the clinic desk. The method is a theoretical audit of a declared invented composite with one hundred and twenty referred patients, forty monthly video slots, three connectivity groups, and three allocation regimes: first-click online booking, nurse triage by urgency, and a hybrid urgency score with assisted booking. The result shows that first-click booking gives connected patients a success rate of fifty-eight point three percent against ten percent for patients without a reliable phone, serves only ten of thirty-six high-urgency patients, and consumes one hundred and thirty-seven point five hours of booking effort. The conclusion is that telemedicine equity depends less on the video link than on the queue rule, so slots should be allocated by urgency and waiting time, with assisted registration, a protected share for unconnected patients, and published monthly counts by urgency and connectivity group.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS202",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the village, clinic, hospital, patients and amounts are invented teaching constructions declared as such in the Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Monthly scarcity: 120 referred patients - 40 video slots = 80 patients waiting",
+    "Regime A success rates: connected 28/48 = 58.3 percent; shared phone 9/42 = 21.4 percent; no reliable phone 3/30 = 10 percent",
+    "Regime A equity ratio: 58.3 / 10 = 5.83 between highest and lowest connectivity groups",
+    "Regime C success rates: 15/48 = 31.3 percent; 14/42 = 33.3 percent; 11/30 = 36.7 percent; equity ratio 36.7 / 31.3 = 1.17",
+    "High-urgency coverage: A 10/36 = 27.8 percent; B 28/36 = 77.8 percent; C 24/36 = 66.7 percent",
+    "Hybrid score: urgency points (high 50, medium 30, low 10) + waiting points (1 per week, cap 20) + 10 if no reliable phone",
+    "Regime A booking effort: 48 x 20min + 42 x 45min + 30 x 3h = 16 + 31.5 + 90 = 137.5 hours per month",
+    "Regime C booking effort: 120 x 15min = 30 hours; saving 137.5 - 30 = 107.5 hours per month",
+    "Completed consultations: A 40 x 0.85 = 34; B 40 x 0.90 = 36; C 40 x 0.95 = 38",
+    "Completed high-urgency consultations: A 10 x 0.85 = 8.5; B 28 x 0.90 = 25.2; C 24 x 0.95 = 22.8",
+    "Travel avoided if all slots complete: 40 x 800 km = 32000 km per month; A to C completion gain 4 x 800 = 3200 km"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "telemedicine",
+    "rural health access",
+    "digital divide",
+    "waiting-list prioritisation",
+    "health equity",
+    "appointment booking"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:08:21Z",
+  "references": [
+    {
+      "authors": "Mishori, R.; Antono, B.",
+      "database": "europepmc",
+      "source": "Journal of Ambulatory Care Management",
+      "source_site": "https://doi.org/",
+      "title": "Telehealth, Rural America, and the Digital Divide",
+      "url": "https://doi.org/10.1097/jac.0000000000000348",
+      "year": 2020
+    },
+    {
+      "authors": "Crawford, A.; Serhal, E.",
+      "database": "europepmc",
+      "source": "Journal of Medical Internet Research",
+      "source_site": "https://doi.org/",
+      "title": "Digital Health Equity and COVID-19: The Innovation Curve Cannot Reinforce the Social Gradient of Health",
+      "url": "https://doi.org/10.2196/19361",
+      "year": 2020
+    },
+    {
+      "authors": "Larson, A. E.; Zahnd, W. E.; Davis, M. M.; Stange, K. C.; Yoon, J.; Heintzman, J. D.; Harvey, S. M.",
+      "database": "europepmc",
+      "source": "American Journal of Preventive Medicine",
+      "source_site": "https://doi.org/",
+      "title": "Before and During Pandemic Telemedicine Use: An Analysis of Rural and Urban Safety-Net Clinics",
+      "url": "https://doi.org/10.1016/j.amepre.2022.06.012",
+      "year": 2022
+    },
+    {
+      "authors": "Scudeller, P. G.; Pereira, A. J.; Cerri, G. G.; Jatene, F. B.; Bego, M.; Amaral, T. F.; Garcia, M. L.; Lamas, C. A.; Alvarenga, A. M.; Gutierrez, M. A.; Cobello Junior, V.; de Carvalho, C. R. R.",
+      "database": "europepmc",
+      "source": "Telemedicine Reports",
+      "source_site": "https://doi.org/",
+      "title": "Telemedicine in Brazil: Teleconsultations at the Largest University Hospital in the Country",
+      "url": "https://doi.org/10.1089/tmr.2023.0012",
+      "year": 2023
+    },
+    {
+      "authors": "Rathnayake, D.; Clarke, M.; Jayasinghe, V.",
+      "database": "europepmc",
+      "source": "PLOS ONE",
+      "source_site": "https://doi.org/",
+      "title": "Patient prioritisation methods to shorten waiting times for elective surgery: A systematic review of how to improve access to surgery",
+      "url": "https://doi.org/10.1371/journal.pone.0256578",
+      "year": 2021
+    },
+    {
+      "authors": "Sæther, S. M. M.; Heggestad, T.; Heimdal, J. H.; Myrtveit, M.",
+      "database": "europepmc",
+      "source": "International Journal of Health Policy and Management",
+      "source_site": "https://doi.org/",
+      "title": "Long Waiting Times for Elective Hospital Care - Breaking the Vicious Circle by Abandoning Prioritisation",
+      "url": "https://doi.org/10.15171/ijhpm.2019.84",
+      "year": 2020
+    },
+    {
+      "authors": "Lyles, C. R.; Nguyen, O. K.; Khoong, E. C.; Aguilera, A.; Sarkar, U.",
+      "database": "europepmc",
+      "source": "Annual Review of Public Health",
+      "source_site": "https://doi.org/",
+      "title": "Multilevel Determinants of Digital Health Equity: A Literature Synthesis to Advance the Field",
+      "url": "https://doi.org/10.1146/annurev-publhealth-071521-023913",
+      "year": 2023
+    },
+    {
+      "authors": "Rodriguez, J. A.; Lyles, C. R.",
+      "database": "europepmc",
+      "source": "npj Digital Medicine",
+      "source_site": "https://doi.org/",
+      "title": "Strengthening digital health equity by balancing techno-optimism and techno-skepticism through implementation science",
+      "url": "https://doi.org/10.1038/s41746-023-00954-0",
+      "year": 2023
+    },
+    {
+      "authors": "Pullyblank, K.; Krupa, N.; Scribani, M.; Chapman, A.; Kern, M.; Brunner, W.",
+      "database": "europepmc",
+      "source": "Frontiers in Digital Health",
+      "source_site": "https://doi.org/",
+      "title": "Examining differences in time to appointment and no-show rates between rural telehealth users and non-users",
+      "url": "https://doi.org/10.3389/fdgth.2024.1264893",
+      "year": 2024
+    },
+    {
+      "authors": "Haggerty, T.; Stephens, H. M.; Peckens, S. A.; Bodkins, E.; Cary, M.; Dino, G. A.; Sedney, C. L.",
+      "database": "europepmc",
+      "source": "Journal of the American Board of Family Medicine",
+      "source_site": "https://doi.org/",
+      "title": "Telemedicine versus in-Person Primary Care: Impact on Visit Completion Rate in a Rural Appalachian Population",
+      "url": "https://doi.org/10.3122/jabfm.2022.03.210518",
+      "year": 2022
+    },
+    {
+      "authors": "Alford-Teaster, J.; Wang, F.; Moen, E. L.; Cowan, L.; Smith, R. E.; Tosteson, A. N. A.; Onega, T.",
+      "database": "europepmc",
+      "source": "Telemedicine and e-Health",
+      "source_site": "https://doi.org/",
+      "title": "Broadband Data Forensics: Spatiotemporal Variations of the Download/Upload Speed Metric Commonly Used to Evaluate Potential Telehealth Accessibility",
+      "url": "https://doi.org/10.1089/tmj.2023.0320",
+      "year": 2024
+    },
+    {
+      "authors": "Doshmangir, L.; Pourasghar, F.; Sharghi, R.; Rezapour, R.; Gordeev, V. S.",
+      "database": "europepmc",
+      "source": "BMC Public Health",
+      "source_site": "https://doi.org/",
+      "title": "Developing a prioritisation framework for patients in need of coronary artery angiography",
+      "url": "https://doi.org/10.1186/s12889-021-12088-7",
+      "year": 2021
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A specialist appears on a screen in the village clinic, four hundred kilometres from the hospital where that specialist sits. The journey that once took a full day by bus, with a companion, food bought on the road, and a night away from home, is replaced by a video call of twenty minutes. This is the visible miracle of telemedicine, and it is real enough as a possibility. The less visible question begins earlier, in the days before the screen lights up. Forty video slots are offered each month, and one hundred and twenty referred patients want one. Somebody, or some rule, decides which forty names are called and which eighty wait. That decision is the subject of this article.\n\nIn the arrangement examined here, booking opens online at eight o'clock on a Monday morning, and slots go to whoever completes the form first. The rule sounds neutral, even democratic, because the same screen is in principle open to everyone. In practice the screen is not equally open. A patient with a charged smartphone, a data plan, and signal at home clicks within minutes. A patient who shares one phone with three relatives must negotiate for the handset and hope the battery lasts. A patient with no reliable phone must walk or ride to the clinic desk and ask a busy clerk to try on a shared computer. Research on rural telehealth has long warned that connectivity, devices, and digital confidence are unevenly distributed, so a digital doorway can reproduce the geography it was meant to abolish [1].\n\nThe sociological problem is therefore not whether telemedicine works as a clinical channel. It is whether the queue in front of the channel quietly converts social advantage into clinical priority. A first-click rule rewards speed, and speed is produced by income, schooling, signal coverage, free time at eight in the morning, and help from younger relatives. None of these is a medical reason to see a specialist sooner. Yet under first-click booking they function exactly as if they were, because the slot does not ask why one patient arrived at the form before another. Digital health equity scholarship makes the same point at system level: a new technology layered onto an unequal social gradient tends to widen that gradient unless equity is designed into the rules of access [2].\n\nThis article makes a novel contribution by treating the booking rule itself as the object of audit, rather than the consultation, the platform, or patient satisfaction after the visit. The new framework proposed here is a three-ledger queue audit. The first ledger counts who obtains a slot, separated by connectivity group. The second ledger counts clinical urgency served and unserved, so that a full schedule is not mistaken for a well-allocated one. The third ledger counts the time and travel patients spend merely trying to book, including failed attempts that leave no record in the system. Together the three ledgers show what a simple count of completed video calls hides.\n\nThe setting is a declared invented composite, built for mechanism comparison and not presented as an observation of any real village, clinic, hospital, or platform. Its numbers are stated assumptions, chosen to be round, checkable, and unfavourable to no regime in advance. The same one hundred and twenty patients, the same forty slots, and the same urgency mix are passed through three allocation rules. Only the rule changes. That discipline matters, because debates about telemedicine often compare a connected pilot village with an unconnected past, and credit the technology with gains that belong to extra staff, extra slots, or a temporary project team.\n\nThree questions organise the analysis. First, how large is the access gap between connectivity groups when booking is a race, and how much of that gap survives under triage? Second, what happens to high-urgency patients under each rule, given that urgency and connectivity are independent in the composite? Third, what does each rule cost patients in booking time, repeated attempts, and lost queue memory, where a failed month simply resets the race? The answers are arithmetic, but the stakes are sociological: waiting is a form of rationing, and every rationing rule contains a theory of who deserves to be seen first, whether or not that theory is ever stated aloud [1][2].\n\nThe argument that follows is deliberately narrow. It does not ask whether telemedicine should exist, whether specialists should travel instead, or whether the village deserves a resident doctor, although all three questions matter. It asks only how forty scarce slots should be shared among one hundred and twenty referred neighbours, and what each sharing rule quietly does to urgency, effort, and trust. Narrowness is a virtue here, because the booking rule is the one part of the system that a clinic manager can change next month, without waiting for a new hospital, a new satellite, or a new budget line [2]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Telemedicine is usually justified by distance. Where specialists concentrate in large cities, patients in remote settlements face travel costs that delay diagnosis, interrupt follow-up, and turn a short consultation into an expedition. Video consultation promises to move the specialist's attention instead of the patient's body. Evidence from rural and urban safety-net clinics shows that telemedicine use can grow quickly when services reorganise around it, although the pattern of growth differs between rural and urban settings [3]. Growth in total volume, however, says nothing about distribution within the village. A service can double its video calls while still serving the best-connected third of the waiting population first, month after month.\n\nBrazilian experience with large-scale teleconsultation shows that the organisational machinery matters as much as the camera and the link [4]. Referral pathways, scheduling routines, professional roles, and records decide whether a remote consultation becomes part of care or an isolated event. The booking rule belongs to that machinery. It is easy to overlook because it looks administrative, a mere calendar function. In sociological terms it is a gatekeeping institution: it sorts a population into the seen and the unseen, and it does so before any clinician has exercised judgement about need. When the gate is a timed online form, the sorting criterion is digital readiness, whatever the official intention may be.\n\nThe digital divide is not a single gap but a stack of them. There is the gap of infrastructure, where signal and broadband simply do not reach. There is the gap of devices, where one handset serves a household and its battery competes with every other need. There is the gap of skills and confidence, where forms, passwords, and error messages defeat patients who manage complex lives with great competence in other domains. And there is the gap of time, where booking opens during working hours for people whose work cannot pause. Rural telehealth literature treats these layers as the central equity risk of remote care, not as a footnote to it [1]. A first-click rule activates every layer at once and then records the outcome as if it were demand.\n\nWaiting-list research offers a contrasting tradition. In elective care, explicit prioritisation by clinical need, waiting time, and expected benefit is a long-standing, if contested, practice [5]. Scoring tools try to make the rationing rule visible so that it can be debated, audited, and appealed. The alternative is not the absence of rationing. The alternative is rationing by persistence, by proximity, by connections, or by click speed, none of which announces itself as a criterion. Studies of long waiting times also warn that prioritisation can degenerate when categories inflate and everyone is labelled urgent, which is why any score needs caps, review, and honest publication of outcomes [6].\n\nDigital health equity frameworks add that access is multilevel, shaped by individual resources, household arrangements, community infrastructure, and institutional design at the same time [7]. That multilevel view fits the village queue exactly. The patient's phone is an individual resource, the shared handset is a household arrangement, the signal map is community infrastructure, and the Monday eight o'clock opening is institutional design. Changing only one level, for example by lending tablets, leaves the other three intact. Changing the allocation rule, by contrast, can neutralise several levels at once, because a patient who is registered once by a nurse no longer needs to win a monthly race against better-equipped neighbours.\n\nThere is also a sociology of the queue itself. Queues are moral objects: people judge them by whether the order feels explainable. First-come-first-served carries a strong everyday legitimacy because it looks like equality of opportunity. But that legitimacy depends on everyone being able to arrive at the starting line at the same moment, with the same equipment. Where arrival capacity is unequal, first-come-first-served is better described as first-equipped-first-served. The distinction is not rhetorical. It determines whether a patient who fails for six consecutive months interprets the failure as bad luck, personal inadequacy, or a system that was never built for her circumstances, and each interpretation has different consequences for trust in the clinic [2][7].\n\nFinally, scarcity must be named plainly. Forty slots for one hundred and twenty referred patients means that two of every three patients wait, under every regime examined here. No booking rule manufactures specialists. What a rule can do is decide whether the waiting falls on the least urgent, the least connected, or the least persistent, and whether those who wait keep their place or start again. An honest telemedicine programme therefore reports not only completed consultations but also the composition of the unserved. That reporting habit is the bridge between the theory in this section and the audit that follows [5][6].\n\nA further theoretical distinction separates access to a service from access to the competition for that service. Much telemedicine evaluation begins at the consultation door: patients who reached the video call report satisfaction, travel saved, and time saved. The eighty patients who never reached the door are absent from the sample, so the evaluation inherits the selection that the booking rule performed. This is a familiar sociological trap, in which the visible population is the product of an invisible filter. Counting only completed consultations is like judging a school by the examination results of pupils who were admitted, without asking who was turned away at the gate and why [3][7].\n\nThe filter also has a temporal politics. Opening booking at a fixed morning hour privileges patients whose work is flexible, whose employer allows a phone, or whose household contains a person free at that moment. Agricultural labour, domestic work, and informal trade rarely offer such flexibility, and they are concentrated among poorer patients. A rule that appears to treat everyone identically at eight o'clock therefore interacts with the structure of the working day. Institutional design choices that look like mere scheduling convenience, such as the opening hour, the length of the booking window, and the channel through which confirmation arrives, are distributive choices in disguise [1][8].\n\nDistance itself is also socially distributed, which the four hundred kilometre figure can conceal. For a household with a car, savings, and a relative in the city, the hospital journey is expensive but feasible. For a household dependent on irregular buses and daily wages, the same journey can mean debt, lost work, and children left with neighbours. Telemedicine's promise is greatest for the second household, and that household is also the least likely to own the phone, data plan, and quiet room that first-click booking presupposes. The technology and the need are inversely matched, and only the allocation rule can correct the mismatch instead of amplifying it [1][4]. Appointment research in rural telehealth, which separates time to appointment from attendance, shows that entry into the schedule and completion of the visit are distinct margins of access [9]. A queue rule can therefore fail twice: once by allocating slots to the best connected, and again by losing booked slots to avoidable absence."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite, designed so that every number can be checked by hand. The composite village lies four hundred kilometres from the hospital, so a return journey for an in-person specialist visit covers eight hundred kilometres. Each month, one hundred and twenty patients are referred for specialist review and forty video slots are available. The scenario is invented, the patients are invented, and no real clinic, platform, or household was observed. The purpose of the invention is comparison of mechanisms under identical demand, not estimation of any real service.\n\nThe first step of the protocol defines the patient sample by connectivity, because connectivity is the resource that a first-click rule silently prices. Forty-eight patients, forty percent, have their own smartphone and usable signal at home. Forty-two patients, thirty-five percent, share a phone or have intermittent signal. Thirty patients, twenty-five percent, have no reliable phone and depend on the clinic desk. The second step defines clinical urgency independently of connectivity: thirty-six patients are high urgency, forty-eight are medium, and thirty-six are low. Independence is a deliberate, conservative assumption, since in many real settings poverty, distance, and late presentation would make urgency and disconnection positively associated, which would worsen the first-click results.\n\nThe third step specifies three allocation regimes with explicit selection criteria. Regime A is first-click online booking: the form opens at a fixed hour and slots go in order of completed submission, with no memory of previous failed attempts. Regime B is nurse triage: a nurse ranks the referral list by urgency first and waiting time second, and books from the top. Regime C is a hybrid score with assisted booking: each patient is registered once, by phone, at the clinic, or through a community health worker, and slots are allocated by a published score. The score gives fifty points for high urgency, thirty for medium, and ten for low, plus one point per week waited up to a cap of twenty, plus ten points for patients without a reliable phone.\n\nThe data source for the audit is the stated composite itself, together with published research used to discipline the assumptions. Implementation research on digital health equity warns against both techno-optimism and techno-skepticism, and that balance is adopted here: the video consultation is treated as valuable, and the queue rule is treated as the variable that decides who receives that value [8]. Appointment research in rural telehealth, comparing time to appointment and no-show rates between users and non-users, informs the treatment of wasted slots, because a booked slot that ends in absence is a slot denied to the waiting list [9].\n\nThe analysis procedure compares the regimes on four criteria. The first criterion is the slot success rate within each connectivity group, and the ratio between the highest and lowest group rates. The second criterion is urgency coverage: how many high-urgency patients are served, and how many remain unserved while lower-urgency patients take slots. The third criterion is booking effort, measured in patient hours spent attempting to book, including failed attempts and travel to the clinic desk. The fourth criterion is completed consultations after assumed no-show rates, since allocation quality is wasted if confirmation and reminders fail.\n\nAssumed outcomes are stated before results so that the reader can dispute them. Under Regime A, connected patients take twenty-eight of forty slots, shared-phone patients take nine, and unconnected patients take three, while urgency served is ten high, sixteen medium, and fourteen low. Under Regime B, slots divide sixteen, fourteen, and ten across connectivity groups, and urgency served is twenty-eight high, nine medium, and three low. Under Regime C, slots divide fifteen, fourteen, and eleven, and urgency served is twenty-four high, twelve medium, and four low. These splits are assumptions that encode each rule's logic, not measurements, and the review of sensitivity cases later tests how much the conclusions depend on them.\n\nBooking effort assumptions are equally explicit. In Regime A, a connected patient spends twenty minutes on the form, a shared-phone patient spends forty-five minutes negotiating the handset and retrying, and an unconnected patient spends three hours travelling to the clinic, waiting at the desk, and returning. In Regime C, every patient spends fifteen minutes once on assisted registration, and the registration persists across months. No-show assumptions are fifteen percent in Regime A, ten percent in Regime B, and five percent in Regime C, reflecting confirmation by the nurse or community worker in the latter regimes. Each assumption can be varied, and the direction of each finding is examined against less favourable values in the discussion [8][9].\n\nTwo further protocol choices deserve statement. First, the audit treats a slot obtained by a low-urgency patient while a high-urgency patient waits as a misallocation only in the comparative sense, not as a clinical error by any individual. Low-urgency care has value, and some of it prevents later deterioration. The comparison simply asks which rule places the same forty slots where need is greatest, under the urgency definitions the service itself supplied. Second, booking effort is counted in patient hours without converting those hours into money. A monetary conversion would require a wage assumption that understates the time of unpaid carers and older patients, precisely the groups the audit is designed to make visible [7][9].\n\nReproducibility is part of the design. Every input is a round number stated in this section, every outcome split is declared before the results, and every derived figure in the discussion can be recomputed from those inputs with the equations supplied. A reader who distrusts a particular assumption, for example the fifteen percent no-show rate under first-click booking, can substitute a preferred value and observe whether the ordering of the regimes changes. The audit is therefore an invitation to dispute assumptions in public, rather than a claim that the invented village resembles any particular real settlement in its proportions [8]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result concerns who obtains a slot at all. Under first-click booking, twenty-eight of forty-eight connected patients succeed, a rate of fifty-eight point three percent. Nine of forty-two shared-phone patients succeed, a rate of twenty-one point four percent. Three of thirty unconnected patients succeed, a rate of ten percent. The ratio between the highest and lowest group rates is therefore five point eight three to one. Nothing in the referral letter justifies that ratio. It is produced entirely by the interaction of a timed form with unequal equipment, signal, and free time. The finding shows that a neutral-looking interface can operate as a strongly selective institution [1][2].\n\nUnder nurse triage, the connectivity split is sixteen, fourteen, and ten, giving each group a success rate of thirty-three point three percent. The equality is exact in the composite because urgency was assumed independent of connectivity, and it should be read as the benchmark that a need-based rule approaches, not as a promise. Under the hybrid score, the split is fifteen, fourteen, and eleven, giving rates of thirty-one point three, thirty-three point three, and thirty-six point seven percent. The highest-to-lowest ratio falls to one point one seven. The evidence demonstrates that the access gap is a property of the rule, not of the patients, since the same population produces a ratio of five point eight three under one rule and near parity under another.\n\nThe second result concerns clinical urgency, which is where first-click booking fails most seriously. Only ten of thirty-six high-urgency patients obtain a slot, a coverage rate of twenty-seven point eight percent, while fourteen low-urgency patients are seen. Twenty-six high-urgency patients wait another month, some of them presumably deteriorating, while the schedule appears full and productive in every monthly report. A manager reading only completed consultations would see forty video calls and declare the programme a success. The urgency ledger shows a different service: one in which the scarcest resource, specialist attention, is allocated almost inversely to need at the top of the distribution.\n\nNurse triage serves twenty-eight of thirty-six high-urgency patients, a coverage rate of seventy-seven point eight percent, with nine medium and three low patients completing the schedule. The hybrid serves twenty-four high, twelve medium, and four low, a high-urgency coverage of sixty-six point seven percent. The hybrid deliberately sacrifices four high-urgency slots relative to pure triage, and the reason must be stated honestly. Pure triage can starve low-urgency patients indefinitely, because new high-urgency referrals arrive every month and always jump the queue. Waiting-list research recognises this starvation problem and the category inflation it provokes, as clinicians learn to label patients urgent to protect them from permanent deferral [5][6]. The waiting-time points in the hybrid score are the counterweight: a low-urgency patient who has waited twenty weeks accumulates enough points to be seen, so deferral is long but not endless.\n\nThe third result concerns booking effort, the ledger that no information system records. In Regime A, forty-eight connected patients spend twenty minutes each, totalling sixteen hours. Forty-two shared-phone patients spend forty-five minutes each, totalling thirty-one point five hours. Thirty unconnected patients spend three hours each, totalling ninety hours. The village therefore spends one hundred and thirty-seven point five hours every month merely attempting to book forty slots, and eighty of those attempts fail. The unconnected group, which obtains only three slots, supplies sixty-five percent of the total booking effort. Effort and reward are inversely related, which is the signature of a regressive rationing system.\n\nIn Regime C, assisted registration costs each of the one hundred and twenty patients fifteen minutes once, totalling thirty hours, and the registration persists while the patient waits. The saving relative to Regime A is one hundred and seven point five hours per month, or roughly thirteen working days of patient time. That time returns to farming, caring, schooling, and rest. The result also has a dignity dimension that arithmetic understates. A monthly public failure at the clinic desk, in front of neighbours, teaches unconnected patients that the service is not for them. A single registration, followed by being called when their turn arrives, teaches the opposite lesson. Visit-completion research in rural populations shows that how patients enter a service shapes whether they complete care within it, so the entry experience is clinically relevant, not merely courteous [10].\n\nThe fourth result concerns completed consultations after no-shows. With an assumed fifteen percent no-show rate, Regime A completes thirty-four of forty booked slots, and six specialist appointments evaporate while eighty patients wait. Regime B, at ten percent, completes thirty-six. Regime C, at five percent, completes thirty-eight, because confirmation travels through the nurse or community worker rather than through a notification on a phone the patient may not hold. Expected completed high-urgency consultations are eight point five in Regime A, twenty-five point two in Regime B, and twenty-two point eight in Regime C. The hybrid therefore delivers nearly three times the completed high-urgency care of first-click booking, from exactly the same forty slots and the same specialist hours. Appointment studies that separate time to appointment from attendance underline why both margins, allocation and completion, must be audited together [9].\n\nTravel avoided puts the stakes in physical terms. Each completed video consultation replaces an eight hundred kilometre return journey. Forty booked slots represent thirty-two thousand kilometres of travel avoided per month if all are completed, and the difference between thirty-four and thirty-eight completions is three thousand two hundred kilometres. But the distribution of that avoided travel matters as much as its total. Under first-click booking, the patients who avoid the journey are disproportionately those who could most easily have made it, with money for the bus and a phone to coordinate the trip. Under the hybrid, avoided travel reaches patients for whom the journey was hardest. Broadband measurement research cautions that headline coverage maps overstate usable connectivity, which strengthens the case for assisted channels that do not depend on the patient's own connection at the decisive moment [11].\n\nA prioritisation framework, to be legitimate, must also be explainable at the clinic door. The hybrid score can be printed on one page: urgency points, waiting points capped at twenty, and ten points for patients without a reliable phone. A patient can ask why a neighbour was called first and receive an answer in terms of those three numbers. Framework-building research for patient prioritisation emphasises exactly this combination of explicit criteria, stakeholder acceptance, and periodic review [12]. First-click booking cannot offer an equivalent explanation, because its real criterion, digital readiness at eight o'clock, is one that no official would defend if it were written on the clinic wall. The audit thus exposes a gap between the stated values of the service and the operative values of its queue.\n\nSensitivity checks test whether these conclusions depend on favourable assumptions. Suppose first-click booking performs better than assumed, and unconnected patients obtain six slots instead of three, taken from the connected group. Their success rate rises only to twenty percent, against forty-five point eight percent for connected patients, a ratio of two point two nine that remains difficult to defend. Suppose instead that urgency and disconnection are positively associated, as late presentation would suggest, so that half of high-urgency patients are unconnected. First-click high-urgency coverage then falls below the twenty-seven point eight percent reported here, while triage and hybrid coverage are unchanged by construction. The independence assumption was therefore generous to Regime A, and relaxing it strengthens the conclusion.\n\nSuppose, in the other direction, that the hybrid score is gamed, with urgency labels inflated until half the list is marked high. The waiting-time cap and the assisted-registration channel still protect unconnected patients from the monthly race, but urgency coverage dilutes toward the first-click pattern. That failure mode is real, and waiting-list literature documents it in other settings [6]. The defence is institutional rather than mathematical: urgency categories need clinical definitions, a second reviewer for high labels, and monthly publication of slots by urgency and connectivity group, so that inflation becomes visible. A rule that is audited can be corrected. A race that is mistaken for neutrality cannot, because nobody is responsible for its outcome.\n\nCapacity growth changes the problem without abolishing it. If slots rise from forty to sixty per month, first-click success rates rise for every group, but the ratio between groups persists as long as the race decides the marginal slot. Only when slots approach the one hundred and twenty referrals does the booking rule stop mattering, and that is precisely the situation scarcity rules out. Conversely, if a specialist resigns and slots fall to twenty, the choice of rule becomes more consequential, not less, because each misallocated slot is a larger share of the whole. The finding generalises beyond telemedicine: wherever a scarce public good is allocated through a digital doorway, the doorway itself must be audited as a distributive institution [2][7].\n\nThree limitations bound the claims. First, the composite is invented, so its rates illustrate mechanisms and must not be quoted as measurements of any real village. Second, urgency is treated as a single scale, whereas real referrals differ in kind, and some low-urgency reviews prevent future high-urgency crises. Third, the analysis holds specialist supply fixed, although a fairer queue might increase political support for expanding supply, an effect outside the arithmetic. These limits argue for field audits that record connectivity group, urgency, waiting time, booking attempts, and completion for every referral, including the referrals that never become consultations. The unserved eighty are the most important data in the system, and at present they are the least likely to be counted [3][4].\n\nThe gender and age composition of the queue, although not separated in the composite, would likely sharpen every result reported here. In many rural households the shared phone is controlled by a younger man, while the patients with the most frequent specialist needs are older women managing chronic conditions. A first-click rule then inserts a household negotiation, and sometimes a household veto, between the referral and the slot. Assisted registration through the clinic or a community health worker removes that intermediary for the booking step, even though family support remains valuable for the consultation itself. An audit that records only connectivity, without asking whose hand holds the phone, will underestimate the barrier for exactly the patients with the greatest clinical need [1][7].\n\nThere is also an information asymmetry between the service and the waiting patient. Under first-click booking, a patient who fails learns nothing: not her position, not the number of competitors, not whether next month will differ. Repeated unexplained failure is easily read as personal failure, especially by patients with little schooling, and it corrodes willingness to try again or to accept referral at all. Under a scored list, the patient can be told her approximate position and the reason for it, and the clinic can be challenged when the order looks wrong. Transparency is therefore not an administrative luxury. It is the mechanism that converts rationing from a private disappointment into a public decision that can be contested and improved [5][12].\n\nConsider finally the counterargument that first-click booking at least rewards motivation, and that motivated patients attend and adhere better. The composite answers part of that claim through the no-show assumptions, where the race regime completes fewer consultations, not more. The deeper answer is that click speed measures equipment and free time far more directly than motivation. A patient who walks three hours to the clinic desk and fails has demonstrated motivation of a high order, and the system records her effort as nothing. Any defence of the race must explain why that walk counts for less than a fast thumb on a charged smartphone, and no such explanation survives being stated aloud [2][10].\n\nThe comparison with in-person care clarifies what is genuinely new here. A physical queue at the hospital door also rations by persistence and proximity, and nobody defends it as fair. Its unfairness is at least visible, and visible unfairness generates complaint, journalism, and reform. The digital queue moves the same rationing into private homes and shared handsets, where failure leaves no crowd, no photograph, and no record. That invisibility is politically convenient and analytically dangerous. The three-ledger audit is, in effect, a device for making the digital crowd visible again, by counting the failed attempts and the unserved urgency that the platform dashboard does not display [2][7].\n\nOne practical objection remains: scoring requires staff time, and the nurse who triages is already overloaded. The arithmetic of effort answers the objection at system level. Assisted registration costs thirty patient hours and a fraction of that in staff time, because one registration replaces up to twelve failed monthly attempts per patient. The relevant comparison is not scoring against a costless ideal, but scoring against the present arrangement, in which clerks already absorb the monthly surge of desperate booking attempts at the clinic desk. Moving that work from a chaotic Monday morning to a steady registration routine is a redistribution of staff effort toward calmer and more useful moments [8][12].\n\nThe policy implication is compact. Register every referred patient once, through whatever channel the patient can actually use. Allocate slots by a published score combining urgency and waiting time, with a protected route for unconnected patients. Confirm appointments through a human channel where phones are shared or absent. Publish monthly counts of slots and completions by urgency and connectivity group, and review the score when the counts drift. None of this requires new technology. It requires recognising that the queue is part of the treatment system, and that a village four hundred kilometres from the hospital deserves a rationing rule that can be defended aloud, in front of the patients who wait [5][12]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The video link abolishes distance for the forty patients who obtain a slot, and does nothing for the eighty who do not. This article has shown that the booking rule decides which group a patient joins, and that a first-click rule converts connectivity into clinical priority with a success-rate ratio of five point eight three between connected and unconnected patients. It serves ten of thirty-six high-urgency patients, consumes one hundred and thirty-seven point five hours of monthly booking effort, and resets the queue after every failure, so persistence is punished rather than rewarded [1][2].\n\nA hybrid urgency score with assisted registration reverses each of those results within the same forty slots. Group success rates converge near parity, high-urgency coverage rises to twenty-four of thirty-six, booking effort falls to thirty hours, and completed consultations rise from thirty-four to thirty-eight under the stated no-show assumptions. Pure nurse triage covers even more high-urgency patients, but risks starving low-urgency patients indefinitely, which the waiting-time points in the hybrid are designed to prevent [5][6].\n\nThe conclusion is that telemedicine equity is decided in the queue before it is decided on the screen. Services should register patients once through channels they can actually use, allocate by published urgency and waiting-time criteria, protect unconnected patients from digital races, and publish monthly counts by urgency and connectivity group. A rationing rule that cannot be defended aloud at the clinic door should not be hidden inside a booking form [7].\n\nFor researchers, the immediate task is to count the unserved with the same care as the served. Referral lists already contain the necessary information in most services: urgency, waiting time, and contact channel. Adding connectivity group and booking attempts to routine reporting would make the three ledgers of this audit a monthly management tool rather than a one-off exercise. For policymakers, the lesson is that digital expansion without queue reform can widen the very inequities that telemedicine was funded to close, while queue reform costs little and can begin before any new platform arrives [3][4].\n\nThe village screen will keep lighting up forty times a month under any of these rules. What changes is whose face appears on it, how long the unseen eighty have waited, and whether the order can be explained to them with a straight face. That is a sociological question before it is a technical one, and it deserves to be audited as such [1][5]."
+    }
+  ],
+  "slug": "telemedicine-village-first-click-booking-urgency-distance-queue-audit-sociology",
+  "tables": [
+    {
+      "caption": "Declared invented composite: patients, slots and allocation outcomes by regime. Values are stated assumptions for mechanism comparison, not observations of any real village, clinic, hospital or platform.",
+      "rows": [
+        [
+          "Item",
+          "Regime A first-click",
+          "Regime B nurse triage",
+          "Regime C hybrid score"
+        ],
+        [
+          "Slots by connectivity (connected/shared/none)",
+          "28 / 9 / 3",
+          "16 / 14 / 10",
+          "15 / 14 / 11"
+        ],
+        [
+          "Success rate, connected (of 48)",
+          "58.3 percent",
+          "33.3 percent",
+          "31.3 percent"
+        ],
+        [
+          "Success rate, shared phone (of 42)",
+          "21.4 percent",
+          "33.3 percent",
+          "33.3 percent"
+        ],
+        [
+          "Success rate, no reliable phone (of 30)",
+          "10 percent",
+          "33.3 percent",
+          "36.7 percent"
+        ],
+        [
+          "Highest-to-lowest group ratio",
+          "5.83",
+          "1.00",
+          "1.17"
+        ],
+        [
+          "Slots by urgency (high/medium/low)",
+          "10 / 16 / 14",
+          "28 / 9 / 3",
+          "24 / 12 / 4"
+        ],
+        [
+          "High-urgency coverage (of 36)",
+          "27.8 percent",
+          "77.8 percent",
+          "66.7 percent"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real service record was observed."
+    },
+    {
+      "caption": "Booking effort and completed consultations under the stated assumptions. No-show rates are scenario assumptions, not measured forecasts.",
+      "rows": [
+        [
+          "Measure",
+          "Regime A first-click",
+          "Regime B nurse triage",
+          "Regime C hybrid score"
+        ],
+        [
+          "Booking effort, patient hours per month",
+          "137.5",
+          "Assisted by nurse list",
+          "30"
+        ],
+        [
+          "Share of effort from unconnected group",
+          "65 percent",
+          "Not applicable",
+          "25 percent of registrations"
+        ],
+        [
+          "Assumed no-show rate",
+          "15 percent",
+          "10 percent",
+          "5 percent"
+        ],
+        [
+          "Completed consultations of 40 booked",
+          "34",
+          "36",
+          "38"
+        ],
+        [
+          "Completed high-urgency consultations",
+          "8.5",
+          "25.2",
+          "22.8"
+        ],
+        [
+          "Queue memory after a failed month",
+          "None, race resets",
+          "List position kept",
+          "Score and waiting points kept"
+        ],
+        [
+          "Explanation available at clinic door",
+          "Click speed only",
+          "Urgency and waiting time",
+          "Published three-part score"
+        ]
+      ],
+      "source": "Author's arithmetic and mechanism comparison from the declared invented composite stated in the Approach; no real platform was observed."
+    }
+  ],
+  "title": "First Click, Last Seen: Online Booking, Clinical Urgency and Connectivity in Village Telemedicine 400 Kilometres from the Hospital"
+}
