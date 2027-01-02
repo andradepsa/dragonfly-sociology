@@ -1,0 +1,248 @@
+{
+  "abstract": "The objective of this article is to examine what a celebrated case of upward mobility costs the household that produces it. The method is a theoretical audit of a declared invented composite in which a bricklayer's son spends two years in a preparatory course and six years in a public medical degree. The audit keeps three ledgers apart: direct cash outlay, earnings forgone by the student, and extra labour supplied by his parents and sister. The result is a direct outlay of 103,920 reais and a net forgone income of 144,000 reais over ninety-six months. Behind those sums stand 4,800 extra family hours, almost half of them worked by the mother, plus a two-year deferral of the sister's own course. The conclusion is that mobility statistics and graduation stories should report the household ledger beside the individual outcome. The contribution is a new framework that treats a degree as a household shift pattern, not only as one person's climb, and it gives universities and policymakers named ledger items that grants, transport passes and housing support can directly relieve.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS402",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the Approach so that the arithmetic can be reproduced.",
+    "ethics": "No human participants, animals or personal data were involved; the family, prices, hours and deferral are invented teaching constructions declared in the Approach, and no real household, university or municipality is described.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Preparatory fees: 24 months x 450 reais = 10,800 reais",
+    "Transport: 96 months x 220 reais = 21,120 reais",
+    "Food away from home: 96 months x 300 reais = 28,800 reais",
+    "Shared rent: 48 months x 700 reais = 33,600 reais",
+    "Direct outlay: 10,800 + 21,120 + 28,800 + 9,600 + 33,600 = 103,920 reais",
+    "Net forgone income: (96 x 1,800) - (48 x 600) = 172,800 - 28,800 = 144,000 reais",
+    "Economic cost: 103,920 + 144,000 = 247,920 reais",
+    "Extra family hours: 1,536 + 2,304 + 960 = 4,800 hours",
+    "Mother share of extra hours: 2,304 / 4,800 = 48 percent",
+    "Value of extra labour: (1,536 x 35) + (2,304 x 20) + (960 x 15) = 114,240 reais",
+    "Supported pathway grant: 72 months x 1,500 reais = 108,000 reais",
+    "Extra hour reduction: (4,800 - 1,920) / 4,800 = 60 percent",
+    "Repayment at 2,250 reais monthly: 103,920 / 2,250 = 46.2 months; 247,920 / 2,250 = 110.2 months"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "social mobility",
+    "first-generation medical students",
+    "household labour",
+    "forgone income",
+    "sibling deferral",
+    "Brazilian inequality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:42:44Z",
+  "references": [
+    {
+      "authors": "Torche, F.",
+      "database": "cambridge university press",
+      "source": "European Journal of Sociology",
+      "source_site": "https://doi.org/",
+      "title": "Intergenerational Mobility and Equality of Opportunity",
+      "url": "https://doi.org/10.1017/S0003975615000181",
+      "year": 2015
+    },
+    {
+      "authors": "Garcias, M.; Kassouf, A.",
+      "database": "elsevier",
+      "source": "EconomiA",
+      "source_site": "https://doi.org/",
+      "title": "Intergenerational mobility in education and occupation and the effect of schooling on youth's earnings in Brazil",
+      "url": "https://doi.org/10.1016/j.econ.2021.05.001",
+      "year": 2021
+    },
+    {
+      "authors": "Ribeiro, C. A. C.",
+      "database": "scielo",
+      "source": "Dados",
+      "source_site": "https://doi.org/",
+      "title": "Class, race, and social mobility in Brazil",
+      "url": "https://doi.org/10.1590/S0011-52582007000100008",
+      "year": 2007
+    },
+    {
+      "authors": "Chetty, R.; Hendren, N.; Kline, P.; Saez, E.",
+      "database": "oxford academic",
+      "source": "The Quarterly Journal of Economics",
+      "source_site": "https://doi.org/",
+      "title": "Where is the Land of Opportunity? The Geography of Intergenerational Mobility in the United States",
+      "url": "https://doi.org/10.1093/qje/qju022",
+      "year": 2014
+    },
+    {
+      "authors": "Thaning, M.",
+      "database": "elsevier",
+      "source": "Research in Social Stratification and Mobility",
+      "source_site": "https://doi.org/",
+      "title": "Resource specificity in intergenerational inequality: The case of education, occupation, and income",
+      "url": "https://doi.org/10.1016/j.rssm.2021.100644",
+      "year": 2021
+    },
+    {
+      "authors": "Neri, M.; Bonomo, T.",
+      "database": "unu-wider",
+      "source": "WIDER Working Paper",
+      "source_site": "https://doi.org/",
+      "title": "Returns to education, intergenerational mobility and inequality trends in Brazil",
+      "url": "https://doi.org/10.35188/unu-wider/2018/571-8",
+      "year": 2018
+    },
+    {
+      "authors": "Boonstra, M. D.; Alsadah, H. H. H.; Bos-Veneman, N.",
+      "database": "springer",
+      "source": "BMC Medical Education",
+      "source_site": "https://doi.org/",
+      "title": "Thriving, not surviving: a qualitative study on barriers and strengths of first-generation medical students",
+      "url": "https://doi.org/10.1186/s12909-026-09620-x",
+      "year": 2026
+    },
+    {
+      "authors": "Kamran, S. C.; Pompa, I. R.; Nguyen, H. B.",
+      "database": "jamanetwork",
+      "source": "JAMA Network Open",
+      "source_site": "https://doi.org/",
+      "title": "First-generation and low-income students in the national medical student body",
+      "url": "https://doi.org/10.1001/jamanetworkopen.2025.9769",
+      "year": 2025
+    },
+    {
+      "authors": "Mason, H. R. C.; Ata, A.; Nguyen, M.",
+      "database": "taylor & francis",
+      "source": "Medical Education Online",
+      "source_site": "https://doi.org/",
+      "title": "First-generation and continuing-generation college graduates' application, acceptance, and matriculation to U.S. medical schools: a national cohort study",
+      "url": "https://doi.org/10.1080/10872981.2021.2010291",
+      "year": 2022
+    },
+    {
+      "authors": "Gallegos, A. M. D.; Gordon, L. K.; Casillas, A. M. D.",
+      "database": "wolters kluwer",
+      "source": "Academic Medicine",
+      "source_site": "https://doi.org/",
+      "title": "Medical schools must help first-generation medical students realize their full potential",
+      "url": "https://doi.org/10.1097/ACM.0000000000004050",
+      "year": 2021
+    },
+    {
+      "authors": "Torche, F.",
+      "database": "annual reviews",
+      "source": "Annual Review of Sociology",
+      "source_site": "https://doi.org/",
+      "title": "Intergenerational Mobility and Inequality: The Latin American Case",
+      "url": "https://doi.org/10.1146/annurev-soc-071811-145521",
+      "year": 2014
+    },
+    {
+      "authors": "Oldfield, K.",
+      "database": "wiley",
+      "source": "About Campus",
+      "source_site": "https://doi.org/",
+      "title": "Humble and hopeful: welcoming first-generation poor and working-class students to college",
+      "url": "https://doi.org/10.1002/abc.188",
+      "year": 2007
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A graduation photograph compresses eight years into one afternoon. The new doctor holds a diploma, his father the bricklayer stands in a borrowed jacket, and the caption usually tells a story of individual effort rewarded. Sociologists have long warned that such a scene measures an outcome while hiding the process that produced it [1]. Intergenerational mobility names the association between parents' position and children's position, not the sacrifices exchanged inside one family along the way [1]. This article therefore asks a narrower question. When a bricklayer's son becomes a doctor, who else worked, waited or postponed a plan so that the climb could happen?\n\nThe question matters because Brazilian mobility is real but uneven. Research on education and occupation in Brazil finds that schooling raises young people's earnings while parental background still shapes who reaches which occupation [2]. Studies of class and race likewise show that origins condition the odds of ascent long before any entrance examination is sat [3]. A single successful trajectory can thus be genuine and still mislead. It proves that a door opened for one person. It does not prove that the door was equally light for every household that pushed against it.\n\nPublic celebration tends to count only tuition. Where the university is public and charges no fee, the degree can look almost free, apart from books and bus fares. That accounting ignores the preparatory course before admission, the rent near the teaching hospital, and the wages the student did not earn during eight years of study. It also ignores labour that never appears in a bank statement. A mother who adds a cleaning shift, a father who accepts weekend building work and a sister who delays her own course are financing the degree with time.\n\nThis article builds a household ledger for that hidden financing. The contribution is a new framework with three separate accounts: cash paid out, income forgone by the student, and extra hours supplied by relatives. Keeping the accounts apart prevents a common error. Extra earnings used to pay rent cannot simply be added to the rent as though the family paid twice, yet the tiredness behind those earnings is not nothing either. The framework records money, time and deferral side by side, then asks what public support would have changed.\n\nThe argument is theoretical and the family is invented, as declared in the Approach. No real household is described and no claim is made about how common each figure is. The value of the exercise lies in making assumptions explicit enough to dispute. A reader who prefers other prices, other hours or another repayment rule can replace them and watch the conclusion move. What should not survive that replacement is the habit of calling a degree free merely because no tuition invoice was issued [2].\n\nConsider how the same graduation would be narrated by each person in the photograph. The graduate might speak of examinations survived and nights without sleep. The father might remember the weekend jobs that paid for the preparatory course. The mother might count the extra houses she cleaned while her son dissected, memorised and revised. The sister might recall the year she watched friends begin courses she had postponed. None of these accounts cancels the others. Together they describe a collective production that the singular word merit cannot carry without distortion [1].\n\nNewspapers and university press offices prefer the singular version because it is shorter and more uplifting. A headline about one determined student asks nothing of budgets, timetables or admissions policy. A headline about a household that sold 4,800 extra hours asks harder questions. Why did support arrive late or not at all? Why did a sister have to queue behind her brother? Why does a public degree still require private financing of transport, food and rent? The ledger in this article is designed to force those questions into the same frame as the celebration [3].\n\nThere is also a measurement problem hidden inside ordinary language. Families are said to support a student, as though support were a sentiment rather than a flow of cash, hours and postponed plans. Employers are said to pay wages, universities to offer places and governments to fund education, each with a number attached. Household support rarely receives a number, so it disappears from comparisons. Counting it does not reduce love to arithmetic. It prevents institutions from free-riding on love while claiming that access alone proves fairness [2].\n\nThe stakes extend beyond one family because medicine is a gatekeeping profession. Who becomes a doctor shapes whose pain is believed, which neighbourhoods receive care and how public money is spent. If entry quietly requires a household able to finance eight years of preparation and study, the profession will keep reproducing the social profile it claims merely to select by talent. The household ledger connects that institutional outcome to kitchen-table decisions, showing where exclusion actually happens: not only at the examination door, but in monthly budgets years before it [3]."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Mobility research distinguishes absolute movement from relative chances. Absolute mobility asks whether children live better than their parents did, while relative mobility asks whether origin still predicts destination among contemporaries [1]. A bricklayer's son who becomes a doctor scores highly on both measures, which is why his story travels so well. Yet neither measure records the internal transfers that made the move possible. Two graduates can arrive at the same destination after households paid very different prices. Treating their outcomes as identical evidence about opportunity confuses arrival with the cost of the road.\n\nBrazilian evidence gives that confusion a local shape. Garcias and Kassouf examine intergenerational mobility in education and occupation and the effect of schooling on youth earnings in Brazil [2]. Their theme is structural: education can lift earnings, but the distribution of schooling itself remains tied to family origin. Ribeiro adds that class and race jointly pattern mobility, with racial inequality marking the chances of those from lower origins [3]. A household ledger complements such findings rather than competing with them. It shows one mechanism through which origin operates after talent and effort are already present.\n\nPlace also matters, because opportunity is not spread evenly across territory. Chetty and colleagues show that intergenerational mobility varies sharply between areas and correlates with segregation, inequality, school quality, social capital and family stability [4]. In the present composite, distance does similar work at household scale. Rent near the university, two bus journeys a day and food bought away from home convert geography into a monthly bill. A student whose family already lives near a medical school, or owns a spare room in the right district, starts with a subsidy that no scholarship office issued.\n\nThaning argues that resources are specific: education, occupation and income do not convert into one another automatically or at the same rate for everyone [5]. That specificity is visible inside the family budget. The father's building skill converts into weekend cash but not into help with biochemistry. The mother's cleaning work converts into fees and food but consumes the hours in which she might have studied herself. The sister's deferral converts her time into care and quiet at home. Each resource helps, and each conversion leaves a different person tired, delayed or exposed.\n\nReturns to education complete the picture and complicate it. Neri and Bonomo link returns to schooling with mobility and inequality trends in Brazil, reminding readers that a degree pays partly because access to it is scarce [6]. The graduate's later premium is therefore not a pure reward for effort. It also reflects the restricted supply of doctors and the public investment in his training. When relatives claim a share of that premium, they are not merely asking for gratitude. They are presenting an informal invoice for inputs that the formal accounts never recorded.\n\nMedical education research shows why those inputs are so heavy for first-generation students. Boonstra and colleagues describe barriers and strengths among first-generation medical students, including transition difficulties, distance from privileged peers and a fragile connection with home [7]. Kamran and colleagues document the persistent underrepresentation of first-generation and low-income students in the national medical student body they studied [8]. The composite family in this article sits inside that pattern. Nobody at the kitchen table can explain residency applications, academic etiquette or the unwritten price of conferences, so the student buys information with time that classmates inherit free.\n\nThree concepts organise the audit that follows. The first is direct outlay: money that leaves the household for fees, transport, food, materials and rent. The second is forgone income: what the student might plausibly have earned had he worked full time instead of studying. The third is transferred burden: extra hours and postponed plans supplied by relatives. Only the first two are summed into an economic cost. The third is reported in hours and months, because adding it in money would double count the earnings that financed the outlay [5].\n\nA final distinction separates sacrifice from investment. Investment language implies an expected return and a voluntary risk, which fits part of the family's decision. Sacrifice language captures what cannot be recovered even if the return arrives: the mother's knees, the father's weekends, the sister's two years at a particular age. A serious sociology of mobility needs both words. Without investment, the family looks passive. Without sacrifice, the graduate looks self-made. The ledger proposed here refuses both simplifications and keeps the household visible as a collective actor [1].\n\nClass analysis adds a further caution about destinations. Becoming a doctor moves the son into a professional class whose income, autonomy and prestige differ sharply from his father's position. That movement is exactly what mobility tables are built to detect. Yet the household that financed the move may remain in its original position, with the parents still cleaning and building and the sister still waiting. Intergenerational mobility for one child can therefore coexist with intragenerational immobility for everyone who paid. A complete account reports both facts instead of letting the diploma stand for the whole family [3].\n\nGender runs through that distinction. Care work and cleaning are socially necessary, poorly paid and disproportionately assigned to women, so a household strategy that relies on extra female hours reproduces one inequality while escaping another. The mother and sister in the composite are not background figures in a male success story. They are creditors whose loans were denominated in time. Sociology that ignores them will misdescribe both the mechanism of ascent and its price, however accurate its mobility coefficients may be [1].\n\nTime itself is a stratified resource. Wealthier families can buy time through tutoring, domestic help, nearby housing and freedom from paid work during term. Poorer families manufacture time by extending the working day of parents and siblings. The two routes can produce the same examination result while leaving very different residues of exhaustion. Chetty and colleagues show that context shapes mobility at the scale of places [4]. The household ledger shows a parallel process at the scale of the kitchen table, where context is measured in shifts.\n\nDebt is the fourth concept the audit requires, although no bank is involved. Informal family debt has no contract, no interest rate and no agreed repayment date, which makes it both flexible and morally binding. The graduate may repay through money, care in old age, help for the sister's children or public acknowledgement. He may also resent an obligation that was never negotiated in explicit terms. Naming the ledger early, while support is being given, could convert silent expectation into a discussable family agreement [7].\n\nPrestige completes the circuit. A doctor son raises the family's standing with neighbours, employers and officials, and that standing may open doors for relatives as well. Symbolic returns are genuine, which is why families willingly endure the ledger. But prestige cannot pay rent during the degree, nor restore a sister's postponed years. Treating honour as compensation for material cost confuses two currencies. The audit keeps them separate so that pride is acknowledged without being used to settle accounts it cannot settle [6].\n\nExpectations also discipline behaviour inside the household. Once relatives have invested years of extra work, the student may feel unable to change course, fail an examination or choose a less lucrative specialty. Sunk family cost becomes a steering mechanism over his career. That pressure can push graduates away from primary care or public service toward income that repays the ledger fastest. Mobility policy that ignores family debt may therefore distort the very workforce distribution it hopes to improve [7]."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite, not a survey and not a case study. The sample is one constructed household: a bricklayer father, a mother who cleans houses, a son who enters medicine and a younger sister who postpones her own preparatory course. The selection criteria are transparency and arithmetic reproducibility. Every price, hour and duration is stated as an assumption that a reader can replace. No real family, university, employer or municipality is described, and no personal data were collected at any step of the procedure.\n\nThe protocol follows five steps. First, the timeline is fixed at ninety-six months, covering twenty-four months of preparatory course and seventy-two months of medical degree. Second, direct cash items are listed with a monthly price and a duration for each item. Third, forgone income is calculated from a counterfactual wage minus the part-time tutoring the student actually does. Fourth, extra family labour is recorded in hours by person. Fifth, the same household is compared with a supported pathway in which a grant and transport pass reduce the burden. This compare step follows the logic of pathway research on first-generation applicants [9].\n\nThe data source for prices is stipulation, openly declared. Preparatory fees are assumed at 450 reais a month, transport at 220, food away from home at 300, and rent for a shared room during the final forty-eight months at 700. Books, materials and examination fees are grouped at 9,600 reais across the whole period. These figures are not presented as market averages. They are round teaching values chosen so that any reader can audit the multiplication without a spreadsheet. Sensitivity is discussed by changing the repayment share rather than by pretending the prices are measured.\n\nForgone income uses a deliberately modest counterfactual. The student is assumed able to earn 1,800 reais a month in full-time work across the ninety-six months. Against that, he earns 600 reais a month from tutoring during forty-eight of those months. The analysis therefore counts net forgone income rather than the gross figure that advocacy sometimes prefers. This choice follows a criteria of conservatism: where an assumption could flatter the argument, the smaller defensible number is used. Guidance on supporting first-generation medical students likewise stresses honest accounting of financial and social costs [10].\n\nExtra labour is measured in hours before it is valued in money. The father adds sixteen weekend hours a month, the mother adds twenty-four cleaning hours a month, and the sister contributes ten hours a month of care and household work that frees the student to study. Each rate is held constant across ninety-six months for clarity, although real families would vary the load by term and by health. The review of the ledger then asks who supplied the hours, not only how many there were. Distribution inside the household is treated as a result, not as a footnote.\n\nThree scenarios structure the comparison. The celebrated story counts only the absence of tuition and the preparatory fees. The household ledger counts direct outlay, net forgone income, extra hours and the sister's twenty-four-month deferral. The supported pathway adds a monthly grant during the degree and a transport pass, then recalculates the extra hours still required. The method cannot estimate prevalence, causation or the probability of admission. It can show what a mobility claim omits when it reports a destination without the transfers that financed the journey [9].\n\nThe composite deliberately excludes several real complications so that the arithmetic stays legible. Inflation is ignored, although eight years of price rises would increase every monthly figure. Interest on borrowed money is excluded, although many households would borrow for rent or fees. Health costs from extra physical work are named but not priced. Each exclusion makes the estimate smaller, which suits the conservative criteria adopted here. A critic who adds inflation, interest and health effects will strengthen rather than weaken the central claim about hidden financing [10].\n\nClassification rules were fixed before the scenarios were compared. Any payment leaving the household for study conditions counts as direct outlay, including rent that also shelters the student. Any wage the student plausibly surrendered counts as forgone income, reduced by tutoring earnings. Any hour worked by relatives beyond their baseline pattern counts as transferred burden, whether paid or unpaid. Deferral is recorded separately in months because a postponed course changes life timing in ways that an hourly wage cannot capture. These definitions keep the three ledgers from collapsing into one another during analysis [9].\n\nReproducibility is treated as a quality criterion in its own right. A reader with pencil and paper should reach every total in the tables from the stated inputs. Where a division produces a repeating decimal, the text rounds to whole months and says about, rather than inventing precision. The source for each assumption is declared in the same paragraph that introduces it. That discipline matters because invented composites can otherwise smuggle conclusions inside unstated numbers, which would repeat the very opacity this article criticises in mobility celebration [9].\n\nScenario comparison follows a ceteris paribus rule. The student, course, prices and duration stay constant while support changes, so differences in hours and deferral can be attributed to the intervention inside the model. This is a modelling convention, not an empirical claim that real grants have exactly these effects. Its purpose is to isolate the mechanism: cash support substitutes for family labour. Empirical studies would need longitudinal data on households, siblings and completion to test how strongly that substitution operates outside the composite [9]."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that a tuition-free degree still carries a six-figure cash bill. Preparatory fees total 10,800 reais over twenty-four months. Transport reaches 21,120 reais and food away from home reaches 28,800 reais across ninety-six months. Books, materials and examination fees add 9,600 reais, while forty-eight months of shared rent add 33,600 reais. The direct outlay therefore totals 103,920 reais. Evidence of this kind reframes the phrase free university. The state may waive tuition, and that waiver matters enormously, but the household still finances the conditions under which studying is physically possible.\n\nForgone income is larger than the cash bill. At 1,800 reais a month for ninety-six months, the gross counterfactual reaches 172,800 reais. Tutoring returns 28,800 reais, leaving net forgone income of 144,000 reais. Adding direct outlay gives a non-overlapping economic cost of 247,920 reais. This finding shows why working-class families may hesitate even when a place is offered. The hesitation is not a failure to value education. It is a rational reading of eight years in which an adult child consumes more than he contributes, while rent and food prices continue without pause.\n\nThe extra labour ledger reveals who absorbed that pressure. The father supplies 1,536 extra hours, the mother supplies 2,304 and the sister supplies 960, for a total of 4,800 hours. The mother therefore provides forty-eight percent of the extra time, the father thirty-two percent and the sister twenty percent. A graduation speech that thanks my parents in one breath hides this distribution. The burden is gendered, because cleaning shifts and care work fall most heavily on the women of the house. Mobility for the son is partly built from immobility imposed on his mother and sister.\n\nValuing those hours clarifies the scale without justifying a naive sum. At assumed rates of thirty-five reais for building work, twenty for cleaning and fifteen for care, the extra labour is worth 114,240 reais. Adding that figure to the economic cost would double count, since the earnings helped pay the direct outlay already recorded. The correct reading is different. The household paid 247,920 reais in economic cost and financed much of it by selling 4,800 additional hours of family time. Money and tiredness are two views of one effort, not two separate debts to be stacked.\n\nThe sister's deferral deserves its own line because it is the easiest cost to erase. She postpones her preparatory course by twenty-four months so that fees, quiet space and care capacity can concentrate on her brother. If she later graduates, statistics may record two mobile siblings and miss the queue between them. If she does not, the family story may still celebrate the doctor while treating her outcome as a separate private failure. Latin American mobility research warns that family strategies and structural constraints interact, so one child's ascent can reorganise another child's chances [11]. The ledger makes that reorganisation visible before judgement begins.\n\nComparison with a supported pathway shows that policy can change the burden without changing the student. Suppose a grant of 1,500 reais a month covers the seventy-two degree months, worth 108,000 reais, and a transport pass removes the 21,120 reais transport bill. The household could then cut extra labour from 4,800 hours to an assumed 1,920 hours, a reduction of sixty percent. The sister need not defer her course at all. Nothing in this scenario lowers academic standards or guarantees graduation. It simply stops requiring a mother's extra shifts as an unofficial admission condition.\n\nRepayment arithmetic exposes the moral pressure after graduation. Assume the new doctor earns a monthly premium of 9,000 reais over the counterfactual job. Allocating twenty-five percent, or 2,250 reais a month, repays the direct outlay in about forty-six months. Repaying the full economic cost takes about one hundred and ten months, a little over nine years. At a ten percent allocation, the same sums stretch to roughly one hundred and sixteen and two hundred and seventy-six months. The graduate who feels permanently indebted is not necessarily ungrateful or irrational. He may be reading the household ledger correctly.\n\nThese numbers also discipline the language of merit. The student presumably studied hard, passed examinations and endured clinical training that many would abandon. None of that is denied by counting his family's inputs. Merit becomes misleading only when it claims sole authorship of an outcome that required collective financing. Oldfield's plea to welcome first-generation poor and working-class students honestly implies naming the conditions they study under, rather than praising resilience while leaving those conditions intact [12]. A university that celebrates the bricklayer's son should ask what his sister gave up, and whether its own support arrived before or after her deferral.\n\nSeveral objections deserve direct answers. One objection says the counterfactual wage is speculative, which is true, and the audit answers by choosing a modest wage and subtracting tutoring income. Another says families help willingly, which is also true, but willingness does not make hours costless. A third says the sister might have delayed her course anyway, which cannot be known in a composite. The framework handles that uncertainty by reporting deferral as an assumption to vary, not as a measured harm. Transparent assumptions are weaker than data and stronger than anecdote, which is the correct register for a theoretical audit.\n\nThe framework travels beyond medicine. A daughter entering engineering, a son entering law or a child leaving a rural town for a technical institute all generate versions of the same three ledgers. Prices, durations and counterfactual wages will differ, and in some households a scholarship or nearby campus will shrink the burden dramatically. The transferable element is the accounting discipline: separate cash, forgone income and transferred burden; name who supplied the hours; record siblings who waited. That discipline prevents both sentimental celebration and cynical dismissal of mobility stories [11].\n\nFor research practice, the audit suggests three additions to mobility reporting. First, surveys that record parental occupation should also ask who financed preparation, transport and housing. Second, graduate outcome studies should report sibling deferral and parental extra work beside first salary. Third, institutional dashboards should show support received during the course, not only admission category at entry. Each addition is cheap compared with the cost of misreading a collective achievement as an individual trait. Evidence gathered this way would let policy target the months when families are most likely to withdraw a student for financial reasons.\n\nThe limits of the exercise are plain. One invented household cannot estimate how many Brazilian families pay these amounts, nor whether grants cause completion. Prices are stipulated, health effects are unpriced, and the emotional returns of pride are real but uncounted. A fuller account would include the father's pride at the ceremony and the mother's pleasure in telling neighbours, which no ledger should mock. The claim is narrower and therefore stronger: any account that omits cash, forgone income, extra hours and sibling deferral is incomplete, however moving the graduation photograph may be [7].\n\nThe monthly rhythm behind the totals deserves attention. Direct outlay averages a little over one thousand reais a month across the ninety-six months, before forgone income is considered. For a household dependent on building wages and cleaning payments, that average conceals dangerous peaks. Examination fees, rent deposits and preparatory instalments arrive on fixed dates, while casual earnings arrive irregularly. A single month without weekend work can therefore threaten a course that eight years of effort built. Financial fragility, not academic ability, is often the binding constraint at such moments [8].\n\nTransport illustrates how small recurring costs become structural. The assumed 220 reais a month looks trivial beside a doctor's future salary, yet it totals 21,120 reais and must be paid before any salary exists. Missing buses also costs punctuality, sleep and reputation with clinical supervisors. A transport pass is consequently not a minor welfare extra. It is an academic instrument that protects attendance and concentration for precisely those students whose families cannot absorb daily fares without extra shifts [10].\n\nFood away from home works the same way. The composite assumes 300 reais a month, which buys modest meals near the university and teaching hospital. A student who skips those meals saves money and loses energy for afternoon clinics. Classmates who eat without calculating may never notice the decision. Recording food in the ledger therefore captures a daily negotiation between budget and body that graduation statistics flatten into a single completion indicator [7].\n\nRent is the largest single direct item and the most geographically revealing. Sharing a room for forty-eight months costs 33,600 reais in the composite, yet it buys proximity to early rounds and late study. Living at home would save rent and impose long journeys instead, converting money back into time and fatigue. Either way, distance from the medical school is paid for by somebody. Students born near elite institutions inherit that payment as an invisible advantage, while distant students must finance it explicitly [4].\n\nThe father's contribution is easily romanticised and should instead be specified. Sixteen extra weekend hours a month for ninety-six months means years of Saturdays surrendered to other people's houses. Building work also carries injury risk that rises with fatigue and age. If he had been hurt during those extra hours, the household could have lost both its baseline income and its study fund at once. The ledger thus records exposure as well as effort, a distinction that celebratory accounts rarely make [5].\n\nThe mother's 2,304 extra hours carry a parallel risk. Cleaning work strains joints, lungs and skin, and extra shifts reduce recovery time between employers' houses. Her contribution is the largest share of transferred burden, at forty-eight percent, yet public praise often assigns the father's trade the symbolic role and treats her labour as natural maternal devotion. Counting her hours refuses that naturalisation. Devotion may explain why she worked; it does not erase the cost of working [12].\n\nThe sister's position raises the sharpest question of fairness inside the family. She did not choose the order of births, the scarcity of money or the prestige attached to medicine. Postponing her course by twenty-four months may affect her earnings, confidence and later family timing in ways that a later graduation cannot fully repair. If the graduate eventually funds her studies, the queue becomes a loan between siblings. If he does not, her deferral becomes a permanent transfer that the family story may never acknowledge [11].\n\nA supported pathway changes each of these pressure points without touching academic selection. The grant stabilises monthly cash flow, the transport pass protects attendance, and reduced extra hours lower injury and exhaustion risks for both parents. The sister can begin on time, which converts a zero-sum household queue into parallel progress. Policy evaluation should therefore count sibling timing and parental hours as outcomes, not only student completion. A programme that graduates the same doctor with less family damage has achieved something real, even if the diploma looks identical [8].\n\nCareer choice after graduation is where the ledger becomes visible to the health system. A graduate carrying informal family obligations may prefer private practice in a wealthy district over a salaried post near home. Observers may call that preference mercenary, forgetting the 247,920 reais of economic cost and the sister still waiting. Reducing household burden during training could therefore widen the range of posts graduates feel free to accept. Student support is workforce policy, whether or not it is labelled as such [10].\n\nReturn migration to the home neighbourhood carries the same ambiguity. Practising near the family can repay care, prestige and local need in one move. It can also trap the graduate in unlimited informal demands from relatives and neighbours who financed his ascent. The ledger framework predicts both gratitude and boundary conflict, rather than treating return as a simple happy ending. Institutions that recruit first-generation doctors for underserved areas should anticipate that negotiation and support it explicitly [11].\n\nUniversities can act on several findings without waiting for national reform. Emergency grants timed to rent deposits, transport passes issued at enrolment, subsidised meals near teaching hospitals and preparatory partnerships with public schools all attack named ledger items. Mentoring by first-generation graduates attacks the information gap that classmates fill through family networks. Each intervention is modest beside the cost of training a doctor, and each reduces the chance that a mother's extra shift decides who completes the course [12].\n\nFamilies themselves might use the ledger before committing. Writing down expected outlay, forgone income, extra hours and sibling timing turns a vague hope into a plan with review points. It also gives the sister a documented claim rather than a silent expectation. Such planning cannot create money that does not exist, and it should never become another bureaucratic hurdle for poor households. Used voluntarily, however, it protects the people most likely to be cropped from the graduation photograph [1]."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The bricklayer's son did become a doctor in this composite, and the achievement remains his. The audit shows that it was also a household shift pattern: 103,920 reais of direct outlay, 144,000 reais of net forgone income, 4,800 extra family hours and a sister who waited twenty-four months. Reporting those figures beside the diploma does not diminish the graduate. It honours the people whose labour the caption usually crops out of the photograph [1].\n\nPolicy follows from the accounting. Grants, transport passes, housing support and preparatory access are not favours added after merit has spoken. They are instruments that decide whose family must sell extra hours and whose sister must queue. First-generation students bring persistence and social understanding that medicine needs, as recent qualitative work demonstrates [7]. Supporting them properly means financing the conditions of study, not only applauding the survivors.\n\nThe contribution of this article is a reusable household ledger for mobility claims. Separate the cash, the forgone income and the transferred burden; name the suppliers of time; record deferral; then compare the unsupported and supported pathways. A society that can count those things can argue honestly about opportunity. A society that counts only diplomas will keep mistaking a family's exhaustion for proof that the door was open to everyone.\n\nFuture mobility stories could adopt a simple reporting rule. Beside the graduate's name and destination, state the duration of preparation, the direct outlay, the income forgone, the extra hours supplied by relatives and any sibling who waited. Where support programmes contributed, name them with the same pride usually reserved for individual effort. Such reporting would not make success smaller. It would make the social production of success visible enough to fund, replicate and share more fairly [2].\n\nThe final test of the framework is whether it changes the questions asked at the next graduation. Not only how did he pass, but who paid, who waited, who worked extra hours and what support would have lightened that load. Those questions honour effort more truthfully than applause alone. They also point to the policies that could let the next bricklayer's child, and the sister beside him, climb without one financing the other through exhaustion [7]."
+    }
+  ],
+  "slug": "bricklayer-son-doctor-household-labour-ledger-sister-deferral-audit-sociology",
+  "tables": [
+    {
+      "caption": "Declared invented composite: household ledger for a bricklayer's son over twenty-four preparatory months and seventy-two medical degree months. Values are stated assumptions, not observations of a real family.",
+      "rows": [
+        [
+          "Ledger",
+          "Item",
+          "Amount"
+        ],
+        [
+          "Direct outlay",
+          "Preparatory fees, transport, food, materials and rent",
+          "103,920 reais"
+        ],
+        [
+          "Forgone income",
+          "Counterfactual wages minus tutoring income",
+          "144,000 reais"
+        ],
+        [
+          "Economic cost",
+          "Direct outlay plus net forgone income",
+          "247,920 reais"
+        ],
+        [
+          "Extra labour",
+          "Father 1,536 hours; mother 2,304 hours; sister 960 hours",
+          "4,800 hours"
+        ],
+        [
+          "Deferral",
+          "Sister postpones her preparatory course",
+          "24 months"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real household, university or municipality was observed."
+    },
+    {
+      "caption": "Three readings of the same graduation: celebrated story, household ledger and supported pathway, with the indicator each reading governs.",
+      "rows": [
+        [
+          "Reading",
+          "What is counted",
+          "Extra family hours",
+          "Sister deferral"
+        ],
+        [
+          "Celebrated story",
+          "No tuition; preparatory fees only",
+          "Not counted",
+          "Not counted"
+        ],
+        [
+          "Household ledger",
+          "Cash, forgone income, hours and deferral",
+          "4,800 hours",
+          "24 months"
+        ],
+        [
+          "Supported pathway",
+          "Grant and transport pass added",
+          "1,920 hours",
+          "0 months"
+        ]
+      ],
+      "source": "Author's framework applied to the declared invented composite stated in the Approach."
+    }
+  ],
+  "title": "The Degree Was a Household Shift: Extra Labour, a Sister's Deferral and the Hidden Ledger Behind a Bricklayer's Son Becoming a Doctor"
+}
