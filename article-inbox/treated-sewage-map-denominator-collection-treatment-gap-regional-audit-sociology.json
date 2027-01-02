@@ -1,0 +1,275 @@
+{
+  "abstract": "The objective of this article is to examine how the denominator chosen for treated-sewage reporting changes the apparent geography of sanitation inequality. The method is a theoretical denominator audit of a declared invented composite with forty municipalities and two million residents, divided into a historically better served group and an underserved group with stated collection and treatment assumptions. Three regimes are compared: collection coverage, treatment of collected flow and treated share of all residents. The result shows that sixty-seven percent collection and sixty-nine point three percent treatment of collected flow coexist with only forty-six point four percent population treated service, while the group gap widens to fifty-four percentage points under the population denominator. The conclusion is that public maps should lead with population treated share and publish component indicators beside it, report untreated equivalents and downstream burden, and disaggregate the same calculation by territory and social group wherever audited local data allow that repetition without exposing personal information.",
+  "article_type": "theoretical",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS606",
+  "classification": [
+    "Sociology"
+  ],
+  "declarations": {
+    "ai_use": "AI assistance was used in drafting, structuring and checking this article, including running the journal verification programs; the author reviewed the final text and remains responsible for its content.",
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All published sources used are cited in the reference list and are publicly available; the invented composite inputs, assumptions, definitions and audit protocol are fully stated in the article.",
+    "ethics": "No human participants, animals or personal data were involved; the municipalities, populations, collection rates, treatment rates and budget shares are invented teaching constructions declared as such in the Approach.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "equations": [
+    "Composite population: 1,200,000 + 800,000 = 2,000,000 residents",
+    "Collected equivalents: Group H 1,200,000 x 0.85 = 1,020,000; Group L 800,000 x 0.40 = 320,000; total 1,340,000 = 67 percent",
+    "Treated equivalents: Group H 1,020,000 x 0.80 = 816,000; Group L 320,000 x 0.35 = 112,000; total 928,000",
+    "Regime B treatment of collected flow: 928,000 / 1,340,000 = 69.3 percent",
+    "Regime C population treated share: 928,000 / 2,000,000 = 46.4 percent; Group H 68 percent; Group L 14 percent; gap 54 percentage points",
+    "Untreated equivalents: Group H 384,000; Group L 688,000; total 1,072,000 = 53.6 percent of residents",
+    "Downstream burden: Group H 384,000 / 1,200 = 320 per thousand residents; Group L 688,000 / 800 = 860 per thousand residents",
+    "Ninety percent treated target: 1,800,000 - 928,000 = 872,000 shortfall; Group L share 608,000 / 872,000 = 69.7 percent",
+    "Collection-only path to ninety percent collection: treated share = (864,000 + 252,000) / 2,000,000 = 55.8 percent",
+    "Treatment-only path to ninety-five percent of collected flow: treated share = (969,000 + 304,000) / 2,000,000 = 63.7 percent"
+  ],
+  "journal": "Dragonfly Journal of Sociology",
+  "keywords": [
+    "treated sewage",
+    "sanitation inequality",
+    "denominator audit",
+    "environmental justice",
+    "population coverage",
+    "regional inequality"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-30T09:30:45Z",
+  "references": [
+    {
+      "authors": "Misse Filho, M.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://doi.org/",
+      "title": "Racial inequalities in access to sewerage services in Brazilian metropolitan regions",
+      "url": "https://doi.org/10.1590/2236-9996.2026-6571193-en",
+      "year": 2026
+    },
+    {
+      "authors": "Vaiss, D. P.; Freitas, L. S.; Miranda, F. B. de; Brião, D. S.; Damasceno, S. S.; Azevedo, G. M. G. V. de; Finger-Jardim, F.; Silva Júnior, F. M. R. da",
+      "database": "scielo",
+      "source": "Anais da Academia Brasileira de Ciências",
+      "source_site": "https://doi.org/",
+      "title": "Regional Inequalities in Basic Sanitation and Public Health Impacts in Brazil's capitals",
+      "url": "https://doi.org/10.1590/0001-3765202620241531",
+      "year": 2026
+    },
+    {
+      "authors": "Britto, A. L. N. de P.; Quintslr, S.",
+      "database": "scielo",
+      "source": "Cadernos Metrópole",
+      "source_site": "https://doi.org/",
+      "title": "Políticas e programas para esgotamento sanitário na metrópole do Rio de Janeiro: um olhar na perspectiva das desigualdades ambientais",
+      "url": "https://doi.org/10.1590/2236-9996.2020-4805",
+      "year": 2020
+    },
+    {
+      "authors": "Leoneti, A. B.; Prado, E. L. do; Oliveira, S. V. W. B. de",
+      "database": "scielo",
+      "source": "Revista de Administração Pública",
+      "source_site": "https://doi.org/",
+      "title": "Saneamento básico no Brasil: considerações sobre investimentos e sustentabilidade para o século XXI",
+      "url": "https://doi.org/10.1590/S0034-76122011000200003",
+      "year": 2011
+    },
+    {
+      "authors": "Carvalho, R. C. de; Nahas, M. I. P.; Heller, L.",
+      "database": "crossref",
+      "source": "Sustainability",
+      "source_site": "https://doi.org/",
+      "title": "Localizing Sustainable Development Goal 6: An Assessment of Equitable Access to Sanitation in a Brazilian Metropolitan Region",
+      "url": "https://doi.org/10.3390/su12176776",
+      "year": 2020
+    },
+    {
+      "authors": "Nahas, M. I. P.; Carvalho, R. C. de; Heller, L.",
+      "database": "crossref",
+      "source": "Social Indicators Research",
+      "source_site": "https://doi.org/",
+      "title": "A Framework to Assess and Monitor Human Rights to Water and Sanitation at the Municipal Scale: A Study case in the Belo Horizonte Metropolitan Region",
+      "url": "https://doi.org/10.1007/s11205-023-03149-y",
+      "year": 2023
+    },
+    {
+      "authors": "Bermann, C.; Hermsdor, S. M. G. L.",
+      "database": "crossref",
+      "source": "Frontiers in Water",
+      "source_site": "https://doi.org/",
+      "title": "Environmental injustice in the privatization of Brazilian sanitation: an empirical analysis",
+      "url": "https://doi.org/10.3389/frwa.2024.1211629",
+      "year": 2024
+    },
+    {
+      "authors": "Lehfeld, L. de S.; Lourenço, J. G.; Dezem, L. T.",
+      "database": "crossref",
+      "source": "Veredas do Direito",
+      "source_site": "https://doi.org/",
+      "title": "Environmental injustice and lack of adequate basic sanitation",
+      "url": "https://doi.org/10.18623/rvd.v18i40.1834",
+      "year": 2021
+    },
+    {
+      "authors": "Costa, N. do R.",
+      "database": "scielo",
+      "source": "Ciência & Saúde Coletiva",
+      "source_site": "https://doi.org/",
+      "title": "Basic Sanitation Policy in Brazil: opinion, ideas, institutions and challenges in the Twenty-first Century",
+      "url": "https://doi.org/10.1590/1413-81232023289.20432022EN",
+      "year": 2023
+    },
+    {
+      "authors": "Marcon, A. M.",
+      "database": "scielo",
+      "source": "Revista Brasileira de Estudos Urbanos e Regionais",
+      "source_site": "https://doi.org/",
+      "title": "The 'new' legal framework and the universalization of basic sanitation in rural areas",
+      "url": "https://doi.org/10.22296/2317-1529.rbeur.202441en",
+      "year": 2024
+    },
+    {
+      "authors": "Komakech, H. C.; Moyo, F.; Roda, O. V.; Machunda, R. L.; Smith, K. M.; Gautam, O. P.; Cairncross, S.",
+      "database": "crossref",
+      "source": "International Journal of Environmental Research and Public Health",
+      "source_site": "https://doi.org/",
+      "title": "What Proportion Counts? Disaggregating Access to Safely Managed Sanitation in an Emerging Town in Tanzania",
+      "url": "https://doi.org/10.3390/ijerph16183328",
+      "year": 2019
+    },
+    {
+      "authors": "Qadir, M.; Drechsel, P.; Jones, E. R.",
+      "database": "crossref",
+      "source": "Discover Water",
+      "source_site": "https://doi.org/",
+      "title": "Domestic wastewater treatment and agricultural reuse progress and reporting challenges",
+      "url": "https://doi.org/10.1007/s43832-025-00244-8",
+      "year": 2025
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "A map of treated sewage can look reassuring while hiding most of the people it claims to describe. A municipality may report that a large share of collected sewage receives treatment. That statement can be accurate and still say little about residents who were never connected to a network. The denominator quietly decides whose waste counts as part of the public problem. Residents outside the network disappear from the percentage before any political argument begins. This article examines that disappearance as a sociological problem of measurement, territory and citizenship. It asks how three common ways of reporting sanitation change the apparent size and location of inequality. The question matters because maps guide budgets, targets, inspections and public blame. A flattering denominator can direct money toward places that already look successful. A demanding denominator can reveal where collection and treatment must advance together.\n\nBrazilian research repeatedly shows that sewerage access is uneven across regions, metropolitan territories and racial composition of localities [1]. Regional studies also connect weak sanitation coverage with worse health outcomes in northern and northeastern capitals [2]. Metropolitan research in Rio de Janeiro shows sharp differences between central areas and peripheral municipalities in the same urban system [3]. These findings warn against reading a national average as a shared national condition. They also warn against treating a network connection as the end of the sanitation chain. Sewage that is collected and then discharged without treatment has merely changed its route to a river, ditch or coast. The household may gain privacy and convenience while downstream neighbours inherit the pollution. A sociology of sanitation therefore needs to follow the flow beyond the bathroom and beyond the municipal boundary.\n\nThe contribution of this article is a denominator audit for treated-sewage maps. It is a new framework for comparing three reporting regimes on exactly the same invented population. Regime A reports collection coverage among all residents. Regime B reports treatment as a share of collected sewage only. Regime C reports treated sewage as a share of all residents, which is the population denominator. The audit also calculates untreated population equivalents, downstream burden per thousand residents and the shortfall to a ninety percent treated target. None of these measures requires new field data to expose the reporting problem. Their value lies in forcing every percentage to name the population underneath it. Once the denominator is visible, apparently technical choices become distributive choices.\n\nThe central claim is simple but consequential for public debate. Collection without treatment can modernise the appearance of a city while exporting risk. Treatment of a small collected flow can produce an impressive percentage in a poorly served territory. Only the population denominator keeps unconnected residents and untreated collected sewage in the same frame. That frame does not solve engineering, finance or governance problems by itself. It does, however, prevent a map from declaring progress where most residents remain outside safe service. The article therefore treats measurement as part of infrastructure, not as a neutral picture taken after infrastructure is built. What a state chooses to count shapes what it later feels obliged to repair.\n\nA classroom example makes the stakes concrete without needing a real city. Imagine two districts announced in the same press release on the same morning. The first district connects most homes but treats only part of the flow. The second connects few homes and treats a small share of what it collects. A headline about treatment of collected flow can make the second district sound merely behind. A headline about population treated service shows that its residents are almost entirely outside safe sanitation. Students reading such a map learn a civic lesson about evidence. They learn to ask, percentage of what, counted among whom, and discharged where. Those three questions are the beginning of sociological literacy about infrastructure."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "Sanitation inequality in Brazil has deep historical roots in investment patterns and regional development. Earlier reviews describe a sector marked by unequal access, especially in sewage collection and treatment [4]. Water supply historically advanced faster than sewerage in many places. That sequence increased wastewater generation without a matching capacity to collect and treat it. The result is a familiar urban paradox of taps inside the home and sewage outside it. Households experience modern water service while streets, streams and beaches absorb the return flow. Regional concentration of treatment in the Southeast and South is therefore not a natural fact. It reflects decades of finance, institutional capacity, urbanisation and political priority. A map that colours only treatment plants can mistake that history for technical destiny.\n\nEnvironmental justice adds a second lens to the historical account. The burdens of inadequate sanitation fall most heavily on low-income residents and racialised territories [1]. Peripheral municipalities may receive the pollution generated by richer centres while lacking networks of their own [3]. Injustice can therefore operate through absence, through discharge and through the order in which places are connected. A neighbourhood without collection suffers direct exposure near the home. A downstream neighbourhood may suffer exposure produced elsewhere and decided elsewhere. Both harms are social even when the immediate medium is water. The denominator audit keeps both harms visible by counting untreated equivalents wherever they arise. It refuses to let a municipal boundary convert exported pollution into somebody else's background condition.\n\nRights-based monitoring offers a third lens, because sanitation is not only a service market. Localising sustainable development goals requires indicators that can be read at municipal scale and disaggregated by population groups [5]. A human rights framework for water and sanitation likewise asks whether monitoring captures availability, quality, accessibility and non-discrimination [6]. These approaches resist a single headline percentage for a whole country. They ask who is served, where service fails and whether progress reaches groups historically left behind. The population denominator proposed here is compatible with that demand. It begins with every resident rather than with the flow that a utility already manages. It also allows the same calculation to be repeated for racial, income or territorial subgroups when real data exist.\n\nPrivatisation debates sharpen the measurement question without settling it. Empirical comparison of Brazilian municipalities has questioned whether private participation alone explains universalisation performance [7]. Environmental injustice can persist under different ownership forms when investment follows ability to pay. A concession contract may reward connections that are cheap to build and easy to bill. Remote settlements, informal occupations and low-income peripheries can remain expensive per connection. If performance is judged by treatment of collected flow, an operator can look efficient while avoiding difficult territories. If performance is judged by treated share of all residents, avoidance becomes visible in the headline number. Ownership still matters for finance, accountability and labour conditions. Measurement determines whether those debates start from the whole population or from the served fragment.\n\nCitizenship provides the fourth lens for this audit. Lack of adequate sanitation affects health, dignity, belonging and the practical meaning of equal membership in a city [8]. A resident who must cross open sewage to reach school or work receives a daily lesson about public priority. A resident whose street is connected but whose river remains polluted receives a subtler version of the same lesson. Infrastructure communicates recognition through pipes, pumps, treatment plants and maintenance crews. It also communicates neglect through delay, overflow and maps that average neglect away. Sociology should therefore read indicators as claims about whose life is included in the collective denominator. Exclusion from a percentage is not the same as exclusion from a network. Yet the first exclusion can protect the second from political challenge.\n\nThree concepts organise the framework developed in this article. The first concept is denominator disappearance, meaning the removal of unserved people from the base of a percentage. The second concept is flow displacement, meaning the movement of untreated sewage from connected households to downstream places. The third concept is target distance, meaning the number of additional residents who must reach treated service to meet a stated goal. Together, these concepts connect measurement, geography and policy obligation. Denominator disappearance explains why a high treatment rate can coexist with low population coverage. Flow displacement explains why collection alone cannot count as safe sanitation. Target distance converts a percentage gap into people, works and budgetary responsibility. The framework is deliberately plain so that residents, journalists and councillors can audit official claims without specialist software.\n\nA possible objection is that treatment of collected sewage remains a legitimate operational indicator. That objection is correct within its proper domain. Plant managers need to know how much incoming flow is treated, bypassed or lost during storms. Engineers need load, capacity and effluent quality measures that a population percentage cannot replace. The problem begins when an operational ratio is promoted into a public claim about population served. A factory can process most of what arrives while most of the city never reaches its gate. Public reporting should therefore publish operational and population measures side by side, with labels that cannot be confused. The audit does not abolish Regime B; it demotes it from headline to supporting evidence. That demotion is the theoretical move with practical consequences.\n\nAnother objection concerns on-site sanitation, such as well-built septic tanks with safe emptying. A sewer-centred denominator could undervalue safe solutions where networks are impractical. That risk is real in rural areas, dispersed settlements and some metropolitan fringes. The framework should therefore count safely managed on-site service as treated when containment, emptying, transport and final treatment are verified. What it should not count is a pit, ditch or direct discharge renamed as local tradition. The distinction is between a verified service chain and an unexamined absence. In the invented composite used here, no on-site safe service is assumed, so the arithmetic stays transparent. In real applications, the same denominator can include safe on-site equivalents as a separate line. Transparency about that line prevents both sewer bias and romantic neglect.\n\nScale is another theoretical issue that denominator choice quietly settles. National indicators support comparison across countries and long historical series. Municipal indicators support contracts, budgets and electoral accountability. Neighbourhood indicators support environmental justice claims inside a city. Watershed indicators support responsibility for downstream harm across municipal borders. No single scale is innocent, because each scale averages a different set of winners and losers. A national treated share can rise while a particular basin deteriorates. A municipal treated share can rise while an informal settlement inside the municipality is bypassed. The audit therefore treats scale as a declared choice, never as a technical default. Every map should name its territory, its population base and its receiving waters. Readers can then judge whether the chosen scale matches the decision being made.\n\nTime also changes meaning under different denominators. Collection can expand quickly when networks are built through dense, already urbanised areas. Treatment capacity often arrives later, after land, licensing, finance and construction delays. During that interval, Regime A improves while Regime C improves much less. The lag is not a statistical curiosity; it is a period in which more sewage is gathered and discharged. Conversely, a new treatment plant can raise Regime B sharply before peripheral connections begin. During that interval, operational success coexists with unchanged exclusion outside the network. A time series that publishes all three regimes makes these lags visible. It prevents a government from choosing whichever series happens to rise fastest in an election year. It also helps residents distinguish construction activity from completed safe service.\n\nInstitutional capacity explains part of why denominators diverge in practice. Utilities routinely measure flow at plants because meters, licences and operating routines are located there. Municipal governments routinely count connections because works departments and contractors report them. Counting every resident's completed service chain requires joining population, network, flow and quality records across organisations. That join is administratively harder, so the easier ratios dominate public speech. The difficulty is real, but it should be named as a data investment rather than accepted as fate. A small annual reconciliation table could publish residents, collected equivalents, treated equivalents and untreated equivalents by district. Once that table exists, the three regimes cost almost nothing to report. The barrier is therefore less mathematical than organisational and political."
+    },
+    {
+      "title": "Approach",
+      "text": "The method is a theoretical audit of a declared invented composite. No real municipality, utility, resident or river was observed for this article. The composite contains forty invented municipalities and two million residents. Twenty municipalities form Group H, representing a historically better served Southeast and South pattern. Twenty municipalities form Group L, representing a historically underserved pattern found in poorer regions. Group H has one million two hundred thousand residents. Group L has eight hundred thousand residents. These values are stated assumptions for teaching and comparison, not estimates for any real place. The invented scenario is declared so that no reader mistakes arithmetic illustration for field evidence.\n\nThe selection criteria for the composite were clarity, symmetry and policy relevance. Each group has the same number of municipalities, which exposes the effect of population weighting. The groups differ in population, collection coverage and treatment of collected flow. Group H is assumed to collect sewage from eighty-five percent of residents. It treats eighty percent of the collected flow, expressed in population equivalents. Group L is assumed to collect sewage from forty percent of residents. It treats thirty-five percent of the collected flow, also in population equivalents. Population equivalents simplify flow volumes into resident units for public comparison. The simplification is stated openly and is suitable for a denominator audit, not for plant design.\n\nThe protocol has six steps. Step one defines the resident population for each group and for the composite. Step two calculates collected population equivalents from the collection rate. Step three calculates treated population equivalents from the treatment rate applied to collected flow. Step four compares Regime A, Regime B and Regime C on the same inputs. Step five calculates untreated equivalents, burden per thousand residents and distance to a ninety percent treated target. Step six tests two one-sided improvement paths, collection only and treatment only. Each step uses the same source assumptions, so differences come from definitions rather than hidden data changes. The analysis is therefore a controlled comparison of reporting rules.\n\nLegal and policy context informs the target used in the audit. Brazilian sanitation policy debates include a universalisation goal of ninety percent for sewage collection and treatment by 2033 [9]. Rural and small-place studies warn that a uniform legal deadline does not erase different territorial conditions [10]. The audit uses ninety percent treated population as a demanding benchmark, not as a legal interpretation. That choice is stricter than counting collection alone toward the target. It asks how far each group stands from safe service for nine in ten residents. The benchmark also prevents a high average in Group H from cancelling a deep deficit in Group L. Each group must approach the target in its own territory.\n\nInternational monitoring concepts support the distinction between access and safe management. Research on safely managed sanitation shows that facility coverage can greatly exceed the share of excreta safely contained or treated [11]. The same warning applies to sewer networks that collect without treating. A connection is an access event; safe treatment is a chain outcome. The audit therefore treats collection as an intermediate step rather than a final success. It also separates uncollected equivalents from collected but untreated equivalents. That separation matters because the remedies differ. Uncollected areas need networks or safe on-site systems, while collected but untreated flows need interceptors, plant capacity and operation. A single deficit number should not hide two different engineering and political tasks.\n\nThe data source for every composite number is the set of assumptions stated in this section. No census table, utility report or survey sample is being represented. The sample is invented, and the procedure is arithmetic rather than statistical inference. That limitation is also the strength of the design for its stated purpose. Because inputs are fixed and visible, any reader can reproduce the percentages and challenge the assumptions. A real application would replace the assumptions with municipal population, network, flow and effluent data. It would also disaggregate by race, income, settlement type and watershed position. The method would remain the same, while the evidence would become empirical. Until then, conclusions concern reporting logic and distributive visibility, not the performance of named places.\n\nThree quality criteria govern interpretation of the audit outputs. First, every percentage must be reproducible from the stated inputs without hidden rounding. Second, every comparison must hold the population constant while the reporting rule changes. Third, every policy implication must identify which residents gain, which residents wait and where untreated flow goes. These criteria protect the analysis from becoming a rhetorical trick with invented numbers. They also define what a real replication would need to publish. A replication should release municipal populations, collection equivalents, treated equivalents and subgroup counts in open tables. It should state how industrial flow, storm overflow and safe on-site service were classified. It should report uncertainty where flow meters or population estimates are weak. With those materials, residents could repeat the audit rather than merely trust it."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The first result is that the same composite produces three different national stories. Regime A reports collection coverage of sixty-seven percent for the whole population. That figure comes from one million three hundred and forty thousand collected equivalents among two million residents. Regime B reports that sixty-nine point three percent of collected sewage is treated. That figure comes from nine hundred and twenty-eight thousand treated equivalents divided by collected equivalents. Regime C reports that only forty-six point four percent of all residents have treated service. The evidence shows a gap of almost twenty-three percentage points between the operational headline and the population headline. Nothing physical changes across the three statements. Only the denominator changes, yet the public meaning changes completely.\n\nGroup comparison makes the distributive effect sharper. In Group H, collection reaches eighty-five percent and treatment of collected flow reaches eighty percent. Its population treated share is sixty-eight percent, because eighty-five percent multiplied by eighty percent equals sixty-eight percent. In Group L, collection reaches forty percent and treatment of collected flow reaches thirty-five percent. Its population treated share is fourteen percent, because forty percent multiplied by thirty-five percent equals fourteen percent. The collection gap between groups is forty-five percentage points. The operational treatment gap is also forty-five percentage points. The population treated gap is fifty-four percentage points, wider than either component gap. Multiplication compounds disadvantage when low collection and low treatment occur in the same territory.\n\nThe ratio form of the finding is equally stark. A resident of Group H is about four point nine times as likely to have treated service as a resident of Group L. That ratio follows from sixty-eight percent divided by fourteen percent. A map using Regime B would show eighty percent against thirty-five percent, already unequal but less severe. A map using Regime A would show eighty-five percent against forty percent. Only Regime C shows the combined probability that a resident's sewage is both collected and treated. For a citizen reading a public map, that combined probability is the relevant promise. It answers whether the system completes the chain for people like them, in places like theirs. Component indicators remain useful for managers, but they should not replace that citizen question.\n\nUntreated equivalents reveal the scale hidden by percentages. Group H has three hundred and eighty-four thousand untreated equivalents. Of those, one hundred and eighty thousand are uncollected and two hundred and four thousand are collected but untreated. Group L has six hundred and eighty-eight thousand untreated equivalents. Of those, four hundred and eighty thousand are uncollected and two hundred and eight thousand are collected but untreated. The composite total is one million seventy-two thousand untreated equivalents, or fifty-three point six percent of residents. A striking result is that collected but untreated equivalents are similar in the two groups. Group H produces almost as much untreated collected flow as Group L, despite much higher coverage. Collection without treatment is therefore not only a poor-region problem; it is also a wealthy-region discharge problem.\n\nDownstream burden per thousand residents converts that result into lived exposure. Group H generates three hundred and twenty untreated equivalents per thousand residents. Group L generates eight hundred and sixty untreated equivalents per thousand residents. The burden ratio is about two point seven to one. This measure matters because pollution is experienced in places, not in national averages. A downstream community does not receive a percentage; it receives flow, odour, pathogens and restrictions on water use. Global wastewater research likewise distinguishes collected, treated and untreated released volumes rather than treating collection as safety [12]. The audit finding demonstrates why release burden should accompany coverage maps. A territory can improve household convenience while maintaining a heavy burden on shared waters.\n\nMunicipality counting creates another denominator trap. Each group contains twenty municipalities, so an unweighted municipal average gives the groups equal weight. The simple average of collection rates is sixty-two point five percent. The population-weighted collection rate is sixty-seven percent, because larger Group H carries more residents. Neither number is false, but they answer different questions. A ministry counting municipalities may celebrate administrative reach while missing where people live. A resident-centred audit weights people rather than town halls. The same caution applies to counting treatment plants, kilometres of pipe or signed contracts. Assets are not outcomes until residents are connected and flows are safely treated. Public dashboards should state whether each average is weighted by municipality, population, flow or money.\n\nTarget distance shows where obligation concentrates. A ninety percent treated benchmark requires one million eight hundred thousand treated equivalents in the composite. The current treated total is nine hundred and twenty-eight thousand, leaving a shortfall of eight hundred and seventy-two thousand. Group H needs two hundred and sixty-four thousand additional treated equivalents to reach ninety percent of its population. Group L needs six hundred and eight thousand additional treated equivalents. Group L therefore accounts for about sixty-nine point seven percent of the total shortfall. Equal division of investment between groups would not be equitable under this measure. Need is concentrated where collection and treatment are both low. A denominator audit thus supports territorial prioritisation without denying that Group H still has a large untreated discharge to eliminate.\n\nBudget shares change when the allocation rule changes. If one hundred budget units were divided by municipality count, each group would receive fifty units. If divided by untreated equivalents, Group H would receive about thirty-five point eight units and Group L about sixty-four point two units. If divided by target shortfall, Group H would receive about thirty point three units and Group L about sixty-nine point seven units. These are illustrative shares, not cost estimates, because unit costs differ by density, terrain and existing assets. The finding is that allocation ethics are embedded in the chosen denominator before any spreadsheet begins. Equal shares can look neutral while preserving unequal starting points. Need-based shares make redistribution explicit and therefore politically contestable. That contestability is a virtue in democratic infrastructure policy.\n\nOne-sided improvement paths show why collection and treatment must advance together. Suppose collection rises to ninety percent in both groups while treatment of collected flow stays unchanged. Group H treated share becomes seventy-two percent, and Group L becomes thirty-one point five percent. The composite treated share becomes fifty-five point eight percent, still far from ninety percent. New connections would improve household conditions, yet much additional flow would remain untreated. Suppose instead that treatment of collected flow rises to ninety-five percent while collection stays unchanged. Group H treated share becomes eighty point seven five percent, and Group L becomes thirty-eight percent. The composite treated share becomes sixty-three point seven percent. Treatment-first performs better in this composite, but still leaves unconnected residents outside safe service. Neither single lever reaches the benchmark; the chain must be completed.\n\nThe sequence question therefore has no universal technical answer detached from territory. In Group L, the binding constraint is both low collection and low treatment, with collection excluding most residents at the first step. In Group H, collection is comparatively high, so treatment capacity and bypass control carry large gains. A national programme that funds only networks would widen discharge in already connected areas. A programme that funds only plants would polish service for connected populations while leaving peripheries waiting. The audit supports paired milestones for each territory: collection coverage, treatment of collected flow and population treated share. Funding tranches could require movement in all three, with the population share as the public headline. That design reduces gaming, because improving one ratio by shrinking its denominator would be exposed by the others.\n\nGaming risks deserve explicit attention in contract and dashboard design. An operator judged only by Regime B could raise the ratio by treating a smaller, easier flow. It could delay connections in areas whose sewage would lower plant performance statistics. An operator judged only by Regime A could connect households quickly while postponing treatment works. It could count a connection before regular service, maintenance and affordable tariffs are secured. Regime C reduces both temptations because unconnected residents and untreated flow both lower the score. It does not remove gaming entirely, since population estimates and flow equivalents can still be manipulated. Independent audit, public raw data and subgroup disaggregation remain necessary. The denominator is a guardrail, not a substitute for regulation.\n\nRace, income and settlement informality should be the next layer in any real application. Metropolitan evidence shows that sewerage inequality follows racial composition of localities as well as municipal averages [1]. A group average of fourteen percent treated service could hide near-zero coverage in informal settlements. A group average of sixty-eight percent could hide wealthy districts near universality beside neglected peripheries. The audit should therefore repeat Regime C for census tracts or neighbourhoods wherever data allow. It should also map downstream receiving waters and the communities that use them. That extension turns a reporting audit into an environmental justice instrument. It identifies who remains unserved, who receives untreated flow and who benefits first from investment. Without that layer, regional redistribution could still bypass the most marginalised residents inside each region.\n\nLimits of the composite must be stated plainly. Population equivalents assume that each resident contributes a similar sewage load. Real flows vary with water consumption, industry, infiltration, tourism and storm events. Treatment quality also varies, and a binary treated category hides effluent standards and reuse safety. On-site safe sanitation is excluded from the invented inputs, although the framework can include verified equivalents. Costs, tariffs, land tenure and institutional capacity are not modelled. These limits mean the numbers must not be quoted as Brazilian statistics. Their purpose is to demonstrate how reporting rules alter inequality, obligation and priority. The demonstration is strong precisely because every input is visible and every output can be recomputed. Real policy should keep that reproducibility while replacing assumptions with audited local data.\n\nThe broader sociological implication concerns how states learn to see their own territory. Indicators are not passive mirrors; they train attention toward some failures and away from others. A dashboard dominated by treatment of collected flow trains attention on plants and operators. A dashboard dominated by collection trains attention on networks and connection counts. A population treated dashboard trains attention on residents still outside the completed chain. That shift changes the moral centre of sanitation policy from assets to people. It also changes the temporal story, because progress becomes harder to declare and therefore more meaningful when achieved. Slower headline progress may be politically uncomfortable. It is preferable to fast progress manufactured by narrowing the denominator.\n\nA sensitivity check shows that the conclusion does not depend on one exact assumption. Suppose Group L treatment of collected flow were fifty percent instead of thirty-five percent. Its population treated share would rise from fourteen percent to twenty percent. The gap to Group H would still be forty-eight percentage points. Suppose Group L collection were sixty percent while treatment stayed at thirty-five percent. Its population treated share would become twenty-one percent, still far below Group H. Suppose both improvements happened together, with sixty percent collection and fifty percent treatment. Group L would reach thirty percent treated service, a major gain that still leaves most residents outside the safe chain. The evidence is robust because disadvantage multiplies across the chain. Single improvements help, but they do not erase combined exclusion.\n\nTariffs and affordability form a further result that a purely physical audit can miss. A household may be counted as connected while unable to pay connection fees or monthly bills. It may then use the network irregularly, share facilities or return to unsafe disposal. A treatment plant may be counted as available while operating below capacity for lack of maintenance funds. Population treated share should therefore be read beside affordability, continuity and effluent quality indicators. Rights-based monitoring already points in that direction by joining accessibility with quality and non-discrimination [6]. The denominator audit supplies the population frame into which those measures should be placed. Without that frame, affordability data may describe only billed customers. With that frame, non-customers remain visible as rights holders rather than market residue.\n\nPublic communication is where the audit can change behaviour fastest. A press release that leads with treatment of collected flow invites celebration of plant performance. A press release that leads with population treated share invites questions about unconnected streets and untreated discharge. Journalists can apply the same discipline by refusing to print a percentage without its denominator. Councillors can require the three regimes in every sanitation report, contract review and budget hearing. School materials can use the composite to teach percentages through a real civic problem. None of these steps requires waiting for a new census or a new treatment plant. They require editorial and institutional honesty about numbers already produced. That honesty may initially lower reported success, but it raises the value of genuine progress.\n\nThe audit also clarifies what success would look like before universalisation is complete. Success is not a single year in which a national average crosses a symbolic line. Success is a narrowing group gap in population treated share, falling untreated burden per thousand residents and shrinking target shortfall in the worst-served territories. Those three movements together show that progress is reaching people who were previously outside the chain. If the national average rises while the group gap widens, the programme is probably serving easier places first. If collection rises while untreated burden stays flat, discharge is being reorganised rather than eliminated. If treatment rises while unconnected populations grow, operational gains are being captured by insiders. The framework thus supplies an early-warning system for inequitable progress. It lets policy correct course while works are still being sequenced, rather than after a decade of flattering reports."
+    },
+    {
+      "title": "Conclusion",
+      "text": "The treated-sewage map should be judged by the residents underneath its percentages. In the declared invented composite, sixty-seven percent collection and sixty-nine point three percent treatment of collected flow coexist with only forty-six point four percent population treated service [12]. Group H reaches sixty-eight percent treated service, while Group L reaches fourteen percent. That fifty-four point gap is the distributive fact that component indicators soften. It also identifies where target shortfall and untreated burden concentrate. A public headline that hides that gap is not merely incomplete; it misdirects responsibility.\n\nThe practical recommendation is to publish three labelled measures together. Collection coverage shows reach of the network or verified safe on-site service. Treatment of collected flow shows operational performance of the managed stream. Population treated share shows whether the whole chain serves residents, and it should lead public communication [5]. Contracts, dashboards and maps should also report untreated equivalents and downstream burden. Subgroup and neighbourhood disaggregation should follow wherever data permit, in line with rights-based monitoring [6]. These steps cost far less than pipes and plants, yet they change what pipes and plants are for.\n\nSanitation universalisation will remain a material challenge of finance, engineering and governance. Measurement reform cannot treat a single litre of sewage by itself. It can, however, stop a society from congratulating itself for treating the fraction it chose to collect. The denominator audit offers a clear rule for that discipline: count every resident first, then show how much of their sewage completes the safe chain. A map built on that rule would still show regional concentration and historical inequality. It would show them honestly, in people rather than in flattering ratios. That honesty is a precondition for repair.\n\nFuture work should replace the invented composite with audited municipal and neighbourhood data. It should test the denominator audit across watersheds, racial composition, income bands and settlement types. It should also examine how contract bonuses change when payment follows population treated share rather than connections alone. Those extensions would move the framework from demonstration to empirical policy evaluation. The present article establishes the reporting logic and the distributive reason for using it. Its final claim is modest but firm: a society cannot universalise what its indicators refuse to count. Counting every resident is the first act of sanitation justice."
+    }
+  ],
+  "slug": "treated-sewage-map-denominator-collection-treatment-gap-regional-audit-sociology",
+  "tables": [
+    {
+      "caption": "Declared invented composite: three reporting regimes on the same forty municipalities and two million residents. Values are stated assumptions in population equivalents, not observations of real municipalities.",
+      "rows": [
+        [
+          "Measure",
+          "Group H better served",
+          "Group L underserved",
+          "Composite"
+        ],
+        [
+          "Residents",
+          "1,200,000",
+          "800,000",
+          "2,000,000"
+        ],
+        [
+          "Regime A collection coverage",
+          "85 percent",
+          "40 percent",
+          "67 percent"
+        ],
+        [
+          "Regime B treatment of collected flow",
+          "80 percent",
+          "35 percent",
+          "69.3 percent"
+        ],
+        [
+          "Regime C population treated share",
+          "68 percent",
+          "14 percent",
+          "46.4 percent"
+        ],
+        [
+          "Untreated equivalents",
+          "384,000",
+          "688,000",
+          "1,072,000"
+        ],
+        [
+          "Untreated per thousand residents",
+          "320",
+          "860",
+          "536"
+        ],
+        [
+          "Shortfall to ninety percent treated",
+          "264,000",
+          "608,000",
+          "872,000"
+        ]
+      ],
+      "source": "Author's arithmetic from the declared invented composite stated in the Approach; no real municipality or utility was observed."
+    },
+    {
+      "caption": "What each denominator makes visible or invisible in public reporting, contracts and investment allocation within the declared invented composite.",
+      "rows": [
+        [
+          "Reporting choice",
+          "Headline produced",
+          "What disappears",
+          "Policy risk"
+        ],
+        [
+          "Collection coverage",
+          "67 percent collected",
+          "Untreated collected flow",
+          "Connections celebrated while discharge continues"
+        ],
+        [
+          "Treatment of collected flow",
+          "69.3 percent treated",
+          "Unconnected residents",
+          "Plants look efficient while peripheries wait"
+        ],
+        [
+          "Population treated share",
+          "46.4 percent treated",
+          "Nothing in the resident chain",
+          "Progress looks slower but obligation is honest"
+        ],
+        [
+          "Municipality count average",
+          "62.5 percent collection",
+          "Population weighting",
+          "Town halls counted instead of people"
+        ],
+        [
+          "Target shortfall shares",
+          "Group L 69.7 percent of need",
+          "Equal-share neutrality",
+          "Redistribution becomes explicit and contestable"
+        ]
+      ],
+      "source": "Author's framework applied to the declared invented composite stated in the Approach."
+    }
+  ],
+  "title": "The Denominator on the Map: Collection, Treatment and Population Coverage in Treated-Sewage Reporting"
+}
