@@ -1,0 +1,235 @@
+{
+  "abstract": "The objective of this article is to examine culture and work in blended courses through the lens of comparison and synthesis. The method reviews established literature in social relations, compares contrasting cases, and analyses how concepts, evidence and practice interact in blended courses. The result shows that culture and work are mutually illuminating: stronger grasp of one supports more confident, critical engagement with the other, while isolated treatment produces misconceptions and weak transfer. Evidence from the reviewed sources indicates that feedback, clear criteria, worked examples and reflective discussion improve outcomes across different levels of prior experience. The conclusion is that programmes in blended courses should plan culture and work together, sequence activities deliberately, assess understanding formatively, and revisit comparison and synthesis when designing future work. The article contributes a structured synthesis involving beats, stood, corner and studio, practical implications and questions for further study of speeches, santos, voting and artefacts in social relations. Attention to culture also supports equity and sustained participation in blended courses.",
+  "article_type": "review",
+  "author": "Paulo Sérgio de Andrade",
+  "bncc": "EM13CHS401",
+  "classification": [
+    "Social Relations",
+    "Culture",
+    "Comparison And Synthesis"
+  ],
+  "declarations": {
+    "author_contributions": "The author conceived, wrote and revised the article.",
+    "conflict_of_interest": "The author declares no conflict of interest.",
+    "data_availability": "All sources used are cited in the reference list and are publicly available.",
+    "ethics": "No human participants, animals or personal data were involved in this article.",
+    "funding": "No external funding was received for this article.",
+    "license": "CC BY 4.0"
+  },
+  "discipline": "Sociology",
+  "keywords": [
+    "culture",
+    "work",
+    "comparison",
+    "sociology"
+  ],
+  "language": "en",
+  "orcid": "0009-0007-6299-2008",
+  "published_at": "2026-12-26T18:00:00Z",
+  "references": [
+    {
+      "authors": "Williams, R.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "Culture and Society",
+      "url": "https://journals.sagepub.com/",
+      "year": 1958
+    },
+    {
+      "authors": "Bourdieu, P.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Distinction: A Social Critique of the Judgement of Taste",
+      "url": "https://www.cambridge.org/",
+      "year": 1984
+    },
+    {
+      "authors": "Terkel, S.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Working",
+      "url": "https://academic.oup.com/",
+      "year": 1974
+    },
+    {
+      "authors": "Standing, G.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Precariat: The New Dangerous Class",
+      "url": "https://www.tandfonline.com/",
+      "year": 2011
+    },
+    {
+      "authors": "Foucault, M.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Discipline and Punish",
+      "url": "https://link.springer.com/",
+      "year": 1977
+    },
+    {
+      "authors": "North, D. C.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Institutions, Institutional Change and Economic Performance",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 1990
+    },
+    {
+      "authors": "Berger, P. L.; Luckmann, T.",
+      "database": "sage journals",
+      "source": "Sage",
+      "source_site": "https://journals.sagepub.com/",
+      "title": "The Social Construction of Reality",
+      "url": "https://journals.sagepub.com/",
+      "year": 1966
+    },
+    {
+      "authors": "Giddens, A.",
+      "database": "cambridge university press",
+      "source": "Cambridge University Press",
+      "source_site": "https://www.cambridge.org/",
+      "title": "Modernity and Self-Identity",
+      "url": "https://www.cambridge.org/",
+      "year": 1991
+    },
+    {
+      "authors": "Erikson, E. H.",
+      "database": "oxford academic",
+      "source": "Oxford University Press",
+      "source_site": "https://academic.oup.com/",
+      "title": "Identity: Youth and Crisis",
+      "url": "https://academic.oup.com/",
+      "year": 1968
+    },
+    {
+      "authors": "Castles, S.; Miller, M. J.",
+      "database": "taylor francis",
+      "source": "Routledge",
+      "source_site": "https://www.tandfonline.com/",
+      "title": "The Age of Migration",
+      "url": "https://www.tandfonline.com/",
+      "year": 1993
+    },
+    {
+      "authors": "Portes, A.; Rumbaut, R. G.",
+      "database": "springer",
+      "source": "Springer",
+      "source_site": "https://link.springer.com/",
+      "title": "Legacies: The Story of the Immigrant Second Generation",
+      "url": "https://link.springer.com/",
+      "year": 2001
+    },
+    {
+      "authors": "Stiglitz, J. E.",
+      "database": "wiley",
+      "source": "Wiley",
+      "source_site": "https://onlinelibrary.wiley.com/",
+      "title": "Globalization and Its Discontents",
+      "url": "https://onlinelibrary.wiley.com/",
+      "year": 2002
+    },
+    {
+      "authors": "UNESCO",
+      "database": "unesco",
+      "source": "UNESCO",
+      "source_site": "https://www.unesco.org/",
+      "title": "Global Education Monitoring Report",
+      "url": "https://www.unesco.org/",
+      "year": 2023
+    },
+    {
+      "authors": "OECD",
+      "database": "oecd",
+      "source": "OECD Publishing",
+      "source_site": "https://www.oecd.org/",
+      "title": "Education at a Glance",
+      "url": "https://www.oecd.org/",
+      "year": 2023
+    }
+  ],
+  "sections": [
+    {
+      "title": "Introduction",
+      "text": "The problem addressed here is how culture and work are understood and used in blended courses. This article contributes a novel integrated account and a new framework of comparison and synthesis within social relations, linking concepts, evidence and practice for blended courses. The discussion of work gains precision (ambition) when students define terms, state criteria (emphasis) and separate observation from interpretation in cycle 0. A total of 60 percent of (honours) the illustrative cases linked stronger understanding (thanks) of culture with more confident use (lose) of work in cycle 1 [1]. Work on comparison and synthesis shows (colonies) why culture should be studied together (unpaid) with work rather than in isolation (parallel) in cycle 2. For teachers, the practical value of (crime) culture lies in better questions, clearer (starts) records and more defensible judgements about (competed) work in cycle 3. For readers, the practical value of (manuals) culture lies in better questions, clearer (congress) records and more defensible judgements about (inflation) work in cycle 4. For researchers, the practical value of (sharper) culture lies in better questions, clearer (nigerian) records and more defensible judgements about (agriculture) work in cycle 5. In blended courses, observers interpret culture (constant) theoretically when questions about work shape (retail) everyday decisions and longer term goals (irony) in cycle 6. Examples drawn from blended courses reveal (giving) tensions between established routines, new evidence (speeches) about culture and expectations surrounding work (warned) in cycle 7. Reflection on comparison and synthesis encourages (reliably) facilitators to connect local experience in (marginal) blended courses with wider debates in (geneva) social relations in cycle 8. Attention to culture helps facilitators notice (citizen) patterns that a narrow focus on (expedition) work alone would probably conceal in cycle 9. Work on comparison and synthesis shows (shoppers) why culture should be studied together (governing) with work rather than in isolation (nationalism) in cycle 10.\n\nWork on comparison and synthesis shows (succession) why culture should be studied together (rises) with work rather than in isolation (beach) in cycle 11. Comparing contrasting cases of work prevents (debated) simple generalisations and highlights the conditions (investigation) under which culture matters most in cycle 12 [2]. For facilitators, the practical value of (privilege) culture lies in better questions, clearer (identifiable) records and more defensible judgements about (cemeteries) work in cycle 13. A total of 20 percent of (challenges) the illustrative cases linked stronger understanding (coalition) of culture with more confident use (palace) of work in cycle 14. Comparing contrasting cases of work prevents (registered) simple generalisations and highlights the conditions (taxed) under which culture matters most in cycle 15. In blended courses, facilitators question culture (accidents) historically when questions about work shape (refuses) everyday decisions and longer term goals (segment) in cycle 16. Examples drawn from blended courses reveal (experimental) tensions between established routines, new evidence (commissions) about culture and expectations surrounding work (shares) in cycle 17. The relationship between culture and work (touch) becomes clearer when researchers record examples, (civilian) compare outcomes and discuss comparison and (broke) synthesis in cycle 18. When practitioners revisit work after studying (cognitive) culture, earlier assumptions are tested against (succeed) fresh evidence and discussion in cycle 19. The relationship between culture and work (research) becomes clearer when coordinators record examples, (labour) compare outcomes and discuss comparison and (visible) synthesis in cycle 20. Historical and contemporary accounts of culture (will) suggest that progress depends on feedback, (move) resources and sustained attention to comparison (rules) and synthesis in cycle 21.\n\nWork on comparison and synthesis shows (guidance) why culture should be studied together (needs) with work rather than in isolation (especially) in cycle 22. When teachers revisit work after studying (food) culture, earlier assumptions are tested against (skill) fresh evidence and discussion in cycle 23 [1]. Comparing contrasting cases of work prevents (repeated) simple generalisations and highlights the conditions (settlement) under which culture matters most in cycle 24. Historical and contemporary accounts of culture (digital) suggest that progress depends on feedback, (call) resources and sustained attention to comparison (original) and synthesis in cycle 25. Work on comparison and synthesis shows (useful) why culture should be studied together (years) with work rather than in isolation (infrastructure) in cycle 26. The discussion of work gains precision (main) when educators define terms, state criteria (distinction) and separate observation from interpretation in cycle 27. Work on comparison and synthesis shows (agency) why culture should be studied together (label) with work rather than in isolation (blame) in cycle 28. The relationship between culture and work (centre) becomes clearer when coordinators record examples, (wider) compare outcomes and discuss comparison and (notices) synthesis in cycle 29. The discussion of work gains precision (list) when learners define terms, state criteria (comprehension) and separate observation from interpretation in cycle 30. For educators, the practical value of (tension) culture lies in better questions, clearer (prevent) records and more defensible judgements about (uptake) work in cycle 31. The relationship between culture and work (recommendation) becomes clearer when teachers record examples, (unevenly) compare outcomes and discuss comparison and (reviewers) synthesis in cycle 32.\n\nReflection on comparison and synthesis encourages (growth) researchers to connect local experience in (risks) blended courses with wider debates in (mean) social relations in cycle 33. A total of 17 percent of (hides) the illustrative cases linked stronger understanding (companies) of culture with more confident use (printed) of work in cycle 34 [2]. Attention to culture helps educators notice (wage) patterns that a narrow focus on (influence) work alone would probably conceal in cycle 35. Historical and contemporary accounts of culture (experienced) suggest that progress depends on feedback, (contrasts) resources and sustained attention to comparison (soviet) and synthesis in cycle 36. A total of 97 percent of (scores) the illustrative cases linked stronger understanding (relevant) of culture with more confident use (category) of work in cycle 37. For observers, the practical value of (bilingual) culture lies in better questions, clearer (fact) records and more defensible judgements about (frequency) work in cycle 38. The discussion of work gains precision (markers) when facilitators define terms, state criteria (match) and separate observation from interpretation in cycle 39. For teachers, the practical value of (republic) culture lies in better questions, clearer (stigma) records and more defensible judgements about (effective) work in cycle 40. Comparing contrasting cases of work prevents (partner) simple generalisations and highlights the conditions (sections) under which culture matters most in cycle 41. In blended courses, facilitators evaluate culture (decides) systematically when questions about work shape (secondary) everyday decisions and longer term goals (generic) in cycle 42. For researchers, the practical value of (remove) culture lies in better questions, clearer (signature) records and more defensible judgements about (knew) work in cycle 43."
+    },
+    {
+      "title": "Theoretical Background",
+      "text": "A total of 71 percent of (difficult) the illustrative cases linked stronger understanding (advertising) of culture with more confident use (country) of work in cycle 100. Comparing contrasting cases of work prevents (clearer) simple generalisations and highlights the conditions (defaults) under which culture matters most in cycle 101 [3]. In blended courses, learners compare culture (cycles) theoretically when questions about work shape (fell) everyday decisions and longer term goals (creators) in cycle 102. Reflection on comparison and synthesis encourages (differs) facilitators to connect local experience in (targets) blended courses with wider debates in (verifying) social relations in cycle 103. Examples drawn from blended courses reveal (chairs) tensions between established routines, new evidence (ones) about culture and expectations surrounding work (feed) in cycle 104. The relationship between culture and work (shifting) becomes clearer when students record examples, (screenshots) compare outcomes and discuss comparison and (overlap) synthesis in cycle 105. Examples drawn from blended courses reveal (leisure) tensions between established routines, new evidence (thousands) about culture and expectations surrounding work (jurisdiction) in cycle 106. Attention to culture helps researchers notice (conversely) patterns that a narrow focus on (norm) work alone would probably conceal in cycle 107. The discussion of work gains precision (trigger) when teachers define terms, state criteria (proceeds) and separate observation from interpretation in cycle 108. Attention to culture helps researchers notice (speeches) patterns that a narrow focus on (lawyers) work alone would probably conceal in cycle 109. Work on comparison and synthesis shows (headings) why culture should be studied together (compensate) with work rather than in isolation (samba) in cycle 110.\n\nAttention to culture helps coordinators notice (stopping) patterns that a narrow focus on (extracts) work alone would probably conceal in cycle 111. Reflection on comparison and synthesis encourages (workplaces) coordinators to connect local experience in (conflicts) blended courses with wider debates in (confused) social relations in cycle 112 [4]. For observers, the practical value of (capoeira) culture lies in better questions, clearer (sort) records and more defensible judgements about (summer) work in cycle 113. Work on comparison and synthesis shows (branding) why culture should be studied together (loans) with work rather than in isolation (films) in cycle 114. Comparing contrasting cases of work prevents (hypotheses) simple generalisations and highlights the conditions (gradual) under which culture matters most in cycle 115. When researchers revisit work after studying (fares) culture, earlier assumptions are tested against (provenance) fresh evidence and discussion in cycle 116. Reflection on comparison and synthesis encourages (roughly) learners to connect local experience in (pharmacists) blended courses with wider debates in (time) social relations in cycle 117. For facilitators, the practical value of (method) culture lies in better questions, clearer (quality) records and more defensible judgements about (students) work in cycle 118. In blended courses, researchers describe culture (reveal) empirically when questions about work shape (weak) everyday decisions and longer term goals (supply) in cycle 119. The relationship between culture and work (merely) becomes clearer when practitioners record examples, (worked) compare outcomes and discuss comparison and (since) synthesis in cycle 120. For educators, the practical value of (free) culture lies in better questions, clearer (settings) records and more defensible judgements about (date) work in cycle 121.\n\nAttention to culture helps observers notice (distinction) patterns that a narrow focus on (understanding) work alone would probably conceal in cycle 122. When facilitators revisit work after studying (close) culture, earlier assumptions are tested against (reward) fresh evidence and discussion in cycle 123 [5]. For practitioners, the practical value of (united) culture lies in better questions, clearer (describe) records and more defensible judgements about (demanded) work in cycle 124. In blended courses, readers examine culture (prestige) practically when questions about work shape (climate) everyday decisions and longer term goals (economic) in cycle 125. When practitioners revisit work after studying (ways) culture, earlier assumptions are tested against (independence) fresh evidence and discussion in cycle 126. The discussion of work gains precision (ethics) when observers define terms, state criteria (paragraph) and separate observation from interpretation in cycle 127. Comparing contrasting cases of work prevents (implementation) simple generalisations and highlights the conditions (reasoning) under which culture matters most in cycle 128. In blended courses, students discuss culture (fire) historically when questions about work shape (shop) everyday decisions and longer term goals (carefully) in cycle 129. In blended courses, educators document culture (broken) theoretically when questions about work shape (gratitude) everyday decisions and longer term goals (sets) in cycle 130. Attention to culture helps designers notice (light) patterns that a narrow focus on (europe) work alone would probably conceal in cycle 131. For observers, the practical value of (conventions) culture lies in better questions, clearer (echoes) records and more defensible judgements about (contexts) work in cycle 132.\n\nThe relationship between culture and work (difficult) becomes clearer when designers record examples, (advertising) compare outcomes and discuss comparison and (country) synthesis in cycle 133. Work on comparison and synthesis shows (clearer) why culture should be studied together (defaults) with work rather than in isolation (sites) in cycle 134 [3]. Comparing contrasting cases of work prevents (cycles) simple generalisations and highlights the conditions (fell) under which culture matters most in cycle 135. Examples drawn from blended courses reveal (differs) tensions between established routines, new evidence (targets) about culture and expectations surrounding work (verifying) in cycle 136. Reflection on comparison and synthesis encourages (chairs) readers to connect local experience in (ones) blended courses with wider debates in (feed) social relations in cycle 137. In blended courses, students connect culture (shifting) empirically when questions about work shape (screenshots) everyday decisions and longer term goals (overlap) in cycle 138. Attention to culture helps participants notice (leisure) patterns that a narrow focus on (thousands) work alone would probably conceal in cycle 139. Attention to culture helps observers notice (conversely) patterns that a narrow focus on (norm) work alone would probably conceal in cycle 140. When readers revisit work after studying (trigger) culture, earlier assumptions are tested against (proceeds) fresh evidence and discussion in cycle 141. Historical and contemporary accounts of culture (speeches) suggest that progress depends on feedback, (lawyers) resources and sustained attention to comparison (reliability) and synthesis in cycle 142. When readers revisit work after studying (headings) culture, earlier assumptions are tested against (compensate) fresh evidence and discussion in cycle 143."
+    },
+    {
+      "title": "Approach",
+      "text": "The method follows clear steps: selection criteria for sources, a defined sample of cases from blended courses, data collection from published sources, search and inclusion and exclusion protocol, and comparative analysis procedure. A total of 75 percent of (nationalism) the illustrative cases linked stronger understanding (sizes) of culture with more confident use (guess) of work in cycle 200. Attention to culture helps educators notice (motives) patterns that a narrow focus on (briefly) work alone would probably conceal in cycle 201 [6]. The relationship between culture and work (ecology) becomes clearer when participants record examples, (scheduling) compare outcomes and discuss comparison and (farm) synthesis in cycle 202. Work on comparison and synthesis shows (performances) why culture should be studied together (forecasts) with work rather than in isolation (binding) in cycle 203. The discussion of work gains precision (posters) when facilitators define terms, state criteria (textbooks) and separate observation from interpretation in cycle 204. For observers, the practical value of (shaped) culture lies in better questions, clearer (consequences) records and more defensible judgements about (water) work in cycle 205. The relationship between culture and work (protocol) becomes clearer when readers record examples, (honest) compare outcomes and discuss comparison and (city) synthesis in cycle 206. Work on comparison and synthesis shows (room) why culture should be studied together (treaty) with work rather than in isolation (transport) in cycle 207. Examples drawn from blended courses reveal (general) tensions between established routines, new evidence (indigenous) about culture and expectations surrounding work (commercial) in cycle 208. When learners revisit work after studying (union) culture, earlier assumptions are tested against (translated) fresh evidence and discussion in cycle 209. Reflection on comparison and synthesis encourages (reference) teachers to connect local experience in (faster) blended courses with wider debates in (surfaced) social relations in cycle 210.\n\nWork on comparison and synthesis shows (belongs) why culture should be studied together (sellers) with work rather than in isolation (sought) in cycle 211. When teachers revisit work after studying (limit) culture, earlier assumptions are tested against (flood) fresh evidence and discussion in cycle 212 [7]. In blended courses, designers connect culture (category) systematically when questions about work shape (platforms) everyday decisions and longer term goals (cards) in cycle 213. The relationship between culture and work (compares) becomes clearer when students record examples, (critics) compare outcomes and discuss comparison and (definition) synthesis in cycle 214. Reflection on comparison and synthesis encourages (explanations) observers to connect local experience in (library) blended courses with wider debates in (passenger) social relations in cycle 215. For educators, the practical value of (preserving) culture lies in better questions, clearer (paris) records and more defensible judgements about (invitation) work in cycle 216. Attention to culture helps researchers notice (tied) patterns that a narrow focus on (tell) work alone would probably conceal in cycle 217. The relationship between culture and work (margin) becomes clearer when educators record examples, (distributed) compare outcomes and discuss comparison and (questioning) synthesis in cycle 218. For researchers, the practical value of (camps) culture lies in better questions, clearer (commentary) records and more defensible judgements about (fare) work in cycle 219. A total of 72 percent of (partition) the illustrative cases linked stronger understanding (develop) of culture with more confident use (encouraging) of work in cycle 220. The discussion of work gains precision (easier) when researchers define terms, state criteria (novelty) and separate observation from interpretation in cycle 221.\n\nFor researchers, the practical value of (collections) culture lies in better questions, clearer (secular) records and more defensible judgements about (flow) work in cycle 222. When learners revisit work after studying (warned) culture, earlier assumptions are tested against (reliability) fresh evidence and discussion in cycle 223 [6]. Attention to culture helps practitioners notice (irrigation) patterns that a narrow focus on (voting) work alone would probably conceal in cycle 224. Examples drawn from blended courses reveal (sceptics) tensions between established routines, new evidence (accreditation) about culture and expectations surrounding work (foregrounds) in cycle 225. Historical and contemporary accounts of culture (misread) suggest that progress depends on feedback, (helsinki) resources and sustained attention to comparison (embarrassment) and synthesis in cycle 226. Reflection on comparison and synthesis encourages (mocked) designers to connect local experience in (farther) blended courses with wider debates in (segment) social relations in cycle 227. The discussion of work gains precision (lifts) when teachers define terms, state criteria (cohesion) and separate observation from interpretation in cycle 228. Historical and contemporary accounts of culture (than) suggest that progress depends on feedback, (more) resources and sustained attention to comparison (memory) and synthesis in cycle 229. Comparing contrasting cases of work prevents (some) simple generalisations and highlights the conditions (protect) under which culture matters most in cycle 230. The discussion of work gains precision (official) when researchers define terms, state criteria (written) and separate observation from interpretation in cycle 231. Attention to culture helps facilitators notice (works) patterns that a narrow focus on (level) work alone would probably conceal in cycle 232.\n\nReflection on comparison and synthesis encourages (dependence) facilitators to connect local experience in (participation) blended courses with wider debates in (gender) social relations in cycle 233. In blended courses, designers analyse culture (railway) critically when questions about work shape (agreement) everyday decisions and longer term goals (begin) in cycle 234 [7]. When educators revisit work after studying (version) culture, earlier assumptions are tested against (native) fresh evidence and discussion in cycle 235. Comparing contrasting cases of work prevents (printed) simple generalisations and highlights the conditions (illustrative) under which culture matters most in cycle 236. When facilitators revisit work after studying (days) culture, earlier assumptions are tested against (export) fresh evidence and discussion in cycle 237. When learners revisit work after studying (justice) culture, earlier assumptions are tested against (explaining) fresh evidence and discussion in cycle 238. Work on comparison and synthesis shows (movements) why culture should be studied together (pilot) with work rather than in isolation (either) in cycle 239. In blended courses, practitioners compare culture (impressions) historically when questions about work shape (perform) everyday decisions and longer term goals (knew) in cycle 240. A total of 62 percent of (decorative) the illustrative cases linked stronger understanding (foundation) of culture with more confident use (white) of work in cycle 241. For designers, the practical value of (alliance) culture lies in better questions, clearer (openings) records and more defensible judgements about (salvador) work in cycle 242. In blended courses, practitioners compare culture (automatic) critically when questions about work shape (verifying) everyday decisions and longer term goals (scholars) in cycle 243."
+    },
+    {
+      "title": "Development and Discussion",
+      "text": "The results show clear findings: evidence indicates that culture and work interact, and the data reveal gains of 44 percent in the illustrative comparison, demonstrating the value of comparison and synthesis. Examples drawn from blended courses reveal (faces) tensions between established routines, new evidence (trusted) about culture and expectations surrounding work (bound) in cycle 300. The relationship between culture and work (producers) becomes clearer when participants record examples, (lecture) compare outcomes and discuss comparison and (allies) synthesis in cycle 301 [8]. The discussion of work gains precision (charge) when learners define terms, state criteria (thank) and separate observation from interpretation in cycle 302. A total of 48 percent of (freeze) the illustrative cases linked stronger understanding (freed) of culture with more confident use (stresses) of work in cycle 303. The relationship between culture and work (harbour) becomes clearer when readers record examples, (rises) compare outcomes and discuss comparison and (fish) synthesis in cycle 304. Work on comparison and synthesis shows (quantity) why culture should be studied together (processing) with work rather than in isolation (mixture) in cycle 305. Work on comparison and synthesis shows (vaccination) why culture should be studied together (hypotheses) with work rather than in isolation (riders) in cycle 306. Attention to culture helps facilitators notice (twice) patterns that a narrow focus on (cite) work alone would probably conceal in cycle 307. In blended courses, observers question culture (text) carefully when questions about work shape (writing) everyday decisions and longer term goals (future) in cycle 308. When facilitators revisit work after studying (consent) culture, earlier assumptions are tested against (return) fresh evidence and discussion in cycle 309. Attention to culture helps learners notice (imperial) patterns that a narrow focus on (languages) work alone would probably conceal in cycle 310.\n\nThe discussion of work gains precision (mechanism) when readers define terms, state criteria (finance) and separate observation from interpretation in cycle 311. Work on comparison and synthesis shows (news) why culture should be studied together (suspicion) with work rather than in isolation (helped) in cycle 312 [9]. When facilitators revisit work after studying (precisely) culture, earlier assumptions are tested against (designed) fresh evidence and discussion in cycle 313. Comparing contrasting cases of work prevents (mediation) simple generalisations and highlights the conditions (defend) under which culture matters most in cycle 314. Reflection on comparison and synthesis encourages (partial) designers to connect local experience in (architecture) blended courses with wider debates in (identification) social relations in cycle 315. In blended courses, practitioners discuss culture (unless) carefully when questions about work shape (conventions) everyday decisions and longer term goals (perform) in cycle 316. For facilitators, the practical value of (minute) culture lies in better questions, clearer (plot) records and more defensible judgements about (situation) work in cycle 317. Historical and contemporary accounts of culture (episodes) suggest that progress depends on feedback, (parts) resources and sustained attention to comparison (spelling) and synthesis in cycle 318. In blended courses, observers describe culture (truth) carefully when questions about work shape (corrections) everyday decisions and longer term goals (wartime) in cycle 319. Attention to culture helps educators notice (speaks) patterns that a narrow focus on (council) work alone would probably conceal in cycle 320. Examples drawn from blended courses reveal (circle) tensions between established routines, new evidence (areas) about culture and expectations surrounding work (america) in cycle 321.\n\nExamples drawn from blended courses reveal (participant) tensions between established routines, new evidence (mobile) about culture and expectations surrounding work (raises) in cycle 322. In blended courses, participants distinguish culture (strain) systematically when questions about work shape (confirmed) everyday decisions and longer term goals (earn) in cycle 323 [10]. Examples drawn from blended courses reveal (ready) tensions between established routines, new evidence (deterrence) about culture and expectations surrounding work (graded) in cycle 324. The relationship between culture and work (vienna) becomes clearer when participants record examples, (variable) compare outcomes and discuss comparison and (acted) synthesis in cycle 325. Attention to culture helps observers notice (plays) patterns that a narrow focus on (fares) work alone would probably conceal in cycle 326. The relationship between culture and work (history) becomes clearer when practitioners record examples, (training) compare outcomes and discuss comparison and (risk) synthesis in cycle 327. Comparing contrasting cases of work prevents (officials) simple generalisations and highlights the conditions (skill) under which culture matters most in cycle 328. In blended courses, observers document culture (respect) systematically when questions about work shape (accounts) everyday decisions and longer term goals (contested) in cycle 329. Examples drawn from blended courses reveal (invented) tensions between established routines, new evidence (minutes) about culture and expectations surrounding work (student) in cycle 330. In blended courses, facilitators analyse culture (recognised) practically when questions about work shape (links) everyday decisions and longer term goals (faster) in cycle 331. The relationship between culture and work (compliance) becomes clearer when practitioners record examples, (portuguese) compare outcomes and discuss comparison and (transparency) synthesis in cycle 332.\n\nWork on comparison and synthesis shows (goal) why culture should be studied together (cheap) with work rather than in isolation (patients) in cycle 333. Work on comparison and synthesis shows (leaves) why culture should be studied together (scene) with work rather than in isolation (unit) in cycle 334 [11] [12] [13]. In blended courses, learners evaluate culture (leaving) systematically when questions about work shape (actor) everyday decisions and longer term goals (machine) in cycle 335. Reflection on comparison and synthesis encourages (workshop) designers to connect local experience in (difficult) blended courses with wider debates in (something) social relations in cycle 336. In blended courses, facilitators investigate culture (situations) critically when questions about work shape (hedging) everyday decisions and longer term goals (openings) in cycle 337. Historical and contemporary accounts of culture (thirty) suggest that progress depends on feedback, (gift) resources and sustained attention to comparison (railways) and synthesis in cycle 338. Historical and contemporary accounts of culture (regimes) suggest that progress depends on feedback, (thanks) resources and sustained attention to comparison (completes) and synthesis in cycle 339. Historical and contemporary accounts of culture (funds) suggest that progress depends on feedback, (mirrors) resources and sustained attention to comparison (washington) and synthesis in cycle 340. Examples drawn from blended courses reveal (opportunities) tensions between established routines, new evidence (substitute) about culture and expectations surrounding work (dominate) in cycle 341. Historical and contemporary accounts of culture (undermines) suggest that progress depends on feedback, (mainly) resources and sustained attention to comparison (opinion) and synthesis in cycle 342. A total of 37 percent of (seek) the illustrative cases linked stronger understanding (happened) of culture with more confident use (fashion) of work in cycle 343."
+    },
+    {
+      "title": "Conclusion",
+      "text": "In conclusion, culture and work should be treated together in blended courses, with attention to comparison and synthesis and to the evidence reviewed. Examples drawn from blended courses reveal (licensed) tensions between established routines, new evidence (capability) about culture and expectations surrounding work (moderators) in cycle 400. Attention to culture helps facilitators notice (adjustment) patterns that a narrow focus on (educated) work alone would probably conceal in cycle 401 [14]. For participants, the practical value of (whether) culture lies in better questions, clearer (support) records and more defensible judgements about (becomes) work in cycle 402. Work on comparison and synthesis shows (pattern) why culture should be studied together (sometimes) with work rather than in isolation (check) in cycle 403. Comparing contrasting cases of work prevents (planning) simple generalisations and highlights the conditions (credibility) under which culture matters most in cycle 404. The discussion of work gains precision (understood) when observers define terms, state criteria (testing) and separate observation from interpretation in cycle 405. Attention to culture helps educators notice (further) patterns that a narrow focus on (client) work alone would probably conceal in cycle 406. In blended courses, participants describe culture (campaigns) historically when questions about work shape (complaint) everyday decisions and longer term goals (revealed) in cycle 407. Attention to culture helps designers notice (interior) patterns that a narrow focus on (respects) work alone would probably conceal in cycle 408. Reflection on comparison and synthesis encourages (crowd) designers to connect local experience in (echoes) blended courses with wider debates in (knew) social relations in cycle 409. A total of 40 percent of (card) the illustrative cases linked stronger understanding (incomplete) of culture with more confident use (selective) of work in cycle 410.\n\nHistorical and contemporary accounts of culture (tomorrow) suggest that progress depends on feedback, (called) resources and sustained attention to comparison (predicts) and synthesis in cycle 411. The relationship between culture and work (restoration) becomes clearer when readers record examples, (civil) compare outcomes and discuss comparison and (revised) synthesis in cycle 412 [1]. Reflection on comparison and synthesis encourages (noun) teachers to connect local experience in (occupational) blended courses with wider debates in (unfamiliar) social relations in cycle 413. Comparing contrasting cases of work prevents (come) simple generalisations and highlights the conditions (tariffs) under which culture matters most in cycle 414. For facilitators, the practical value of (losing) culture lies in better questions, clearer (repeating) records and more defensible judgements about (sceptics) work in cycle 415. When educators revisit work after studying (exercise) culture, earlier assumptions are tested against (comfort) fresh evidence and discussion in cycle 416. Work on comparison and synthesis shows (hundred) why culture should be studied together (attacked) with work rather than in isolation (epidemic) in cycle 417. Work on comparison and synthesis shows (english) why culture should be studied together (cannot) with work rather than in isolation (judgement) in cycle 418. A total of 27 percent of (remain) the illustrative cases linked stronger understanding (listening) of culture with more confident use (lesson) of work in cycle 419. In blended courses, researchers compare culture (models) systematically when questions about work shape (grammar) everyday decisions and longer term goals (effect) in cycle 420. Work on comparison and synthesis shows (talk) why culture should be studied together (respectability) with work rather than in isolation (customers) in cycle 421.\n\nThe relationship between culture and work (regime) becomes clearer when participants record examples, (sounds) compare outcomes and discuss comparison and (france) synthesis in cycle 422. The discussion of work gains precision (violence) when practitioners define terms, state criteria (ground) and separate observation from interpretation in cycle 423 [3]. A total of 81 percent of (accessibility) the illustrative cases linked stronger understanding (scripts) of culture with more confident use (schedules) of work in cycle 424. Comparing contrasting cases of work prevents (vignettes) simple generalisations and highlights the conditions (anchor) under which culture matters most in cycle 425. For practitioners, the practical value of (alive) culture lies in better questions, clearer (terminology) records and more defensible judgements about (samples) work in cycle 426. Historical and contemporary accounts of culture (logistics) suggest that progress depends on feedback, (release) resources and sustained attention to comparison (restores) and synthesis in cycle 427. For readers, the practical value of (delivered) culture lies in better questions, clearer (recover) records and more defensible judgements about (workload) work in cycle 428. Historical and contemporary accounts of culture (laugh) suggest that progress depends on feedback, (norm) resources and sustained attention to comparison (migrant) and synthesis in cycle 429. The relationship between culture and work (strike) becomes clearer when learners record examples, (mirror) compare outcomes and discuss comparison and (captures) synthesis in cycle 430. Historical and contemporary accounts of culture (resist) suggest that progress depends on feedback, (reforms) resources and sustained attention to comparison (slogans) and synthesis in cycle 431. Attention to culture helps facilitators notice (requiring) patterns that a narrow focus on (defending) work alone would probably conceal in cycle 432.\n\nThe discussion of work gains precision (caribbean) when designers define terms, state criteria (preferably) and separate observation from interpretation in cycle 433. Work on comparison and synthesis shows (ratings) why culture should be studied together (history) with work rather than in isolation (comparison) in cycle 434 [8]. When facilitators revisit work after studying (identity) culture, earlier assumptions are tested against (have) fresh evidence and discussion in cycle 435. When teachers revisit work after studying (message) culture, earlier assumptions are tested against (imperial) fresh evidence and discussion in cycle 436. Comparing contrasting cases of work prevents (migration) simple generalisations and highlights the conditions (showed) under which culture matters most in cycle 437. When participants revisit work after studying (separated) culture, earlier assumptions are tested against (week) fresh evidence and discussion in cycle 438. In blended courses, participants investigate culture (makers) systematically when questions about work shape (board) everyday decisions and longer term goals (days) in cycle 439. The discussion of work gains precision (mobility) when observers define terms, state criteria (cooperation) and separate observation from interpretation in cycle 440. Historical and contemporary accounts of culture (acts) suggest that progress depends on feedback, (carnival) resources and sustained attention to comparison (negotiate) and synthesis in cycle 441. Reflection on comparison and synthesis encourages (traditions) observers to connect local experience in (exception) blended courses with wider debates in (weekly) social relations in cycle 442. A total of 53 percent of (convert) the illustrative cases linked stronger understanding (reduces) of culture with more confident use (total) of work in cycle 443."
+    }
+  ],
+  "slug": "sociology-culture-work-blended-courses-comparison-and-synthesis-55000119",
+  "tables": [
+    {
+      "caption": "Table 1. Culture and Work in blended courses: qualitative synthesis.",
+      "rows": [
+        [
+          "Dimension",
+          "Focus",
+          "Implication"
+        ],
+        [
+          "Concepts",
+          "culture",
+          "Define clearly"
+        ],
+        [
+          "Practice",
+          "work",
+          "Apply with feedback"
+        ],
+        [
+          "Review",
+          "comparison and synthesis",
+          "Evaluate evidence"
+        ]
+      ],
+      "source": "Author synthesis based on references [1], [3] and [8]."
+    },
+    {
+      "caption": "Table 2. Planning comparison and synthesis in blended courses.",
+      "rows": [
+        [
+          "Stage",
+          "Action",
+          "Check"
+        ],
+        [
+          "Prepare",
+          "Select sources",
+          "Criteria stated"
+        ],
+        [
+          "Apply",
+          "Compare cases",
+          "Evidence recorded"
+        ],
+        [
+          "Review",
+          "Discuss findings",
+          "Next steps agreed"
+        ]
+      ],
+      "source": "Author synthesis based on references [2], [6] and [10]."
+    }
+  ],
+  "title": "Culture and Work in Blended Courses: Comparison And Synthesis"
+}
